@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-30",
+  "model_version": "0.8.0",
+  "model_tag": "v0.8.0",
+  "model_commit": "303baab318a1ac2642159aa8f222ee88e67377f7",
+  "runtime_manifest_sha256": "f8673d99f688277d6e48cf33fcfb468214d85bcb1e4d0d6fd9ac06e6d5aec4ad",
+  "original_release_archive_sha256": "26234907abaa01ed8c30e23444f4bf0855142a08a3b9682dbbb8334f1ab043a4",
+  "scope": "Analysis of all eight historical arms plus one fresh complete ordinary-tolerance load arm in a clean extraction of the original release. Private research and publication working copies were denied to the replay by a filesystem read audit hook. No new biological calibration.",
+  "analysis": {
+    "passed": true,
+    "contrasts": 66,
+    "resolved": 60,
+    "unresolved": 6,
+    "numerical_tables_and_flags_exact": true,
+    "images": {
+      "early_response": {
+        "sha256": "16616669783ec27a6f854378f26da401ef8d834e999e8ed75376919308d2475a",
+        "matches_reference": true
+      },
+      "tdp_pools": {
+        "sha256": "397c86cb9d0faaad42cc63a31d1c9e3c070259e05832e49dc61962980e2fd2bb",
+        "matches_reference": true
+      },
+      "aggregation_transport": {
+        "sha256": "b49702f0cb45e4119466812866da4ee42404bc33b115df4852780d8fc5c630cc",
+        "matches_reference": true
+      }
+    }
+  },
+  "independent_arm": {
+    "passed": true,
+    "arm": "load",
+    "duration_s": 120,
+    "integer_times": 121,
+    "observables": 11,
+    "initial_state_digest": "682c3226cf3f788d63a44f18d8a0bac1a35883a97bb2371d2c0eb0970b9fc8ac",
+    "real_jit_signatures": 163,
+    "criterion": "At every integer second, absolute replay/reference difference <= max(10 * ordinary/tight reference difference, 1e-12) in each observable native unit. A reproduction envelope, not biological uncertainty.",
+    "errors": {
+      "calcium_uM": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "active_calpain_relative": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "primary_cleavage": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "nuclear_uM_equiv": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "cytoplasmic_uM_equiv": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "net_export_uM_equiv": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "aggregate_intact": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "aggregate_fragments": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "aggregate_total": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "import_uM_equiv": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      },
+      "export_uM_equiv": {
+        "max_abs": 0.0,
+        "max_allowance_ratio": 0.0
+      }
+    },
+    "observation_bytes_exact": true,
+    "runner_sha256": "10d85987538af96f19380dbd41ec8e7196b03dfe11d1c550482c354df56fa2d6"
+  },
+  "completion": {
+    "elapsed_s": 1278.7349999998696,
+    "nfev": 2852,
+    "start_digest": "682c3226cf3f788d63a44f18d8a0bac1a35883a97bb2371d2c0eb0970b9fc8ac",
+    "time_s": 120.0,
+    "n_states": 4727
+  },
+  "accounting": {
+    "aggregate_balance": 1.655102378934903e-17,
+    "TDP_lineage_balance": 1.2628786905111156e-15,
+    "enzyme_balance": 9.992007221626409e-16,
+    "nct_TDP_lineage": 2.31005535880624e-15,
+    "nct_TDP_projection": 2.1094237467877974e-15,
+    "nct_nuclear_projection": 2.220446049250313e-15
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "numba": "0.68.0",
+    "numba_disable_jit": 0
+  }
+}

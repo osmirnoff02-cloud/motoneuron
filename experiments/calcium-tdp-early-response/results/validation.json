@@ -1,0 +1,66 @@
+{
+  "rest": {
+    "aggregate_balance": 1.8762626814630007e-17,
+    "TDP_lineage_balance": 1.4849232954361469e-15,
+    "enzyme_balance": 1.1102230246251565e-15,
+    "nct_TDP_lineage": 1.0919000079101515e-15,
+    "nct_TDP_projection": 9.992007221626409e-16,
+    "nct_nuclear_projection": 1.4432899320127035e-15
+  },
+  "load": {
+    "aggregate_balance": 1.655102378934903e-17,
+    "TDP_lineage_balance": 1.2628786905111156e-15,
+    "enzyme_balance": 9.992007221626409e-16,
+    "nct_TDP_lineage": 2.31005535880624e-15,
+    "nct_TDP_projection": 2.1094237467877974e-15,
+    "nct_nuclear_projection": 2.220446049250313e-15
+  },
+  "block": {
+    "aggregate_balance": 2.456395547037471e-17,
+    "TDP_lineage_balance": 2.1510571102112408e-15,
+    "enzyme_balance": 1.4432899320127035e-15,
+    "nct_TDP_lineage": 1.2737207122359706e-15,
+    "nct_TDP_projection": 3.3306690738754696e-15,
+    "nct_nuclear_projection": 1.5543122344752192e-15
+  },
+  "load_block": {
+    "aggregate_balance": 3.200175178021472e-17,
+    "TDP_lineage_balance": 1.9290125052862095e-15,
+    "enzyme_balance": 1.1102230246251565e-15,
+    "nct_TDP_lineage": 1.7791757650487128e-15,
+    "nct_TDP_projection": 1.3322676295501878e-15,
+    "nct_nuclear_projection": 9.2148511043888e-15
+  },
+  "rest_tight": {
+    "aggregate_balance": 5.2522818993344655e-17,
+    "TDP_lineage_balance": 1.4849232954361469e-15,
+    "enzyme_balance": 1.2212453270876722e-15,
+    "nct_TDP_lineage": 2.0276749029823904e-15,
+    "nct_TDP_projection": 1.4432899320127035e-15,
+    "nct_nuclear_projection": 1.4432899320127035e-15
+  },
+  "load_tight": {
+    "aggregate_balance": 2.3781720543585363e-17,
+    "TDP_lineage_balance": 1.9290125052862095e-15,
+    "enzyme_balance": 1.4432899320127035e-15,
+    "nct_TDP_lineage": 1.6001197762627317e-15,
+    "nct_TDP_projection": 1.3322676295501878e-15,
+    "nct_nuclear_projection": 1.4432899320127035e-15
+  },
+  "block_tight": {
+    "aggregate_balance": 3.187723793696834e-17,
+    "TDP_lineage_balance": 2.8171909249863347e-15,
+    "enzyme_balance": 3.219646771412954e-15,
+    "nct_TDP_lineage": 1.9124784221558055e-15,
+    "nct_TDP_projection": 1.7763568394002505e-15,
+    "nct_nuclear_projection": 1.6653345369377348e-15
+  },
+  "load_block_tight": {
+    "aggregate_balance": 2.728039013221925e-17,
+    "TDP_lineage_balance": 6.147859998861804e-15,
+    "enzyme_balance": 1.4432899320127035e-15,
+    "nct_TDP_lineage": 2.368927536772203e-15,
+    "nct_TDP_projection": 4.218847493575595e-15,
+    "nct_nuclear_projection": 2.55351295663786e-15
+  }
+}

@@ -40,8 +40,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 6590,
-      "sha256": "95870eb7e41accfc8247bb0c5e3871d32d81b1ac150d2a26e478683c54176f20"
+      "bytes": 6815,
+      "sha256": "67dcd5b19640ed7a255ffc0a8f8e275813f49bf369974ec60a329f7a4dca2847"
     },
     {
       "path": "CITATION.cff",
@@ -2255,8 +2255,8 @@
     },
     {
       "path": "experiments/README.md",
-      "bytes": 3976,
-      "sha256": "44c4f41e676a28eb0e2e11a2c1eab522cef6acb8d102b7e21d9cc485fefe0ef9"
+      "bytes": 4254,
+      "sha256": "a1dfcdcda29f1a0bd864074831d69a20f69869b18f2cfaa474c62754ad6ac5ab"
     },
     {
       "path": "experiments/redox-smoke.json",
@@ -2565,8 +2565,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16060,
-      "sha256": "096ee19f91c4136e0743563b9c52cfd76cc8faedec2fe286a379c6288678b422"
+      "bytes": 16314,
+      "sha256": "47aee46cc64eef8b3c1d746a00add04d1ee86953741ecc8125b7be6b80dbe1ff"
     },
     {
       "path": "references/README.md",
@@ -4622,6 +4622,236 @@
       "path": "verify_package.py",
       "bytes": 2106,
       "sha256": "6212ea43a77d86dc1b4be978e1aa7428bc54a952d54fe5c6ea1159502c3ac052"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/README.md",
+      "bytes": 11752,
+      "sha256": "65e42f5557e8a2ed75452f3db5c37df30727af5945c90298399e6ce9541a8b06"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/analyze.py",
+      "bytes": 6674,
+      "sha256": "1d08111b6dd8b50b76171b01a4fa075ef712f1d14cd4e2814d67745edbcf3b22"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/check_reproduction.py",
+      "bytes": 4122,
+      "sha256": "e5937c4ccfa5667d015cb9c15c5787feee8cbfd8d665d938c816aa5effb66ba9"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/manifest.json",
+      "bytes": 7755,
+      "sha256": "9bc87697dc042b3df889f1eed0456a02e418755a7a5df73e16047cc14f31485b"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/provenance.json",
+      "bytes": 15669,
+      "sha256": "55f6de6c6e7c83018b7c9f4c101c405db808f88f72e4f3da807dc8ca5a28723f"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/block/checks.json",
+      "bytes": 27306,
+      "sha256": "e8179079b36276aa56fe8448cf1559ef78eabf145c91b1106668d8ec9ee112e9"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/block/completion.json",
+      "bytes": 182,
+      "sha256": "49d05bfa2d7e324a1fcc1dcd63c4af665dcba0b3f6da971e6f61d42d82e34ef5"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/block/observations.csv",
+      "bytes": 58749,
+      "sha256": "ec02571cd8822951a3dba56c53aa544deee88b0dfade08609050ec33868c98be"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/block/protocol.json",
+      "bytes": 1589,
+      "sha256": "10cabe36e3498a2cbf610132b97d3f305322fb5da28072f2081b8246f6ea5323"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/block_tight/checks.json",
+      "bytes": 27293,
+      "sha256": "c552edb5914123b802735ed91ceb8e48df1ca1f78d820d33dbe167c36c249622"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/block_tight/completion.json",
+      "bytes": 184,
+      "sha256": "354e07b4a23cd97dd31fbb4063a28070e9c558922379c73d1a623ae7720b81ab"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/block_tight/observations.csv",
+      "bytes": 58736,
+      "sha256": "17f155cddbaada93405a839f2e5f7ca44f4bd55d648161d933aaa0d80a30d247"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/block_tight/protocol.json",
+      "bytes": 1590,
+      "sha256": "b65a856f4f5c6c555555e7a36ac65b30201e53dff6e3f8ce0f60869ff7c2ce9f"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load/checks.json",
+      "bytes": 27267,
+      "sha256": "a0b968ba7b9c621795b1a9c58d4e0191cf3bf6cd01557975878b44dcc51f197d"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load/completion.json",
+      "bytes": 183,
+      "sha256": "525b294c02b1259ccd9a00643c823154d506f36d9ed12cb11c6154bda7788a93"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load/observations.csv",
+      "bytes": 63866,
+      "sha256": "0b2127014d23cc880235fab2325cea44097cdebd050c509b67bfc311b1910bac"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load/protocol.json",
+      "bytes": 1590,
+      "sha256": "083c83241de338e367fa6a68735b3c1d029358bee76be62356cc369b48c6e5ce"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_block/checks.json",
+      "bytes": 27278,
+      "sha256": "1c23f7efe497db605f282a1b0249232593e968f7901844ae8c95673e3d365ec3"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_block/completion.json",
+      "bytes": 174,
+      "sha256": "7243c8fa84ab24b8495a2f4a1ecf3080f5d4b3cca0c6a1994e6d2eaf591da2b6"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_block/observations.csv",
+      "bytes": 58751,
+      "sha256": "70fff211e52a6a377716187fc6f8818eed12b26f4a7c08ef2765ea965a2510bf"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_block/protocol.json",
+      "bytes": 1596,
+      "sha256": "fc5aaedad579da8bc1acfc0a875b7957d96c09611a74de8ba02b59fe06dfd834"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_block_tight/checks.json",
+      "bytes": 27259,
+      "sha256": "c70239edf176d986a1a58d88993640232b0eb88f25d60a3c10abb68be74d97c6"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_block_tight/completion.json",
+      "bytes": 184,
+      "sha256": "cd232084996192bffc226ce768c49db39ab720fbd2c94e2a66a42634fd0a1bd2"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_block_tight/observations.csv",
+      "bytes": 58735,
+      "sha256": "3929d7789104280e0a040209d3f5f102f534f203052f0ca3b95b78c1eed4af07"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_block_tight/protocol.json",
+      "bytes": 1597,
+      "sha256": "5fdd44c2a9ac68e313c238c981eaede38f8e5382489d485327eb5d06c0fd8ca9"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_tight/checks.json",
+      "bytes": 27303,
+      "sha256": "74c53ef9daf1bfd52b4e9588efff866d803d69cac7b13cf1f3e58a3644dbeed2"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_tight/completion.json",
+      "bytes": 183,
+      "sha256": "1945aabaf5bc8c623b60ece3a1a3e00444b38dafa43bbdaf1bfb5f91fc56e720"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_tight/observations.csv",
+      "bytes": 63833,
+      "sha256": "9d54f3e97885291b90b3b924e3c69a4a9776f888307a67842ab9a82eeb06b120"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/load_tight/protocol.json",
+      "bytes": 1591,
+      "sha256": "b75ad5e0179d4449a1d8b5e3170cc686b7db004e2f838e15625ad8ccaf0afa61"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/rest/checks.json",
+      "bytes": 27361,
+      "sha256": "153bbdab77018334a06495b63127c73074fd7b37dfab35e024552ae918be2342"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/rest/completion.json",
+      "bytes": 183,
+      "sha256": "86ed4b1c14b185ea881770423d8dbbf413c0e694ec8334d38c18ba4147ac883a"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/rest/observations.csv",
+      "bytes": 63861,
+      "sha256": "49eabac5b5201610808a19a159d745d05adee1d1e37b3ce6468d75934c2bb42d"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/rest/protocol.json",
+      "bytes": 1588,
+      "sha256": "9c4549904e557f4f49b03f0f39976408a73889c9704e2ddc4b01b34b4294bc2b"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/rest_tight/checks.json",
+      "bytes": 27325,
+      "sha256": "57bce22d84b7eeb50e17430034a7a906f4142e79f254dab79144e239a93766b1"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/rest_tight/completion.json",
+      "bytes": 184,
+      "sha256": "3bbd333083759b4c49ed6ffcdbb7ae7fc548d3361dcf9d98043972d509b3104f"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/rest_tight/observations.csv",
+      "bytes": 63889,
+      "sha256": "58197255403cfa1e6fb0ae59226411dd5abda279b396a7bbfc20b0e4df4a1ab9"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reference/rest_tight/protocol.json",
+      "bytes": 1589,
+      "sha256": "a5b073db9e58f8b7cbbe34b176739867a7fb7a4569d30ec73400f3fa94d5afa9"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/reproduction.json",
+      "bytes": 3868,
+      "sha256": "52127e750cc5eb01f819b9fd844fa6d4b049d0099921268d42a0290a7683fa6f"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/results/absolute_values.csv",
+      "bytes": 3512,
+      "sha256": "f993f7ff1924904fa799c64b63bb1817741071d25f11135e10d0cd21e151c10e"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/results/aggregation_transport.png",
+      "bytes": 232473,
+      "sha256": "b49702f0cb45e4119466812866da4ee42404bc33b115df4852780d8fc5c630cc"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/results/contrasts.csv",
+      "bytes": 7107,
+      "sha256": "8d2d5b27e5f13f760d87040e47440eec6be91f65db3243ced8b6f93c9fce8ed2"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/results/early_response.png",
+      "bytes": 250802,
+      "sha256": "16616669783ec27a6f854378f26da401ef8d834e999e8ed75376919308d2475a"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/results/tdp_pools.png",
+      "bytes": 213292,
+      "sha256": "397c86cb9d0faaad42cc63a31d1c9e3c070259e05832e49dc61962980e2fd2bb"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/results/validation.json",
+      "bytes": 2590,
+      "sha256": "ebbdf52ab57610f10b1031e382faced5756d1a1a981e017807dc040f46c8428d"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/run_experiment.py",
+      "bytes": 7101,
+      "sha256": "10d85987538af96f19380dbd41ec8e7196b03dfe11d1c550482c354df56fa2d6"
+    },
+    {
+      "path": "experiments/calcium-tdp-early-response/summary.json",
+      "bytes": 1547,
+      "sha256": "4985756bc5db43c6ba04daf2259cc895acbcafc1a6b0de4fb868572ff52f7886"
     }
   ]
 }

@@ -115,6 +115,8 @@ This advances the full 4,727-state model for 5 ms with genuine Numba JIT. Compil
 
 ## Run an experiment
 
+**Experiment 01: [Early calcium, calpain and TDP-43 response](experiments/calcium-tdp-early-response/README.md).** A four-arm, two-minute perturbation study with matched controls, tighter-tolerance repeats, scripts, model time series and three figures.
+
 The retained 0.7.0 [experiment index](experiments/README.md) supplies complete commands, initial conditions, expected results, and reproduction status for:
 
 - the default smoke and checkpoint-restart check;

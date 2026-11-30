@@ -1,0 +1,56 @@
+{
+  "scope": "Model 0.8.0, one parameter set; tight trajectories; not human measurements",
+  "duration_s": 120,
+  "exposure_s": 60,
+  "calcium_load_effect_at_60s_nM": 0.6168001869870793,
+  "extra_primary_cleavage_at_120s": {
+    "units": "normalized TDP units",
+    "unblocked": 5.725042846364901e-07,
+    "blocked": 1.858719875147592e-07,
+    "reduction_percent": 67.53352027176913
+  },
+  "intact_nuclear_TDP": {
+    "units": "micromolar cytoplasmic-volume equivalent",
+    "rest_initial": 0.6733782240461704,
+    "rest_final": 0.6630138108825119,
+    "background_drift_to_load_effect_ratio": 2995.849011890728
+  },
+  "aggregates": {
+    "units": "normalized N-lineage equivalents",
+    "initial": 0.02938496286456045,
+    "load_increment_at_120s": 4.3040880234879175e-10,
+    "increment_percent_of_initial": 1.464724676810409e-06
+  },
+  "unresolved": [
+    {
+      "time_s": 60,
+      "observable": "calcium_uM",
+      "contrast": "interaction"
+    },
+    {
+      "time_s": 120,
+      "observable": "calcium_uM",
+      "contrast": "interaction"
+    },
+    {
+      "time_s": 60,
+      "observable": "primary_cleavage",
+      "contrast": "load_block-block"
+    },
+    {
+      "time_s": 60,
+      "observable": "net_export_uM_equiv",
+      "contrast": "interaction"
+    },
+    {
+      "time_s": 120,
+      "observable": "net_export_uM_equiv",
+      "contrast": "interaction"
+    },
+    {
+      "time_s": 60,
+      "observable": "aggregate_intact",
+      "contrast": "interaction"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Unreleased
 
+- Add Experiment 01: a reproducible four-arm calcium/calpain/TDP-43 study on the signed 0.8.0 runtime, including eight model time series, numerical limits and three figures. Model equations and the v0.8.0 tag are unchanged.
+
 - Clarify the README research workflow, the 0.8.0 model architecture, perturbation limits, and current versus retained configurations. Model code, parameters, and numerical evidence are unchanged.
 
 # 0.8.0 — 2026-11-30
