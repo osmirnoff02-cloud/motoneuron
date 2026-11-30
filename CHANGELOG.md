@@ -1,3 +1,7 @@
+# Unreleased
+
+- Clarify the README research workflow, the 0.8.0 model architecture, perturbation limits, and current versus retained configurations. Model code, parameters, and numerical evidence are unchanged.
+
 # 0.8.0 — 2026-11-30
 
 Six-topic R3.2 + S1 package; conservative ring adenylates, energy/mitochondria, NCT and lysosomal integration. [Evidence, negative results and scope](docs/RELEASE_0.8.0.md).

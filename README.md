@@ -24,49 +24,59 @@ These figures use signed **R3** histories. The combined **R3.2 + S1** revision h
 
 ## Research workflow
 
-The intended workflow links mechanistic experiments to candidate interventions:
+Our goal is to investigate how a defined disturbance develops into motor-neuron dysfunction, then test which changes to the represented mechanisms might prevent, compensate for, or reverse that dysfunction.
 
-1. **Define a disturbance** in a represented protein function or cellular process.
-2. **Follow its consequences** over time against a matched control: what changes first, which other processes respond, and whether recovery occurs.
-3. **Test corrective mechanisms** by restoring the affected function or modifying a represented compensatory pathway.
-4. **Find candidate molecules** with relevant experimental evidence for their targets and direction of action.
-5. **Evaluate their proposed effects** in the model, assess uncertainty, and prioritize experiments.
+1. **Define a disturbance:** reduce a represented protein activity, change its production or removal, disrupt transport, or limit a resource.
+2. **Track the consequences:** compare with a matched model control to identify the sequence of changes, resource limitations, and feedback between processes.
+3. **Test a proposed correction:** restore the affected function or modify an implemented compensatory mechanism, then assess recovery across several readouts.
+4. **Connect the mechanism to candidate molecules:** use experimental compound data to identify relevant targets and directions of action.
+5. **Evaluate candidates and prioritize experiments:** translate supported concentration–effect relationships into model perturbations, examine uncertainty, and select hypotheses for laboratory testing.
 
-Steps 1–3 are possible for selected mechanisms and configurations. Steps 4–5 require further development: connecting compound data to the relevant model parameters and evaluating concentration-dependent effects. The project does not yet provide an automated pipeline from a compound database to a validated cellular response.
+The current model supports constructing perturbation and correction experiments for selected implemented mechanisms. Each experiment still needs an explicit protocol, compatible configuration, matched control, and numerical checks; a general protein-knockout or rescue interface is not provided. Connecting compound databases to model parameters and automating candidate evaluation remain development goals.
 
 ## Model architecture
 
-**The electrical core uses Hodgkin–Huxley-type equations.** The soma and process are represented as coupled compartments, with additional subsystems for nuclear processes and selected terminal functions. Electrical parameters are partially constrained by selected published recordings from induced pluripotent stem cell-derived motor neurons (iPSC-MNs). Geometry and exchange laws are simplified and depend on the configuration.
+**The electrical core is a compartmental model using Hodgkin–Huxley-type equations.** It couples membrane activity to ion handling, energy supply, and selected molecular processes. Some electrical parameters are constrained by published iPSC motor-neuron recordings; this does not establish calibration of the complete model.
+
+The current six-topic configuration adds transport of selected chemical pools across four regions of the neuronal process. This spatial transport layer is distinct from the electrical compartment model: local channel distributions and organelle chemistry are not yet fully resolved throughout the process.
 
 | Layer | Represented processes |
 | --- | --- |
-| Electrical activity and ions | Membrane voltage, selected channel currents, Na/K/Cl pools, calcium handling, and ion transport |
-| Energy | ATP/ADP/AMP, creatine/phosphocreatine, and production and consumption associated with implemented processes |
-| TDP-43 and RNA | Selected relationships between nuclear TDP-43 function and transcript processing, including STMN2 and KCNQ2 branches |
-| Cellular maintenance | Nuclear transport, RNA and protein synthesis and turnover, selected ribosome processes, and local translation |
-| Optional antioxidant scenario | Peroxide and lipid processes, amino-acid supply, glutathione (GSH) recycling, and NADPH supply |
+| Electrical activity and ions | Membrane voltage, selected channel currents, sodium/potassium/chloride pools, calcium handling, and ion transport |
+| Spatial transport | Exchange and donor-dependent reactions of selected ion and adenylate pools across four process regions, with amount accounting |
+| Energy and redox metabolism | ATP/ADP/AMP, creatine/phosphocreatine, carbon-dependent energy supply, and the configured redox and resource reactions |
+| Mitochondrial maintenance | Resource-dependent mitochondrial renewal and capacity, with separate controls for the mitochondrial branch and additional nucleotide-regeneration activity |
+| Nuclear transport | Transport through the nuclear pore, the Ran cycle, transport carriers, and an optional competing cargo |
+| TDP-43, RNA and protein maintenance | Selected TDP-43-dependent RNA-processing relationships, including STMN2 and KCNQ2 branches; RNA/protein production and turnover, ribosome processes, and local translation |
+| Lysosomal and endolysosomal processes | A lysosomal chemical core and an endolysosomal population/cargo module with optional early aggregate coupling |
 
-These layers share resources at the implemented level of detail. Pumps consume ATP, protein synthesis uses energy and amino acids, and changes in functional channel availability can alter electrical responses. Some relationships are mechanistic, others are effective or scenario-based; their evidence and assumptions must be interpreted separately.
+Implemented connections share resources and track material flows: pumps consume ATP, translation uses amino acids and energy, and changes in functional channel availability can affect electrical responses. Some connections remain incomplete. For example, endolysosomal population number and volume do not yet determine lysosomal pump activity and pH in the coupled model. Geometry, reaction detail, and enabled branches depend on the chosen configuration.
+
+Earlier antioxidant scenarios remain available separately. Measurements, transferred values, effective relationships, and scenario assumptions are documented with their respective limitations in the model and release notes.
 
 ## Perturbations and possible correction
 
-Supported modules allow changes to selected activities, production rates, transport, or turnover. Examples include conditional TDP-43-dependent RNA effects and changes in KCNQ-associated current. STMN2-related outputs represent selected aspects of neurite support rather than a complete physical axon-growth model. Each experiment needs a compatible configuration and an explicit protocol; there is no universal command to knock out any protein.
+A model experiment changes an explicitly represented mechanism. Examples include reducing a supported protein activity, altering synthesis or turnover, limiting fuel supply, or changing nuclear transport. The model can then show how its represented states respond under those assumptions. It cannot simulate the removal of an arbitrary protein whose functions and interactions have not been included.
 
-We distinguish **loss of function**, **loss of production**, and **increased removal**. A protein that remains present but inactive is different from one whose synthesis stops while its existing pool gradually declines. Perturbations must respect the model's coupled states and material accounting.
+We distinguish **loss of function**, **loss of production**, and **increased removal**. Inactivating a protein differs from stopping its synthesis while the existing pool continues to turn over. A proposed intervention must preserve the intended coupling and material accounting.
 
-Correction is assessed through multiple represented functions, such as electrical responses, ion recovery, energy availability, and molecular maintenance. A change in one favorable readout does not establish overall recovery. Missing functions or pathways limit the interpretation of both positive and negative results.
+Correction is evaluated against a matched model control through several outcomes: electrical responses, ion recovery, energy availability, molecular maintenance, and stability over the specified interval. Improvement in one outcome is insufficient to claim overall recovery. The control is not automatically a healthy human reference, and a simulated correction remains a hypothesis requiring experimental testing.
 
-For future compound screening, databases such as [ChEMBL](https://www.ebi.ac.uk/chembl/) can supply bioactivity evidence. Each proposed compound-to-model link will need a target, direction of action, concentration–effect relationship, assay context, and uncertainty assessment. Binding affinity alone does not define a cellular effect. The intended output is a justified set of hypotheses and candidate molecules for experimental validation.
+For future compound screening, each compound-to-model link will need experimental support for its target, direction of action, concentration–effect relationship, assay context, and uncertainty. Binding affinity alone is insufficient to specify a cellular response. The intended result is a set of mechanistically justified candidates for experimental evaluation.
 
-## Current configurations
+## Current and retained configurations
 
 | Configuration | Scope |
 | --- | --- |
-| 0.8.0: R3.2 + S1 | 4,727-state six-topic configuration with ring transport, energy/mitochondria, NCT and lysosomal modules; [commands and boundaries](docs/SIX_TOPIC_RUNNING.md) |
-| 0.7.0: C08 / Burley | 4,425-state reference configuration for integration, checkpoint continuation, and current-clamp experiments |
-| 0.7.0: C08 / Burley with redox supply | 4,503-state opt-in configuration with acid removal, selected Burley kinetics, and amino-acid, GSH, and NADPH supply |
+| **Current: 0.8.0, R3.2 + S1** | 4,727 states; spatial transport, energy and mitochondrial modules, nuclear transport, and lysosomal/endolysosomal coupling. Use `run_model.py`. |
+| Retained from 0.7.0: C08 / Burley | 4,425 states; earlier reference configuration for integration, checkpoint continuation, and current-clamp experiments. Use `run_demo.py`. |
+| Retained from 0.7.0: C08 / Burley with redox supply | 4,503 states; earlier opt-in antioxidant/resource configuration, including amino-acid, GSH and NADPH supply. Use the documented redox options of `run_demo.py`. |
 
-C08 is a candidate from a parameter search. State counts include bookkeeping counters and do not measure biological completeness. The [model catalog](models/README.md) identifies the parameters and evaluation of each configuration. Later working branches are not automatically part of the public snapshot.
+These earlier configurations remain in the current repository; they are distinct scenarios, not interchangeable settings of the new interface. C08 is a parameter-search candidate. State counts include bookkeeping counters and do not measure biological completeness.
+
+The 72-hour figures above belong to **R3 with transport v2.5**. The combined **R3.2 + S1** revision has its own short-run acceptance and clean-install checks, including a 120-second comparison. The historical long curves do not establish long-run validation of the combined revision. Whole-model human calibration remains open.
+
+See the [current run instructions](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/SIX_TOPIC_RUNNING.md), [release evidence and limitations](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/RELEASE_0.8.0.md), and [model catalog](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/models/README.md).
 
 ## Quick start
 
