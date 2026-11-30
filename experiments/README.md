@@ -1,3 +1,5 @@
+Codex, 2026-11-30. [0.8.0 six-topic smoke](six-topic-smoke.json) and [120 s rest](six-topic-rest120.json) use `run_model.py`; [installation/restart commands](../docs/SIX_TOPIC_RUNNING.md). The earlier `run_demo.py` scenarios below retain their own versions.
+
 # Motoneuron experiments
 
 Install the [pinned Python 3.12 environment](../README.md#quick-start) and run commands from the repository root. Each run needs a new output directory. Experiment records follow the [MIASE reporting checklist](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1001122) and specify the model, initialization, stimulus, solver, outputs, reference checks, and interpretation limits.

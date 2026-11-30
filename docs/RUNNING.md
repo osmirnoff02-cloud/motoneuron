@@ -1,3 +1,5 @@
+Codex, 2026-11-30. [0.8.0 six-topic interface and clean installation](SIX_TOPIC_RUNNING.md). Earlier commands below describe the retained legacy configurations.
+
 # Running and interpreting experiments
 
 Codex, 2026-11-13. [Home](../README.md).

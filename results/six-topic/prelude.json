@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "matched_s": 82818.64926775848,
+  "old_sha256": "ed21df9191b9c37ed589da550b20b7fc9744f61c4b0bacd9ba7369e267d8b3e7",
+  "matched_public_sha256": "c164257a2dc2aab8027ad2eda56d2aff42bc97eee48c42c54f1675bd7945633c",
+  "max_scaled": 4.982666087764967e-08,
+  "worst_column": "process_ADP_uM",
+  "end_s": 83800.0,
+  "public_end_sha256": "71928e7cf4da48bd769f4249ff2c31bb70871f7e1dd376ed1223c328b5f67be6",
+  "native_budgets": {
+    "label": "recovery-bdf-fuel-positive-prelude",
+    "rows": 924,
+    "first_s": 75960.0,
+    "last_s": 83800.0,
+    "completed": true,
+    "ring_minima_uM": [
+      [
+        5.51363001675271e-07,
+        1.753763282043587e-08,
+        8.71568143827019e-10,
+        5.333368445727898e-11
+      ],
+      [
+        6.4368321466867,
+        6.436840254652835,
+        6.436843916963633,
+        6.43684632989601
+      ],
+      [
+        2911.0160857136643,
+        2911.0160542891194,
+        2911.016033524051,
+        2911.0160180717066
+      ]
+    ],
+    "ring_final_uM": [
+      [
+        5.51363001675271e-07,
+        1.753763282043587e-08,
+        8.71568143827019e-10,
+        5.333368445727898e-11
+      ],
+      [
+        6.4368321466867,
+        6.436840254652835,
+        6.436843916963633,
+        6.43684632989601
+      ],
+      [
+        2917.563167302062,
+        2917.5631597279216,
+        2917.563156082277,
+        2917.563153670163
+      ]
+    ],
+    "gtp_uM": [
+      7.958078640513122e-11,
+      5.377387424232438e-11
+    ],
+    "mito_zmol": {
+      "mass": 3.864988684654236e-08,
+      "AA": 1.1175870895385742e-08,
+      "ATP": 1.2945383787155151e-07,
+      "GTP": 4.845367129746592e-08
+    },
+    "mitochondrial_block": true,
+    "lys_native": {
+      "lysosome_protons_balance_mM": 1.936228954946273e-12,
+      "lysosome_chloride_balance_mM": 7.531752999057062e-13,
+      "lysosome_potassium_balance_mM": 0.0,
+      "lysosome_sodium_balance_mM": 0.0,
+      "lysosome_charge_balance_mV": 3.445643770305651e-10,
+      "lysosome_ATP_vs_pump_balance_uM_soma": 4.547473508864641e-11,
+      "lysosome_coupled_class_balance_uM_soma": 2.5068835896036035e-13
+    },
+    "lysosome_active": true,
+    "max_R_T": 0.023812603013435404,
+    "pass_available_balances": true
+  },
+  "passport_sha256": "5d67f4fff9bd9265c2f9a7bbf4e63ce4c243057a2cba3f4e86dfa9dcadc10fd8"
+}

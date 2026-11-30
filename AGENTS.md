@@ -1,3 +1,9 @@
+## 0.8.0 interface supplement (Codex, 2026-11-30)
+
+The owner explicitly authorized this six-topic release. For 0.8.0 use `run_model.py` and `motoneuron.interface`; the `run_demo.py` rules below apply to legacy configurations. Read [the six-topic guide](docs/SIX_TOPIC_RUNNING.md) and [release scope](docs/RELEASE_0.8.0.md). The new opt-in runtime is isolated under `runtime/`; do not mix old/new module loaders in one process. The signed 4,727-state configuration includes the carbon/redox and organelle branches described there. State counts do not measure biological completeness.
+
+For this interface validate real JIT/full RHS, the positive-somatic-NDPK smoke and independent restart, and the documented 120 s rest reference. Use `tests/check_six_topic.py`; the legacy output checker is for legacy experiments. The package includes selected immutable reference trajectories from the approved release plan; generated user outputs and caches remain excluded from Git. Reference data must never be regenerated to hide a failure. Preserve the distinct R3 and R3.2 + S1 evidence labels and all 28 deferred rows. No numerical tolerance is relaxed by this supplement.
+
 # Agent instructions
 
 These rules apply to every coding agent working in this repository, including Claude and Codex. Read them before changing anything.

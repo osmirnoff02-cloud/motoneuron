@@ -1,3 +1,5 @@
+Codex, 2026-11-30. [0.8.0 runtime source mapping](six_topic_runtime.json), [evidence](six_topic_evidence.json), [AST/path adaptations](six_topic_portability.json), [clean validation](six_topic_validation.json).
+
 # Provenance
 
 The [package manifest](package_manifest.json) lists the current files and checksums. The [0.5.0 path map](public_path_map.json), [0.4.0 path map](publication_path_map.json), and [0.4.0 merge record](parallel_release_merge.json) preserve paths and checksums from their respective releases.

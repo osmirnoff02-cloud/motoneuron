@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "rest120": {
+    "rest120": {
+      "method": "BDF",
+      "distal_minimum_uM": 1.4602292012920044,
+      "minimum_at_s": 37.0,
+      "end_distal_uM": 1.7296106204108588,
+      "sha256": "1f22af45a45c886945532c2d0671d581ea05d3ea1ce89cabe92b8cb746e0f8db",
+      "whole_relative": 1.492727293849689e-15
+    },
+    "tight120": {
+      "method": "BDF",
+      "distal_minimum_uM": 1.460229122340432,
+      "minimum_at_s": 37.0,
+      "end_distal_uM": 1.7296106391072543,
+      "sha256": "6ce2a55e227816779c4adb9e4e0763c9d044da6e1550a3263d27246b1ce69956",
+      "whole_relative": 1.1005939403981893e-15
+    },
+    "recovery-radau-rest120-normal-verified-export": {
+      "method": "Radau",
+      "distal_minimum_uM": 1.4602291246734156,
+      "minimum_at_s": 37.0,
+      "end_distal_uM": 1.7296106385024261,
+      "sha256": "0493af636a557c4ba18c256c0ee6f4f2b42a79d406e35ac4416eed7035707dd0",
+      "whole_relative": 1.1166649748546443e-15
+    },
+    "recovery-radau-rest120-tight-verified-export": {
+      "method": "Radau",
+      "distal_minimum_uM": 1.460229125272705,
+      "minimum_at_s": 37.0,
+      "end_distal_uM": 1.7296106384939849,
+      "sha256": "8ddfaba53c6571915648d97025781536797b558db700bc4394195c4fa0c50f71",
+      "whole_relative": 1.0591162231128513e-15
+    }
+  },
+  "rest_pairs": [
+    {
+      "left": "rest120",
+      "right": "tight120",
+      "original": 8.265189980967223e-07,
+      "both_directions": 8.265196812309412e-07
+    },
+    {
+      "left": "rest120",
+      "right": "recovery-radau-rest120-normal-verified-export",
+      "original": 1.0684226032865247e-06,
+      "both_directions": 1.0684226032865247e-06
+    },
+    {
+      "left": "rest120",
+      "right": "recovery-radau-rest120-tight-verified-export",
+      "original": null,
+      "both_directions": 1.0970846359747944e-06
+    },
+    {
+      "left": "tight120",
+      "right": "recovery-radau-rest120-normal-verified-export",
+      "original": null,
+      "both_directions": 2.9691983171485405e-07
+    },
+    {
+      "left": "tight120",
+      "right": "recovery-radau-rest120-tight-verified-export",
+      "original": 2.70564731116778e-07,
+      "both_directions": 2.70564731116778e-07
+    },
+    {
+      "left": "recovery-radau-rest120-normal-verified-export",
+      "right": "recovery-radau-rest120-tight-verified-export",
+      "original": 1.890247985817803e-07,
+      "both_directions": 1.890247985817803e-07
+    }
+  ],
+  "rest_source": "e8a910804bf91457371a6d061808ea88391f32696f70266ff9413e3db2b622a7",
+  "loads": {
+    "load72": {
+      "source": "075d1a41acd75f84fa5b292727b5a5fcdfdeedb76668535c42c038ebc0dc9f96",
+      "passport": "29a020d0fff353b3c55007109b68d676cb94d8a4fd8ec16270e4fc659bcdc6b5",
+      "relative_adenylate": 2.2000451816945485e-14,
+      "points": 5029,
+      "steps": 9499,
+      "distal_minimum_uM": 0.054305337945018906,
+      "ring_rhs_evaluations": 5094,
+      "max_rate_error": {
+        "local_uM_s": 3.603783937933258e-13,
+        "amount_uM_um3_s": 3.637978807091713e-12,
+        "inlet_uM_um3_s": 0.0
+      },
+      "ring_rhs_receipt": "0aea2854d422d1566feef1f6730c2d5b06f1847fa6ce2a0df69c2df233ed8f58",
+      "mito_thresholds": {
+        "minimum": 0.95,
+        "end": 0.98
+      }
+    },
+    "continuous72": {
+      "source": "263d5f06b731d7e06785c9bc6715a9f79c7eab77628dc4fa3e2c51e535d2b0a1",
+      "passport": "acda71f97a54e02aafb0eb1b7d818a20850fc320bedc42b70a05a43534234fad",
+      "relative_adenylate": 1.0364045891235603e-13,
+      "points": 5029,
+      "steps": 11325,
+      "distal_minimum_uM": 0.05475186616428118,
+      "ring_rhs_evaluations": 5094,
+      "max_rate_error": {
+        "local_uM_s": 4.1139314177485176e-13,
+        "amount_uM_um3_s": 3.637978807091713e-12,
+        "inlet_uM_um3_s": 0.0
+      },
+      "ring_rhs_receipt": "ded88a5d2930a25f1b424b446ce5cddcf9568158d90c6c69be86262d192143a6",
+      "mito_thresholds": {
+        "minimum": 0.95,
+        "end": 0.98
+      }
+    }
+  }
+}

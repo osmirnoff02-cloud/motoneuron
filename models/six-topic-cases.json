@@ -1,0 +1,132 @@
+{
+  "scope": "Technical sensitivity of optional somatic NDPK capacity and cargo pool, using the existing U40/U23 documented legacy Ran value. Identical 0.003354 uM/s in all three positive arms, independent of the actual condition. No change to the mitochondrial closure. Basal consumption itself is unchanged. No human parameter is inferred.",
+  "source": "research/neuron-parameter-ranges.md, U40/U23 dated 2026-11-28; data/2026-11-28-nct-integration/unit_checks.json",
+  "cases": [
+    [
+      "legacy-C0-G0",
+      {
+        "NCT_profile": "legacy",
+        "competitor_uM": 0,
+        "other_basal_GTP_use_uM_s": 0
+      }
+    ],
+    [
+      "legacy-C0-G1",
+      {
+        "NCT_profile": "legacy",
+        "competitor_uM": 0,
+        "other_basal_GTP_use_uM_s": 0.003354
+      }
+    ],
+    [
+      "legacy-C1-G0",
+      {
+        "NCT_profile": "legacy",
+        "competitor_uM": 1,
+        "other_basal_GTP_use_uM_s": 0
+      }
+    ],
+    [
+      "legacy-C1-G1",
+      {
+        "NCT_profile": "legacy",
+        "competitor_uM": 1,
+        "other_basal_GTP_use_uM_s": 0.003354
+      }
+    ],
+    [
+      "nominal-C0-G0",
+      {
+        "NCT_profile": "nominal",
+        "competitor_uM": 0,
+        "other_basal_GTP_use_uM_s": 0
+      }
+    ],
+    [
+      "nominal-C0-G1",
+      {
+        "NCT_profile": "nominal",
+        "competitor_uM": 0,
+        "other_basal_GTP_use_uM_s": 0.003354
+      }
+    ],
+    [
+      "nominal-C1-G0",
+      {
+        "NCT_profile": "nominal",
+        "competitor_uM": 1,
+        "other_basal_GTP_use_uM_s": 0
+      }
+    ],
+    [
+      "nominal-C1-G1",
+      {
+        "NCT_profile": "nominal",
+        "competitor_uM": 1,
+        "other_basal_GTP_use_uM_s": 0.003354
+      }
+    ],
+    [
+      "effective-C0-G0",
+      {
+        "NCT_profile": "effective",
+        "competitor_uM": 0,
+        "other_basal_GTP_use_uM_s": 0
+      }
+    ],
+    [
+      "effective-C0-G1",
+      {
+        "NCT_profile": "effective",
+        "competitor_uM": 0,
+        "other_basal_GTP_use_uM_s": 0.003354
+      }
+    ],
+    [
+      "effective-C1-G0",
+      {
+        "NCT_profile": "effective",
+        "competitor_uM": 1,
+        "other_basal_GTP_use_uM_s": 0
+      }
+    ],
+    [
+      "effective-C1-G1",
+      {
+        "NCT_profile": "effective",
+        "competitor_uM": 1,
+        "other_basal_GTP_use_uM_s": 0.003354
+      }
+    ]
+  ],
+  "schema_version": 1,
+  "id": "six-topic-cases",
+  "title": "Six-topic K4: R3.2 + S1",
+  "release": "0.8.0",
+  "profile": "Burley",
+  "candidate": "K4-WT20_2",
+  "human_calibrated": false,
+  "runtime": {
+    "entry_point": "run_model.py",
+    "state_layout": "runtime/data/neuron-model/state_layout_v1.json",
+    "state_count": 4727,
+    "state_schema_sha256": "19785daeda0bf4ddd5e08056d7931407bfbd2dcd0c5b6f9b827d8c592785346f",
+    "redox_v15": false,
+    "redox_version": "v3/schema3",
+    "implementation": "R3.2 + S1"
+  },
+  "parameter_sources": [
+    {
+      "path": "motoneuron/interface.py",
+      "role": "Signed joint fixture and controls"
+    },
+    {
+      "path": "runtime/data/2026-11-28-mito-N0624-fixes/candidate_export.json",
+      "role": "Fixed mitochondrial closure"
+    }
+  ],
+  "experiments": [
+    "experiments/six-topic-smoke.json",
+    "experiments/six-topic-rest120.json"
+  ]
+}

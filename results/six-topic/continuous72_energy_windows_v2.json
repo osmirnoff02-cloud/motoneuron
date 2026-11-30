@@ -1,0 +1,343 @@
+{
+  "arm": "continuous72",
+  "trace_sha256": "5757d93828bb7f0c03d1fce01ab9cab3b2f1d57a78480f1e9506ab43c07cd328",
+  "passport_sha256": "acda71f97a54e02aafb0eb1b7d818a20850fc320bedc42b70a05a43534234fad",
+  "rows": 5029,
+  "H_per_O2": 20.0,
+  "H_per_exported_ATP": 3.6666666666666665,
+  "measurements": {
+    "soma": {
+      "whole": {
+        "bounds_s": [
+          300.0,
+          259500.0
+        ],
+        "rows": 5029,
+        "means_uM_per_s": {
+          "ATP_oxidative": 50.28497812258005,
+          "ATP_glycolytic": 24.99745658457822,
+          "H_applied_ETC": 185.85608264995875,
+          "O2_consumed": 9.292804132497945,
+          "O2_supplied": 9.292823833638025,
+          "H_leak": 1.4560839811906707,
+          "H_Ca_cycle": 0.021945481223655697,
+          "C3_oxidized": 3.097620731237775
+        },
+        "residuals": {
+          "H_pool_uM": {
+            "max_abs": 1.79770722752437e-08,
+            "peak_time_s": 194723.23110628952,
+            "total_window_throughput_uM": 96347896.88871574,
+            "max_abs_divided_by_window_throughput": 1.8658499931770873e-16
+          },
+          "O2_pool_uM": {
+            "max_abs": 4.540197551250458e-09,
+            "peak_time_s": 108300.0,
+            "total_window_throughput_uM": 4817399.875357956,
+            "max_abs_divided_by_window_throughput": 9.424581036908627e-16
+          },
+          "H_equiv_per_O2_uM_H": {
+            "max_abs": 5.21540641784668e-08,
+            "peak_time_s": 210300.0,
+            "total_window_throughput_uM": 96347793.24573866,
+            "max_abs_divided_by_window_throughput": 5.413104174108679e-16
+          }
+        },
+        "ATP_min_saved_uM": 2670.4848402164494,
+        "O2_min_saved_uM": 203.82645678812472,
+        "O2_end_uM": 208.9329923011598,
+        "ATP_end_uM": 2670.4848402164494
+      },
+      "first_six_hours": {
+        "bounds_s": [
+          300.0,
+          21900.0
+        ],
+        "rows": 1361,
+        "means_uM_per_s": {
+          "ATP_oxidative": 50.85751600825672,
+          "ATP_glycolytic": 25.03055401905256,
+          "H_applied_ETC": 187.9780807768557,
+          "O2_consumed": 9.398904038842751,
+          "O2_supplied": 9.399097122189682,
+          "H_leak": 1.4799832772685662,
+          "H_Ca_cycle": 0.0227457969543371,
+          "C3_oxidized": 3.133162138807195
+        },
+        "residuals": {
+          "H_pool_uM": {
+            "max_abs": 9.69833990893676e-09,
+            "peak_time_s": 19364.555741378266,
+            "total_window_throughput_uM": 8120748.431714298,
+            "max_abs_divided_by_window_throughput": 1.1942667588447177e-15
+          },
+          "O2_pool_uM": {
+            "max_abs": 1.5133991837501526e-09,
+            "peak_time_s": 19560.0,
+            "total_window_throughput_uM": 406040.99567859515,
+            "max_abs_divided_by_window_throughput": 3.727207843190532e-15
+          },
+          "H_equiv_per_O2_uM_H": {
+            "max_abs": 1.4901161193847656e-08,
+            "peak_time_s": 21900.0,
+            "total_window_throughput_uM": 8120653.089560151,
+            "max_abs_divided_by_window_throughput": 1.8349707873870976e-15
+          }
+        },
+        "ATP_min_saved_uM": 2681.9154537777595,
+        "O2_min_saved_uM": 203.82645678812472,
+        "O2_end_uM": 207.997057082706,
+        "ATP_end_uM": 2681.9154537777595
+      },
+      "last_48h": {
+        "bounds_s": [
+          86700.0,
+          259500.0
+        ],
+        "rows": 911,
+        "means_uM_per_s": {
+          "ATP_oxidative": 50.089515588395145,
+          "ATP_glycolytic": 24.994976918279512,
+          "H_applied_ETC": 185.1306339158131,
+          "O2_consumed": 9.256531695790663,
+          "O2_supplied": 9.256535362498354,
+          "H_leak": 1.4473183516545982,
+          "H_Ca_cycle": 0.02177615600696231,
+          "C3_oxidized": 3.0855137780560122
+        },
+        "residuals": {
+          "H_pool_uM": {
+            "max_abs": 1.1530119081726298e-08,
+            "peak_time_s": 259200.0031764437,
+            "total_window_throughput_uM": 63981153.215462156,
+            "max_abs_divided_by_window_throughput": 1.8021117942181518e-16
+          },
+          "O2_pool_uM": {
+            "max_abs": 1.8917489796876907e-09,
+            "peak_time_s": 113700.0,
+            "total_window_throughput_uM": 3199058.6212794334,
+            "max_abs_divided_by_window_throughput": 5.91345518679837e-16
+          },
+          "H_equiv_per_O2_uM_H": {
+            "max_abs": 4.0978193283081055e-08,
+            "peak_time_s": 213900.0,
+            "total_window_throughput_uM": 63981147.08130503,
+            "max_abs_divided_by_window_throughput": 6.404729385518423e-16
+          }
+        },
+        "ATP_min_saved_uM": 2670.4848402164494,
+        "O2_min_saved_uM": 208.2993852102486,
+        "O2_end_uM": 208.9329923011598,
+        "ATP_end_uM": 2670.4848402164494
+      },
+      "recovery_after_last_load": {
+        "bounds_s": [
+          21900.0,
+          259500.0
+        ],
+        "rows": 3669,
+        "means_uM_per_s": {
+          "ATP_oxidative": 50.232929223882174,
+          "ATP_glycolytic": 24.994447726898734,
+          "H_applied_ETC": 185.66317372933173,
+          "O2_consumed": 9.283158686466598,
+          "O2_supplied": 9.283162625587874,
+          "H_leak": 1.4539113179108623,
+          "H_Ca_cycle": 0.02187272524813921,
+          "C3_oxidized": 3.094389694186009
+        },
+        "residuals": {
+          "H_pool_uM": {
+            "max_abs": 1.26319719129242e-08,
+            "peak_time_s": 216778.86098795364,
+            "total_window_throughput_uM": 88227148.45700146,
+            "max_abs_divided_by_window_throughput": 1.431755659549684e-16
+          },
+          "O2_pool_uM": {
+            "max_abs": 3.841705620288849e-09,
+            "peak_time_s": 108300.4110397329,
+            "total_window_throughput_uM": 4411358.879679361,
+            "max_abs_divided_by_window_throughput": 8.70866715919536e-16
+          },
+          "H_equiv_per_O2_uM_H": {
+            "max_abs": 6.705522537231445e-08,
+            "peak_time_s": 210300.0,
+            "total_window_throughput_uM": 88227140.1561785,
+            "max_abs_divided_by_window_throughput": 7.600294563964579e-16
+          }
+        },
+        "ATP_min_saved_uM": 2670.4848402164494,
+        "O2_min_saved_uM": 207.997057082706,
+        "O2_end_uM": 208.9329923011598,
+        "ATP_end_uM": 2670.4848402164494
+      }
+    },
+    "process": {
+      "whole": {
+        "bounds_s": [
+          300.0,
+          259500.0
+        ],
+        "rows": 5029,
+        "means_uM_per_s": {
+          "ATP_oxidative": 430.0712296731557,
+          "ATP_glycolytic": 368.1775893889223,
+          "H_applied_ETC": 1581.7056159511085,
+          "O2_consumed": 79.08528079755543,
+          "O2_supplied": 79.08529711049123,
+          "H_leak": 4.7083821130338235,
+          "H_Ca_cycle": 0.06993598394531146,
+          "C3_oxidized": 26.361760588282376
+        },
+        "residuals": {
+          "H_pool_uM": {
+            "max_abs": 2.1491359802894294e-07,
+            "peak_time_s": 259200.3690712844,
+            "total_window_throughput_uM": 819956473.4642084,
+            "max_abs_divided_by_window_throughput": 2.621036664555635e-16
+          },
+          "O2_pool_uM": {
+            "max_abs": 9.313225746154785e-09,
+            "peak_time_s": 151500.0001,
+            "total_window_throughput_uM": 40997818.02207865,
+            "max_abs_divided_by_window_throughput": 2.2716393689877135e-16
+          },
+          "H_equiv_per_O2_uM_H": {
+            "max_abs": 1.1920928955078125e-07,
+            "peak_time_s": 168900.0,
+            "total_window_throughput_uM": 819956191.3090546,
+            "max_abs_divided_by_window_throughput": 1.4538494960378848e-16
+          }
+        },
+        "ATP_min_saved_uM": 2901.768968382927,
+        "O2_min_saved_uM": 209.82365571346475,
+        "O2_end_uM": 229.6186983094386,
+        "ATP_end_uM": 2901.768968382927
+      },
+      "first_six_hours": {
+        "bounds_s": [
+          300.0,
+          21900.0
+        ],
+        "rows": 1361,
+        "means_uM_per_s": {
+          "ATP_oxidative": 443.342241948094,
+          "ATP_glycolytic": 359.4456768441123,
+          "H_applied_ETC": 1630.9862556356263,
+          "O2_consumed": 81.54931278178137,
+          "O2_supplied": 81.54864116612508,
+          "H_leak": 5.315525128644886,
+          "H_Ca_cycle": 0.0841969534953743,
+          "C3_oxidized": 27.183092945640155
+        },
+        "residuals": {
+          "H_pool_uM": {
+            "max_abs": 5.2591531130019575e-08,
+            "peak_time_s": 14160.0,
+            "total_window_throughput_uM": 70458679.11852656,
+            "max_abs_divided_by_window_throughput": 7.464166485657412e-16
+          },
+          "O2_pool_uM": {
+            "max_abs": 1.979060471057892e-09,
+            "peak_time_s": 8760.0,
+            "total_window_throughput_uM": 3522930.3121729554,
+            "max_abs_divided_by_window_throughput": 5.617654326625611e-16
+          },
+          "H_equiv_per_O2_uM_H": {
+            "max_abs": 3.3527612686157227e-08,
+            "peak_time_s": 17760.0,
+            "total_window_throughput_uM": 70458606.24345908,
+            "max_abs_divided_by_window_throughput": 4.758483664906403e-16
+          }
+        },
+        "ATP_min_saved_uM": 2904.1711176379204,
+        "O2_min_saved_uM": 209.82365571346475,
+        "O2_end_uM": 210.8834871719837,
+        "ATP_end_uM": 2904.1711176379204
+      },
+      "last_48h": {
+        "bounds_s": [
+          86700.0,
+          259500.0
+        ],
+        "rows": 911,
+        "means_uM_per_s": {
+          "ATP_oxidative": 426.84199866215994,
+          "ATP_glycolytic": 372.4737468316809,
+          "H_applied_ETC": 1569.6430912909423,
+          "O2_consumed": 78.4821545645471,
+          "O2_supplied": 78.48220512715366,
+          "H_leak": 4.489499884426555,
+          "H_Ca_cycle": 0.06666443741041582,
+          "C3_oxidized": 26.160719072865376
+        },
+        "residuals": {
+          "H_pool_uM": {
+            "max_abs": 2.4484688765369356e-07,
+            "peak_time_s": 259200.3690712844,
+            "total_window_throughput_uM": 542468791.0943159,
+            "max_abs_divided_by_window_throughput": 4.513566341019671e-16
+          },
+          "O2_pool_uM": {
+            "max_abs": 5.587935447692871e-09,
+            "peak_time_s": 151500.0001,
+            "total_window_throughput_uM": 27123450.091944307,
+            "max_abs_divided_by_window_throughput": 2.0601860857489122e-16
+          },
+          "H_equiv_per_O2_uM_H": {
+            "max_abs": 1.1920928955078125e-07,
+            "peak_time_s": 237902.4014039344,
+            "total_window_throughput_uM": 542468652.3501496,
+            "max_abs_divided_by_window_throughput": 2.1975332405721152e-16
+          }
+        },
+        "ATP_min_saved_uM": 2901.768968382927,
+        "O2_min_saved_uM": 220.88147989559442,
+        "O2_end_uM": 229.6186983094386,
+        "ATP_end_uM": 2901.768968382927
+      },
+      "recovery_after_last_load": {
+        "bounds_s": [
+          21900.0,
+          259500.0
+        ],
+        "rows": 3669,
+        "means_uM_per_s": {
+          "ATP_oxidative": 428.8647740117976,
+          "ATP_glycolytic": 368.97139962026864,
+          "H_applied_ETC": 1577.2255577979706,
+          "O2_consumed": 78.86127788989852,
+          "O2_supplied": 78.86135674179725,
+          "H_leak": 4.653187293432818,
+          "H_Ca_cycle": 0.06863953216803301,
+          "C3_oxidized": 26.28709401034076
+        },
+        "residuals": {
+          "H_pool_uM": {
+            "max_abs": 2.5078406906686723e-07,
+            "peak_time_s": 258900.0,
+            "total_window_throughput_uM": 749497794.3456818,
+            "max_abs_divided_by_window_throughput": 3.3460281132088447e-16
+          },
+          "O2_pool_uM": {
+            "max_abs": 9.313225746154785e-09,
+            "peak_time_s": 151500.0001,
+            "total_window_throughput_uM": 37474916.72370205,
+            "max_abs_divided_by_window_throughput": 2.485189177288919e-16
+          },
+          "H_equiv_per_O2_uM_H": {
+            "max_abs": 1.1920928955078125e-07,
+            "peak_time_s": 193500.0,
+            "total_window_throughput_uM": 749497585.0655956,
+            "max_abs_divided_by_window_throughput": 1.5905226637968168e-16
+          }
+        },
+        "ATP_min_saved_uM": 2901.768968382927,
+        "O2_min_saved_uM": 210.8834871719837,
+        "O2_end_uM": 229.6186983094386,
+        "ATP_end_uM": 2901.768968382927
+      }
+    }
+  },
+  "meaning": "Actual native ledger increments divided by exact elapsed time. These measure applied ETC, O2 delivery and use, and exported oxidative ATP. An integrated pre-limit ETC request is not present in these counters. C3 oxidized is in reference volume; H/O2 identities apply to soma and process only."
+}

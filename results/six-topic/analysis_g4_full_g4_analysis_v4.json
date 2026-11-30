@@ -1,0 +1,800 @@
+{
+  "coverage": {
+    "expected": 7385,
+    "present": 7385,
+    "missing": 0,
+    "extra": 0,
+    "duplicates": 0,
+    "errors": 0,
+    "check_failed": 0,
+    "bad_rows": 0,
+    "examples": {
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "errors": [],
+      "check_failed": [],
+      "bad": []
+    },
+    "ok": true,
+    "nested_passive_ok": true,
+    "nested_passive_issues": 0
+  },
+  "criteria": {
+    "P1|leroy|K1": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.1,
+      "worst": 0.23516025200516544
+    },
+    "P2|leroy|K1": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.1,
+      "worst": 0.2049441443995299
+    },
+    "P1|leroy|K2": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.2,
+      "worst": 0.17250554367684745
+    },
+    "P2|leroy|K2": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.2,
+      "worst": 0.12609644713344825
+    },
+    "P1|leroy|K3": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.6666666666666666,
+      "worst": 0.12513317099985166
+    },
+    "P2|leroy|K3": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.5833333333333334,
+      "worst": 0.0930046720891805
+    },
+    "P1|leroy|K4": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.8666666666666667,
+      "worst": 0.07065413341890858
+    },
+    "P2|leroy|K4": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.75,
+      "worst": 0.076003317188583
+    },
+    "P1|leroy|K6": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.9,
+      "worst": 0.02542191637519764
+    },
+    "P2|leroy|K6": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.85,
+      "worst": 0.04129168596569044
+    },
+    "P1|leroy|K8": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.95,
+      "worst": 0.02798057950178867
+    },
+    "P2|leroy|K8": {
+      "status": "fail",
+      "reasons": [],
+      "n": 60,
+      "morphologies": 20,
+      "pass_fraction": 0.85,
+      "worst": 0.03833449532487759
+    },
+    "P1|ziller|K1": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.8,
+      "worst": 0.27767367833501533
+    },
+    "P2|ziller|K1": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.8916666666666667,
+      "worst": 0.10402046133006104
+    },
+    "P1|ziller|K2": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.9125,
+      "worst": 0.13973160638239346
+    },
+    "P2|ziller|K2": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.9291666666666667,
+      "worst": 0.08266884594184376
+    },
+    "P1|ziller|K3": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.9166666666666666,
+      "worst": 0.06136282448139396
+    },
+    "P2|ziller|K3": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.9833333333333333,
+      "worst": 0.07323211401778851
+    },
+    "P1|ziller|K4": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.9416666666666667,
+      "worst": 0.05597204343131246
+    },
+    "P2|ziller|K4": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.975,
+      "worst": 0.06141497389074069
+    },
+    "P1|ziller|K6": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.9583333333333334,
+      "worst": 0.06595476021743707
+    },
+    "P2|ziller|K6": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.9833333333333333,
+      "worst": 0.05659084578242013
+    },
+    "P1|ziller|K8": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.9583333333333334,
+      "worst": 0.07191343121692406
+    },
+    "P2|ziller|K8": {
+      "status": "fail",
+      "reasons": [],
+      "n": 480,
+      "morphologies": 120,
+      "pass_fraction": 0.9833333333333333,
+      "worst": 0.05757073106532096
+    },
+    "A1|leroy|K2": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 180,
+      "n": 180,
+      "count_agree": 0.8611111111111112,
+      "iso_count_agree": 0.8388888888888889,
+      "tree_ne_iso_cases": 29,
+      "chain_equals_tree_in_those": 0.27586206896551724
+    },
+    "A2|leroy|K2": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 180,
+      "n": 180,
+      "latency_within_or_both_silent": 0.95,
+      "one_sided": 0,
+      "both_silent": 0,
+      "both_fired": 180
+    },
+    "A1|leroy|K4": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 180,
+      "n": 180,
+      "count_agree": 0.9388888888888889,
+      "iso_count_agree": 0.8388888888888889,
+      "tree_ne_iso_cases": 29,
+      "chain_equals_tree_in_those": 0.6551724137931034
+    },
+    "A2|leroy|K4": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 180,
+      "n": 180,
+      "latency_within_or_both_silent": 1.0,
+      "one_sided": 0,
+      "both_silent": 0,
+      "both_fired": 180
+    },
+    "A1|leroy|K8": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 180,
+      "n": 180,
+      "count_agree": 0.9444444444444444,
+      "iso_count_agree": 0.8388888888888889,
+      "tree_ne_iso_cases": 29,
+      "chain_equals_tree_in_those": 0.7241379310344828
+    },
+    "A2|leroy|K8": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 180,
+      "n": 180,
+      "latency_within_or_both_silent": 1.0,
+      "one_sided": 0,
+      "both_silent": 0,
+      "both_fired": 180
+    },
+    "K5b|leroy": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 27,
+      "n": 27,
+      "count_agree": 1.0,
+      "disagreements": []
+    },
+    "A1|ziller|K2": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 1080,
+      "n": 1080,
+      "count_agree": 0.9962962962962963,
+      "iso_count_agree": 0.9777777777777777,
+      "tree_ne_iso_cases": 24,
+      "chain_equals_tree_in_those": 0.8333333333333334
+    },
+    "A2|ziller|K2": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 1080,
+      "n": 1080,
+      "latency_within_or_both_silent": 0.9990740740740741,
+      "one_sided": 0,
+      "both_silent": 0,
+      "both_fired": 1080
+    },
+    "A1|ziller|K4": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 1080,
+      "n": 1080,
+      "count_agree": 0.9981481481481481,
+      "iso_count_agree": 0.9777777777777777,
+      "tree_ne_iso_cases": 24,
+      "chain_equals_tree_in_those": 0.9583333333333334
+    },
+    "A2|ziller|K4": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 1080,
+      "n": 1080,
+      "latency_within_or_both_silent": 1.0,
+      "one_sided": 0,
+      "both_silent": 0,
+      "both_fired": 1080
+    },
+    "A1|ziller|K8": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 1080,
+      "n": 1080,
+      "count_agree": 0.9990740740740741,
+      "iso_count_agree": 0.9777777777777777,
+      "tree_ne_iso_cases": 24,
+      "chain_equals_tree_in_those": 1.0
+    },
+    "A2|ziller|K8": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 1080,
+      "n": 1080,
+      "latency_within_or_both_silent": 1.0,
+      "one_sided": 0,
+      "both_silent": 0,
+      "both_fired": 1080
+    },
+    "K5b|ziller": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 108,
+      "n": 108,
+      "count_agree": 1.0,
+      "disagreements": []
+    },
+    "S1|leroy|iso": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 9,
+      "epsp_subthreshold_tree": 9,
+      "candidate_spike_failures": [],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 0.7778247120223222,
+      "epsp_distal_rel_max": 0.9789742340260602,
+      "epsp_time_max_ms": 18.757923745218207
+    },
+    "S2|leroy|iso": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 18,
+      "n": 18,
+      "tonic_count_agree": 0.5555555555555556,
+      "tonic_soma_dV_median_mV": 1.2362985754431541,
+      "tonic_distal_dV_median_mV": 1.4806157605556258
+    },
+    "S1|leroy|two": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 9,
+      "epsp_subthreshold_tree": 9,
+      "candidate_spike_failures": [],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 0.7779499760794827,
+      "epsp_distal_rel_max": 0.9789163291602792,
+      "epsp_time_max_ms": 18.701137059776322
+    },
+    "S2|leroy|two": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 18,
+      "n": 18,
+      "tonic_count_agree": 0.5555555555555556,
+      "tonic_soma_dV_median_mV": 1.2133203966939057,
+      "tonic_distal_dV_median_mV": 1.3926807189040566
+    },
+    "S1|leroy|chain2": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 9,
+      "epsp_subthreshold_tree": 9,
+      "candidate_spike_failures": [],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 4.982498679731602,
+      "epsp_distal_rel_max": 12.336609413293955,
+      "epsp_time_max_ms": 3.8967257973245637
+    },
+    "S2|leroy|chain2": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 18,
+      "n": 18,
+      "tonic_count_agree": 0.6666666666666666,
+      "tonic_soma_dV_median_mV": 0.4715219908599302,
+      "tonic_distal_dV_median_mV": 1.2829440408271005
+    },
+    "S1|leroy|chain4": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 9,
+      "epsp_subthreshold_tree": 9,
+      "candidate_spike_failures": [],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 7.1161802352765005,
+      "epsp_distal_rel_max": 10.706889640342348,
+      "epsp_time_max_ms": 5.019581253353465
+    },
+    "S2|leroy|chain4": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 18,
+      "n": 18,
+      "tonic_count_agree": 0.8333333333333334,
+      "tonic_soma_dV_median_mV": 0.2657636686983089,
+      "tonic_distal_dV_median_mV": 0.46101315376455787
+    },
+    "S1|leroy|chain8": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 9,
+      "epsp_subthreshold_tree": 9,
+      "candidate_spike_failures": [
+        {
+          "case": [
+            "leroy",
+            "14-09-MN3",
+            null,
+            "Burley"
+          ],
+          "failure": "candidate_spike_tree_subthreshold"
+        }
+      ],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 0.21718841403596978,
+      "epsp_distal_rel_max": 0.5042598258402993,
+      "epsp_time_max_ms": 5.439780459991738
+    },
+    "S2|leroy|chain8": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 18,
+      "n": 18,
+      "tonic_count_agree": 1.0,
+      "tonic_soma_dV_median_mV": 0.2194359834184354,
+      "tonic_distal_dV_median_mV": 0.2677053626206529
+    },
+    "S1|ziller|iso": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 36,
+      "epsp_subthreshold_tree": 36,
+      "candidate_spike_failures": [],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 0.07363225626829828,
+      "epsp_distal_rel_max": 0.11859985735216427,
+      "epsp_time_max_ms": 1.3450408758597305
+    },
+    "S2|ziller|iso": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 72,
+      "n": 72,
+      "tonic_count_agree": 0.8611111111111112,
+      "tonic_soma_dV_median_mV": 0.3098100863182154,
+      "tonic_distal_dV_median_mV": 0.42139848804374935
+    },
+    "S1|ziller|two": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 36,
+      "epsp_subthreshold_tree": 36,
+      "candidate_spike_failures": [],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 0.06713647370496312,
+      "epsp_distal_rel_max": 0.3137600320978151,
+      "epsp_time_max_ms": 1.245952434536683
+    },
+    "S2|ziller|two": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 72,
+      "n": 72,
+      "tonic_count_agree": 0.8888888888888888,
+      "tonic_soma_dV_median_mV": 0.22421161613400642,
+      "tonic_distal_dV_median_mV": 0.2550112075813864
+    },
+    "S1|ziller|chain2": {
+      "status": "fail",
+      "reasons": [],
+      "planned": 36,
+      "epsp_subthreshold_tree": 36,
+      "candidate_spike_failures": [],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 0.009039447354375119,
+      "epsp_distal_rel_max": 0.17385218233786448,
+      "epsp_time_max_ms": 0.15849972265251466
+    },
+    "S2|ziller|chain2": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 72,
+      "n": 72,
+      "tonic_count_agree": 1.0,
+      "tonic_soma_dV_median_mV": 0.058847242774742625,
+      "tonic_distal_dV_median_mV": 0.2400852752348932
+    },
+    "S1|ziller|chain4": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 36,
+      "epsp_subthreshold_tree": 36,
+      "candidate_spike_failures": [],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 0.0073010739922091394,
+      "epsp_distal_rel_max": 0.0895351253617338,
+      "epsp_time_max_ms": 0.18641869955198587
+    },
+    "S2|ziller|chain4": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 72,
+      "n": 72,
+      "tonic_count_agree": 1.0,
+      "tonic_soma_dV_median_mV": 0.03642884223514997,
+      "tonic_distal_dV_median_mV": 0.13414065702141897
+    },
+    "S1|ziller|chain8": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 36,
+      "epsp_subthreshold_tree": 36,
+      "candidate_spike_failures": [],
+      "tree_suprathreshold": 0,
+      "epsp_soma_rel_max": 0.005912465606146333,
+      "epsp_distal_rel_max": 0.057960423718562026,
+      "epsp_time_max_ms": 0.1880815980704469
+    },
+    "S2|ziller|chain8": {
+      "status": "pass",
+      "reasons": [],
+      "planned": 72,
+      "n": 72,
+      "tonic_count_agree": 1.0,
+      "tonic_soma_dV_median_mV": 0.025965404006690562,
+      "tonic_distal_dV_median_mV": 0.09108925878468455
+    }
+  },
+  "verdict": {
+    "K2": {
+      "by_kind": {
+        "leroy": {
+          "P1": "fail",
+          "P2": "fail",
+          "A1": "fail",
+          "A2": "pass",
+          "S1": "fail",
+          "S2": "fail"
+        },
+        "ziller": {
+          "P1": "fail",
+          "P2": "fail",
+          "A1": "pass",
+          "A2": "pass",
+          "S1": "fail",
+          "S2": "pass"
+        }
+      },
+      "status": "fail"
+    },
+    "K4": {
+      "by_kind": {
+        "leroy": {
+          "P1": "fail",
+          "P2": "fail",
+          "A1": "fail",
+          "A2": "pass",
+          "S1": "fail",
+          "S2": "fail"
+        },
+        "ziller": {
+          "P1": "fail",
+          "P2": "fail",
+          "A1": "pass",
+          "A2": "pass",
+          "S1": "pass",
+          "S2": "pass"
+        }
+      },
+      "status": "fail"
+    },
+    "K8": {
+      "by_kind": {
+        "leroy": {
+          "P1": "fail",
+          "P2": "fail",
+          "A1": "fail",
+          "A2": "pass",
+          "S1": "fail",
+          "S2": "pass"
+        },
+        "ziller": {
+          "P1": "fail",
+          "P2": "fail",
+          "A1": "pass",
+          "A2": "pass",
+          "S1": "pass",
+          "S2": "pass"
+        }
+      },
+      "status": "fail"
+    }
+  },
+  "K5b_status": "pass",
+  "minimal_K": null,
+  "G4_closed": false,
+  "note": "G4 считается пройденным только при полном внешнем и вложенном покрытии плана, pass всех шести критериев при некотором K у всех видов клеток и pass K5b; not_assessed и fail не превращаются в pass",
+  "passive_panel": {
+    "membranes": [
+      "Burley",
+      "Selvaraj-Con1",
+      "Selvaraj-Con2"
+    ],
+    "required_variants": [
+      "EC",
+      "FIT",
+      "two-section"
+    ],
+    "K_PASSIVE": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "per_kind": {
+      "ziller": {
+        "tasks": 120,
+        "required": 6240,
+        "present_required": 6240,
+        "missing": 0,
+        "duplicates": 0,
+        "extra": 0,
+        "outer_mismatch": 0,
+        "bad": 0,
+        "task_not_ok": 0
+      },
+      "leroy": {
+        "tasks": 20,
+        "required": 780,
+        "present_required": 780,
+        "missing": 0,
+        "duplicates": 0,
+        "extra": 0,
+        "outer_mismatch": 0,
+        "bad": 0,
+        "task_not_ok": 0
+      }
+    },
+    "n_issues": 0,
+    "issues": [],
+    "ok": true,
+    "source": "код исполнителя run_g4 (режим smoke/full): профили из profiles-accepted_codex.json, варианты EC/FIT/two-section"
+  },
+  "runs_dir": "data/2026-11-29-adenylate-rings-v25/standalone-v4",
+  "source_tag": "g4_full",
+  "provenance_status": "verified",
+  "provenance_problems": [],
+  "source_identity_sha": "e882e3308ae87574e3da160f013a704700931efefd35e9abd2f8b9f2bf96e005",
+  "source_finished": true,
+  "code_state": "same_as_current",
+  "code_differences": [],
+  "criteria_values": {
+    "CRITERIA": {
+      "P1_Z00_rel": 0.02,
+      "P2_ring_att_abs": 0.03,
+      "A1_ziller": 0.98,
+      "A1_leroy": 0.95,
+      "A1_diff_cases": 0.5,
+      "A2_latency_ms": 1.0,
+      "A2_fraction": 0.95,
+      "S1_soma_rel": 0.05,
+      "S1_distal_rel": 0.1,
+      "S1_time_ms": 0.5,
+      "S2_counts_fraction": 0.9,
+      "S2_soma_mV": 1.0,
+      "S2_distal_mV": 2.0
+    }
+  },
+  "source_mode": "full",
+  "author": "claude",
+  "date": "2026-11-28",
+  "fix": "D1,D2",
+  "provenance": {
+    "code": {
+      "2026-11-27-branched-morphology-N0321/active_tree_claude.py": "ad177e2c6f87c662d017e60d6d7fb597ae68fe146db952f4337227924d614873",
+      "2026-11-27-branched-morphology-N0321/analyze_g4_claude.py": "4fa3b6b9d394b5d50d441ff9d9d93a2f6b7c2a81de47be9db243f05b8257aee8",
+      "2026-11-27-branched-morphology-N0321/analyze_g5_claude.py": "8a16d20e8f9eff1447f43f2c8aec0de46059dbf61d5a4cb0ccf6db63acdf11d2",
+      "2026-11-27-branched-morphology-N0321/analyze_g6_claude.py": "dcf127c98ec8c0f1cb8af4589b582f079b1ecc213a787c90471531e8f785dc70",
+      "2026-11-27-branched-morphology-N0321/axon_claude.py": "6866ec502479d9c1cbacb29defedc482c2b0db387a1ace6d39e4927913beb35a",
+      "2026-11-27-branched-morphology-N0321/check_neuron_claude.py": "b72ac77dc4b3dd736baeaec69d1812d6b098b5e2a92acace9e71ded61f322eae",
+      "2026-11-27-branched-morphology-N0321/diagnose_float32_claude.py": "2c5ea2bec4898d43debb024d2270664bc14aa61348fd35450c657558d04bbf52",
+      "2026-11-27-branched-morphology-N0321/g4_dynamics_claude.py": "f50742433f5bc36cc58f7b5b7ba403c39c1978157d1c91c28f2debb5c60b24ee",
+      "2026-11-27-branched-morphology-N0321/g5_convergence_claude.py": "a98a7ab6f69064d95d7566f05923180c37e01f730c8f1008732e81befe380764",
+      "2026-11-27-branched-morphology-N0321/handoff_checks_claude.py": "30a5cb305f7c1d0f554d106768519545be3eb627b696c19826c3ca5e2acc03fe",
+      "2026-11-27-branched-morphology-N0321/morphology_tree_claude.py": "8022c480a64317d731f3e62fb2f9b7110d1e7ea6cd27505723918a60d1f8c68f",
+      "2026-11-27-branched-morphology-N0321/own_active_solver_claude.py": "ac1266ce9261cb1e460150cbf574f62c2598de9b27d4a31eddd1f7beefe664b5",
+      "2026-11-27-branched-morphology-N0321/passive_cable_claude.py": "8a80faacbc997334ffe4ea4421df8b84cf3e4d730c4d655cc3d9cfca643db870",
+      "2026-11-27-branched-morphology-N0321/rd_tree_claude.py": "14a192ec5839bdaabc1981c90f8594e203df944d0832394a70f55ab1bb0719c1",
+      "2026-11-27-branched-morphology-N0321/reduce_tree_claude.py": "8ea97b5c87b03fb0d04c15b60841bb8eb1fd989aaf9711f727869761fad0613a",
+      "2026-11-27-branched-morphology-N0321/run_g2_claude.py": "283271a461276c42cbb0d3fa6ed7db9162b7f78f6ef858d9ba81d29ba9c2d7cd",
+      "2026-11-27-branched-morphology-N0321/run_g2b_claude.py": "d38939f431c322721123e81d4ef070720cfaaa0866cb5b5201c40defd0333780",
+      "2026-11-27-branched-morphology-N0321/run_g3_claude.py": "4a8ddbef2ea3e02098f5940104bd9b1cd733395935b33151192ef2e53e19a5c1",
+      "2026-11-27-branched-morphology-N0321/run_g4_claude.py": "aaf0dd11a0c26f6d7cd8f963c3ea1104666c84594cbe7543d789473de4eeca42",
+      "2026-11-27-branched-morphology-N0321/run_g5_claude.py": "4c67f4894a467756c3e2fff1569dd4ae5508da1bc06f14bfb73bb7f511e76f4a",
+      "2026-11-27-branched-morphology-N0321/run_g6_claude.py": "3d7af0c15979d4bf8c3405b41d957d3581551059ae34921df458ada60cc316d9",
+      "2026-11-27-branched-morphology-N0321/ziller_scenarios_claude.py": "3a05a65c45a8af7668764831149dd1cf2f2a47ab8fdc683b6f7ec46ff24212e8",
+      "2026-11-28-branched-morphology-N0321-v2/analyze_g4_v2_claude.py": "093bea9acd17284752b2be0aaad3932a41ceaadce909f1d8795845056a3b22ce",
+      "2026-11-28-branched-morphology-N0321-v2/atp_budget_v2_claude.py": "4e36321cd05218906c7e70de7c0c6aff1da56b647a4068985c3256ac4c43b441",
+      "2026-11-28-branched-morphology-N0321-v2/axon_v2_claude.py": "33b8bb3839a2f6a1c23a41a165801d356c2749f2eeeca69b34e02f10d3a91af6",
+      "2026-11-28-branched-morphology-N0321-v2/contour_import3d_v2_claude.py": "3bdce4574f35121b5d3d469809ac0ef70dbb61762978fbff1c934fcc4be0f633",
+      "2026-11-28-branched-morphology-N0321-v2/export_chains_v2_claude.py": "cced4d9cfdd4356a4b1772e83c9195fe9901fb6d7a871407cb2235990d5fe31b",
+      "2026-11-28-branched-morphology-N0321-v2/g7_interface_v2_claude.py": "bf539d29fb22f024f65acfc1b2fd9d56e814d5870797ca2a0470535a8744cc61",
+      "2026-11-28-branched-morphology-N0321-v2/geometry_v2_claude.py": "9c45598a33f42f9398afebd38fc4e401f537f86504894f81e5bcbf9171831c0d",
+      "2026-11-28-branched-morphology-N0321-v2/paths_v2_claude.py": "313b1404408aae012e524648fbb97857c8d04cda07a9c6b4b9f72ac55f857932",
+      "2026-11-28-branched-morphology-N0321-v2/rd_v2_claude.py": "b6c9a1c84f112ccbb120c4c2a19ef9ca3f8dd46c6c3b946b117de38fc8200436",
+      "2026-11-28-branched-morphology-N0321-v2/reduce_v2_claude.py": "e95e8ec22c29aafe2afff5a16432b490a5f8d1ee0cc7107dd5750ca0ecc0527e",
+      "2026-11-28-branched-morphology-N0321-v2/run_g4_v2_claude.py": "767d13db9dd1f51c85f9b8972d97fb5401830d2a9eb43cad8716a58783c14591",
+      "2026-11-28-branched-morphology-N0321-v2/run_g5_v2_claude.py": "c0358132fda804b85e4f4aa62ec16caee6cf53667d1ab689393fab047305212b",
+      "2026-11-28-branched-morphology-N0321-v2/run_g6_v2_claude.py": "b1ad270bb80d75c027285c1d20d5c11c4e70cc2b8bc3c8dc9c3eea77b20d37de",
+      "2026-11-28-branched-morphology-N0321-v2/safe_run_v2_claude.py": "e86ed6399627dabc7f19cc6fc73e37ed99ff4f4c5afa87b1e151661cfe8b3f1a",
+      "2026-11-28-branched-morphology-N0321-v2/tests_v2_claude.py": "e685326b662d68ff14c289afc846a3066e0b545f2fef9d5e98c8f069c8889e30",
+      "2026-11-28-branched-morphology-N0321-v3/analyze_g4_v3_claude.py": "e4d869aff4ca8cf1c4785b8ac8b4ffe2105a25a95f0afbb43e0dee7a54c15315",
+      "2026-11-28-branched-morphology-N0321-v3/atp_budget_v3_claude.py": "b7003a92f54586fe1d6db71a89c0428173a1318bdf953557d554ffdf630d993b",
+      "2026-11-28-branched-morphology-N0321-v3/axon_v3_claude.py": "9dbd941f109ebb25a5f8a161fb4ebf2f0b08db1116fd39d375caae37d91f4fdf",
+      "2026-11-28-branched-morphology-N0321-v3/export_chains_v3_claude.py": "59c97e54b41d5a89352a511e858508416f3ed236f38430ca21797a4149b58263",
+      "2026-11-28-branched-morphology-N0321-v3/g7_interface_v3_claude.py": "1a2e850e3d9bd4e3cc42a84b6a13c739c0542a056d4466d500e55e326e7ea4e0",
+      "2026-11-28-branched-morphology-N0321-v3/geometry_v3_claude.py": "20576a87d23e1ad3f8d851eb098f92b181d26fb3df9651491c9d6912d667ee86",
+      "2026-11-28-branched-morphology-N0321-v3/paths_v3_claude.py": "8a7b6c2a41fec95358e019b9d78667b4ab218e7f12eb0dffc26984395340f407",
+      "2026-11-28-branched-morphology-N0321-v3/rd_v3_claude.py": "41c8f856d21069837062c3ac939905e03b128df6d1241352069594f3f3bfd301",
+      "2026-11-28-branched-morphology-N0321-v3/run_g4_v3_claude.py": "e2f0db7830b32d16490c05160699fe9ce03b714fcc7f4a8ab376c0c85574bbba",
+      "2026-11-28-branched-morphology-N0321-v3/run_g5_v3_claude.py": "0125ae9df1db9b8f510b3f50bcde705c23ee4a0d2c7658d3981109f5464cdcf3",
+      "2026-11-28-branched-morphology-N0321-v3/run_g6_v3_claude.py": "384e880b799633d52788725300292e086ac89dddc5ca4d965ade5d4b6a3293b2",
+      "2026-11-28-branched-morphology-N0321-v3/safe_run_v3_claude.py": "a8e14ba3821612479e552d4c6b618d8127195317d6d06f2ed15aa345d3be6185",
+      "2026-11-28-branched-morphology-N0321-v3/tests_v3_claude.py": "1b0d2c64108adcc3c3cf16ee2da2ec9cec927a889d42dbdf9020ff3e5929bd67",
+      "2026-11-28-branched-morphology-N0321-v4/analyze_g4_v4_claude.py": "476ec2a6d2ffa2314482f8e1e000e02c1d56c5543961f9f043a5fb9514cb46ca",
+      "2026-11-28-branched-morphology-N0321-v4/paths_v4_claude.py": "ee20dabf37075213e51e79ce9e735bfc5d104d8b8ff26be606541a3190e8259b",
+      "2026-11-28-branched-morphology-N0321-v4/run_g4_v4_claude.py": "48ae3bbe19501b92a00018658a7ca116f43ce804ee0e3225bc19713c21c43b7e",
+      "2026-11-28-branched-morphology-N0321-v4/run_g5_v4_claude.py": "f6b0e4282f71ba1c1d858b124c254739fd7543c4831d2b8beb4a06209e27c3e2",
+      "2026-11-28-branched-morphology-N0321-v4/run_g6_v4_claude.py": "cdaeac99262fbede97ee86a49212733b1ce4e3c85d5f0d5714c12c77fabe935d",
+      "2026-11-28-branched-morphology-N0321-v4/tests_v4_claude.py": "a7e1b1d62d245ba8735da5829f60647df6f0a73eb3ef96592ca706c00ce594c3",
+      "2026-11-28-branched-morphology-N0321-v4/wrapper_check_v4_claude.py": "19a68604301d202e75eb7189f7f29565d9b8b0c20b4026e14013419797b9caba"
+    },
+    "project_modules": {},
+    "inputs": {
+      "data/2026-11-29-adenylate-rings-v25/standalone-v4/g4_full_plan_claude.json": "141f7bba3ceceeac9b4097218bd517aea5672eceaa6d9f4ca3144410e4383443",
+      "data/2026-11-29-adenylate-rings-v25/standalone-v4/g4_full_cases_claude.jsonl": "1a64d5f46e58b859ee310dd211e4bedb5cd07896aef5b1eb1c9176e4ad478523",
+      "data/2026-11-29-adenylate-rings-v25/standalone-v4/g4_full_passport_claude.json": "a71d8a1c78f57865080520a144065c3258262f6b6eabc51d018038de2edd29db",
+      "data/2026-11-29-adenylate-rings-v25/standalone-v4/g4_full_final_claude.json": "68d8e6efa3f883b5285335d3cd6141fbff26cdc4f8a5389b1e9766f5f2d43371"
+    },
+    "versions": {
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "neuron": "not_loaded"
+    },
+    "argv": [
+      "tmp/runtime-neuron-adenylate-v25-r2_codex/data/2026-11-28-branched-morphology-N0321-v4/analyze_g4_v4_claude.py",
+      "--project-root",
+      "tmp/runtime-neuron-adenylate-v25-r2_codex",
+      "--input-dir",
+      "external-sources/NeuroMorpho-v8.8-Ortega-Leroy",
+      "--output-dir",
+      "data/2026-11-29-adenylate-rings-v25/standalone-v4",
+      "--runs-dir",
+      "data/2026-11-29-adenylate-rings-v25/standalone-v4",
+      "--source-tag",
+      "g4_full",
+      "--run-tag",
+      "analysis_g4_full"
+    ],
+    "time_machine": "2026-11-30 06:42:14"
+  }
+}

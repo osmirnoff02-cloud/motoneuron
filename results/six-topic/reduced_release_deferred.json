@@ -1,0 +1,155 @@
+{
+  "scope": "User selected reduced release acceptance. Preserve six earlier source traces, twelve direct restarts and matched controls.",
+  "original_matrix": "36bbd766b7f9dc1d5597a8fb8d90b5e5f446f21dbe363d1dbbf1ec3b9612c818",
+  "original_total": 131,
+  "original_pending": 29,
+  "direct_joint_check": "R3.2 plus S1 / somatic capacity, spatial evaluator and restarts",
+  "deferred": [
+    {
+      "name": "N06.2.3 / joint native other-ATP demand admission",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "N06.2.3 / native 600 s other-demand limit",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "N06.2.3 / two native solvers approaching positive exhaustion thresholds",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "N06.2.3 / depleted restoration strict and restart",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "N06.2.3 / 24 h after joint fuel and HK restoration",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "N06.2.3 / matched restoration versus sustained deficit",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "N07.2.1 / R3.2 bounded solver benchmark",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "R3.2 / rest 72 h nominal and tightened",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "S1 / six-hour somatic NDPK and cargo factorial",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "fuel deficit / tightened one-second ATP threshold bracket",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "fuel deficit / severe ATP depletion accuracy and native restart",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "short / profile",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "72 h / rest72",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "strict rest / complete R3.2 tight versus R3 ordinary plus independent original prefix and replay",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "72 h / rest and load sensitivity",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "T300 / full reconstruction and checked overlap",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "72 h / AA × mito × NDPK and quarter supply",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / reference-plans-qualified-r2",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / mito300-plans",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / mito-stress-plans",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / aa-gap-plans",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / energy-plans-after-empty-donor",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / fuel-recovery-plans-resolved-r1",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / organelle-plans",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / lys-load3-plans",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / nct-nine-plans-bounded-r2",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "long / electric-post-plans-resolved-r1",
+      "status": "deferred_by_user_for_this_release"
+    },
+    {
+      "name": "electric / pre",
+      "status": "deferred_by_user_for_this_release"
+    }
+  ],
+  "public_history": {
+    "rest_72h": {
+      "time_s": 75960.0,
+      "public_checkpoint": "recovery-bdf-rest72-selected-continuation/progress_0x1.28b8000000000pp16.json",
+      "sha256": "b597ec6e9360a81a1dca970cbaf779f20fe284edc27642ecf7a5af61a3b5c5e3"
+    },
+    "strict_load_rad": {
+      "time_s": 129900.0,
+      "public_checkpoint": "recovery-radau-strict-load-interior/progress_0x1.fb6c000000000pp16.json",
+      "sha256": "f428486a124a44861c72783a7d2ea1c9992f7e4df1a23999742d3908f515a4d9"
+    },
+    "T300_72h": {
+      "time_s": 86700.0,
+      "public_checkpoint": "recovery-bdf-T300-duration/progress_0x1.52ac000000000pp16.json",
+      "sha256": "5c47d71116e6b940f4370cd6f263a925bbc780bc7fd749b0d39decfef6609ca3"
+    },
+    "R32_rest": {
+      "time_s": 43560.0,
+      "public_checkpoint": "R32-rest72-normal/progress_0x1.5450000000000pp15.json",
+      "sha256": "60e2d32da4334d0079f16d5fdc2023044d0ad60d013075799f8c36c10c9982fe"
+    },
+    "NCT_base": {
+      "time_s": 3660.0,
+      "public_checkpoint": "nct9-base-effective-72h/progress_0x1.c980000000000pp11.json",
+      "sha256": "4c120a8a88f2500a3263397e61c1539219a8bd3cb98d72103200d7dc628931ac"
+    },
+    "fuel_BDF": {
+      "last_public_parent": "data/2026-11-29-adenylate-rings-v25-jacobian/recovery-bdf-fuel-positive-prelude/checkpoint.json"
+    },
+    "fuel_Radau": {
+      "last_public_parent": "data/2026-11-29-adenylate-rings-v25-jacobian/recovery-bdf-fuel-positive-prelude/checkpoint.json"
+    }
+  },
+  "decision_on_TDP": "19f86e8e9dd94a32cbfb68091f37472f7959b4228b05263bb596e5f865fed2f1"
+}

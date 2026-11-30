@@ -1,0 +1,9 @@
+{
+  "overlay_sha256": "1868537abcc9ba6933153d51cb399a28ee2aec742b6c817da211cd0636ee57ae",
+  "source_checkpoint_sha256": "cedbdbd4012d4a7349091a0c20956be0202fa60fe67f89651887c3c5f487b6a2",
+  "source_revision": "R3.1 checkpoint overlay on R3 physics",
+  "public_implementation": "R3.2 + S1; legacy-C1-G0",
+  "equations_changed": false,
+  "historical_checkpoint_status": "Different configuration rejected; not shipped as a portable restart",
+  "public_reproduction": "tests/migrate_checkpoint.py --create-parent, then migrate and restart in the same checkout"
+}

@@ -1,0 +1,19 @@
+{
+  "identity_sha": "cac7460306140593af8fa33bd66a8409a98fb27124ca95d3dd699043a901f257",
+  "passport_sha256": "9f62043226be9ceda77aeee6e77699a2189079c41bcdd539bcacab655009d41a",
+  "plan_sha256": "2f05c49aa530a2b7ffd7da77f58aab9b45d9bb73d367748d132e810a40a5afcb",
+  "cases_sha256": "41b54efb3d4f9a083f489dbf3c4a94ea81196b182a639686d4bfc35db33686b6",
+  "outputs": {
+    "g6_full_g6_claude.json": "956f4f41117891aa2e9073ace9848621294fcc3fd08982a8a4343b1f0bc5717b"
+  },
+  "case_status_counts": {
+    "ok": 696,
+    "error": 24
+  },
+  "duplicate_good_records": 0,
+  "n_tasks": 720,
+  "resumes": 0,
+  "recorded_files_unchanged": true,
+  "modules_loaded_after_passport": [],
+  "finished_machine": "2026-11-30 06:12:52"
+}

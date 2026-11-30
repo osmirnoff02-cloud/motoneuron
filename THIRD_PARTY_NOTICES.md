@@ -18,3 +18,7 @@ The header of [creatine.py](data/2026-10-28-donor-energy-integration/creatine.py
 ## Blue Brain / EPFL GLUT/HK adaptation (0.7.0)
 
 [carbon.py](data/2026-11-15-donor-carbon/carbon.py) adapts GLUT/HK expressions from BlueBrain/metabolism-in-aging, commit 1204a605a8d2397f2b78952f74d163df217ed2f9, Copyright 2024 Blue Brain Project/EPFL, Apache-2.0. The [license](data/2026-11-15-donor-carbon/LICENSE_BlueBrain.txt) and [adaptation notice](data/2026-11-15-donor-carbon/NOTICE.txt) accompany the code. The research license does not restrict this independently licensed material.
+
+## 0.8.0 runtime and derived geometry
+
+The additional runtime preserves author annotations and the Apache-2.0 notices for the CK and GLUT/HK adaptations. Geometry tables contain numerical reductions and morphometry derived from the cited NeuroMorpho/Ziller sources; original SWC files are not bundled. Original source names, source hashes and scenario limitations are retained in the tables. The conditional 20 µm soma and water fractions are model assumptions. Dependencies and optional NEURON are installed separately under their own terms.

@@ -1,3 +1,5 @@
+Codex, 2026-11-30. [0.8.0 six-topic configuration](six-topic-cases.json): 4,727 states, R3.2 + S1; [scope](../docs/RELEASE_0.8.0.md).
+
 # Motoneuron model catalog
 
 The catalog describes two configurations in release 0.7.0. Choose a model, then open an experiment for the exact stimulus, solver, command, and expected result.

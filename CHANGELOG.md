@@ -1,6 +1,10 @@
-# Unreleased — changes on main after 0.7.0
+# 0.8.0 — 2026-11-30
 
-These changes are on `main` and are not part of the `v0.7.0` tag. Model equations, parameter values and the existing numerical references are unchanged.
+Six-topic R3.2 + S1 package; conservative ring adenylates, energy/mitochondria, NCT and lysosomal integration. [Evidence, negative results and scope](docs/RELEASE_0.8.0.md).
+
+## Earlier main-branch updates included in 0.8.0
+
+These earlier changes are included in 0.8.0 and were not part of the v0.7.0 tag. They did not change the retained legacy model equations, parameter values or numerical references.
 
 - Licence notice: the copyright line naming individuals was removed from `LICENSE.txt` and the Licensors are now defined without names. The terms are otherwise unchanged and earlier releases keep their published text. [Record](provenance/license_notice_2026-11-15.json)
 - The repository is English-only. Parameter registry labels were translated; no numeric value changed.

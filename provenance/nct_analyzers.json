@@ -1,0 +1,99 @@
+{
+  "original_manifest_sha256": "4bf88bf9e0943065a008e600b6261325d9a21542e80658aac32f4af51a50c13f",
+  "original_acceptance": "A1-A3, 18/18 historical checks on 2026-11-28; not a new neuron simulation",
+  "adaptation": "Public filenames/imports and default paths to the released layout; no analysis formula change; historical watcher records absent inputs as absent; workstation prefixes removed from provenance",
+  "files": [
+    {
+      "source": "data/2026-11-28-nct-analyzers-schema/schema_claude.py",
+      "source_sha256": "cd554be0ff03bf8264b921e5f97029ab25cf487a7b910ceeb3950b44519e8f9c",
+      "public": "tools/nct_analyzers/schema.py",
+      "public_sha256": "80d92781522754c3f3d4d26787c8ca500662f7292d0f42baa94c98a43ab1e1be"
+    },
+    {
+      "source": "data/2026-11-28-nct-analyzers-schema/metrics_claude.py",
+      "source_sha256": "2e3f06686daab1961293b33dad0dd94306f665466a054fbc8ef50b33eb2469e1",
+      "public": "tools/nct_analyzers/metrics.py",
+      "public_sha256": "a5901f779b5a259f1348292839cb570b70b35c44d95639f276d04c71812f07b2"
+    },
+    {
+      "source": "data/2026-11-28-nct-analyzers-schema/compare_claude.py",
+      "source_sha256": "7088b52fc539b152a033c9311ed907e5efe5ce72952efccfc1de36b107109d8d",
+      "public": "tools/nct_analyzers/compare.py",
+      "public_sha256": "26d7f0f7b23790400b4fd859e0f6f3d5139d32e1be3a481aed67c5bbda141b59"
+    },
+    {
+      "source": "data/2026-11-28-nct-analyzers-schema/runs_claude.py",
+      "source_sha256": "578541c4fe62cbb31b330441a8cc53a675f0980eac44da72c62b9d9d336f4353",
+      "public": "tools/nct_analyzers/runs.py",
+      "public_sha256": "e03d69cba296820dc8a97984c7fc529998c915f20657c4532c9dfbff79e90b6d"
+    },
+    {
+      "source": "data/2026-11-28-nct-analyzers-schema/output_claude.py",
+      "source_sha256": "a53d62882b44e4b2141ea1b5373a0a906225007be559edc7915d046bc96fbde4",
+      "public": "tools/nct_analyzers/output.py",
+      "public_sha256": "af7cbf0cc603951b07833d7bb7291dc7997126254afcca96ba2b03fd9222115f"
+    },
+    {
+      "source": "data/2026-11-28-nct-analyzers-schema/analyze_claude.py",
+      "source_sha256": "bd5ca571b5f6b58b0b161b2e4aaab9d76fac27ee4191616a0594c5821bd5a8d2",
+      "public": "tools/nct_analyzers/analyze.py",
+      "public_sha256": "41d080ec78dfe2fa77e392abbbe1f706b808de3a6e0c6000b27d3b89d1285f0b"
+    },
+    {
+      "source": "data/2026-11-28-nct-analyzers-schema/tests_claude.py",
+      "source_sha256": "b35aa9f87bd4c2f9eb94e6b40835a1d29078b5dbcd3321449d916473272ef088",
+      "public": "tools/nct_analyzers/tests.py",
+      "public_sha256": "98f06deee16bfd6fe8ef57d95ad914fa33044940a04899dc2e55560dab53922a"
+    },
+    {
+      "source": "data/2026-11-28-nct-analyzers-schema/confirmed_schemas_claude.json",
+      "source_sha256": "a4ee7e7ce664288255b8f4540a64216e0a2ca07fd51dfdec6ed11539328b27cf",
+      "public": "tools/nct_analyzers/confirmed_schemas.json",
+      "public_sha256": "e53c629fa720ed09a1be76cffe314ea4795d631e61247fc0a915b9d66aa04d35"
+    },
+    {
+      "source": "data/2026-11-28-nct-analyzers-schema/contract_claude.json",
+      "source_sha256": "8657be6e9f2215b49062059eaaa124ce3e584ad45287ab3401659bc4c3b97b2c",
+      "public": "tools/nct_analyzers/contract.json",
+      "public_sha256": "0b81b2c71706ad57d0d70f3ac4632632190353140f1cdd09c36004bba11ff913"
+    }
+  ],
+  "historical_test_result_sha256": "112f9461d334baee876d484beacd99a16af8bc9df776aa048c48d39bec36d4be",
+  "historical_summary": {
+    "passed": 18,
+    "failed": 0,
+    "not_assessed": 0,
+    "inputs_changed": 0
+  },
+  "public_synthetic_checks": {
+    "summary": {
+      "passed": 4,
+      "failed": 0,
+      "not_assessed": 0,
+      "inputs_changed": 0
+    },
+    "result_sha256": "6a588442922f641e1625ae92ff2c590c3299443e3e881154f096e58bf6abed6e",
+    "checks": {
+      "4": {
+        "title": "Column permutation",
+        "inputs": "synthetic",
+        "status": "passed"
+      },
+      "7": {
+        "title": "Optional competitor, unrelated columns, geometry",
+        "inputs": "synthetic",
+        "status": "passed"
+      },
+      "8": {
+        "title": "Physical budgets on hand-made examples",
+        "inputs": "synthetic",
+        "status": "passed"
+      },
+      "9": {
+        "title": "Time grids and optional windows",
+        "inputs": "synthetic",
+        "status": "passed"
+      }
+    }
+  }
+}

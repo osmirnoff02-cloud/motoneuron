@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "interval_s": [
+    86700.0,
+    108300.0
+  ],
+  "rows": 106,
+  "states": 4727,
+  "threshold": 3e-05,
+  "strict_start_sha256": "eec5e003b7fa3910ad3375f4ed5faad457305b53b66ee7dfb7b2f2ad83fb077a",
+  "steps": {
+    "R3_ordinary_BDF": 241,
+    "R32_strict_BDF": 482,
+    "R3_strict_Radau": 798
+  },
+  "sources": {
+    "R3_ordinary_BDF": {
+      "interval": "recovery-bdf-load72-selected-continuation/segment_1_packed_codex.npz",
+      "sha256": "5da1429414635f73bcbac32a949dcc5c890362834dbb4aef4f655dc9fc8c9f8e",
+      "checkpoint_sha256": "a05da4f98c18d283aacd8c172d3507d27831f67191cc3c264af167878ff374af"
+    },
+    "R32_strict_BDF": {
+      "interval": "ring-arithmetic-pilot-24-to-30h/segment_1_packed_codex.npz",
+      "sha256": "ede4f92f271e99f83e6d31004065cb30ec41829afdf46862f02e3ae9397311d5",
+      "checkpoint_sha256": "e099cf83ceda01a8e5c1293b2f7f81c22423e8ceb620dcea04e7022ab338223d"
+    },
+    "R3_strict_Radau": {
+      "interval": "recovery-radau-strict-load-interior/segment_1_packed_codex.npz",
+      "sha256": "5aadec2911e25f26a6596a07d6453bfe18119bc57d03670846e208d1463ff8fc",
+      "checkpoint_sha256": "fd7b5aaf0c2779023da7b72f95dc4806fa47cef342147e0cbb5491b447d6736b"
+    }
+  },
+  "pairs": {
+    "R32_strict_BDF versus R3_ordinary_BDF": {
+      "passed": true,
+      "maximum": 3.709315709552073e-07,
+      "absolute_s": 86700.0,
+      "field": "coupled_AA_out_A"
+    },
+    "R3_strict_Radau versus R3_ordinary_BDF": {
+      "passed": true,
+      "maximum": 3.709315709552073e-07,
+      "absolute_s": 86700.0,
+      "field": "coupled_AA_out_A"
+    },
+    "R3_strict_Radau versus R32_strict_BDF": {
+      "passed": true,
+      "maximum": 1.223751690152435e-08,
+      "absolute_s": 108300.0,
+      "field": "local_translation_AA_to_soma_uM"
+    }
+  },
+  "event_counts": {
+    "depletion_s": 0,
+    "process_crossings_s": 0,
+    "soma_spikes_s": 0
+  }
+}

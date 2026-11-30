@@ -1,0 +1,133 @@
+{
+  "snapshot_sha256": "a819fed008f61fe5c70ca0a54d6414d181331a3167396e4b514267dc71edac3d",
+  "checked_physical_inputs": 93,
+  "runs": {
+    "g4_smoke": {
+      "directory": "standalone-v4",
+      "planned": 18,
+      "counts": {
+        "ok": 18
+      },
+      "identity_sha256": "155d667a94421a8b6517d2dbf5de932580ab31939df6ce09adb5b9caa9562735",
+      "case_ledger": "58aa28d0461c8a04501ce229227cf3eb82975d1e2ead8d0b5e0c80461165cb6b",
+      "final_sha256": "e9056dd795841b01fe3ab771efd4b8dd3f4b1f4465f2721229ced40451432d13",
+      "versions": {
+        "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.19045-SP0",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "neuron": "9.0.2"
+      },
+      "analysis_sha256": "6e6405143bd517f472488139d4669382094e123255cde85f2ae90025130182eb",
+      "full_coverage": true,
+      "criteria": {
+        "K2": "fail",
+        "K4": "fail",
+        "K8": "fail"
+      },
+      "K5b": "pass",
+      "minimum_K": null,
+      "G4_closed": false
+    },
+    "g4_full": {
+      "directory": "standalone-v4",
+      "planned": 7385,
+      "counts": {
+        "ok": 7385
+      },
+      "identity_sha256": "e882e3308ae87574e3da160f013a704700931efefd35e9abd2f8b9f2bf96e005",
+      "case_ledger": "1a64d5f46e58b859ee310dd211e4bedb5cd07896aef5b1eb1c9176e4ad478523",
+      "final_sha256": "68d8e6efa3f883b5285335d3cd6141fbff26cdc4f8a5389b1e9766f5f2d43371",
+      "versions": {
+        "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.19045-SP0",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "neuron": "9.0.2"
+      },
+      "analysis_sha256": "59ecd70f141344e83ef1f9427990f68a6689b4419f1ca8dcb3d7d76478717228",
+      "full_coverage": true,
+      "criteria": {
+        "K2": "fail",
+        "K4": "fail",
+        "K8": "fail"
+      },
+      "K5b": "pass",
+      "minimum_K": null,
+      "G4_closed": false
+    },
+    "g5_smoke": {
+      "directory": "standalone-v4-refinement",
+      "planned": 2,
+      "counts": {
+        "ok": 2
+      },
+      "identity_sha256": "bcb633163293dd6a65d580dfa6c94ddf2e0e15ee29e56b8a680d66bdb4c45c94",
+      "case_ledger": "e810dab02a454766ba74b1078a726d7e490934204247619035d4d76081b71943",
+      "final_sha256": "e4ce4f012c2144fdd40f8770b9121564c76e9b0783492346fc6f473408c76109",
+      "versions": {
+        "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.19045-SP0",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "neuron": "not_loaded"
+      }
+    },
+    "g5_full": {
+      "directory": "standalone-v4-independent-g5",
+      "planned": 140,
+      "counts": {
+        "ok": 140
+      },
+      "identity_sha256": "715869317cc10eef63ccf83c59c5df6e2e72f48ecd37e62cb5b1d1f7e9693187",
+      "case_ledger": "f7ec0e7c32c3d843d6e988c9e3e16c00ecc5490442e46e7e68ee42633727c0c7",
+      "final_sha256": "b35c443a451500128572c3d9a2eb07f57d96b7d0d0daa010702be4ee41f04cc3",
+      "versions": {
+        "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.19045-SP0",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "neuron": "not_loaded"
+      },
+      "scientific_receipt_sha256": "ec2e8a80f226132afcfb4910ad823e2fc4289141910e01a67ff33860d85f8201",
+      "outcome": "pass"
+    },
+    "g6_smoke": {
+      "directory": "standalone-v4-refinement",
+      "planned": 17,
+      "counts": {
+        "ok": 17
+      },
+      "identity_sha256": "7cf3f9c4b20f4e4508889b13c53b4c261515fa17bb890bf32c453c3254d4397f",
+      "case_ledger": "88549a5bf2703c42a92df08825c137433aea9b91de3db000e112191c325ac730",
+      "final_sha256": "08ac3a779e4feabad456f39357bae109546c7dfc1e9534a8ef54e0619a3e2145",
+      "versions": {
+        "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.19045-SP0",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "neuron": "9.0.2"
+      }
+    },
+    "g6_full": {
+      "directory": "standalone-v4-independent-g6",
+      "planned": 720,
+      "counts": {
+        "ok": 696,
+        "error": 24
+      },
+      "identity_sha256": "cac7460306140593af8fa33bd66a8409a98fb27124ca95d3dd699043a901f257",
+      "case_ledger": "41b54efb3d4f9a083f489dbf3c4a94ea81196b182a639686d4bfc35db33686b6",
+      "final_sha256": "9f96ff588debf35ed968c7028115b4722b49005dc75840b103913924f7f4ed67",
+      "versions": {
+        "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+        "platform": "Windows-10-10.0.19045-SP0",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "neuron": "9.0.2"
+      },
+      "scientific_receipt_sha256": "c6c511f1c7272d5f58b2c42fcbae2d24e3e4593edd4350fb0f7ca540672e8776",
+      "outcome": "limited to the 696 geometrically feasible protocols"
+    }
+  }
+}

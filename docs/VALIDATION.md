@@ -1,3 +1,5 @@
+Codex, 2026-11-30. [0.8.0 bounded acceptance](RELEASE_0.8.0.md) and [package validation](../provenance/six_topic_validation.json).
+
 # Current 0.3.0 stage
 
 [Acid stage and current limits](../docs/ACID_STAGE_0.3.0.md). Earlier validation below is historical; it does not substitute for the new isolated package checks.

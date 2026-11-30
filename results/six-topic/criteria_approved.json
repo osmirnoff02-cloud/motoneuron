@@ -1,0 +1,37 @@
+{
+  "author": "codex",
+  "date": "2026-11-28",
+  "revision": "N1111-load-3",
+  "status": "Approved before the new common-model series. This supplement overrides the listed clauses of Claude r2; all unmodified clauses, floors and thresholds remain in force. It is not a passed validation.",
+  "base": {
+    "path": "data/2026-11-28-lysosome-N1111-fixes/criteria_load_pair_r2_proposal_claude.json",
+    "sha256": "ba5009eb71336c616e0f51451f0549034fd6a23f6677484fcc318a06b4f4f497"
+  },
+  "precondition": "Full V0 of one fixed shared build, including actual JIT, full RHS/short integration, optional branches, budgets, restart and negative tests, must pass before the long series. The common grid, per-state absolute tolerances and ledger inventory must be saved before running.",
+  "historical": "Old K2 remains FAIL. No long-series results were viewed when this supplement was approved. Synthetic counterexamples only.",
+  "overrides": {
+    "time_grid": "Require every predeclared requested output time in all compared runs, one row per rounded time (1e-6 s), complete horizons and finite observations. Missing rows, ambiguous duplicates, NaN or infinity are INVALID, never PASS on a reduced intersection. Declare event-side conventions in the schedule. No extrapolation.",
+    "N2_units_and_zero": "Compare the actual lysosomal RHS increment in ATP/ADP after host water scaling with the unscaled soma-reference-volume ledger only after converting to the same amount/reference volume per second. For each point require abs(error) <= 1e-12*max(abs(expected),abs(actual),1 uM/s); this defines the zero case. Over 72 h keep the original 1e-6 uM ledger criterion. Re-evaluate the actual adapter increments and remaining background, not a second copy of the branch formula.",
+    "N3_refinement": "Apply the base refinement_rule separately to normal-vs-tight AND tight-vs-tighter, for each shared effect and rest/load pair. Also retain D(tight,tighter) <= max(D(normal,tight),f). Report pass/fail and below-resolution separately, without changing thresholds after results.",
+    "N4_refinement": "For each ON state and each of rest/load, require max|X_a-X_b| <= 10*f for BOTH adjacent solver pairs. For load responses R_X apply refinement_rule to BOTH pairs. Retain the monotonic-error check. No OFF lysosomal pH, potential, class or lumen ledger is invented.",
+    "N5_ledgers": "Before the series list actual ledger names, unit, reference volume and applicable base floor. Compare both adjacent solver pairs as changes from the common start. An undeclared unit/floor or missing ledger gives INVALID. Keep the base range-based 1e-4 threshold and absolute floors.",
+    "H1_controls": "Use X11: both ATP/ADP pump routes live; X00: pump_dG_kT and pump_sat_rel fixed at their own connection reference in an otherwise identical ON branch. Freeze neither cytoplasmic pH/ions nor other pathways. Eab=Xab-X_OFF. Keep base H1 max|E00| <= 0.1*max|E11| with testability max|E11| >= 10*f, within load bouts. This tests dominance of these two pump routes in the overall ON-OFF effect, not numerical correctness.",
+    "H2_additivity": {
+      "runs": "X10: kinetic saturation live, pump_dG_kT fixed; X01: free-energy route live, pump_sat_rel fixed; X00: both fixed; X11: both live. All are ON branches with the same states, protocols and other feedbacks.",
+      "increment_kinetic": "X10-X00",
+      "increment_free_energy": "X01-X00",
+      "increment_full": "G=X11-X00",
+      "interaction": "I=X11-X10-X01+X00 (equivalently E11-E10-E01+E00)",
+      "confirmed_if": "max|I| <= 0.2*max|G| over the same load-bout grid, provided max|G| >= 10*f. Otherwise NOT_TESTABLE. The 20% coefficient is unchanged; the correct denominator is the response of the two routes relative to their shared frozen background.",
+      "interpretation": "This tests approximate additivity of these interventions including downstream feedback, not molecular pathway independence. Retain all four curves, the baseline E00 and the signed interaction."
+    },
+    "H3_return_to_rest": {
+      "primary": "For each shared dynamic pool use D_ON=X_ON,load-X_ON,rest at 48 h and 72 h, not E_load-E_rest. For each lysosome-only quantity use R_X as already defined. Require abs(each) <= 10*f.",
+      "secondary": "Report D_OFF=X_OFF,load-X_OFF,rest and D_ON-D_OFF separately. Their cancellation does not prove that the ON run returned to rest. Report each run's own 24-72 h drift with N1/N3/N4 status.",
+      "scope": "Recovery relative to the parallel resting trajectory is distinct from recovery to the initial state. State both; open drift is not labelled normal."
+    }
+  },
+  "unchanged": "Base N1, all 15 numerical floors, three solver settings, primary 0.1 refinement coefficient, 0.1 H1 dominance, 0.2 H2 interaction, 10*f hypothesis resolution/recovery thresholds, 1e-4 ledger range criterion and separation of numerical and hypothesis checks.",
+  "manifest_required_before_run": "Exact common-model code/table/schema/checkpoint hashes; all state atols; complete requested time grid and event sides; actual four pump-control configurations using the connection-derived references; ON/OFF rest/load pairing; ledger-to-unit/floor map; run completion checks; analysis code hashes.",
+  "scope_limitations": "No host tracer, mitochondrial AA queue or N11.1.3 population bridge is added by this approval. A standalone cache helper is not the common model restart contract."
+}

@@ -1,3 +1,5 @@
+Codex, 2026-11-30. [0.8.0 six-topic implementation, evidence and limits](RELEASE_0.8.0.md). The combined revision is R3.2 + S1; long R3 histories retain their original revision labels.
+
 # Scientific and computational model
 
 Codex, 2026-11-13. [Home](../README.md).

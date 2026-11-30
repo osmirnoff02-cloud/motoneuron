@@ -1,0 +1,362 @@
+{
+ "author": "claude",
+ "date": "2026-11-28",
+ "item": "N07.2.1",
+ "task": "research/2026-11-28-nct-N0721-analyzers-handoff.md",
+ "adapter": "nct-analysis-names-3 (2026-11-28, after the review A1-A3 of Codex)",
+ "metric_definitions": "nct-metrics-2 (2026-11-28, budget window rule after the review A3 of Codex)",
+ "alignment_rule": "exact-1",
+ "new_ODE_integrations": 0,
+ "name_levels": {
+  "physical": "backend order and labels hashed by the run into state_schema.sha256",
+  "saved": "the columns a result carries: physical names after the display renames of the facade",
+  "analysis": "unique keys: saved names with the RNA / ribosomal-protein export labels split into nrt_RNA_* and nrt_protein_*",
+  "hash_formula": "sha256(json.dumps(list(names), ensure_ascii=True, separators=(',', ':')).encode()), as in model_contracts_codex.state_schema",
+  "routes": {
+   "A": "run kept its columns: display renames undone with the reviewed labels of the layout file; accepted on hash equality; block order free; unknown blocks marked unsupported",
+   "B": "run kept only the schema hash: reviewed layout blocks composed in the order of state_schema; accepted on hash equality",
+   "C": "registry of schemas confirmed by A or B; the hash is recomputed at every use"
+  },
+  "rejected": [
+   "a list whose hash differs from the stored schema hash",
+   "a duplicate analysis name that the reviewed RNA / protein split does not explain",
+   "a base label that is not a reviewed label of the layout file",
+   "a positional guess from the length of the array"
+  ]
+ },
+ "passport": {
+  "version": 2,
+  "mandatory": [
+   "passport_version",
+   "kind",
+   "trajectory",
+   "names",
+   "schema",
+   "config",
+   "geometry_units",
+   "time"
+  ],
+  "fields": {
+   "kind": "saved run / short pair / restored / result of a model call / synthetic / chain of stages",
+   "trajectory": "kind (file | array | chain), path, bytes, sha256 of the file (or of the in-memory arrays), manifest that lists the hash",
+   "names": "count, physical / saved / analysis hashes, blocks with start and size, route, unsupported blocks",
+   "schema": "version, sha256, count as stored by the run",
+   "config": "the configuration saved by the run (or the restored part of it); never the working tree",
+   "config_fingerprint": "fingerprint stored in the checkpoint of the run; null when the run stored none",
+   "config_complete": "true when config is the whole configuration dictionary of the host; false when only a part was saved or restored",
+   "config_sha256_sorted_json": "digest of the configuration inside the passport, computed by this package; it is NOT the fingerprint of the run unless fingerprint_check says verified",
+   "fingerprint_check": "verified when the saved configuration hashes to the fingerprint by the contract statement found in the host source of the run version; otherwise not_verified with the reason",
+   "fingerprint_scope": "what the fingerprint covers; for the reviewed contract: the configuration only, no schedules (includes_forcing=false)",
+   "forcing": "external schedules of the run: activity (branch, rows, digest, opening integral) and oxidant (factor, rows, digest); null when unknown",
+   "sources": "hashes of the source version (snapshot manifest, layout, facade); for restored passports also the hashes recorded by the author of the run",
+   "geometry_units": "nuclear_to_cytoplasmic_volume of THIS run, compartment volumes, unit conventions",
+   "resources": "resource branch and schema key",
+   "competitor": "status absent | zero | positive and the competitor parameters as given",
+   "NDPK": "other_basal_GTP_use_uM_s",
+   "transport_supports": "values of the seven schedule multipliers and where they come from; null if unknown",
+   "time": "rows, first, last, origin, strictly_increasing, repeated_times",
+   "checkpoint": "path, time, fingerprint, digest of the checkpoint, digest of the checkpoint the run started from, link to the last row",
+   "restoration": "how every restored part was obtained",
+   "limitations": "what could not be verified or restored"
+  },
+  "checks_before_any_metric": [
+   "number of columns equals the number of names",
+   "name hashes of passport and table agree",
+   "schema hash equals the hash of the physical names",
+   "time length, monotone time, finite values",
+   "competitor: zero or four states, consistent with the configuration",
+   "a block present in the schema has its parameters in the passport",
+   "blocks tile the state vector",
+   "payload hash when the caller supplies one",
+   "volume ratio present when the transport block is present"
+  ]
+ },
+ "physical_setup": {
+  "rule": "physical-setup-1",
+  "where": "compare_claude.compatibility; called by strict_pair, paired_difference and chain before any difference is taken",
+  "compared": [
+   "state names and competitor status",
+   "every key of the saved configuration, geometry included (deep comparison; a configuration changed after its passport was issued is refused)",
+   "identity of the configuration: a pair of equal fingerprints, or two complete saved configurations; two missing fingerprints are not evidence",
+   "transport supports",
+   "resource branch and resource parameters",
+   "external schedules (forcing)",
+   "source version",
+   "origin of the state: start checkpoint, time origin, first state"
+  ],
+  "strict_pair": "everything above must be equal; only the solver settings may differ (reported as solver_settings_differ)",
+  "same_preparation": "everything equal except the declared load_fields, a subset of ('activity', 'oxidant', 'transport_supports'); default (activity,); an undeclared difference is a refusal",
+  "stage_joint": "the same configuration, resources and sources; the later stage must start at the time and state where the earlier ended, and from its checkpoint when both digests are recorded; schedules and supports belong to each stage",
+  "fingerprints": "different fingerprints are a refusal when both passports declare the fingerprint free of the load (includes_forcing=false) and always for strict pairs and stage joints; otherwise the full comparison of the configurations decides",
+  "missing_evidence": "refusal; archival=True turns missing evidence (never a difference) into a limitation carried by the result",
+  "not_changed": "no criterion of numerical convergence was added or changed"
+ },
+ "export_of_new_results": {
+  "where": "runs_claude.export_metadata",
+  "checkpoint_fields": [
+   "state_schema",
+   "time_s",
+   "state",
+   "baseline_state",
+   "fingerprint"
+  ],
+  "refused": [
+   "empty or partial checkpoint",
+   "checkpoint of another state schema",
+   "checkpoint at a time other than the last time of the trajectory",
+   "checkpoint state other than the last row",
+   "baseline state of another size or other than the baseline of the result",
+   "configuration that does not hash to the fingerprint of the checkpoint (when the contract of the run version is confirmed)",
+   "no source version",
+   "no transport supports"
+  ],
+  "fingerprint_contract": "fingerprint=hashlib.sha256(json.dumps(config,sort_keys=True).encode()).hexdigest()",
+  "boundary": "the contract is confirmed by finding this statement in the TEXT of the host source of the run version (host_source_path). Without that source, or if the statement is absent, the link fingerprint <-> configuration is not verified: the passport lists this in limitations, fingerprint_check is not_verified and fingerprint_scope is null; a foreign but structurally valid configuration cannot then be recognised. The common series should require fingerprint_check.status == verified."
+ },
+ "statuses": {
+  "passed": "criterion evaluated and met",
+  "failed": "criterion evaluated and not met",
+  "not_assessed": "the window or the common grid is missing or too short; never a pass",
+  "not_applicable": "the block the quantity needs is switched off in this run",
+  "undefined": "zero denominator or missing declared input; never a huge number",
+  "not_supported": "terms of a present block are not implemented; no number is reported"
+ },
+ "metrics": {
+  "nuclear_TDP_fraction": {
+   "unit": "fraction",
+   "definition": "host state nuclear_intact_TDP_fraction",
+   "historical_name": "nuclear_TDP_fraction",
+   "changed": false
+  },
+  "TDP_total_uM": {
+   "unit": "uM per cytoplasmic reference volume (amount)",
+   "definition": "TDP_c + TDP_n + TDP.KPNA.KPNB1_c + TDP.KPNA.KPNB1_n",
+   "changed": false
+  },
+  "TDP_N_over_C": {
+   "unit": "ratio of concentrations",
+   "definition": "((TDP_n + TDP.KPNA.KPNB1_n) / r) / (TDP_c + TDP.KPNA.KPNB1_c)",
+   "changed": false
+  },
+  "TDP_in_carrier_complex_fraction": {
+   "unit": "fraction of amount",
+   "definition": "(complex_c + complex_n) / TDP_total",
+   "changed": false
+  },
+  "free_RanGTP_nuc_uM": {
+   "unit": "uM nuclear",
+   "definition": "RanGTP_n / r",
+   "changed": false
+  },
+  "free_RanGTP_cyt_uM": {
+   "unit": "uM cytoplasmic",
+   "definition": "RanGTP_c",
+   "changed": false
+  },
+  "free_RanGDP_nuc_uM": {
+   "unit": "uM nuclear",
+   "definition": "RanGDP_n / r",
+   "changed": false
+  },
+  "free_RanGDP_cyt_uM": {
+   "unit": "uM cytoplasmic",
+   "definition": "RanGDP_c",
+   "changed": false
+  },
+  "RanGTP_gradient_N_over_C": {
+   "unit": "ratio of concentrations",
+   "definition": "(RanGTP_n / r) / RanGTP_c",
+   "changed": "only where RanGTP_c is exactly zero: undefined instead of a division by the floor 1e-300"
+  },
+  "Ran_nuclear_fraction_NCT_block": {
+   "unit": "fraction of amount",
+   "scope": "Ran species of the transport block",
+   "historical_name": "Ran_nuclear_fraction",
+   "changed": false
+  },
+  "Ran_nuclear_fraction_shared_pool": {
+   "unit": "fraction of amount",
+   "scope": "transport block + Ran held by pre-ribosome export complexes (XPO1_Ran_units_per_particle each)",
+   "new": true
+  },
+  "Ran_total_shared_uM": {
+   "unit": "uM per cytoplasmic reference volume (amount)",
+   "new": true
+  },
+  "pore_occupancy_NCT_eight_carriers": {
+   "unit": "fraction",
+   "scope": "eight carrier species of the transport block, without clipping",
+   "definition": "L / (K + L), L = sum over carriers of x_c + x_n / r",
+   "historical_name": "pore_occupancy",
+   "changed": false
+  },
+  "pore_load_shared_uM": {
+   "unit": "uM",
+   "definition": "transport_codex.pore_load (eight carriers + competitor complex) + rna_transport_codex.extra_load (export carriers, RNA cargo, ribosomal-protein complexes, pre-ribosomes), max(x, 0) as in the model",
+   "new": true
+  },
+  "pore_occupancy_shared": {
+   "unit": "fraction",
+   "definition": "L_shared / (K + L_shared)",
+   "new": true
+  },
+  "pore_gate_shared": {
+   "unit": "factor",
+   "definition": "1 / (1 + L_shared / K)",
+   "new": true
+  },
+  "competitor_total_uM": {
+   "unit": "uM per cytoplasmic reference volume (amount)",
+   "definition": "free_c + free_n + complex_c + complex_n",
+   "new": true
+  },
+  "competitor_bound_uM": {
+   "unit": "amount",
+   "definition": "complex_c + complex_n",
+   "new": true
+  },
+  "competitor_nuclear_amount_fraction": {
+   "unit": "fraction of amount",
+   "definition": "(free_n + complex_n) / total; undefined for a zero pool",
+   "new": true
+  },
+  "competitor_free_N_over_C": {
+   "unit": "ratio of concentrations",
+   "definition": "(free_n / r) / free_c; undefined when free_c is zero",
+   "new": true
+  }
+ },
+ "conserved_totals": {
+  "groups": {
+   "TDP": [
+    "TDP_c",
+    "TDP_n",
+    "TDP_KPNA_KPNB1_c",
+    "TDP_KPNA_KPNB1_n"
+   ],
+   "KPNA": [
+    "KPNA_c",
+    "KPNA_n",
+    "KPNA_KPNB1_c",
+    "KPNA_KPNB1_n",
+    "TDP_KPNA_KPNB1_c",
+    "TDP_KPNA_KPNB1_n",
+    "CAS_KPNA_RanGTP_c",
+    "CAS_KPNA_RanGTP_n"
+   ],
+   "KPNB1": [
+    "KPNB1_c",
+    "KPNB1_n",
+    "KPNA_KPNB1_c",
+    "KPNA_KPNB1_n",
+    "TDP_KPNA_KPNB1_c",
+    "TDP_KPNA_KPNB1_n",
+    "KPNB1_RanGTP_c",
+    "KPNB1_RanGTP_n"
+   ],
+   "CAS": [
+    "CAS_c",
+    "CAS_n",
+    "CAS_KPNA_RanGTP_c",
+    "CAS_KPNA_RanGTP_n"
+   ],
+   "Ran": [
+    "KPNB1_RanGTP_c",
+    "KPNB1_RanGTP_n",
+    "CAS_KPNA_RanGTP_c",
+    "CAS_KPNA_RanGTP_n",
+    "RanGDP_c",
+    "RanGDP_n",
+    "RanGTP_c",
+    "RanGTP_n",
+    "NTF2_RanGDP_c",
+    "NTF2_RanGDP_n"
+   ],
+   "NTF2": [
+    "NTF2_c",
+    "NTF2_n",
+    "NTF2_RanGDP_c",
+    "NTF2_RanGDP_n"
+   ]
+  },
+  "rules": [
+   "KPNA and KPNB1 contain both competitor complexes when the branch exists",
+   "the competitor complexes contain no Ran",
+   "KPNB1_total_shared = block sum + all ribosomal-protein . importin-beta complexes (conserved when the export block exists)",
+   "Ran_total_shared = block sum + XPO1_Ran_units_per_particle x pre-ribosome XPO1.RanGTP forms (conserved when the export block exists)",
+   "TDP_total is not conserved; TDP_total - TDP_supply + TDP_loss is",
+   "these are not independent extra stocks"
+  ]
+ },
+ "RanGTP_balance": {
+  "equation": "dC/dt = P c6 (N - C) + k_off [CAS.KPNA.RanGTP]_c - (k_GAP c3 + k_rel ([KPNB1]_c + [KPNA.KPNB1]_c + [TDP.KPNA.KPNB1]_c + [X.KPNA.KPNB1]_c) + k_CAS c5 [CAS]_c [KPNA]_c + k_RP sum[RP.KPNB1]_c) C",
+  "stationary_form": "N / C = 1 + (removal - k_off [CAS.KPNA.RanGTP]_c / C) / (P c6)",
+  "parameters": "of the run; supports c3, c5, c6 from the passport",
+  "stationary_check": "only at points where |dC/dt| (finite differences of the saved pool) is below 1e-6 of the throughput; otherwise not_applicable",
+  "transient_check": "the balance integrated over the window (trapezoid on the saved grid) against the change of the pool"
+ },
+ "GTP_budget": {
+  "equation": "dGTP/dt = (NDPK_forward - NDPK_reverse) - elongation - (RCC1_forward - RCC1_reverse) - (GTP_soma - GTP_local) / tau / (V_soma / V_process)",
+  "window": "all terms over one window; the transfer to the local pool is the trapezoid mean of the saved values on the saved grid; the change of the pool is kept",
+  "window_rule": "grid-exact-1: the requested window must lie inside the saved data and both of its bounds must be saved time points (equal within tolerance_s, default 0); nothing is clipped to the available fragment and cumulative counters are not interpolated; at a repeated time the window starts at the last and ends at the first occurrence",
+  "window_fields": "requested_window_s and window_s (actual) are separate; a request the data do not cover gives status not_assessed with the reason and NO closure; diagnostic_partial=True adds partial_diagnostic (budget of the saved points inside the request), labelled as not being the budget of the request",
+  "bases": "elongation above the original basal use 2 j, and above 2 j times the GTP factor: two different numbers (legacy 168 h: 5.38 % and 6.53 %)",
+  "verified_resource_blocks": [
+   "shared_supply15",
+   "shared_carbon15"
+  ],
+  "other_blocks": "mitochondrial and unreviewed blocks: status not_supported, no number",
+  "not_added": "other_basal_GTP_use_uM_s changes only the sizing of the NDPK coefficient; the analysis adds no GTP or ATP use for it"
+ },
+ "effective_parameters": {
+  "scalar": "facilitated_permeability_s_inv is marked NOT USED when carrier_permeabilities_s_inv is given",
+  "competitor": "association, dissociation, passive and carrier permeability: explicit value or the inherited TDP proxy, with the source named"
+ },
+ "time_alignment": {
+  "declared": "exact-1: keys = time - origin of the own run, float64, no rounding; equal keys only (or an explicit tolerance below half of the smallest spacing); equal multiplicity of repeated times or an explicit repeated=last; points of one grid only are counted, never interpolated; a strict pair needs at least 10 common rows and a common grid that reaches the end of both runs",
+  "historical": "regression only: keys rounded to 1 ms, intersection, last occurrence (analyze_loads_claude.common)"
+ },
+ "strict_pair": {
+  "same_system": "see physical_setup: the whole saved configuration, resources, sources, supports and schedules, not four sections of the configuration",
+  "criterion": "max |fine - coarse| / (1 + |coarse|) < 3e-5 over all common rows and states (historical criterion, unchanged)",
+  "selected": "pre-registered observables: relative error < 1e-3; an observable that stays below 1e-6 is not judged",
+  "selected_list": [
+   "nuclear_TDP_fraction",
+   "TDP_total_uM",
+   "TDP_N_over_C",
+   "free_RanGTP_nuc_uM",
+   "free_RanGDP_cyt_uM",
+   "ATP_uM",
+   "ADP_uM",
+   "process_ATP_uM",
+   "terminal_ATP_uM",
+   "translation_GTP_uM",
+   "translation_GDP_uM",
+   "soma_voltage_mV",
+   "process_voltage_mV",
+   "soma_Na_i_uM",
+   "soma_K_i_uM",
+   "process_Na_i_uM",
+   "process_K_i_uM",
+   "TDP_U",
+   "TDP_P",
+   "STMN2_mRNA",
+   "PKN1_full_length",
+   "KCNQ_WT_process_surface",
+   "KCNQ_WT_soma_surface"
+  ],
+  "ledgers": "all exchange ledgers (names containing ('_bath_added', '_bath_removed', '_axial_amount', '_membrane_in', '_membrane_out')) stay in the diagnosis, one row each",
+  "candidate_scale": "|difference| / (P0 + gross throughput): reported separately, changes no status"
+ },
+ "tolerances": {
+  "rule": "transfer by unique analysis name; old values exactly; uncovered states get no value and are listed",
+  "proposal_for_competitor": {
+   "nct_competitor_c_uM_cyt_equiv": "nct_TDP_c_uM_cyt_equiv",
+   "nct_competitor_n_uM_cyt_equiv": "nct_TDP_n_uM_cyt_equiv",
+   "nct_competitor_KPNA_KPNB1_c_uM_cyt_equiv": "nct_TDP_KPNA_KPNB1_c_uM_cyt_equiv",
+   "nct_competitor_KPNA_KPNB1_n_uM_cyt_equiv": "nct_TDP_KPNA_KPNB1_n_uM_cyt_equiv"
+  },
+  "proposal_status": "proposal only; tolerances and the grid of the future series need a separate protocol decision"
+ },
+ "output": "only into the explicit --output directory; no file of another origin is replaced"
+}

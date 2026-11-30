@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "configurations": [
+    {
+      "name": "legacy-C0-G0",
+      "negative_legacy_checkpoint_expected": false,
+      "capacity_error_uM_s": 0.0,
+      "original_fingerprint": "8d4fbcc28f19af3bd3e82a57315daf5dec38c78d9af6dcf06be884969362376b",
+      "current_fingerprint": "8d4fbcc28f19af3bd3e82a57315daf5dec38c78d9af6dcf06be884969362376b",
+      "native_short_sha256": "f646b915be841259199d2ff81c4cf330a854b487697453904349140ac93db7c6"
+    },
+    {
+      "name": "legacy-C0-G1",
+      "negative_legacy_checkpoint_expected": true,
+      "capacity_error_uM_s": -2.6020852139652106e-18,
+      "original_fingerprint": "ed3205356372455cf873e48c19f6ef83eb3173e2378efeea06836707ebde49f0",
+      "current_fingerprint": "cda357fb3537c35aed1f34dc8d84875ec588c1c25756274ccef2b397edd4956d",
+      "native_short_sha256": "5bd530d9e62ab6708c86554d650765aa1c12f71e57b98ef1ef0bbaa9daaf87c2"
+    },
+    {
+      "name": "legacy-C1-G0",
+      "negative_legacy_checkpoint_expected": false,
+      "capacity_error_uM_s": 0.0,
+      "original_fingerprint": "eabf26b358a3535d2716ce0ba8a7963ac28db56574614166a175565127879d85",
+      "current_fingerprint": "eabf26b358a3535d2716ce0ba8a7963ac28db56574614166a175565127879d85",
+      "native_short_sha256": "8688e6d6f18215c23b1e9ccf6055652f9ae8f32fa004b938656104cc3e8f2de7"
+    },
+    {
+      "name": "legacy-C1-G1",
+      "negative_legacy_checkpoint_expected": true,
+      "capacity_error_uM_s": -2.6020852139652106e-18,
+      "original_fingerprint": "e20d2d62b41b6b640e58b5e72585f43142c49ae46bcfc0f48e6f8a5ffaed7d7c",
+      "current_fingerprint": "966e41774a8f05997ecfc85d7ab8129057ebd2a80072dce10c466c9230075d9d",
+      "native_short_sha256": "7c76797103e4ee6201a3470a12a27a53157868dee1cd68ae3a417583046dba73"
+    },
+    {
+      "name": "nominal-C0-G0",
+      "negative_legacy_checkpoint_expected": false,
+      "capacity_error_uM_s": 0.0,
+      "original_fingerprint": "6553c0dd1c5269388401d0bdcdf628dedb8fc470a9b426edfdfc4786f82f562e",
+      "current_fingerprint": "6553c0dd1c5269388401d0bdcdf628dedb8fc470a9b426edfdfc4786f82f562e",
+      "native_short_sha256": "0d150e4233956226e244ef744b7605533d59a2f57b4592004fbc500f84bda3f5"
+    },
+    {
+      "name": "nominal-C0-G1",
+      "negative_legacy_checkpoint_expected": true,
+      "capacity_error_uM_s": -2.6020852139652106e-18,
+      "original_fingerprint": "f7cffc5d6bd48abec70844da011759cadfbad3c8ef5744b04ff60b3832828e9d",
+      "current_fingerprint": "ac136761a12858bdaedd95cd665b0a84d2d5acbf69fb759d557f4b79523a8b9f",
+      "native_short_sha256": "4312874028230be288a456bef600eec85b25ba86ac8bf24502ff40bb5b0b0c3e"
+    },
+    {
+      "name": "nominal-C1-G0",
+      "negative_legacy_checkpoint_expected": false,
+      "capacity_error_uM_s": 0.0,
+      "original_fingerprint": "e4f48c663699174cbf928230061d11c34316226ea9589a21d9a3959b5300ae63",
+      "current_fingerprint": "e4f48c663699174cbf928230061d11c34316226ea9589a21d9a3959b5300ae63",
+      "native_short_sha256": "439985e338480d7246b2cc281ee72446ac878294efe9b4a6321d36d94ac0876b"
+    },
+    {
+      "name": "nominal-C1-G1",
+      "negative_legacy_checkpoint_expected": true,
+      "capacity_error_uM_s": -2.6020852139652106e-18,
+      "original_fingerprint": "0539bcbc4e5bbb74cecdc51ab12b10f46113460648a3c55fbcaa35c81a30320c",
+      "current_fingerprint": "cb72b2daf93b5d8630bc453311bf41c17869acf6c5a7e4f92576043469790d49",
+      "native_short_sha256": "e7e91d47e0138b122ca103ff2be1a21e6cbc2cacffa1cb027d0d0906150a7fcb"
+    },
+    {
+      "name": "effective-C0-G0",
+      "negative_legacy_checkpoint_expected": false,
+      "capacity_error_uM_s": 0.0,
+      "original_fingerprint": "a0cd1a6a0b08b8f1998c746a557339a60567fea7aa4e66501f2d5b4cae351ff6",
+      "current_fingerprint": "a0cd1a6a0b08b8f1998c746a557339a60567fea7aa4e66501f2d5b4cae351ff6",
+      "native_short_sha256": "e158c913ecfd3e0feb8bb6260c06769bb777f076d88185d092ee5bb7c2325e42"
+    },
+    {
+      "name": "effective-C0-G1",
+      "negative_legacy_checkpoint_expected": true,
+      "capacity_error_uM_s": -2.6020852139652106e-18,
+      "original_fingerprint": "ace1e9d8c1e4a7091713e47bbdad876c0ff380c90e8b5b1c809b422c32710370",
+      "current_fingerprint": "bc7c6f2e066bcfd29f7ed2a4ffbe33d0e1341791b9325ab666b62225902847c1",
+      "native_short_sha256": "f8063c61124a075722b2574e9f4818df10c47a4889037c5fb65022cf636a3f7e"
+    },
+    {
+      "name": "effective-C1-G0",
+      "negative_legacy_checkpoint_expected": false,
+      "capacity_error_uM_s": 0.0,
+      "original_fingerprint": "bb27f6580806e24998abeda7cb36bfb0dc5cfccf645d78e559d3a233d1fef8b7",
+      "current_fingerprint": "bb27f6580806e24998abeda7cb36bfb0dc5cfccf645d78e559d3a233d1fef8b7",
+      "native_short_sha256": "4ced04dd01b3cf26b5b86a3e65a201b10f6f1b7cb9b0e9c3289477ecc43d70f9"
+    },
+    {
+      "name": "effective-C1-G1",
+      "negative_legacy_checkpoint_expected": true,
+      "capacity_error_uM_s": -2.6020852139652106e-18,
+      "original_fingerprint": "e6230225c066f9c5729d8da6fe57a26b78c2beec4dfff6aa238184d0d724245d",
+      "current_fingerprint": "69ac3e439c6b4261657866995408cd95d26f3b5c47c1d32b6c0a56ea37e12ff8",
+      "native_short_sha256": "e5b4e5fdd2c735b5a27d668647d2e387791792b35cd52351d560a6ffc1b9d541"
+    }
+  ],
+  "short_ODEs": 48,
+  "source_sha256": "56496a0b3ae3d181b87ac744db9e12e2b0db7fb040c7e5183556683430857f57",
+  "specific_gate_sha256": "e5551151e221cb4987ff8ff96c58d73cc2cc41dcba359346066a8c901df009b4",
+  "inherited_zero_setting_V0": "4a7ff1217275a76ad7f1408e10f4e2d1345e8f281f68653097fc4b21c97a54be",
+  "rejected_incoming_nonzero_checkpoint": true,
+  "resumed_zero_checkpoint": true,
+  "algebra_sha256": "2deff3d5e1d17057d8e3bb4f0819706e87b4fd066ce73c2bd098ee3ce3181388"
+}

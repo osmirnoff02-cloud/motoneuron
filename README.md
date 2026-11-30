@@ -6,9 +6,21 @@ Motoneuron is a mechanistic computational model in Python developed in the conte
 
 Our goal is to investigate how a defined molecular disturbance—such as reduced protein function, altered RNA processing, or limited resource supply—can disrupt cellular function, and which interventions could restore function or compensate for the disturbance. A further goal is to connect these model-based interventions to experimental compound databases and prioritize molecules for laboratory testing.
 
-**Status:** research prototype. The public 0.7.0 snapshot supports the documented simulation scenarios. Whole-model calibration against matched human motor-neuron data remains open. Automated compound selection is a planned capability, not a feature of this release.
+**Status:** research prototype. The public 0.8.0 snapshot adds the six-topic R3.2 + S1 configuration; earlier 0.7.0 scenarios remain available separately. Whole-model calibration against matched human motor-neuron data remains open. Automated compound selection is a planned capability, not a feature of this release.
 
 [Model and equations](docs/MODEL.md) · [Runnable experiments](experiments/README.md) · [Experimental data requests](DATA_REQUESTS.md)
+
+## Load, recovery and fuel availability
+
+![Load and recovery in R3 with transport v2.5](results/six-topic/load_recovery.png)
+
+**Load and recovery.** Six one-hour AMPA loads are compared with one six-hour load from the same 300 s prepared state (R3, transport v2.5; Burley/Ziller WT20_2 K4 conditional geometry). Soma ATP falls during pulses and partly recovers between them. Soma mitochondrial capacity declines under both schedules to about **73% of its reference after 72 h**. The 95% minimum and 98% endpoint are **project criteria**, not measured healthy-human curves, and both criteria are missed. [Repeated-load samples](results/six-topic/load72.csv) · [Continuous-load samples](results/six-topic/continuous72.csv).
+
+![Mobile ATP, ADP and AMP under full and limited fuel supply](results/six-topic/fuel_adenylates.png)
+
+**Fuel availability.** At 21 h 1 min, ATP accounts for **95.28%** of the mobile adenylate pool under full supply; with carbon supply ×0.25 and hexokinase activity ×0.5, **99.56% is AMP**. Each arm has its own 300 s preparation. Total ATP+ADP+AMP is conserved while usable ATP becomes scarce. Full supply is a **control mode of the same R3 model**, not an experimental healthy neuron. [Full-supply samples](results/six-topic/adenylates_full.csv) · [Limited-supply samples](results/six-topic/adenylates_limited.csv).
+
+These figures use signed **R3** histories. The combined **R3.2 + S1** revision has separate short-run acceptance; the long curves must not be attributed to it. A measured healthy human motor-neuron trajectory for these protocols is not yet available. [Release evidence and limits](docs/RELEASE_0.8.0.md) · [28 deferred research tasks](docs/DEFERRED_0.8.0.md).
 
 ## Research workflow
 
@@ -48,10 +60,11 @@ For future compound screening, databases such as [ChEMBL](https://www.ebi.ac.uk/
 
 ## Current configurations
 
-| Configuration in 0.7.0 | Scope |
+| Configuration | Scope |
 | --- | --- |
-| C08 / Burley | 4,425-state reference configuration for integration, checkpoint continuation, and current-clamp experiments |
-| C08 / Burley with redox supply | 4,503-state opt-in configuration with acid removal, selected Burley kinetics, and amino-acid, GSH, and NADPH supply |
+| 0.8.0: R3.2 + S1 | 4,727-state six-topic configuration with ring transport, energy/mitochondria, NCT and lysosomal modules; [commands and boundaries](docs/SIX_TOPIC_RUNNING.md) |
+| 0.7.0: C08 / Burley | 4,425-state reference configuration for integration, checkpoint continuation, and current-clamp experiments |
+| 0.7.0: C08 / Burley with redox supply | 4,503-state opt-in configuration with acid removal, selected Burley kinetics, and amino-acid, GSH, and NADPH supply |
 
 C08 is a candidate from a parameter search. State counts include bookkeeping counters and do not measure biological completeness. The [model catalog](models/README.md) identifies the parameters and evaluation of each configuration. Later working branches are not automatically part of the public snapshot.
 
@@ -80,28 +93,27 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-From the repository root, install the dependencies and run the default check:
+From the repository root, install the dependencies and run the new six-topic smoke check:
 
 ```bash
 python -m pip install -r requirements-lock.txt
 python -I -B -X utf8 verify_package.py
-python -I -B -X utf8 run_demo.py --protocol smoke --profile Burley --candidate C08 --check-restart --output outputs/default-smoke
-python -I -B -X utf8 tests/check_output.py outputs/default-smoke --experiment default-smoke
+python -I -B -X utf8 run_model.py --case legacy-C1-G1 --output outputs/smoke
 ```
 
-The smoke test integrates all 4,425 states for 20 ms, checks numerical balances, and compares checkpoint continuation with integration from the original baseline through 40 ms. Use a new output directory for each run. This is a reproducibility check, not a demonstration of long-term biological stability.
+This advances the full 4,727-state model for 5 ms with genuine Numba JIT. Compilation may take several minutes. Use a new output directory for every run. [Restart, independent 10 ms comparison and 120 s rest commands](docs/SIX_TOPIC_RUNNING.md).
 
 ## Run an experiment
 
-The [experiment index](experiments/README.md) supplies complete commands, initial conditions, expected results, and reproduction status for:
+The retained 0.7.0 [experiment index](experiments/README.md) supplies complete commands, initial conditions, expected results, and reproduction status for:
 
 - the default smoke and checkpoint-restart check;
 - a Burley 25 pA current step;
 - the 4,503-state redox smoke and restart check.
 
-It also distinguishes runnable long protocols from historical studies that require checkpoints outside the public checkout. Dated scripts under `data` are not all standalone applications; use the supported `run_demo.py` entry point and documented scenarios.
+It also distinguishes runnable long protocols from historical studies that require checkpoints outside the public checkout. Dated scripts under `data` are not all standalone applications; use `run_model.py` for 0.8.0 and `run_demo.py` for the retained legacy scenarios.
 
-Each run saves its configuration, provenance, numerical checks, checkpoint, selected time series, and a figure. Smoke runs also save every state; add `--full-trace` for other protocols when needed. Report the version or commit, configuration, initial state, intervention, and solver settings when comparing results.
+The 0.8.0 interface saves the full state trajectory, initial right-hand side, schema, checkpoint, numerical summary, compiled-kernel signatures and execution hashes. The legacy `run_demo.py` also produces figures and selected time series; its `--full-trace` option is specific to that entry point. Report the version or commit, configuration, initial state, intervention, and solver settings when comparing results.
 
 Long AMPA protocols use average receptor-opening schedules. Separate electrical probes after a load do not mean that every action potential was simulated continuously throughout the preceding hours or days.
 
@@ -131,7 +143,9 @@ When citing Motoneuron, identify the version and, where relevant, the commit and
 | --- | --- |
 | [models](models) | Supported configurations, parameter sources, and evaluations |
 | [experiments](experiments) | Protocols, commands, reference checks, and reproduction status |
-| [run_demo.py](run_demo.py) | Supported simulation entry point |
+| [run_model.py](run_model.py) | Six-topic 0.8.0 simulation entry point |
+| [motoneuron](motoneuron) / [runtime/data](runtime/data) | Public interface and signed six-topic runtime inputs |
+| [run_demo.py](run_demo.py) | Retained 0.7.0 simulation entry point |
 | [data/neuron-model](data/neuron-model) | Integrated interface and state layout |
 | [data](data) | Dated components and source-linked inputs |
 | [parameters](parameters) | Parameter inventories, ranges, and scenario settings |

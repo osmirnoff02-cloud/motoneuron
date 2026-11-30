@@ -1,0 +1,203 @@
+{
+  "author": "claude",
+  "date": "2026-11-28",
+  "fix": "C7,C2,C4,C6",
+  "mode": "full",
+  "identity_sha": "715869317cc10eef63ccf83c59c5df6e2e72f48ecd37e62cb5b1d1f7e9693187",
+  "constants": {
+    "state": "CAR15_12h",
+    "J_M": 25.87061696895689,
+    "K_V": 6.383029112407162,
+    "A0": 2912.34411486418,
+    "ADP0": 11.605434978794586,
+    "oxphos_share": 0.7001998516881582
+  },
+  "criteria": {
+    "analytic_rel": 0.001,
+    "accept_residual_rel": 1e-09,
+    "accept_balance_rel": 1e-09,
+    "iter_tol": 1e-12,
+    "convergence_rel": 0.01,
+    "all_status_ok": true,
+    "full_coverage": true
+  },
+  "scenarios": [
+    [
+      "M1_local",
+      "local_equals_demand",
+      0.0
+    ],
+    [
+      "M2_volume",
+      "all_ATP_moved",
+      0.0
+    ],
+    [
+      "M2_volume",
+      "glycolysis_local",
+      0.29980014831184176
+    ],
+    [
+      "M3_length",
+      "all_ATP_moved",
+      0.0
+    ],
+    [
+      "M3_length",
+      "glycolysis_local",
+      0.29980014831184176
+    ],
+    [
+      "M4_soma",
+      "all_ATP_moved",
+      0.0
+    ],
+    [
+      "M4_soma",
+      "glycolysis_local",
+      0.29980014831184176
+    ]
+  ],
+  "analytic": [
+    {
+      "d_lambda": 0.1,
+      "nodes": 43,
+      "drop": -62499.99999999965,
+      "exact": -62500.0,
+      "rel_err": 5.551115123125783e-15
+    },
+    {
+      "d_lambda": 0.03,
+      "nodes": 135,
+      "drop": -62499.999999997366,
+      "exact": -62500.0,
+      "rel_err": 4.218847493575595e-14
+    },
+    {
+      "d_lambda": 0.01,
+      "nodes": 399,
+      "drop": -62500.00000016093,
+      "exact": -62500.0,
+      "rel_err": 2.574829238710663e-12
+    }
+  ],
+  "checks": {
+    "global_balance_rel": 9.663751817445148e-10,
+    "residual_rel": 2.0078427299981983e-11,
+    "statuses_failed": 0,
+    "statuses_n": 52525,
+    "iter_tol_not_met": 150,
+    "all_metrics_finite": true,
+    "convergence_max_rel": 0.005817746733283635
+  },
+  "convergence": [
+    {
+      "kind": "ziller",
+      "cell": "DNMT3A-KO19",
+      "rule": "uniform",
+      "max_rel_change": 0.000423441765649826
+    },
+    {
+      "kind": "ziller",
+      "cell": "DNMT3A-KO19",
+      "rule": "rall32",
+      "max_rel_change": 0.0030042180887875896
+    },
+    {
+      "kind": "ziller",
+      "cell": "DNMT3A-KO21",
+      "rule": "uniform",
+      "max_rel_change": 0.0019949737859688657
+    },
+    {
+      "kind": "ziller",
+      "cell": "DNMT3A-KO21",
+      "rule": "rall32",
+      "max_rel_change": 0.0019949737859688657
+    },
+    {
+      "kind": "ziller",
+      "cell": "DNMT3A-KO24",
+      "rule": "uniform",
+      "max_rel_change": 0.0007887513699632342
+    },
+    {
+      "kind": "ziller",
+      "cell": "DNMT3A-KO24",
+      "rule": "rall32",
+      "max_rel_change": 0.005733069797315693
+    },
+    {
+      "kind": "ziller",
+      "cell": "WT18_2",
+      "rule": "uniform",
+      "max_rel_change": 0.0008644237847917672
+    },
+    {
+      "kind": "ziller",
+      "cell": "WT18_2",
+      "rule": "rall32",
+      "max_rel_change": 0.005817746733283635
+    },
+    {
+      "kind": "ziller",
+      "cell": "WT20_2",
+      "rule": "uniform",
+      "max_rel_change": 0.0006496739292153302
+    },
+    {
+      "kind": "ziller",
+      "cell": "WT20_2",
+      "rule": "rall32",
+      "max_rel_change": 0.0035032962073273666
+    },
+    {
+      "kind": "ziller",
+      "cell": "WT8_02",
+      "rule": "uniform",
+      "max_rel_change": 9.894507142403376e-05
+    },
+    {
+      "kind": "ziller",
+      "cell": "WT8_02",
+      "rule": "rall32",
+      "max_rel_change": 0.0019893840899912296
+    },
+    {
+      "kind": "leroy",
+      "cell": "10-10-MN1",
+      "rule": null,
+      "max_rel_change": 0.0017540538137836847
+    },
+    {
+      "kind": "leroy",
+      "cell": "14-09-MN3",
+      "rule": null,
+      "max_rel_change": 0.004564848556583456
+    },
+    {
+      "kind": "leroy",
+      "cell": "28-03-MN2",
+      "rule": null,
+      "max_rel_change": 0.004851965631132771
+    }
+  ],
+  "passed": {
+    "analytic": "pass",
+    "global_balance": "pass",
+    "residual": "pass",
+    "convergence": "pass",
+    "all_status_ok": "pass",
+    "coverage": "pass"
+  },
+  "overall": "pass",
+  "not_ok": [],
+  "coverage": {
+    "expected": 140,
+    "complete": 140,
+    "duplicate_good_records": 0
+  },
+  "iter_tol_note": "iter_tol_not_met -- число случаев, где достигнутая невязка больше запрошенного допуска итераций 1e-12; приёмка идёт по порогу 1e-9",
+  "v2_comparison": "длительное задание",
+  "runtime_s_this_process": 6734.911717176437
+}

@@ -1,0 +1,354 @@
+[
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/reduced_release_acceptance_codex.json",
+    "source_sha256": "f1dc1a5b6cf0fc0b2173b1bd23a55a57b7d7a8b975dcdee051969c769e3f11c7",
+    "public": "results/six-topic/reduced_release_acceptance.json",
+    "public_sha256": "b98fdfd6a3149caa2dbeb7ebd87749560840441d9fc2999e581c1cb551e68c94",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/reduced_release_baselines_codex.json",
+    "source_sha256": "ddc5a1ce66dc5405c83aefffdb6beff4c9f033451b3dad23de045e4ee506ae68",
+    "public": "results/six-topic/reduced_release_baselines.json",
+    "public_sha256": "90a97639b8f514f418b63e84cd40eeffca1a64c563c39332ff332021131c9e67",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/reduced_release_deferred_codex.json",
+    "source_sha256": "2aabb813dced236cdcc72fee429eef0cbd2a6503069bceb28721b5fb289acb2b",
+    "public": "results/six-topic/reduced_release_deferred.json",
+    "public_sha256": "26a7362ce568af0473432677d1ccf29a45c265b6cdbdf5f24805e31e5d94b888",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/joint_matrix_reduced_release_cutoff_codex.json",
+    "source_sha256": "88a0f77e1f174d621c0459b77c5118f4dbea6fa70d744bcdcdb90c7873243268",
+    "public": "results/six-topic/joint_matrix_reduced_release_cutoff.json",
+    "public_sha256": "245385571c2ca13f0fa050cdbc3b2cec27a8aae61360fea5120236b8c321662d",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/load72_signed_outcomes_codex.json",
+    "source_sha256": "075d1a41acd75f84fa5b292727b5a5fcdfdeedb76668535c42c038ebc0dc9f96",
+    "public": "results/six-topic/load72_signed_outcomes.json",
+    "public_sha256": "82eba395cb842219e82381fef070bb0e313a6bb70e7fa604e9c42050eb1755ed",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/continuous72_signed_outcomes_codex.json",
+    "source_sha256": "263d5f06b731d7e06785c9bc6715a9f79c7eab77628dc4fa3e2c51e535d2b0a1",
+    "public": "results/six-topic/continuous72_signed_outcomes.json",
+    "public_sha256": "2df08472fa88a06d80bbb98b097a91daae4d65a7e5bb0ef391993194eb971ed9",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/load72_energy_windows_v2_codex.json",
+    "source_sha256": "e8189347695c351b824455b9c970fb9eef986f3ddb049d09a835e8a2a2cfb699",
+    "public": "results/six-topic/load72_energy_windows_v2.json",
+    "public_sha256": "6ee424e19e2fae0aaf52ba8042170e21b5c75d1333e8beaf34120977fa578636",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/continuous72_energy_windows_v2_codex.json",
+    "source_sha256": "db5f59af18db52a43915a73ca683d2c9468ea1c95c5e2e45b9eac49a0b19b874",
+    "public": "results/six-topic/continuous72_energy_windows_v2.json",
+    "public_sha256": "d8230c4eb38c2f604b7aee1bdb340e12b23eaf210e2ea007d52272c92f57ab7e",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/fuel-boundary-exhaustion/partition_vs_full_21h1m_codex.json",
+    "source_sha256": "c86ee5a16ac3a0e3fd7a0fd8a6bc6a8c1a988214014e7fe37e91fa3ad19b6a4e",
+    "public": "results/six-topic/partition_vs_full_21h1m.json",
+    "public_sha256": "e121fc30060b8eb05edaa4e542c4ca198e411f43bfbe3f7912074552b5c908b7",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/fuel-boundary-exhaustion/timecourse_vs_full_21h1m_codex.json",
+    "source_sha256": "a92fd86249ea6f57fd416659f5dea07ef58f5a7ebeebfeb08b83f95aa3f9dfbd",
+    "public": "results/six-topic/timecourse_vs_full_21h1m.json",
+    "public_sha256": "222af6b9c7c450e3e049974ccd7ef87ac0f8ce234769e08d4b408efb29bd6f78",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/fuel-boundary-exhaustion/molecular_counts_21h_codex.json",
+    "source_sha256": "8a584f09e51a155f03fca02bda6a52e8cdc882bd3b58756278c37fbaed32339e",
+    "public": "results/six-topic/molecular_counts_21h.json",
+    "public_sha256": "46cfe1693ef8aace04891eec650f60ef384f38fa08c4ed0f436eb2382acd0c0a",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/fuel-empty-donor-recovery/prelude_codex.json",
+    "source_sha256": "6bc3949740828817eb3fc6255fb9ad2c289cab22b43a585588ddcb3c5ecef750",
+    "public": "results/six-topic/prelude.json",
+    "public_sha256": "0776bca4f6d75b2d1e78e394cfa7b6339b668fd89e6aeb2553f0bff982ae8de4",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/fuel-empty-donor-recovery/original_failure_codex.json",
+    "source_sha256": "3eb29fa7bb87f389269699a6477caaf94a7a558c46da00d6098a6cca2561a3a5",
+    "public": "results/six-topic/original_failure.json",
+    "public_sha256": "1b03becc6b60d8fc144381a2b641ffa7860e7363c9b38877c435b22ec07b03b0",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/fuel-empty-donor-recovery/prelude_adenylates_codex.json",
+    "source_sha256": "9b55fb942f7d9fd676e5c3f67c7543b14121d226444e8f9588d2711cb02af151",
+    "public": "results/six-topic/prelude_adenylates.json",
+    "public_sha256": "ef0e0af470b32ad71af50c388691dfb22d46c3a0f83d5688287b9b001c096e99",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/R32_strict_repeated_72h_codex.json",
+    "source_sha256": "901304b5c97d9ce736bc87b235914fa15b2e97cb420c4022c300d340d38bd80c",
+    "public": "results/six-topic/R32_strict_repeated_72h.json",
+    "public_sha256": "1a2ad10aac596ca74a8f8da1e59355b9363f370c19580c654e10e5f29a57cf4c",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/strict72_all_phases_adenylates_codex.json",
+    "source_sha256": "721d83b4b1772d24743656dee37aa787a70bf432528f9e946104fab6f6b2d342",
+    "public": "results/six-topic/strict72_all_phases_adenylates.json",
+    "public_sha256": "8c993b396309fdde8c512cc1ad8204ad6dc05d38a68ace11274770b9c9a7ff9e",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/mito_capacity_T300_24h_codex.json",
+    "source_sha256": "8c1f61b26448acc98ff265a1b8622daad04aebbd29fd5eb871d662a3b5bd947d",
+    "public": "results/six-topic/mito_capacity_T300_24h.json",
+    "public_sha256": "100babc736694da50e583349099a7c7c48cf24997f57247f026998d6cfc86db5",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/joint_manifest_codex.json",
+    "source_sha256": "f26e6268b4272e62e285d798c177e85f6df7c7a104861b1b7bcd00673fffa10d",
+    "public": "results/six-topic/joint_manifest.json",
+    "public_sha256": "85a8dfdfd6e9d13ca0408be5e8a47c719694bcd4437668a4fb773fe3d2174480",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/joint_short_results_codex.json",
+    "source_sha256": "892fa7de1da9ae9814e130ac3f3f7514ce0c88b781df64b985cdc81cb34f6926",
+    "public": "results/six-topic/joint_short_results.json",
+    "public_sha256": "5924b2c2c4e0d2d8d2099b16bd612b022cbd4cda5333cc806d259786275a3782",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/nct-capacity_screen_final_codex.json",
+    "source_sha256": "2c0f68f94e6129b573d8f266cca92a9e3df7cc40e7f50be347891d4eadd4dcfa",
+    "public": "results/six-topic/nct-capacity_screen_final.json",
+    "public_sha256": "39524c8196aa14d33df2de885ee6c8a3e815dec1d3e94926ff6073d25cc04d54",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-neuron-R32-spatial-arithmetic/v0_final_codex.json",
+    "source_sha256": "3af5473f97c74e3d31a49c1481ec71e86f4a867ab5b19effe1751a810b3c8fef",
+    "public": "results/six-topic/v0_final.json",
+    "public_sha256": "b40d5cb7295f187617d0bd64a40440124aa5e8c2e9c0dadbaa78fbfd964f6ed9",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-neuron-nct-capacity-isr-s1/specific_acceptance_codex.json",
+    "source_sha256": "302fc946fb8c69a1a5b5c3b4fe31c2b19a45fc6d3cfa9920d2348b01965b3a83",
+    "public": "results/six-topic/specific_acceptance.json",
+    "public_sha256": "0f0615c28dcd9c39022576bbf15b5bcfcf6e747088e495a37d7a1a8171995537",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25/standalone-v4/analysis_g4_full_g4_analysis_v4_claude.json",
+    "source_sha256": "59ecd70f141344e83ef1f9427990f68a6689b4419f1ca8dcb3d7d76478717228",
+    "public": "results/six-topic/analysis_g4_full_g4_analysis_v4.json",
+    "public_sha256": "a7f4ea1388b4791291abe7010f9e9fda62158da19fa164a5abe1f3284c408ef3",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25/standalone-v4-independent-g5/g5_full_g5_claude.json",
+    "source_sha256": "e47b32479c5e2371b00766e5e7de38a05fa569c34a45588c1ea117b92dcac57a",
+    "public": "results/six-topic/g5_full_g5.json",
+    "public_sha256": "0dd4b5a6414ab52d8feca028be03b29d187ed57a6b323d4253bf321dd5b8d055",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25/standalone-v4-independent-g6/g6_full_geometry_domain_codex.json",
+    "source_sha256": "9968dddf4fb1a5d753edb74e01fe6e116a82184e324be8abe89504c794a21f86",
+    "public": "results/six-topic/g6_full_geometry_domain.json",
+    "public_sha256": "df6bfb8b8d6e683918ccbdb5cb2519fdb68953d4b939c746a9724eac27bf2d67",
+    "transform": "machine path prefixes removed from provenance; scientific values unchanged"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/rest120/trace.npz",
+    "source_sha256": "1f22af45a45c886945532c2d0671d581ea05d3ea1ce89cabe92b8cb746e0f8db",
+    "public": "tests/references/R3-rest120/trace.npz",
+    "public_sha256": "1f22af45a45c886945532c2d0671d581ea05d3ea1ce89cabe92b8cb746e0f8db"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/rest120/initial_rhs.npy",
+    "source_sha256": "c4e3b8f14824b36aadf360803c29bc849f2aec6c7772385ceb5565c60fff9bba",
+    "public": "tests/references/R3-rest120/initial_rhs.npy",
+    "public_sha256": "c4e3b8f14824b36aadf360803c29bc849f2aec6c7772385ceb5565c60fff9bba"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/rest120/schema.json",
+    "source_sha256": "6cdefbcef422a5b7d5c411d29591f7c36daeac6cf388a6f293e3fb70d2b503c5",
+    "public": "tests/references/R3-rest120/schema.json",
+    "public_sha256": "5b22c5280c51e26c3ceda2c92f43b289c1e3dbbefbaec5625f8267a97fa29269"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/rest120/passport.json",
+    "source_sha256": "795fdb928f67dfe22d07dded1869751c9665c1ff5410f869940feafae72d805a",
+    "public": "tests/references/R3-rest120/passport.json",
+    "public_sha256": "57741869597a14fd3859bd19fd8db3e9e6436f7ffdd87aea4b47d662bc854de4"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/nct-capacity-screen-legacy-C1-G1/trace.npz",
+    "source_sha256": "b24f1fdfaedbaea9b2938304bb3831a54dd0d8867a016495e76028217292dc37",
+    "public": "tests/references/R32-S1-smoke/trace.npz",
+    "public_sha256": "b24f1fdfaedbaea9b2938304bb3831a54dd0d8867a016495e76028217292dc37"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/nct-capacity-screen-legacy-C1-G1/initial_rhs.npy",
+    "source_sha256": "9da86f2d26676fee9a47d8b55a548842c035293937019a34d479a1ea395e6efb",
+    "public": "tests/references/R32-S1-smoke/initial_rhs.npy",
+    "public_sha256": "9da86f2d26676fee9a47d8b55a548842c035293937019a34d479a1ea395e6efb"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/nct-capacity-screen-legacy-C1-G1/schema.json",
+    "source_sha256": "6eedf611a878165d4d1a4b19839d55d170087ff3e8125339abcfede9c273dea4",
+    "public": "tests/references/R32-S1-smoke/schema.json",
+    "public_sha256": "d9bb40db11e3ad0ec6713ff80dae2dbed9d94e0694c1a8bf7e3d4c4ab3ab9825"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/nct-capacity-screen-legacy-C1-G1/passport.json",
+    "source_sha256": "4f9eb3a75048890b97043b8aa5936982271c6ac5d12509ad8c6bdac650d64a44",
+    "public": "tests/references/R32-S1-smoke/passport.json",
+    "public_sha256": "f724fc7cd05efa11e62eb3b6e2ac0f91efc642fd2d1cbf8e9fb52ac516300dbc"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/nct-capacity-restart-legacy-C1-G1/trace.npz",
+    "source_sha256": "c602f7bab1f560cf314518e620e702e7370c79d0aa605d2e08ddffbb9419e17f",
+    "public": "tests/references/R32-S1-restart/trace.npz",
+    "public_sha256": "c602f7bab1f560cf314518e620e702e7370c79d0aa605d2e08ddffbb9419e17f"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/nct-capacity-restart-legacy-C1-G1/initial_rhs.npy",
+    "source_sha256": "5822919077d204c2421b3d40e1852ce53587be3ac757657b22989fc8010e4543",
+    "public": "tests/references/R32-S1-restart/initial_rhs.npy",
+    "public_sha256": "5822919077d204c2421b3d40e1852ce53587be3ac757657b22989fc8010e4543"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/nct-capacity-restart-legacy-C1-G1/schema.json",
+    "source_sha256": "6eedf611a878165d4d1a4b19839d55d170087ff3e8125339abcfede9c273dea4",
+    "public": "tests/references/R32-S1-restart/schema.json",
+    "public_sha256": "d9bb40db11e3ad0ec6713ff80dae2dbed9d94e0694c1a8bf7e3d4c4ab3ab9825"
+  },
+  {
+    "source": "data/2026-11-30-neuron-R32-S1-joint/nct-capacity-restart-legacy-C1-G1/passport.json",
+    "source_sha256": "dafedbbb25b2c0362220d007b14298e67eb9d340db9c55689007abd3bd0eb039",
+    "public": "tests/references/R32-S1-restart/passport.json",
+    "public_sha256": "924343e82227a23cdad8638d932a70b6e9f364b0fc2b2bd3ab7bc30a9f16275d"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25/standalone-v4-independent-g6/g6_full_final_claude.json",
+    "source_sha256": "9f96ff588debf35ed968c7028115b4722b49005dc75840b103913924f7f4ed67",
+    "public": "results/six-topic/g6_full_final.json",
+    "public_sha256": "9daae73cfbb386ebbc5091e8d3c23a9022450ff3fe239601a1f3cac369dc42d3",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25/standalone-v4-independent-g6/g6_full_g6_claude.json",
+    "source_sha256": "956f4f41117891aa2e9073ace9848621294fcc3fd08982a8a4343b1f0bc5717b",
+    "public": "results/six-topic/g6_full_g6.json",
+    "public_sha256": "8cd99e67698f4810f35271c33394ec8883eb6744ce4babedf33e718de89143ff",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25/standalone-v4-independent-g6/g6_full_outcomes_codex.json",
+    "source_sha256": "3e61c899a7ff7a5580bc65db8d5e0584f4dfb26063e10f90e0b8c7116682bff9",
+    "public": "results/six-topic/g6_full_outcomes.json",
+    "public_sha256": "b71cef742e4315b693ff74164c78065f3aceb256a39d977c646a43e96916dc38",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25/standalone-v4-independent-g6/g6_full_paired_observations_codex.json",
+    "source_sha256": "5ffb3803690b6a759fb123ba0270f7308951a9b01e404759f9788e78bea08a6a",
+    "public": "results/six-topic/g6_full_paired_observations.json",
+    "public_sha256": "f53ec87d5c7ff63254b7f9bfb44b3b54de3fbacec46960ccbf7db7ce856493f2",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25/standalone-v4-independent-g6/g6_full_passport_claude.json",
+    "source_sha256": "9f62043226be9ceda77aeee6e77699a2189079c41bcdd539bcacab655009d41a",
+    "public": "results/six-topic/g6_full_passport.json",
+    "public_sha256": "7575cca9f21ef2202a13d243c46df2c65f0daf8a109365660885d94d229f1c5d",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25/standalone-v4-independent-g6/g6_full_plan_claude.json",
+    "source_sha256": "2f05c49aa530a2b7ffd7da77f58aab9b45d9bb73d367748d132e810a40a5afcb",
+    "public": "results/six-topic/g6_full_plan.json",
+    "public_sha256": "2bba8cd5e47d0442f2f5901400ca32d7c42bd7985ba931a410da708fb1a078aa",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-28-lysosome-v2c-acceptance/criteria_approved_codex.json",
+    "source_sha256": "f63508c372783ff4d99ab0e5cd6b42ac35c999a321fd7f8ac171ed5adc96e6d9",
+    "public": "results/six-topic/criteria_approved.json",
+    "public_sha256": "f63508c372783ff4d99ab0e5cd6b42ac35c999a321fd7f8ac171ed5adc96e6d9",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-28-lysosome-v2c-acceptance/c2r3_verification_codex.json",
+    "source_sha256": "dabc3c3af8f691e636e1f98bb434ce9b9934e72dc7990075f31ce962e266c645",
+    "public": "results/six-topic/c2r3_verification.json",
+    "public_sha256": "2ea401f9578ba07f3759612e4d30f7b64424e99a56c2949dc83496602f41d0ea",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-28-lysosome-v2c-acceptance/c2r3_review_codex.json",
+    "source_sha256": "7743a5ef648fa69de48f7796c175d97f9e00462120bbd3c86edc205c6fc18fc4",
+    "public": "results/six-topic/c2r3_review.json",
+    "public_sha256": "2c3ce0f895f288fc7c990221ec9359b2f04cf64c7f8e6d0d8399b03420cadf56",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-28-lysosome-v2c-acceptance/c2r3_records_codex.json",
+    "source_sha256": "e5e3155622ffb7c98623f96a4248d3dbaaebf36d5aef7255839608b048e5c247",
+    "public": "results/six-topic/c2r3_records.json",
+    "public_sha256": "d533e7c07f0f16904b9f2ab2b1b7d73e96f5adb12bca9dc558f58b44b38496f5",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/organelle_screen_final_codex.json",
+    "source_sha256": "2dac27ba6d94275ec04c53efdebcc1eea7c5b3443cacc8ee91984126cd785849",
+    "public": "results/six-topic/organelle_screen_final.json",
+    "public_sha256": "9eaed5224baf05395d80155043e72746cfafbdc0b1c4cb0a21217b52feece085",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/standalone_all_six_codex.json",
+    "source_sha256": "cd826af50a8918955f49f4479a5e3d7000c5c026d2dd4029a67e0ac720a45339",
+    "public": "results/six-topic/standalone_all_six.json",
+    "public_sha256": "da4048b28c6fce5aee348483470ed48bcf6db663bd24f9b25b70ffefec2e3452",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/strict_three_methods_24h_to_30h_codex.json",
+    "source_sha256": "ce00103bff63c9e2fab283aa50014eefa8bda6c2cc17307ae17c0859cf770d4b",
+    "public": "results/six-topic/strict_three_methods_24h_to_30h.json",
+    "public_sha256": "922ec1ad8ba72b55dc4e08110d645b46258775b009ffd46a7c28a4aa79968450",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/primary_8h_same_preparation_codex.json",
+    "source_sha256": "a2a2187242421e84d71c10ad58c5791226fc356a57077340d9af35da7c67fb67",
+    "public": "results/six-topic/primary_8h_same_preparation.json",
+    "public_sha256": "2a2583e1db8ce42bb928a4f482fd4e2aff7112abcffb1e29ecc8af38adc2c89f",
+    "transform": "provenance path prefixes removed; results preserved"
+  },
+  {
+    "source": "data/2026-11-29-adenylate-rings-v25-jacobian/four_way_rest_codex.json",
+    "source_sha256": "e8a910804bf91457371a6d061808ea88391f32696f70266ff9413e3db2b622a7",
+    "public": "results/six-topic/four_way_rest.json",
+    "public_sha256": "a72b4f5574d2dd9a3a81df761f8b8647bd66ade0c012a9ca01961042388e5cd6",
+    "transform": "provenance path prefixes removed; results preserved"
+  }
+]
