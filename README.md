@@ -10,7 +10,24 @@ Our goal is to investigate how a defined molecular disturbance—such as reduced
 
 [Model and equations](docs/MODEL.md) · [Runnable experiments](experiments/README.md) · [Experimental data requests](DATA_REQUESTS.md)
 
-## Load, recovery and fuel availability
+## Resting-state milestone — December 2026
+
+**Resting-state criteria have now passed in the REST-FIX-005 working configuration.** The original 867 physical-state checks passed at model hour 1352; the last two glucose pools passed by hour **1520**, including three consecutive daily windows and the combined 72-hour window. Mitochondrial capacity ended near **98.4%** of its model reference in all three compartments.
+
+![Resting-state checks, capacity and glucose trends in REST-FIX-005](results/rest-plateau/rest_plateau.png)
+
+The top panel counts failures among the original 867 states; the middle shows mitochondrial capacity at daily endpoints; the bottom shows the two glucose trends that limited final acceptance. The trend limit is **±0.1% per day**, the range limit **1%**, and the capacity minimum **95%**. These are project criteria. Dotted lines mark 1352 and 1520 model hours. Slow drift within the limits remains; this is a defined numerical plateau, not an exact equilibrium or a measured healthy-human curve.
+
+![Recovery after a small oxidative perturbation of the resting plateau](results/rest-plateau/rest_recovery.png)
+
+From the same resting state, a one-hour oxidant-input change of **±5%** was compared with continued unperturbed rest. The figure shows the remaining capacity difference from the matched control as a percentage of its peak. Points are saved assessments, with lines joining them; the shaded band is at least 90% recovery. The complete criteria were confirmed for both signs at **26 model days** after removal (dotted line). This result is specific to that perturbation; other loads need separate checks.
+
+**Version scope:** these results come from the later **REST-FIX-005** research configuration: Yellen energy settings, Fornasiero turnover, somatic amino-acid exchange **600 s**, amino-acid recovery yield **0.900**. The executable release remains **0.8.0**. This update publishes evidence, numerical records and a script to reproduce the figures; it does not yet package the later simulation runtime. [Protocol, criteria, source fingerprints and reproduction commands](results/rest-plateau/README.md).
+
+<details>
+<summary>Earlier load and fuel results — historical R3 configuration</summary>
+
+### Load, recovery and fuel availability — historical R3 results
 
 ![Load and recovery in R3 with transport v2.5](results/six-topic/load_recovery.png)
 
@@ -21,6 +38,8 @@ Our goal is to investigate how a defined molecular disturbance—such as reduced
 **Fuel availability.** At 21 h 1 min, ATP accounts for **95.28%** of the mobile adenylate pool under full supply; with carbon supply ×0.25 and hexokinase activity ×0.5, **99.56% is AMP**. Each arm has its own 300 s preparation. Total ATP+ADP+AMP is conserved while usable ATP becomes scarce. Full supply is a **control mode of the same R3 model**, not an experimental healthy neuron. [Full-supply samples](results/six-topic/adenylates_full.csv) · [Limited-supply samples](results/six-topic/adenylates_limited.csv).
 
 These figures use signed **R3** histories. The combined **R3.2 + S1** revision has separate short-run acceptance; the long curves must not be attributed to it. A measured healthy human motor-neuron trajectory for these protocols is not yet available. [Release evidence and limits](docs/RELEASE_0.8.0.md) · [28 deferred research tasks](docs/DEFERRED_0.8.0.md).
+
+</details>
 
 ## Research workflow
 
@@ -68,13 +87,13 @@ For future compound screening, each compound-to-model link will need experimenta
 
 | Configuration | Scope |
 | --- | --- |
-| **Current: 0.8.0, R3.2 + S1** | 4,727 states; spatial transport, energy and mitochondrial modules, nuclear transport, and lysosomal/endolysosomal coupling. Use `run_model.py`. |
+| **Current executable release: 0.8.0, R3.2 + S1** | 4,727 states; spatial transport, energy and mitochondrial modules, nuclear transport, and lysosomal/endolysosomal coupling. Use `run_model.py`. |
 | Retained from 0.7.0: C08 / Burley | 4,425 states; earlier reference configuration for integration, checkpoint continuation, and current-clamp experiments. Use `run_demo.py`. |
 | Retained from 0.7.0: C08 / Burley with redox supply | 4,503 states; earlier opt-in antioxidant/resource configuration, including amino-acid, GSH and NADPH supply. Use the documented redox options of `run_demo.py`. |
 
 These earlier configurations remain in the current repository; they are distinct scenarios, not interchangeable settings of the new interface. C08 is a parameter-search candidate. State counts include bookkeeping counters and do not measure biological completeness.
 
-The 72-hour figures above belong to **R3 with transport v2.5**. The combined **R3.2 + S1** revision has its own short-run acceptance and clean-install checks, including a 120-second comparison. The historical long curves do not establish long-run validation of the combined revision. Whole-model human calibration remains open.
+The historical 72-hour load and fuel figures above belong to **R3 with transport v2.5**. The combined **R3.2 + S1** revision has its own short-run acceptance and clean-install checks, including a 120-second comparison. The historical long curves do not establish long-run validation of the combined revision. Whole-model human calibration remains open.
 
 See the [current run instructions](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/SIX_TOPIC_RUNNING.md), [release evidence and limitations](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/RELEASE_0.8.0.md), and [model catalog](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/models/README.md).
 
@@ -135,7 +154,7 @@ Long AMPA protocols use average receptor-opening schedules. Separate electrical 
 
 - **Implementation, numerical verification, and experimental validation are distinct.** Historical spike-count targets are regression references, not new independent human measurements.
 - **Human calibration is incomplete.** Parameters combine measurements, fits, transfers from other systems, and explicit assumptions. Not all protein functions, metabolic pathways, cell interactions, or neuromuscular functions are represented.
-- **A common healthy steady state has not been established.** In the published redox scenario, GSH drifts even without stimulation. Such changes must be compared with matched controls rather than attributed automatically to the intervention.
+- **Rest has passed for a defined working configuration.** REST-FIX-005 meets the reported finite-window criteria and recovers from the specified small oxidative perturbation. This does not establish an exact equilibrium, a calibrated healthy human reference, or stability under every load. Earlier redox configurations retain their documented GSH drift; use matched controls and the correct version.
 - **Conclusions depend on the represented mechanisms and parameter uncertainty.** An absent effect in the model does not establish that a protein is biologically unimportant.
 - **The model supports hypothesis testing.** It does not yet establish the cause of ALS in an individual or predict the clinical efficacy or safety of an intervention.
 

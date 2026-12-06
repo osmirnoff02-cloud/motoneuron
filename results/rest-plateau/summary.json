@@ -1,0 +1,18 @@
+{
+  "original_867_confirmed_h": 1352,
+  "including_glucose_confirmed_h": 1520,
+  "final_capacities": [
+    0.9837672139652817,
+    0.9836625721940395,
+    0.9836849037357033
+  ],
+  "final_glucose_trend_pct_day": {
+    "4508": 0.07969965893158162,
+    "4511": 0.08466885910255004
+  },
+  "recovery_all_criteria_confirmed_days": 26.0,
+  "figure_sha256": {
+    "rest_plateau.png": "ddf3828f8836a6d6bc6cd157680e6c9340a0d2d061b311406f788b1c93e3562d",
+    "rest_recovery.png": "e278c94f38a66d9c07a903c92c07b4c6d535282ad0c346daa585a16a8c6fef08"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-06",
+  "author": "codex",
+  "model": "REST-FIX-005 working configuration; not v0.8.0",
+  "state_count": 4727,
+  "source_paths_are_historical_identifiers": true,
+  "export_policy": "JSON paths normalized to research-workspace relative provenance; numerical values retained",
+  "sources": [
+    {
+      "source": "data/2026-12-05-rest-1112_codex/focus_and_glucose_codex.json",
+      "source_sha256": "0643ee3e1e2644df8b2bfafe259bf6eff00633fe2424c2d5b73a405c92fd9e10",
+      "public": "windows.json",
+      "public_sha256": "2bac7a0c24225ee5382519bd13fae6aab27c845ab258d6952b40bd78b77d0448"
+    },
+    {
+      "source": "data/2026-12-05-rest-1112_codex/extra_branch_1352_1520_codex.json",
+      "source_sha256": "696f7e268f9bae8aaa3aa9291b7322323f7c146408f81e8ef1cded7b3fe58f59",
+      "public": "extended_audit.json",
+      "public_sha256": "25bc087bba7c309f94e0b1972f4ba4f4b8b18074361a0fa8d717396e5aab49c0"
+    },
+    {
+      "source": "tmp/runtime-rest-1112_codex/glucose-normal-replay-1496_codex/precision_codex.json",
+      "source_sha256": "f38e08f26bf4dfe4cc90ef147c8ff37c82e6d06bbef922dc98c0422f0a4413e0",
+      "public": "precision.json",
+      "public_sha256": "72f48ad1820b84d1c6646cc8b9d789157685d998bd5a4106c817b4ac41b22da3"
+    },
+    {
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1496-1520_codex/completed_sources_codex.json",
+      "source_sha256": "ac5b19a861122c74e4ebcd7edbe516352541996818651a344af20a3e8de6f2e1",
+      "public": "runtime_source_hashes.json",
+      "public_sha256": "b3f659d8318a7058feee45316167fccb5c8c68da77cab71b469022ccc3841529"
+    },
+    {
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1496-1520_codex/environment_codex.json",
+      "source_sha256": "b45c129e32721f2f172ddfa880d7e90cc8eb90e2d04f989bef87d2867b0c8100",
+      "public": "calculation_environment.json",
+      "public_sha256": "5a0e26705f5b34647ee36d57503967bf4de596f0036b03fe7c7ba5742aa4e679"
+    },
+    {
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1496-1520_codex/protocol_codex.json",
+      "source_sha256": "8418cf2e22c28dc525f4ae4b48d37f59ff2d0079236dc4b5136c487d1739a04b",
+      "public": "historical_protocol.json",
+      "public_sha256": "7927576c4d2a0bec7f3c0613cd96ac692c090d8d9ae1523e3b8b492907d8e91b"
+    },
+    {
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1496-1520_codex/config_codex.json",
+      "source_sha256": "499c99bb8fe933f981c54c9c2548ebc1d6d4a75db303a791dabf40164713d76d",
+      "public": "recorded_configuration.json",
+      "public_sha256": "f1223c57a32906fd1608ad600251c8c24f81900b91dc2b3214f0143ba3a172dc"
+    },
+    {
+      "source": "data/2026-12-05-rest-pulse1520_codex/return_72h_codex.json",
+      "source_sha256": "cd1574897a3ad6b2e4c27fdd1b7ee733a331d320149897a9d1761e9ffbb80845",
+      "public": "recovery_72h.json",
+      "public_sha256": "403b85389bf337d41111faa753ecc617fe2dfa625594fc13ac5de0f6ba08e35e"
+    },
+    {
+      "source": "data/2026-12-05-rest-pulse1520_codex/return_168h_codex.json",
+      "source_sha256": "f6f775c563856dc6d3b771e8654e2fa43bfd27da9bc3c3d3ced24795365e1330",
+      "public": "recovery_168h.json",
+      "public_sha256": "04e7852102a8cd621996caf3da469c51c7ab7395dcce0abc271ba36b70351e0e"
+    },
+    {
+      "source": "data/2026-12-05-rest-pulse1520_codex/return_336h_codex.json",
+      "source_sha256": "9b2b2b3c12ca76bd0358fea73f0a2de9c33c06341ba5bf443a47fcd46ad5ef50",
+      "public": "recovery_336h.json",
+      "public_sha256": "05d426e5306f7114c27a4bdb540d16e357377f83c90e378c954caa98359762c7"
+    },
+    {
+      "source": "data/2026-12-05-rest-pulse1520_codex/return_504h_codex.json",
+      "source_sha256": "ea23895921a4e336e22c29a6d0cb1f095726446ddee435a2637fd6f4ca624007",
+      "public": "recovery_504h.json",
+      "public_sha256": "81b35041472c76b80ea98e24133dabbe32d2de95ce7d9487ab43a4f05a001caa"
+    },
+    {
+      "source": "data/2026-12-05-rest-pulse1520_codex/return_672h_codex.json",
+      "source_sha256": "71ecffba54e3b54eabf837b7a9bdb49e90c7c2897ec9ac389f1fe91597b48225",
+      "public": "recovery_672h.json",
+      "public_sha256": "bb85711024ec08c767df4262914c9ee689b60cdc822abc4821546c19e65f65f6"
+    },
+    {
+      "source": "data/2026-12-05-rest-pulse1520_codex/protocol_codex.json",
+      "source_sha256": "09d126405006969e1187b952418fcb1a1f8e63fe07fbe276e723a7a3a9e7f933",
+      "public": "recovery_protocol.json",
+      "public_sha256": "7487745064e199ad54bca26bd68d34af928e74b1762666ff07debebf51175684"
+    },
+    {
+      "source": "data/2026-12-05-rest-pulse1520_codex/slow_return_protocol_codex.json",
+      "source_sha256": "d2be0922a793025182e2c90f5639bafa63b5782d37e24aa4db3d66bce578f266",
+      "public": "recovery_extension_protocol.json",
+      "public_sha256": "ba1530408cc48a44a01dcf9135196ac0e8be3a8426fc67555d62aa745b8cc071"
+    },
+    {
+      "source": "data/2026-12-05-rest-pulse1520_codex/confirmed_time_codex.json",
+      "source_sha256": "3f0e8b3613ee7eb6d4beb455c6e872a5b9adc44c285e24797ea6657195ec6155",
+      "public": "recovery_timing.json",
+      "public_sha256": "5b66d42aab0492accb77688d32a5339f42634a043c60e8b20c1d4a0ac32a8969"
+    }
+  ]
+}

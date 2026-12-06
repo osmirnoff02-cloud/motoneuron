@@ -1,0 +1,1617 @@
+{
+  "author": "codex",
+  "source_sha256": "a8f292c2132bb4355cb544387eeba8d87cd4593f53748a12a1c7723598ae5db5",
+  "design_sha256": "09d126405006969e1187b952418fcb1a1f8e63fe07fbe276e723a7a3a9e7f933",
+  "seed_sha256": "e08fe6c9fe4f681640bb213cb5df431f6a0bf5afee37f7e306db560ab63bd61a",
+  "horizons": {
+    "504": {
+      "cases": {
+        "control": {
+          "daily": [
+            {
+              "hours": [
+                1953.0,
+                1977.0
+              ],
+              "outside": {
+                "original": [],
+                "additional_pools": [],
+                "signal_proxies": [],
+                "organelles": []
+              },
+              "reconstructed_failed": [],
+              "capacity_end": [
+                0.9849942954808709,
+                0.9848973007074868,
+                0.9849191982964173
+              ],
+              "capacity_min": [
+                0.9849710048366681,
+                0.984873863539861,
+                0.9848957695570372
+              ],
+              "capacity_trend_pct": [
+                0.002364203589836537,
+                0.0023793115073454424,
+                0.0023784029871412077
+              ],
+              "capacity_final_rhs_pct_day": [
+                0.0022515403407859444,
+                0.00226593602662353,
+                0.002265069470847042
+              ],
+              "passed": true
+            },
+            {
+              "hours": [
+                1977.0,
+                2001.0
+              ],
+              "outside": {
+                "original": [],
+                "additional_pools": [],
+                "signal_proxies": [],
+                "organelles": []
+              },
+              "reconstructed_failed": [],
+              "capacity_end": [
+                0.9850154300780112,
+                0.9849185684130344,
+                0.9849404583284108
+              ],
+              "capacity_min": [
+                0.9849942954808709,
+                0.9848973007074868,
+                0.9849191982964173
+              ],
+              "capacity_trend_pct": [
+                0.0021452978395720395,
+                0.0021590216909855194,
+                0.0021581947195329146
+              ],
+              "capacity_final_rhs_pct_day": [
+                0.0020431213220952977,
+                0.0020561989265332832,
+                0.0020554100327603987
+              ],
+              "passed": true
+            },
+            {
+              "hours": [
+                2001.0,
+                2025.0
+              ],
+              "outside": {
+                "original": [],
+                "additional_pools": [],
+                "signal_proxies": [],
+                "organelles": []
+              },
+              "reconstructed_failed": [],
+              "capacity_end": [
+                0.9850346092182647,
+                0.9849378684881862,
+                0.9849597514147226
+              ],
+              "capacity_min": [
+                0.9850154300780112,
+                0.9849185684130344,
+                0.9849404583284108
+              ],
+              "capacity_trend_pct": [
+                0.001946766857937557,
+                0.0019592348529946795,
+                0.0019584818606561516
+              ],
+              "capacity_final_rhs_pct_day": [
+                0.0018540988915755963,
+                0.0018659804807028657,
+                0.0018652620259210974
+              ],
+              "passed": true
+            }
+          ],
+          "pooled": {
+            "hours": [
+              1953.0,
+              2025.0
+            ],
+            "outside": {
+              "original": [],
+              "additional_pools": [],
+              "signal_proxies": [],
+              "organelles": []
+            },
+            "reconstructed_failed": [],
+            "capacity_end": [
+              0.9850346092182647,
+              0.9849378684881862,
+              0.9849597514147226
+            ],
+            "capacity_min": [
+              0.9849710048366681,
+              0.984873863539861,
+              0.9848957695570372
+            ],
+            "capacity_trend_pct": [
+              0.0021493779813450027,
+              0.0021631274996127005,
+              0.0021622990127768706
+            ],
+            "capacity_final_rhs_pct_day": [
+              0.0018540988915755963,
+              0.0018659804807028657,
+              0.0018652620259210974
+            ],
+            "passed": true
+          },
+          "checkpoint": "0a7f5ea71fc6f364734614b06a84cf136b75b1e5779ec0bb46447b4cb3cf799f",
+          "native_events": [
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            }
+          ],
+          "passed": true
+        },
+        "plus": {
+          "daily": [
+            {
+              "hours": [
+                1953.0,
+                1977.0
+              ],
+              "outside": {
+                "original": [],
+                "additional_pools": [],
+                "signal_proxies": [],
+                "organelles": []
+              },
+              "reconstructed_failed": [],
+              "capacity_end": [
+                0.9849856472123573,
+                0.9848885990107581,
+                0.984910499612326
+              ],
+              "capacity_min": [
+                0.984961465662408,
+                0.9848642654158659,
+                0.9848861747551055
+              ],
+              "capacity_trend_pct": [
+                0.0024546607203629637,
+                0.0024703383715961435,
+                0.0024693963985793093
+              ],
+              "capacity_final_rhs_pct_day": [
+                0.0023376386917215,
+                0.002352576416704526,
+                0.0023516780060867533
+              ],
+              "passed": true
+            },
+            {
+              "hours": [
+                1977.0,
+                2001.0
+              ],
+              "outside": {
+                "original": [],
+                "additional_pools": [],
+                "signal_proxies": [],
+                "organelles": []
+              },
+              "reconstructed_failed": [],
+              "capacity_end": [
+                0.9850075893688478,
+                0.9849106792766047,
+                0.9849325719239305
+              ],
+              "capacity_min": [
+                0.9849856472123573,
+                0.9848885990107581,
+                0.984910499612326
+              ],
+              "capacity_trend_pct": [
+                0.0022272885689303733,
+                0.0022415283979062453,
+                0.002240671084850088
+              ],
+              "capacity_final_rhs_pct_day": [
+                0.002121163650167037,
+                0.0021347322038101405,
+                0.0021339144234750044
+              ],
+              "passed": true
+            },
+            {
+              "hours": [
+                2001.0,
+                2025.0
+              ],
+              "outside": {
+                "original": [],
+                "additional_pools": [],
+                "signal_proxies": [],
+                "organelles": []
+              },
+              "reconstructed_failed": [],
+              "capacity_end": [
+                0.9850275005550402,
+                0.9849307159280284,
+                0.9849526013319133
+              ],
+              "capacity_min": [
+                0.9850075893688478,
+                0.9849106792766047,
+                0.9849325719239305
+              ],
+              "capacity_trend_pct": [
+                0.00202108779608819,
+                0.0020340231793503083,
+                0.0020332426687699775
+              ],
+              "capacity_final_rhs_pct_day": [
+                0.0019248425430074788,
+                0.0019371688888836002,
+                0.0019364242267112444
+              ],
+              "passed": true
+            }
+          ],
+          "pooled": {
+            "hours": [
+              1953.0,
+              2025.0
+            ],
+            "outside": {
+              "original": [],
+              "additional_pools": [],
+              "signal_proxies": [],
+              "organelles": []
+            },
+            "reconstructed_failed": [],
+            "capacity_end": [
+              0.9850275005550402,
+              0.9849307159280284,
+              0.9849526013319133
+            ],
+            "capacity_min": [
+              0.984961465662408,
+              0.9848642654158659,
+              0.9848861747551055
+            ],
+            "capacity_trend_pct": [
+              0.002231528185052186,
+              0.002245794714590633,
+              0.002244935828555383
+            ],
+            "capacity_final_rhs_pct_day": [
+              0.0019248425430074788,
+              0.0019371688888836002,
+              0.0019364242267112444
+            ],
+            "passed": true
+          },
+          "checkpoint": "1065910f2aac004644365cd0e5d6cf3ac319d0231ccb134e5f7fb9a7dab38ad7",
+          "native_events": [
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            }
+          ],
+          "paired": {
+            "delivered": true,
+            "direct_return": false,
+            "primary_names": [
+              "shared_peroxide_H2O2",
+              "shared_redox_GSSG",
+              "mito_soma_D",
+              "mito_process_D",
+              "mito_terminal_D",
+              "capacity_soma",
+              "capacity_process",
+              "capacity_terminal"
+            ],
+            "observers": {
+              "shared_peroxide_H2O2": {
+                "pulse_peak_abs": 4.164999534453831e-06,
+                "peak_signed": 4.164999534453831e-06,
+                "peak_hours_from_onset": 0.6805555555555556,
+                "at_release": 4.164999508707689e-06,
+                "at_end": 3.753005122387326e-14,
+                "end_control": 8.321382286477952e-05,
+                "end_pulse": 8.321382290230957e-05,
+                "last_hour_abs": 3.769020143727653e-14,
+                "peak_pct": 5.0051754956835,
+                "last_hour_pct": 4.529317977125998e-08,
+                "remaining_fraction": 9.04926906365644e-09,
+                "first_sample_with_sustained_return_hours_after_release": 0.08333333333333333,
+                "noise_floor": 8.321385609846761e-11,
+                "returned": true,
+                "resolved": true
+              },
+              "shared_redox_GSSG": {
+                "pulse_peak_abs": 0.000893667349747343,
+                "peak_signed": 0.000893667349747343,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 0.000893667349747343,
+                "at_end": -2.0197745212446883e-10,
+                "end_control": 0.017561086599404148,
+                "end_pulse": 0.017561086397426696,
+                "last_hour_abs": 2.0296835046007544e-10,
+                "peak_pct": 5.088906911817548,
+                "last_hour_pct": 1.1557846908343486e-06,
+                "remaining_fraction": 2.2711845802295285e-07,
+                "first_sample_with_sustained_return_hours_after_release": 0.08333333333333333,
+                "noise_floor": 1.7561086599404147e-08,
+                "returned": true,
+                "resolved": true
+              },
+              "mito_soma_D": {
+                "pulse_peak_abs": 6129.929652586579,
+                "peak_signed": 6129.929652586579,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 6129.929652586579,
+                "at_end": -16.08190540736541,
+                "end_control": 3421998.9260065667,
+                "end_pulse": 3421982.8441011594,
+                "last_hour_abs": 16.147722514346242,
+                "peak_pct": 0.17913300924790576,
+                "last_hour_pct": 0.00047187982414683126,
+                "remaining_fraction": 0.0026342427123176794,
+                "first_sample_with_sustained_return_hours_after_release": 45.916666666666664,
+                "noise_floor": 3.4219989260065664,
+                "returned": true,
+                "resolved": true
+              },
+              "mito_process_D": {
+                "pulse_peak_abs": 90.56494291279887,
+                "peak_signed": 90.56494291279887,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 90.56494291279887,
+                "at_end": -0.10690375178091927,
+                "end_control": 22851.405784248323,
+                "end_pulse": 22851.298880496543,
+                "last_hour_abs": 0.1073412641962932,
+                "peak_pct": 0.3963211006266673,
+                "last_hour_pct": 0.00046973593314020306,
+                "remaining_fraction": 0.0011852407868202107,
+                "first_sample_with_sustained_return_hours_after_release": 28.75,
+                "noise_floor": 0.02285140578424832,
+                "returned": true,
+                "resolved": true
+              },
+              "mito_terminal_D": {
+                "pulse_peak_abs": 2.650331470109677,
+                "peak_signed": 2.650331470109677,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 2.650331470109677,
+                "at_end": -0.002818544411752555,
+                "end_control": 601.3235051768559,
+                "end_pulse": 601.3206866324441,
+                "last_hour_abs": 0.0028300795014502,
+                "peak_pct": 0.44074968752970756,
+                "last_hour_pct": 0.00047064175557511966,
+                "remaining_fraction": 0.0010678209625353333,
+                "first_sample_with_sustained_return_hours_after_release": 26.333333333333332,
+                "noise_floor": 0.0006013235051768558,
+                "returned": true,
+                "resolved": true
+              },
+              "shared_redox_GSH": {
+                "pulse_peak_abs": 0.0017551432251821097,
+                "peak_signed": 0.01819503631986663,
+                "peak_hours_from_onset": 14.333333333333334,
+                "at_release": -3.367535100551322e-06,
+                "at_end": -0.0006427903324492945,
+                "end_control": 1098.1923371952635,
+                "end_pulse": 1098.191694404931,
+                "last_hour_abs": 0.0006455329112213803,
+                "peak_pct": 0.001656816907531515,
+                "last_hour_pct": 5.8781407350741854e-05,
+                "remaining_fraction": 0.035478517320492606,
+                "first_sample_with_sustained_return_hours_after_release": 257.5833333333333,
+                "noise_floor": 0.0010981923371952635,
+                "returned": true,
+                "resolved": true
+              },
+              "shared_redox_NADPH": {
+                "pulse_peak_abs": 0.06289656994376003,
+                "peak_signed": -0.06289656994376003,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -0.06289656994376003,
+                "at_end": -1.1719466783688404e-06,
+                "end_control": 48.53585493261366,
+                "end_pulse": 48.53585376066698,
+                "last_hour_abs": 1.1767471193024903e-06,
+                "peak_pct": 0.1295878480580687,
+                "last_hour_pct": 2.4244903503528796e-06,
+                "remaining_fraction": 1.8709241542975993e-05,
+                "first_sample_with_sustained_return_hours_after_release": 0.08333333333333333,
+                "noise_floor": 4.853585493261366e-05,
+                "returned": true,
+                "resolved": true
+              },
+              "ATP_uM": {
+                "pulse_peak_abs": 0.0014135757865005871,
+                "peak_signed": -0.0014731917685821827,
+                "peak_hours_from_onset": 15.75,
+                "at_release": -0.0014135757865005871,
+                "at_end": -0.00021019890482421033,
+                "end_control": 2892.9363401692317,
+                "end_pulse": 2892.936129970327,
+                "last_hour_abs": 0.00021105992891534697,
+                "peak_pct": 5.092375342403848e-05,
+                "last_hour_pct": 7.295699044072305e-06,
+                "remaining_fraction": 0.1432671111911476,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 0.0028929363401692314,
+                "returned": true,
+                "resolved": false
+              },
+              "ADP_uM": {
+                "pulse_peak_abs": 0.001378223854345606,
+                "peak_signed": 0.0014420518466593535,
+                "peak_hours_from_onset": 15.583333333333334,
+                "at_release": 0.001378223854345606,
+                "at_end": 0.0002055665775664295,
+                "end_control": 30.718846266448168,
+                "end_pulse": 30.719051833025734,
+                "last_hour_abs": 0.00020640861567144952,
+                "peak_pct": 0.004688684610045642,
+                "last_hour_pct": 0.0006711165773418718,
+                "remaining_fraction": 0.1431353637871025,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 3.075600017048952e-05,
+                "returned": false,
+                "resolved": true
+              },
+              "AMP_uM": {
+                "pulse_peak_abs": 3.535193175541185e-05,
+                "peak_signed": 3.535193175541185e-05,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 3.535193175541185e-05,
+                "at_end": 4.632009395044712e-06,
+                "end_control": 0.34481356343766645,
+                "end_pulse": 0.3448181954470615,
+                "last_hour_abs": 4.65098548346754e-06,
+                "peak_pct": 0.01022774608323907,
+                "last_hour_pct": 0.0013455869651155567,
+                "remaining_fraction": 0.13156241406116498,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 3.4564733488393456e-07,
+                "returned": false,
+                "resolved": true
+              },
+              "process_ATP_uM": {
+                "pulse_peak_abs": 0.0018987563216796843,
+                "peak_signed": -0.0018987563216796843,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -0.0018987563216796843,
+                "at_end": -0.00020064761611138238,
+                "end_control": 2894.232249676506,
+                "end_pulse": 2894.23204902889,
+                "last_hour_abs": 0.00020146939777987427,
+                "peak_pct": 6.560483602834266e-05,
+                "last_hour_pct": 6.961065332693771e-06,
+                "remaining_fraction": 0.10610597867642632,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 0.0028942322496765057,
+                "returned": true,
+                "resolved": false
+              },
+              "terminal_ATP_uM": {
+                "pulse_peak_abs": 0.0014094326957092562,
+                "peak_signed": -0.0014094326957092562,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -0.0014094326957092562,
+                "at_end": -0.00017321883842669195,
+                "end_control": 2894.313328815383,
+                "end_pulse": 2894.3131555965447,
+                "last_hour_abs": 0.00017392821064277086,
+                "peak_pct": 4.869661766323429e-05,
+                "last_hour_pct": 6.009308284323113e-06,
+                "remaining_fraction": 0.1234029912689421,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 0.002894313328815383,
+                "returned": true,
+                "resolved": false
+              },
+              "calcium_excess_uM": {
+                "pulse_peak_abs": 2.7721183820661466e-09,
+                "peak_signed": 2.7721183820661466e-09,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 2.7721183820661466e-09,
+                "at_end": 2.976223989481497e-10,
+                "end_control": 0.08000000922525694,
+                "end_pulse": 0.08000000952287933,
+                "last_hour_abs": 2.988524011593441e-10,
+                "peak_pct": 3.4651415482730678e-06,
+                "last_hour_pct": 3.735648083277648e-07,
+                "remaining_fraction": 0.10780650750441619,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 8.000014843398519e-08,
+                "returned": true,
+                "resolved": false
+              },
+              "process_excess_Ca_uM": {
+                "pulse_peak_abs": 5.327045118908025e-08,
+                "peak_signed": 5.327045118908025e-08,
+                "peak_hours_from_onset": 0.005555555555555556,
+                "at_release": 3.453755587079499e-09,
+                "at_end": 2.8110030969585864e-10,
+                "end_control": 0.0799979050442097,
+                "end_pulse": 0.07999790532531001,
+                "last_hour_abs": 2.8224843295898694e-10,
+                "peak_pct": 6.658973837542884e-05,
+                "last_hour_pct": 3.528194127904516e-07,
+                "remaining_fraction": 0.00529840515067468,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 7.999798841188521e-08,
+                "returned": true,
+                "resolved": false
+              },
+              "small_rRNA_equivalents": {
+                "pulse_peak_abs": 5.86424984006656e-09,
+                "peak_signed": -2.79850736408134e-08,
+                "peak_hours_from_onset": 60.166666666666664,
+                "at_release": 5.86424984006656e-09,
+                "at_end": 7.653435610092962e-09,
+                "end_control": 0.0032708489580976835,
+                "end_pulse": 0.0032708566115332936,
+                "last_hour_abs": 7.680080696403913e-09,
+                "peak_pct": 0.0008549132528028663,
+                "last_hour_pct": 0.00023461802724633935,
+                "remaining_fraction": 0.2744348932211953,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 3.2734401471802255e-09,
+                "returned": false,
+                "resolved": true
+              },
+              "translation_free_AA_uM": {
+                "pulse_peak_abs": 0.06018553894443812,
+                "peak_signed": 0.06992315038871766,
+                "peak_hours_from_onset": 2.4166666666666665,
+                "at_release": 0.06018553894443812,
+                "at_end": -0.001975364345298658,
+                "end_control": 953.7332677136982,
+                "end_pulse": 953.7312923493529,
+                "last_hour_abs": 0.0019834617922924735,
+                "peak_pct": 0.007331520536799387,
+                "last_hour_pct": 0.00020796818769332163,
+                "remaining_fraction": 0.02836631046035523,
+                "first_sample_with_sustained_return_hours_after_release": 193.0,
+                "noise_floor": 0.0009537332677136981,
+                "returned": true,
+                "resolved": true
+              },
+              "GCN2_activity_proxy": {
+                "pulse_peak_abs": 9.468306365473245e-07,
+                "peak_signed": 7.499528122477395e-06,
+                "peak_hours_from_onset": 6.75,
+                "at_release": 9.468306365473245e-07,
+                "at_end": -1.3017364381556762e-07,
+                "end_control": 0.055110386578708155,
+                "end_pulse": 0.05511025640506434,
+                "last_hour_abs": 1.307181577425709e-07,
+                "peak_pct": 0.013608193641985502,
+                "last_hour_pct": 0.00023719332390434317,
+                "remaining_fraction": 0.017430184353970986,
+                "first_sample_with_sustained_return_hours_after_release": 50.75,
+                "noise_floor": 5.5110386578708155e-08,
+                "returned": true,
+                "resolved": true
+              },
+              "carbon_process_external_glucose_uM": {
+                "pulse_peak_abs": 0.46976779693704884,
+                "peak_signed": -0.46976779693704884,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -0.46976779693704884,
+                "at_end": -0.03159036458794162,
+                "end_control": 919.0764264796742,
+                "end_pulse": 919.0448361150862,
+                "last_hour_abs": 0.031719563804358586,
+                "peak_pct": 0.05111302862335334,
+                "last_hour_pct": 0.0034512433232406574,
+                "remaining_fraction": 0.06752179270519294,
+                "first_sample_with_sustained_return_hours_after_release": 406.8333333333333,
+                "noise_floor": 0.0009190764264796742,
+                "returned": true,
+                "resolved": true
+              },
+              "carbon_process_glucose_uM": {
+                "pulse_peak_abs": 0.4509610701048814,
+                "peak_signed": -0.4509610701048814,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -0.4509610701048814,
+                "at_end": -0.030320864866553165,
+                "end_control": 830.790204375239,
+                "end_pulse": 830.7598835103724,
+                "last_hour_abs": 0.030444872924022093,
+                "peak_pct": 0.054280980653112994,
+                "last_hour_pct": 0.0036645681140302904,
+                "remaining_fraction": 0.067511088965931,
+                "first_sample_with_sustained_return_hours_after_release": 406.8333333333333,
+                "noise_floor": 0.0008307902043752389,
+                "returned": true,
+                "resolved": true
+              },
+              "mito_biogenesis_drive": {
+                "pulse_peak_abs": 2.0110234539849614e-06,
+                "peak_signed": 8.608679261934427e-05,
+                "peak_hours_from_onset": 66.5,
+                "at_release": 2.0110234539849614e-06,
+                "at_end": 1.58449263016891e-05,
+                "end_control": 1.030597470088942,
+                "end_pulse": 1.0306133150152437,
+                "last_hour_abs": 1.5909778032563437e-05,
+                "peak_pct": 0.00833027289658246,
+                "last_hour_pct": 0.0015395252709824532,
+                "remaining_fraction": 0.1848109047680841,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 1.0334210377989157e-06,
+                "returned": false,
+                "resolved": true
+              },
+              "capacity_soma": {
+                "pulse_peak_abs": 4.8791128000269524e-05,
+                "peak_signed": -4.9790652382863954e-05,
+                "peak_hours_from_onset": 11.833333333333334,
+                "at_release": -4.8791128000269524e-05,
+                "at_end": -7.10866322450876e-06,
+                "end_control": 0.9850346092182647,
+                "end_pulse": 0.9850275005550402,
+                "last_hour_abs": 7.137753022190552e-06,
+                "peak_pct": 0.005054710963138484,
+                "last_hour_pct": 0.0007246195164508137,
+                "remaining_fraction": 0.14335528217836918,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 9.850346092182647e-07,
+                "returned": false,
+                "resolved": true
+              },
+              "capacity_process": {
+                "pulse_peak_abs": 4.6115247117506364e-05,
+                "peak_signed": -4.6115247117506364e-05,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -4.6115247117506364e-05,
+                "at_end": -7.152560157819288e-06,
+                "end_control": 0.9849378684881862,
+                "end_pulse": 0.9849307159280284,
+                "last_hour_abs": 7.181829929869821e-06,
+                "peak_pct": 0.004682046309001215,
+                "last_hour_pct": 0.0007291657839182739,
+                "remaining_fraction": 0.15573655957149668,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 9.849378684881862e-07,
+                "returned": false,
+                "resolved": true
+              },
+              "capacity_terminal": {
+                "pulse_peak_abs": 3.797072649236455e-05,
+                "peak_signed": -4.490132209811204e-05,
+                "peak_hours_from_onset": 36.666666666666664,
+                "at_release": -3.797072649236455e-05,
+                "at_end": -7.1500828092707636e-06,
+                "end_control": 0.9849597514147226,
+                "end_pulse": 0.9849526013319133,
+                "last_hour_abs": 7.179342461638427e-06,
+                "peak_pct": 0.004558696132874377,
+                "last_hour_pct": 0.0007288970388207799,
+                "remaining_fraction": 0.15989156056365422,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 9.849597514147225e-07,
+                "returned": false,
+                "resolved": true
+              }
+            },
+            "paired_global_failures": {
+              "original": [],
+              "additional_pools": [],
+              "signal_proxies": [],
+              "organelles": []
+            },
+            "paired_reconstructed_failures": [],
+            "group_max_final_hour_delta_pct": {
+              "original": 0.0015395252709824534,
+              "additional_pools": 0.0036645681140302904,
+              "signal_proxies": 0.00023719332390434317,
+              "organelles": 0.0008235279505090644
+            },
+            "passed": false
+          },
+          "passed": false
+        },
+        "minus": {
+          "daily": [
+            {
+              "hours": [
+                1953.0,
+                1977.0
+              ],
+              "outside": {
+                "original": [],
+                "additional_pools": [],
+                "signal_proxies": [],
+                "organelles": []
+              },
+              "reconstructed_failed": [],
+              "capacity_end": [
+                0.9850029455463312,
+                0.9849060042124957,
+                0.9849278987881029
+              ],
+              "capacity_min": [
+                0.9849805459979037,
+                0.9848834636633923,
+                0.9849053663577401
+              ],
+              "capacity_trend_pct": [
+                0.002273728933902521,
+                0.002288267012863471,
+                0.0022873919526445346
+              ],
+              "capacity_final_rhs_pct_day": [
+                0.002165425327574886,
+                0.00217927887524722,
+                0.0021784441746335896
+              ],
+              "passed": true
+            },
+            {
+              "hours": [
+                1977.0,
+                2001.0
+              ],
+              "outside": {
+                "original": [],
+                "additional_pools": [],
+                "signal_proxies": [],
+                "organelles": []
+              },
+              "reconstructed_failed": [],
+              "capacity_end": [
+                0.9850232724141695,
+                0.9849264591866996,
+                0.9849483463695117
+              ],
+              "capacity_min": [
+                0.9850029455463312,
+                0.9849060042124957,
+                0.9849278987881029
+              ],
+              "capacity_trend_pct": [
+                0.0020632911037521246,
+                0.002076498881426403,
+                0.002075702258082716
+              ],
+              "capacity_final_rhs_pct_day": [
+                0.0019650638083557217,
+                0.001977650372376337,
+                0.0019768903582234577
+              ],
+              "passed": true
+            },
+            {
+              "hours": [
+                2001.0,
+                2025.0
+              ],
+              "outside": {
+                "original": [],
+                "additional_pools": [],
+                "signal_proxies": [],
+                "organelles": []
+              },
+              "reconstructed_failed": [],
+              "capacity_end": [
+                0.9850417193520054,
+                0.9849450225280983,
+                0.9849669029767334
+              ],
+              "capacity_min": [
+                0.9850232724141695,
+                0.9849264591866996,
+                0.9849483463695117
+              ],
+              "capacity_trend_pct": [
+                0.0018724310188155567,
+                0.0018844315356642196,
+                0.0018837060675437368
+              ],
+              "capacity_final_rhs_pct_day": [
+                0.0017833414350055317,
+                0.0017947781836481506,
+                0.0017940859414974275
+              ],
+              "passed": true
+            }
+          ],
+          "pooled": {
+            "hours": [
+              1953.0,
+              2025.0
+            ],
+            "outside": {
+              "original": [],
+              "additional_pools": [],
+              "signal_proxies": [],
+              "organelles": []
+            },
+            "reconstructed_failed": [],
+            "capacity_end": [
+              0.9850417193520054,
+              0.9849450225280983,
+              0.9849669029767334
+            ],
+            "capacity_min": [
+              0.9849805459979037,
+              0.9848834636633923,
+              0.9849053663577401
+            ],
+            "capacity_trend_pct": [
+              0.0020672117041802634,
+              0.0020804441145748196,
+              0.0020796460334557222
+            ],
+            "capacity_final_rhs_pct_day": [
+              0.0017833414350055317,
+              0.0017947781836481506,
+              0.0017940859414974275
+            ],
+            "passed": true
+          },
+          "checkpoint": "f0c865caaf2e00cc0c990cb0d5dd0ef46b1fa9a5b0732cedef5ea8039d86db4d",
+          "native_events": [
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            },
+            {
+              "depletion_s": 0,
+              "soma_crossing_s": 0,
+              "process_event_s": 0
+            }
+          ],
+          "paired": {
+            "delivered": true,
+            "direct_return": false,
+            "primary_names": [
+              "shared_peroxide_H2O2",
+              "shared_redox_GSSG",
+              "mito_soma_D",
+              "mito_process_D",
+              "mito_terminal_D",
+              "capacity_soma",
+              "capacity_process",
+              "capacity_terminal"
+            ],
+            "observers": {
+              "shared_peroxide_H2O2": {
+                "pulse_peak_abs": 4.164588946075444e-06,
+                "peak_signed": -4.164588946075444e-06,
+                "peak_hours_from_onset": 0.6722222222222223,
+                "at_release": -4.1645889218234e-06,
+                "at_end": -3.753652933185386e-14,
+                "end_control": 8.321382286477952e-05,
+                "end_pulse": 8.321382282724299e-05,
+                "last_hour_abs": 3.769653046745841e-14,
+                "peak_pct": 5.004682082209305,
+                "last_hour_pct": 4.5300785512032764e-08,
+                "remaining_fraction": 9.05168095952957e-09,
+                "first_sample_with_sustained_return_hours_after_release": 0.08333333333333333,
+                "noise_floor": 8.321385609846761e-11,
+                "returned": true,
+                "resolved": true
+              },
+              "shared_redox_GSSG": {
+                "pulse_peak_abs": 0.0008920846091559319,
+                "peak_signed": -0.0008920846091559319,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -0.0008920846091559319,
+                "at_end": 2.0201990080792598e-10,
+                "end_control": 0.017561086599404148,
+                "end_pulse": 0.01756108680142405,
+                "last_hour_abs": 2.0301083383800211e-10,
+                "peak_pct": 5.079894140412704,
+                "last_hour_pct": 1.1560266085407854e-06,
+                "remaining_fraction": 2.2756903521750688e-07,
+                "first_sample_with_sustained_return_hours_after_release": 0.08333333333333333,
+                "noise_floor": 1.7561086599404147e-08,
+                "returned": true,
+                "resolved": true
+              },
+              "mito_soma_D": {
+                "pulse_peak_abs": 6130.15511778323,
+                "peak_signed": -6130.15511778323,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -6130.15511778323,
+                "at_end": 16.08522040536627,
+                "end_control": 3421998.9260065667,
+                "end_pulse": 3422015.011226972,
+                "last_hour_abs": 16.151048455853015,
+                "peak_pct": 0.17913959794654435,
+                "last_hour_pct": 0.00047197701709103404,
+                "remaining_fraction": 0.0026346883799073448,
+                "first_sample_with_sustained_return_hours_after_release": 45.916666666666664,
+                "noise_floor": 3.4219989260065664,
+                "returned": true,
+                "resolved": true
+              },
+              "mito_process_D": {
+                "pulse_peak_abs": 90.56853148600567,
+                "peak_signed": -90.56853148600567,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -90.56853148600567,
+                "at_end": 0.10692581557668746,
+                "end_control": 22851.405784248323,
+                "end_pulse": 22851.5127100639,
+                "last_hour_abs": 0.1073634009444504,
+                "peak_pct": 0.3963368045760903,
+                "last_hour_pct": 0.0004698328057281139,
+                "remaining_fraction": 0.001185438244198978,
+                "first_sample_with_sustained_return_hours_after_release": 28.75,
+                "noise_floor": 0.02285140578424832,
+                "returned": true,
+                "resolved": true
+              },
+              "mito_terminal_D": {
+                "pulse_peak_abs": 2.6504421730294325,
+                "peak_signed": -2.6504421730294325,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -2.6504421730294325,
+                "at_end": 0.0028191263593271287,
+                "end_control": 601.3235051768559,
+                "end_pulse": 601.3263243032152,
+                "last_hour_abs": 0.002830663374197684,
+                "peak_pct": 0.4407680974070535,
+                "last_hour_pct": 0.00047073885351698577,
+                "remaining_fraction": 0.0010679966546722505,
+                "first_sample_with_sustained_return_hours_after_release": 26.333333333333332,
+                "noise_floor": 0.0006013235051768558,
+                "returned": true,
+                "resolved": true
+              },
+              "shared_redox_GSH": {
+                "pulse_peak_abs": 0.0017541914676257875,
+                "peak_signed": -0.01819825713823775,
+                "peak_hours_from_onset": 14.333333333333334,
+                "at_release": 1.5199309473246103e-06,
+                "at_end": 0.0006429408983876783,
+                "end_control": 1098.1923371952635,
+                "end_pulse": 1098.1929801361619,
+                "last_hour_abs": 0.0006456836001689226,
+                "peak_pct": 0.0016571101911633554,
+                "last_hour_pct": 5.879512889499585e-05,
+                "remaining_fraction": 0.03548051856088061,
+                "first_sample_with_sustained_return_hours_after_release": 257.5833333333333,
+                "noise_floor": 0.0010981923371952635,
+                "returned": true,
+                "resolved": true
+              },
+              "shared_redox_NADPH": {
+                "pulse_peak_abs": 0.06287265327865299,
+                "peak_signed": 0.06287265327865299,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 0.06287265327865299,
+                "at_end": 1.1721437829237402e-06,
+                "end_control": 48.53585493261366,
+                "end_pulse": 48.53585610475744,
+                "last_hour_abs": 1.176944657288459e-06,
+                "peak_pct": 0.12953857177532835,
+                "last_hour_pct": 2.4248973442880704e-06,
+                "remaining_fraction": 1.871950038552078e-05,
+                "first_sample_with_sustained_return_hours_after_release": 0.08333333333333333,
+                "noise_floor": 4.853585493261366e-05,
+                "returned": true,
+                "resolved": true
+              },
+              "ATP_uM": {
+                "pulse_peak_abs": 0.0014133767458588409,
+                "peak_signed": 0.0014731601550010964,
+                "peak_hours_from_onset": 15.75,
+                "at_release": 0.0014133767458588409,
+                "at_end": 0.00021023647877882468,
+                "end_control": 2892.9363401692317,
+                "end_pulse": 2892.9365504057105,
+                "last_hour_abs": 0.00021109757653903216,
+                "peak_pct": 5.0922660638806835e-05,
+                "last_hour_pct": 7.297000407782334e-06,
+                "remaining_fraction": 0.14329574135058998,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 0.0028929363401692314,
+                "returned": true,
+                "resolved": false
+              },
+              "ADP_uM": {
+                "pulse_peak_abs": 0.0013780342470823825,
+                "peak_signed": -0.0014420214309396329,
+                "peak_hours_from_onset": 15.583333333333334,
+                "at_release": -0.0013780342470823825,
+                "at_end": -0.00020560365976152184,
+                "end_control": 30.718846266448168,
+                "end_pulse": 30.718640662788406,
+                "last_hour_abs": 0.0002064457949551013,
+                "peak_pct": 0.004688585716432845,
+                "last_hour_pct": 0.0006712374619934705,
+                "remaining_fraction": 0.14316416561200448,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 3.075600017048952e-05,
+                "returned": false,
+                "resolved": true
+              },
+              "AMP_uM": {
+                "pulse_peak_abs": 3.534249777970011e-05,
+                "peak_signed": -3.534249777970011e-05,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -3.534249777970011e-05,
+                "at_end": -4.632804525006584e-06,
+                "end_control": 0.34481356343766645,
+                "end_pulse": 0.34480893063314144,
+                "last_hour_abs": 4.651782463782617e-06,
+                "peak_pct": 0.010225016718722226,
+                "last_hour_pct": 0.0013458175412648982,
+                "remaining_fraction": 0.1316200822244796,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 3.4564733488393456e-07,
+                "returned": false,
+                "resolved": true
+              },
+              "process_ATP_uM": {
+                "pulse_peak_abs": 0.001898158779113146,
+                "peak_signed": 0.001898158779113146,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 0.001898158779113146,
+                "at_end": 0.00020068239109605202,
+                "end_control": 2894.232249676506,
+                "end_pulse": 2894.232450358897,
+                "last_hour_abs": 0.00020150423279119423,
+                "peak_pct": 6.558419004989344e-05,
+                "last_hour_pct": 6.962268933798135e-06,
+                "remaining_fraction": 0.10615773296127558,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 0.0028942322496765057,
+                "returned": true,
+                "resolved": false
+              },
+              "terminal_ATP_uM": {
+                "pulse_peak_abs": 0.0014090459294493485,
+                "peak_signed": 0.0014090459294493485,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 0.0014090459294493485,
+                "at_end": 0.00017324953205388738,
+                "end_control": 2894.313328815383,
+                "end_pulse": 2894.313502064915,
+                "last_hour_abs": 0.00017395895929439575,
+                "peak_pct": 4.8683254691918876e-05,
+                "last_hour_pct": 6.010370665901456e-06,
+                "remaining_fraction": 0.12345868623486139,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 0.002894313328815383,
+                "returned": true,
+                "resolved": false
+              },
+              "calcium_excess_uM": {
+                "pulse_peak_abs": 2.771834428649811e-09,
+                "peak_signed": -2.771834428649811e-09,
+                "peak_hours_from_onset": 1.0,
+                "at_release": -2.771834428649811e-09,
+                "at_end": -2.9767313614037505e-10,
+                "end_control": 0.08000000922525694,
+                "end_pulse": 0.0800000089275838,
+                "last_hour_abs": 2.9890316610714507e-10,
+                "peak_pct": 3.4647866071612146e-06,
+                "last_hour_pct": 3.7362826439477807e-07,
+                "remaining_fraction": 0.10783586603069358,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 8.000014843398519e-08,
+                "returned": true,
+                "resolved": false
+              },
+              "process_excess_Ca_uM": {
+                "pulse_peak_abs": 5.327348928663156e-08,
+                "peak_signed": -5.327348928663156e-08,
+                "peak_hours_from_onset": 0.005555555555555556,
+                "at_release": -3.452945526727369e-09,
+                "at_end": -2.811476884634345e-10,
+                "end_control": 0.0799979050442097,
+                "end_pulse": 0.07999790476306201,
+                "last_hour_abs": 2.822958117265628e-10,
+                "peak_pct": 6.659353609286103e-05,
+                "last_hour_pct": 3.52878637739124e-07,
+                "remaining_fraction": 0.005298992341344574,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 7.999798841188521e-08,
+                "returned": true,
+                "resolved": false
+              },
+              "small_rRNA_equivalents": {
+                "pulse_peak_abs": 5.864657147067187e-09,
+                "peak_signed": 2.799574357319895e-08,
+                "peak_hours_from_onset": 60.166666666666664,
+                "at_release": -5.864657147067187e-09,
+                "at_end": -7.654876537765282e-09,
+                "end_control": 0.0032708489580976835,
+                "end_pulse": 0.0032708413032211457,
+                "last_hour_abs": 7.681523757352426e-09,
+                "peak_pct": 0.0008552392075142955,
+                "last_hour_pct": 0.00023466211117283964,
+                "remaining_fraction": 0.2743818444138825,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 3.2734401471802255e-09,
+                "returned": false,
+                "resolved": true
+              },
+              "translation_free_AA_uM": {
+                "pulse_peak_abs": 0.060187149584635335,
+                "peak_signed": -0.06992606455719397,
+                "peak_hours_from_onset": 2.4166666666666665,
+                "at_release": -0.060187149584635335,
+                "at_end": 0.0019757795969326253,
+                "end_control": 953.7332677136982,
+                "end_pulse": 953.7352434932951,
+                "last_hour_abs": 0.0019838784426156053,
+                "peak_pct": 0.007331826090624021,
+                "last_hour_pct": 0.00020801187394578198,
+                "remaining_fraction": 0.028371086735375337,
+                "first_sample_with_sustained_return_hours_after_release": 193.0,
+                "noise_floor": 0.0009537332677136981,
+                "returned": true,
+                "resolved": true
+              },
+              "GCN2_activity_proxy": {
+                "pulse_peak_abs": 9.468878016394289e-07,
+                "peak_signed": -7.500978004185144e-06,
+                "peak_hours_from_onset": 6.75,
+                "at_release": -9.468878016394289e-07,
+                "at_end": 1.3020255928281044e-07,
+                "end_control": 0.055110386578708155,
+                "end_pulse": 0.05511051678126744,
+                "last_hour_abs": 1.3074711836813524e-07,
+                "peak_pct": 0.01361082451031679,
+                "last_hour_pct": 0.00023724587411740142,
+                "remaining_fraction": 0.017430676145855296,
+                "first_sample_with_sustained_return_hours_after_release": 50.75,
+                "noise_floor": 5.5110386578708155e-08,
+                "returned": true,
+                "resolved": true
+              },
+              "carbon_process_external_glucose_uM": {
+                "pulse_peak_abs": 0.46997287916144614,
+                "peak_signed": 0.46997287916144614,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 0.46997287916144614,
+                "at_end": 0.03159755560079702,
+                "end_control": 919.0764264796742,
+                "end_pulse": 919.108024035275,
+                "last_hour_abs": 0.031726781668339754,
+                "peak_pct": 0.05113534257010342,
+                "last_hour_pct": 0.003452028662062676,
+                "remaining_fraction": 0.06750768624127543,
+                "first_sample_with_sustained_return_hours_after_release": 406.8333333333333,
+                "noise_floor": 0.0009190764264796742,
+                "returned": true,
+                "resolved": true
+              },
+              "carbon_process_glucose_uM": {
+                "pulse_peak_abs": 0.4511562008776764,
+                "peak_signed": 0.4511562008776764,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 0.4511562008776764,
+                "at_end": 0.030327758831049323,
+                "end_control": 830.790204375239,
+                "end_pulse": 830.82053213407,
+                "last_hour_abs": 0.03045179259493125,
+                "peak_pct": 0.05430446802354266,
+                "last_hour_pct": 0.0036654010163530088,
+                "remaining_fraction": 0.06749722720355063,
+                "first_sample_with_sustained_return_hours_after_release": 406.75,
+                "noise_floor": 0.0008307902043752389,
+                "returned": true,
+                "resolved": true
+              },
+              "mito_biogenesis_drive": {
+                "pulse_peak_abs": 2.0111008713907808e-06,
+                "peak_signed": -8.61041731574641e-05,
+                "peak_hours_from_onset": 66.5,
+                "at_release": -2.0111008713907808e-06,
+                "at_end": -1.5848206756041705e-05,
+                "end_control": 1.030597470088942,
+                "end_pulse": 1.030581621882186,
+                "last_hour_abs": 1.5913069388417966e-05,
+                "peak_pct": 0.00833195474139538,
+                "last_hour_pct": 0.0015398437622589167,
+                "remaining_fraction": 0.1848118250821216,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 1.0334210377989157e-06,
+                "returned": false,
+                "resolved": true
+              },
+              "capacity_soma": {
+                "pulse_peak_abs": 4.8794051195955035e-05,
+                "peak_signed": 4.9798137836676304e-05,
+                "peak_hours_from_onset": 11.833333333333334,
+                "at_release": 4.8794051195955035e-05,
+                "at_end": 7.11013374066205e-06,
+                "end_control": 0.9850346092182647,
+                "end_pulse": 0.9850417193520054,
+                "last_hour_abs": 7.139228416663812e-06,
+                "peak_pct": 0.005055470880987289,
+                "last_hour_pct": 0.0007247692974290101,
+                "remaining_fraction": 0.1433633610975263,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 9.850346092182647e-07,
+                "returned": false,
+                "resolved": true
+              },
+              "capacity_process": {
+                "pulse_peak_abs": 4.611777889518276e-05,
+                "peak_signed": 4.611777889518276e-05,
+                "peak_hours_from_onset": 1.0,
+                "at_release": 4.611777889518276e-05,
+                "at_end": 7.154039912138366e-06,
+                "end_control": 0.9849378684881862,
+                "end_pulse": 0.9849450225280983,
+                "last_hour_abs": 7.1833145942612475e-06,
+                "peak_pct": 0.004682303358481938,
+                "last_hour_pct": 0.0007293165207757882,
+                "remaining_fraction": 0.15576020281869174,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 9.849378684881862e-07,
+                "returned": false,
+                "resolved": true
+              },
+              "capacity_terminal": {
+                "pulse_peak_abs": 3.7972314427703324e-05,
+                "peak_signed": 4.4910348833027136e-05,
+                "peak_hours_from_onset": 36.666666666666664,
+                "at_release": 3.7972314427703324e-05,
+                "at_end": 7.151562010809798e-06,
+                "end_control": 0.9849597514147226,
+                "end_pulse": 0.9849669029767334,
+                "last_hour_abs": 7.1808265712514086e-06,
+                "peak_pct": 0.004559612590110537,
+                "last_hour_pct": 0.0007290477160043754,
+                "remaining_fraction": 0.15989246928250572,
+                "first_sample_with_sustained_return_hours_after_release": null,
+                "noise_floor": 9.849597514147225e-07,
+                "returned": false,
+                "resolved": true
+              }
+            },
+            "paired_global_failures": {
+              "original": [],
+              "additional_pools": [],
+              "signal_proxies": [],
+              "organelles": []
+            },
+            "paired_reconstructed_failures": [],
+            "group_max_final_hour_delta_pct": {
+              "original": 0.0015398437622589167,
+              "additional_pools": 0.0036654010163530083,
+              "signal_proxies": 0.00023724587411740142,
+              "organelles": 0.0008236982129551894
+            },
+            "passed": false
+          },
+          "passed": false
+        }
+      },
+      "passed": false
+    }
+  }
+}

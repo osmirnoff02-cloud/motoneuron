@@ -1,0 +1,111 @@
+{
+  "author": "codex",
+  "source_sha256": "40566c680d5c52dd41cb249469d9881df96032e9535eec2ca02553f820b8379d",
+  "observed_final_horizon_sha256": "71ecffba54e3b54eabf837b7a9bdb49e90c7c2897ec9ac389f1fe91597b48225",
+  "resolved_marker_sustained_h": {
+    "plus": {
+      "shared_peroxide_H2O2": 0.08333333333333333,
+      "shared_redox_GSSG": 0.08333333333333333,
+      "mito_soma_D": 45.916666666666664,
+      "mito_process_D": 28.75,
+      "mito_terminal_D": 26.333333333333332,
+      "capacity_soma": 591.25,
+      "capacity_process": 611.5,
+      "capacity_terminal": 618.0
+    },
+    "minus": {
+      "shared_peroxide_H2O2": 0.08333333333333333,
+      "shared_redox_GSSG": 0.08333333333333333,
+      "mito_soma_D": 45.916666666666664,
+      "mito_process_D": 28.75,
+      "mito_terminal_D": 26.333333333333332,
+      "capacity_soma": 591.25,
+      "capacity_process": 611.5833333333334,
+      "capacity_terminal": 618.0
+    }
+  },
+  "slowest_crossing_h": 618.0,
+  "first_complete_day_after_sustained_return": 26.0,
+  "tested_bracket": [
+    {
+      "hours_after_release": 600,
+      "simulation_h": 2121,
+      "passed": false,
+      "cases": {
+        "control": {
+          "plateau": true,
+          "primary_still_outside": [],
+          "last_hour_capacity_fraction": [],
+          "checkpoint_sha256": "3e1f83bf9e1e006a277af2150ca5a1c1cebe38dbb25a4f262519b39d97d09ac2",
+          "passed": true
+        },
+        "plus": {
+          "plateau": true,
+          "primary_still_outside": [
+            "capacity_process",
+            "capacity_terminal"
+          ],
+          "last_hour_capacity_fraction": [
+            0.09686910650408917,
+            0.1052351341413306,
+            0.10804275588651686
+          ],
+          "checkpoint_sha256": "2a06f205f2a5532273928779e9feb506a2255cf51c1ca6199dd748ce294402b9",
+          "passed": false
+        },
+        "minus": {
+          "plateau": true,
+          "primary_still_outside": [
+            "capacity_process",
+            "capacity_terminal"
+          ],
+          "last_hour_capacity_fraction": [
+            0.09687447442747806,
+            0.10525101062870085,
+            0.10804326762813231
+          ],
+          "checkpoint_sha256": "c653cb3ea94714ef65630aa48b10f916d7c9dff697d16ffb38e07f2d27128a1c",
+          "passed": false
+        }
+      }
+    },
+    {
+      "hours_after_release": 624,
+      "simulation_h": 2145,
+      "passed": true,
+      "cases": {
+        "control": {
+          "plateau": true,
+          "primary_still_outside": [],
+          "last_hour_capacity_fraction": [],
+          "checkpoint_sha256": "3af9744ff830cdaa8615b7edd1bd0ebb2328cadee6ee3266231736e9e2227900",
+          "passed": true
+        },
+        "plus": {
+          "plateau": true,
+          "primary_still_outside": [],
+          "last_hour_capacity_fraction": [
+            0.08782837583663552,
+            0.09541355806928736,
+            0.0979591427999762
+          ],
+          "checkpoint_sha256": "6a23f3e0e4629f4222d94789e11a46a3cb44144d6612c504cd94c734382fc397",
+          "passed": true
+        },
+        "minus": {
+          "plateau": true,
+          "primary_still_outside": [],
+          "last_hour_capacity_fraction": [
+            0.08783329656185108,
+            0.0954280111095863,
+            0.09795966665287177
+          ],
+          "checkpoint_sha256": "ed47df373631dc4fa042f6820fc9ed32077ea481a5a537454f72f9e7701d529c",
+          "passed": true
+        }
+      }
+    }
+  ],
+  "recovery_sampling_s": 300,
+  "interpretation": "Final observed peak and persistence set the bracket. Confirm each selected day against its same-time control, three daily windows and pooled 72 h with the original criteria."
+}

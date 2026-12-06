@@ -1,0 +1,10 @@
+{
+  "source": "historical_protocol.json",
+  "source_field": "intervention",
+  "parameter": "translation_substrates.AA_exchange_s",
+  "nominal": 3600.0,
+  "effective": 600,
+  "stage": "native somatic append_substrates vector[8], after construction",
+  "description": "Both native import and export read the timescale. Other pathways retain their own parameters.",
+  "proteolysis_aa_yield": 0.9
+}

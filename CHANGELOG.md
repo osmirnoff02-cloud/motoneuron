@@ -1,5 +1,7 @@
 # Unreleased
 
+- Publish the REST-FIX-005 resting-state milestone, numerical evidence and two reproducible figures; update README rest status while preserving historical R3/v0.8.0 limits. This is a result publication, not a new executable model release.
+
 - Add Experiment 01: a reproducible four-arm calcium/calpain/TDP-43 study on the signed 0.8.0 runtime, including eight model time series, numerical limits and three figures. Model equations and the v0.8.0 tag are unchanged.
 
 - Clarify the README research workflow, the 0.8.0 model architecture, perturbation limits, and current versus retained configurations. Model code, parameters, and numerical evidence are unchanged.

@@ -1,0 +1,27 @@
+{
+  "times": 358,
+  "start_s": 5385600.0,
+  "end_s": 5472000.0,
+  "max_scaled": 8.286634112196829e-09,
+  "symmetric_denominator_max": 8.286634043528524e-09,
+  "limiting_index": 4421,
+  "limiting_column": "soma_Cl_bath_added_uM",
+  "rRNA_abs_max": [
+    7.00607107051443e-14,
+    2.651958513899544e-14
+  ],
+  "rRNA_end_diff": [
+    6.43764555552373e-14,
+    2.4396500444834324e-14
+  ],
+  "passed": true,
+  "max_abs_capacity": [
+    2.972544432822133e-11,
+    2.990907521649433e-11,
+    2.9898750142365316e-11
+  ],
+  "max_abs_soma_AA_uM": 8.318238542415202e-09,
+  "same_glucose_verdicts": true,
+  "physical_classification_matches": true,
+  "same_capacity_verdict": true
+}

@@ -2,6 +2,10 @@
 
 Codex, 2026-11-13. [Home](../README.md).
 
+## December 2026 resting-state result
+
+[REST-FIX-005 resting plateau and recovery](rest-plateau/README.md): three consecutive daily windows and the pooled 72-hour window pass at 1520 model hours; includes two English figures, numerical evidence and a plot-reproduction script. This later working configuration is distinct from the executable v0.8.0 release.
+
 ## Fresh export checks
 
 [Validation report](../docs/VALIDATION.md) describes what was actually rerun using this export. `reference_smoke.npz` is the small full-state reference generated from the original project before packaging, with identical scenario and solver settings; `reference_smoke_summary.json` preserves its checks. See source hashes in provenance. This reference is for computational equivalence, not biological validation.
