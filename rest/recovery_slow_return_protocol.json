@@ -1,0 +1,20 @@
+{
+  "author": "codex",
+  "date": "2026-12-05",
+  "basis": "Written after the observed 48 h matched result and before the 72 h and 168 h decisions: redox and somatic damaged mass differences contracted, cap differences were still resolved.",
+  "primary_results_retained_h": [
+    72,
+    168
+  ],
+  "condition": "If at 168 h control is on plateau, both perturbed arms and controls have passed the final resting windows and paired pool tolerances, but any primary resolved response still lacks 90% contraction, follow the unchanged arms to measure actual slow recovery.",
+  "week_ends_days": [
+    14,
+    21,
+    28,
+    35,
+    42
+  ],
+  "stop": "Stop at the first measured weekly endpoint meeting the original return tests for both signs. Document each measured horizon. Ceiling 42 days; no extrapolated return.",
+  "method": "Original run_pulse_codex.run with the identical strict numerical and biological profiles, original native sealed checkpoints, existing absolute and relative tolerances. No new exposure.",
+  "calibration": "The longer observation horizon is a diagnostic choice for the simulation, not a measured human duration."
+}

@@ -1,0 +1,9 @@
+{
+  "original_source_sha256": "b4ce67e865be1eb56c530aef812e82c26feac7bf265e2c6f8bf125312754aee7",
+  "publication_normalized_evidence_sha256": "dc694f29d6f7e0d0e4a0d2233909d0b26826d05f783ef69a0c747f883890095c",
+  "source_is_distributed": false,
+  "source_access": "Private expert correspondence; no raw experimental data supplied",
+  "model_input_transformation_AST_unchanged": true,
+  "numerical_parameters_changed": false,
+  "public_module": "rest_runtime/data/2026-12-01-yellen-energy/energy.py"
+}

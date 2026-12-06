@@ -1,0 +1,55 @@
+{
+  "author": "codex",
+  "date": "2026-12-05",
+  "start_h": 1520,
+  "seed_sha256": "e08fe6c9fe4f681640bb213cb5df431f6a0bf5afee37f7e306db560ab63bd61a",
+  "native_input": "shared_redox_schedule columns [time_start,time_end,activity,oxidant,NADPH support]; change oxidant only",
+  "pulse_duration_s": 3600,
+  "branches": {
+    "control": 1.0,
+    "plus": 1.05,
+    "minus": 0.95
+  },
+  "post_pulse_input": 1.0,
+  "exchange_s": 600,
+  "proteolysis_aa_yield": 0.9,
+  "primary_recovery_h": 72,
+  "extended_recovery_h": 168,
+  "extension_rule": "If at least one signed case misses the primary criteria, continue the same triad to 168 h. Report both horizons.",
+  "duration_note": "Diagnostic choice of pulse amplitude, sign and horizon; not a calibrated human exposure.",
+  "direct_indices": [
+    4462,
+    4443,
+    4543,
+    4550,
+    4557
+  ],
+  "capacity_compartments": [
+    "soma",
+    "process",
+    "terminal"
+  ],
+  "additional_indices": [
+    4442,
+    4444,
+    120,
+    121,
+    122,
+    136,
+    282,
+    0,
+    134,
+    385,
+    497,
+    532,
+    4508,
+    4511,
+    4563
+  ],
+  "positive_evidence": "At least one direct stress or damage marker per signed branch must be measurably displaced from its concurrent control during the pulse.",
+  "paired_test": "At each horizon compare last-hour max |case-control| for H2O2, GSSG, all 3 D pools and all 3 capacities against max(10% of the largest paired excursion in the observation period, 1e-6 of the control scale). Report peak time. Signals at or below floor are unresolved. Report direct response in pulse and delayed responses separately.",
+  "control_scale": "Maximum absolute control value for each observer across the period, lower bound 1e-6 native units. Use actual basal-plus-excess cytosolic calcium for the supplemental calcium observers.",
+  "full_state_test": "For the 867 original physical rows and 1842 additional pools/signals, each last-hour departure <=0.1% of its control scale (floor 1e-6 native units). Each branch and its unperturbed control must also pass native slope <=0.1%/day and span <=1% for each of the last three complete days and pooled 72 h; capacities additionally require >=0.95 and end derivatives within trend tolerance. Absolute reconstructed organelle/ring observables additionally assessed.",
+  "balance_count": 577,
+  "conservation_native_tolerance": 5e-05
+}

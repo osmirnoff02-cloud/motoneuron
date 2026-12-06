@@ -6,7 +6,7 @@ Motoneuron is a mechanistic computational model in Python developed in the conte
 
 Our goal is to investigate how a defined molecular disturbance—such as reduced protein function, altered RNA processing, or limited resource supply—can disrupt cellular function, and which interventions could restore function or compensate for the disturbance. A further goal is to connect these model-based interventions to experimental compound databases and prioritize molecules for laboratory testing.
 
-**Status:** research prototype. The public 0.8.0 snapshot adds the six-topic R3.2 + S1 configuration; earlier 0.7.0 scenarios remain available separately. Whole-model calibration against matched human motor-neuron data remains open. Automated compound selection is a planned capability, not a feature of this release.
+**Status:** research prototype. Release **0.9.0** adds the executable REST-FIX-005 resting-state experiment, prepared checkpoints and complete preparation protocol. The 0.8.0 R3.2 + S1 engine and earlier 0.7.0 scenarios remain available separately. Whole-model calibration against matched human motor-neuron data remains open. Automated compound selection is a planned capability, not a feature of this release.
 
 [Model and equations](docs/MODEL.md) · [Runnable experiments](experiments/README.md) · [Experimental data requests](DATA_REQUESTS.md)
 
@@ -22,7 +22,7 @@ The top panel counts failures among the original 867 states; the middle shows mi
 
 From the same resting state, a one-hour oxidant-input change of **±5%** was compared with continued unperturbed rest. The figure shows the remaining capacity difference from the matched control as a percentage of its peak. Points are saved assessments, with lines joining them; the shaded band is at least 90% recovery. The complete criteria were confirmed for both signs at **26 model days** after removal (dotted line). This result is specific to that perturbation; other loads need separate checks.
 
-**Version scope:** these results come from the later **REST-FIX-005** research configuration: Yellen energy settings, Fornasiero turnover, somatic amino-acid exchange **600 s**, amino-acid recovery yield **0.900**. The executable release remains **0.8.0**. This update publishes evidence, numerical records and a script to reproduce the figures; it does not yet package the later simulation runtime. [Protocol, criteria, source fingerprints and reproduction commands](results/rest-plateau/README.md).
+**Version scope:** these results come from the later **REST-FIX-005** research configuration: Yellen energy settings, Fornasiero turnover, somatic amino-acid exchange **600 s**, amino-acid recovery yield **0.900**. Release **0.9.0** includes the frozen executable, checkpoints at **1448 h and 1520 h**, commands to recalculate rest and matched oxidative perturbations, and the full preparation history from hour 0. [Run the experiment](rest/README.md) · [Results and figures](results/rest-plateau/README.md) · [Release checks and limitations](docs/RELEASE_0.9.0.md).
 
 <details>
 <summary>Earlier load and fuel results — historical R3 configuration</summary>
@@ -87,7 +87,8 @@ For future compound screening, each compound-to-model link will need experimenta
 
 | Configuration | Scope |
 | --- | --- |
-| **Current executable release: 0.8.0, R3.2 + S1** | 4,727 states; spatial transport, energy and mitochondrial modules, nuclear transport, and lysosomal/endolysosomal coupling. Use `run_model.py`. |
+| **0.9.0: REST-FIX-005** | 4,727-state resting configuration; AA exchange 600 s and recovery yield 0.900; prepared checkpoints and rest/pulse/preparation scenarios. Use [run_rest.py](rest/README.md). |
+| Retained 0.8.0: R3.2 + S1 | 4,727 states; spatial transport, energy and mitochondrial modules, nuclear transport, and lysosomal/endolysosomal coupling. Use `run_model.py`. |
 | Retained from 0.7.0: C08 / Burley | 4,425 states; earlier reference configuration for integration, checkpoint continuation, and current-clamp experiments. Use `run_demo.py`. |
 | Retained from 0.7.0: C08 / Burley with redox supply | 4,503 states; earlier opt-in antioxidant/resource configuration, including amino-acid, GSH and NADPH supply. Use the documented redox options of `run_demo.py`. |
 
@@ -95,7 +96,7 @@ These earlier configurations remain in the current repository; they are distinct
 
 The historical 72-hour load and fuel figures above belong to **R3 with transport v2.5**. The combined **R3.2 + S1** revision has its own short-run acceptance and clean-install checks, including a 120-second comparison. The historical long curves do not establish long-run validation of the combined revision. Whole-model human calibration remains open.
 
-See the [current run instructions](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/SIX_TOPIC_RUNNING.md), [release evidence and limitations](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/RELEASE_0.8.0.md), and [model catalog](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/models/README.md).
+See the [REST-FIX-005 instructions](rest/README.md) and [0.9.0 release notes](docs/RELEASE_0.9.0.md). For the retained 0.8.0 engine, see the [run instructions](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/SIX_TOPIC_RUNNING.md), [release evidence and limitations](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/RELEASE_0.8.0.md), and [model catalog](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/models/README.md).
 
 ## Quick start
 
@@ -122,15 +123,15 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-From the repository root, install the dependencies and run the new six-topic smoke check:
+From the repository root, install the dependencies and check the REST-FIX-005 checkpoint:
 
 ```bash
 python -m pip install -r requirements-lock.txt
 python -I -B -X utf8 verify_package.py
-python -I -B -X utf8 run_model.py --case legacy-C1-G1 --output outputs/smoke
+python -B run_rest.py smoke --case control --smoke-seconds 120 --output outputs/rest-smoke
 ```
 
-This advances the full 4,727-state model for 5 ms with genuine Numba JIT. Compilation may take several minutes. Use a new output directory for every run. [Restart, independent 10 ms comparison and 120 s rest commands](docs/SIX_TOPIC_RUNNING.md).
+This advances the full 4,727-state model for 120 s from the supplied 1520 h checkpoint, then checks a further 120 s restart, with genuine Numba JIT. Compilation may take several minutes. Use a new output directory for every run. [Full 72 h rest, signed oxidative perturbations and complete preparation commands](rest/README.md). The retained 0.8.0 engine has [separate instructions](docs/SIX_TOPIC_RUNNING.md).
 
 ## Run an experiment
 
@@ -142,7 +143,7 @@ The retained 0.7.0 [experiment index](experiments/README.md) supplies complete c
 - a Burley 25 pA current step;
 - the 4,503-state redox smoke and restart check.
 
-It also distinguishes runnable long protocols from historical studies that require checkpoints outside the public checkout. Dated scripts under `data` are not all standalone applications; use `run_model.py` for 0.8.0 and `run_demo.py` for the retained legacy scenarios.
+It also distinguishes runnable long protocols from historical studies that require checkpoints outside the public checkout. Dated scripts under `data` are not all standalone applications; use `run_rest.py` for REST-FIX-005, `run_model.py` for 0.8.0 and `run_demo.py` for the retained legacy scenarios.
 
 The 0.8.0 interface saves the full state trajectory, initial right-hand side, schema, checkpoint, numerical summary, compiled-kernel signatures and execution hashes. The legacy `run_demo.py` also produces figures and selected time series; its `--full-trace` option is specific to that entry point. Report the version or commit, configuration, initial state, intervention, and solver settings when comparing results.
 
@@ -174,7 +175,9 @@ When citing Motoneuron, identify the version and, where relevant, the commit and
 | --- | --- |
 | [models](models) | Supported configurations, parameter sources, and evaluations |
 | [experiments](experiments) | Protocols, commands, reference checks, and reproduction status |
-| [run_model.py](run_model.py) | Six-topic 0.8.0 simulation entry point |
+| [run_rest.py](run_rest.py) | REST-FIX-005 rest, perturbation and complete preparation entry point |
+| [rest/README.md](rest/README.md) | Checkpoints, configuration, commands, criteria and expected runtime |
+| [run_model.py](run_model.py) | Retained six-topic 0.8.0 simulation entry point |
 | [motoneuron](motoneuron) / [runtime/data](runtime/data) | Public interface and signed six-topic runtime inputs |
 | [run_demo.py](run_demo.py) | Retained 0.7.0 simulation entry point |
 | [data/neuron-model](data/neuron-model) | Integrated interface and state layout |

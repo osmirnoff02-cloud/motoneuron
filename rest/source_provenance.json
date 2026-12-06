@@ -1,0 +1,2210 @@
+{
+  "author": "codex",
+  "date": "2026-12-06",
+  "scientific_model": "REST-FIX-005",
+  "sources": [
+    {
+      "source": "data/2026-12-02-rest-review/launch_rest_codex.py",
+      "source_sha256": "e97f17ce18a8c7bf37deeee9cac7d5acb6701c22a05a383ec7df68e34d9a30c2",
+      "public": "rest_runtime/data/2026-12-02-rest-review/launch_rest.py",
+      "public_sha256": "4e7cd194784dac9e7c633dfd758612f5ec317317c34c32ecb53768e32d08ed94",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-01-rest-driver/storage_codex.py",
+      "source_sha256": "ef669fd0291e504d854f06117c0a756fa97a40129b0d52cd34ff0af9b6e07d15",
+      "public": "rest_runtime/data/2026-12-01-rest-driver/storage.py",
+      "public_sha256": "e7b5894d2b62879b9a397df4245d67363ac014c378ab76d353b6845d080515a5",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-02-rest-review/run_rest_v2_codex.py",
+      "source_sha256": "0b97c3e14f359e1e16b685e80ea61b178f4cabd8fd56850c228a2e400876bf1c",
+      "public": "rest_runtime/data/2026-12-02-rest-review/run_rest_v2.py",
+      "public_sha256": "e5447d030292889713d8678025a32aa4592e178a1105e7e8fd886ba2d65ff0e2",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-02-rest-review/jacobian_codex.py",
+      "source_sha256": "ec2caa3c4ac1cf1dcab0a948d0697d35383a30e159c086977b31acea169b061f",
+      "public": "rest_runtime/data/2026-12-02-rest-review/jacobian.py",
+      "public_sha256": "ec2caa3c4ac1cf1dcab0a948d0697d35383a30e159c086977b31acea169b061f",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-02-rest-review/run_candidate_codex.py",
+      "source_sha256": "e0ff09178fef450c606d160df7bc5d26fa6c062951475848a18c4fd4371d6708",
+      "public": "rest_runtime/data/2026-12-02-rest-review/run_candidate.py",
+      "public_sha256": "b9f608fea237754702ad29a108a6828a27e56230c3650d0cee54562bf85915a2",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/neuron-model/model_contracts_codex.py",
+      "source_sha256": "1d7ce0fb57dc878d2cfa0533bc18a67aa6a0f0fd968d8f036efc7ba08bb0c728",
+      "public": "rest_runtime/data/neuron-model/model_contracts.py",
+      "public_sha256": "7a85e98c9cc77449f7d74a05aceeb8902ad51a278c62c5696d2155cb9972d08f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-30-fornasiero-model-integration/run_host_codex.py",
+      "source_sha256": "62e9e8d8c4f2f1e4c2a4c6f4161df190ddd2b213f45784a014e226bde1eddd93",
+      "public": "rest_runtime/data/2026-11-30-fornasiero-model-integration/run_host.py",
+      "public_sha256": "66e6b62ee5f1e1793e1d770cf0b0bad133f5953a5fdb565cd012667561b086a2",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-11-28-redox-integration/runtime_codex.py",
+      "source_sha256": "4621dd7482a51ba4eb41e6a5a524cb1ee284bd019d20ddb29908da9fb83b84ba",
+      "public": "rest_runtime/data/2026-11-28-redox-integration/runtime.py",
+      "public_sha256": "af50b91df9e5a5f0b15cab2b3a09f97020e54f2a66cd2f88accd71420602f750",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-11-15-carbon-coupling/runtime_codex.py",
+      "source_sha256": "f21e72ae4733de8e90942653a82cadbfad04c14efe590aed51c32314de1bb3b9",
+      "public": "rest_runtime/data/2026-11-15-carbon-coupling/runtime.py",
+      "public_sha256": "7ba5734749262fe440f6d3ecc3a77c4739daa17e2d9b9bfe7938d6aab35c7b2a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-carbon-coupling/coupling_codex.py",
+      "source_sha256": "4e7961001474412cd2d28965bbd28a14c3d636b3849f1337876001df760034a2",
+      "public": "rest_runtime/data/2026-11-15-carbon-coupling/coupling.py",
+      "public_sha256": "79daf856cae4507802600790bcb068e5bfdee097279b1f429de726cfa103774b",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-carbon-coupling/hkgly_candidate_codex.py",
+      "source_sha256": "0d45a58880e196cf5a30419c1564738163f060552c1e7cd32a73bfbb7dc47342",
+      "public": "rest_runtime/data/2026-11-15-carbon-coupling/hkgly_candidate.py",
+      "public_sha256": "587f6034975f86e811829a44185958c4dda6d345e8d92b4112f4d0c6f26ddffb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-aa-gsh-nadph/supply_codex.py",
+      "source_sha256": "68be5d55867713a799d311459009fe96576d0e8fea75589d5b08b6d4e3b66581",
+      "public": "rest_runtime/data/2026-11-15-aa-gsh-nadph/supply.py",
+      "public_sha256": "e88d9d2251a76194f38ad767cbec17b5c2be9072acaf6bd2dd953fd9155417a0",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-shared-redox-budget/shared_budget_codex.py",
+      "source_sha256": "c6380ebe4098ea7261f6e91cfd4ddaf942bfa505d3ce55fbc0b0148cc626df3c",
+      "public": "rest_runtime/data/2026-11-15-shared-redox-budget/shared_budget.py",
+      "public_sha256": "1d0c771686bc681eb8f0dab9358ca5642c93954640ee57bfb03dd459128829b1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-peroxide/coupled_redox_claude.py",
+      "source_sha256": "cafb349b98276391dc44ecaa3aa248d10d1b30b5408eab737a01978ec90653ed",
+      "public": "rest_runtime/data/2026-11-14-peroxide/coupled_redox.py",
+      "public_sha256": "4134483ec9e9a905e515355b2c169f834702bcf1c35e25f12a7e60ef99289aef",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-lipid-redox/lipid_redox_claude.py",
+      "source_sha256": "c53737f4252d651e970cee809c617c27c50d64e89ac9bcf16525298fc2bb992d",
+      "public": "rest_runtime/data/2026-11-14-lipid-redox/lipid_redox.py",
+      "public_sha256": "c53737f4252d651e970cee809c617c27c50d64e89ac9bcf16525298fc2bb992d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-peroxide/peroxide_claude.py",
+      "source_sha256": "de306d5a4a9b4951608e6a481f1b917ba10769c208231cd725f22a2fb15e3367",
+      "public": "rest_runtime/data/2026-11-14-peroxide/peroxide.py",
+      "public_sha256": "9bc5ef872e9f49e7deaa070fdeb93cc097062e85d629a2f58bd3f5280cb139c3",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-nadph-supply/nadph_supply_claude.py",
+      "source_sha256": "6b81bb7afc4c2cfc5c7b74bf18676619e8a1efe45bc7c48aed54501b0e6f0df8",
+      "public": "rest_runtime/data/2026-11-14-nadph-supply/nadph_supply.py",
+      "public_sha256": "6b81bb7afc4c2cfc5c7b74bf18676619e8a1efe45bc7c48aed54501b0e6f0df8",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-donor-carbon/carbon_codex.py",
+      "source_sha256": "fe2ba98447c2395f8feecbbc50aa36a4698b42805a0310922db4046a9ff78359",
+      "public": "rest_runtime/data/2026-11-15-donor-carbon/carbon.py",
+      "public_sha256": "7d919c57370290fb7f6a6d81275a9ce43007f428e17d2c9a09e14a29565b8817",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-aa-gsh-nadph/run_codex.py",
+      "source_sha256": "b76c034c1c0b8a5eea0c5319f3e86a9ed41accbe82d5c731824e7f6c3a55414a",
+      "public": "rest_runtime/data/2026-11-15-aa-gsh-nadph/run.py",
+      "public_sha256": "c1d639668d74b6dad0d020db2db45470a167b853d02f147dadaf1eaa9b5154a4",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-shared-redox-budget/run_codex.py",
+      "source_sha256": "be95dba908944b6c391fae2cda11d6b1c4e53cc643f4cc8624694ee76f4f4b44",
+      "public": "rest_runtime/data/2026-11-15-shared-redox-budget/run.py",
+      "public_sha256": "b22b6c375d2e6a84bcaaf3438b07ffe8829c69cfa9f3a5c0dc81d5e73cbac9e7",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-gap43-compensation/run_codex.py",
+      "source_sha256": "82022eedd2c368810c55cb574dba5773ed01dba03505d19742fef38911917ae3",
+      "public": "rest_runtime/data/2026-11-14-gap43-compensation/run.py",
+      "public_sha256": "af0102166c2339fe7294ef858e5e0d03dc390a5f45b7e4887efbbcdc6cd3f496",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-prepared-loads-gap43/run_codex.py",
+      "source_sha256": "60021703602df470d1534b79328c04557c7ba3070cc44096d70a09ad4bccfe7a",
+      "public": "rest_runtime/data/2026-11-14-prepared-loads-gap43/run.py",
+      "public_sha256": "eb79930f3f86bffd8b4426c49ae5c23085f51d59599827806bc7abd78a5694ce",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-ribosome-gap43-balance/run_codex.py",
+      "source_sha256": "6638234559dedfc41369952f4b6b80a7328dabb3f0c6bb5d3344e1219b00b756",
+      "public": "rest_runtime/data/2026-11-14-ribosome-gap43-balance/run.py",
+      "public_sha256": "a7a22dc29e17470c9a9f3ddd788bc358878e1c8565b1496f520e9fa457b54e52",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-acid-coupling/run_codex.py",
+      "source_sha256": "6b133719006badb733e374814877ce9ecced6bd33e47bc0cfbcf4862125f78e9",
+      "public": "rest_runtime/data/2026-11-14-acid-coupling/run.py",
+      "public_sha256": "530fe2b914603f0105d1fc3eb7b732e0c3692a6ad37a297d6ca650b19e6defbf",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-13-joint-kcnq-pump-v2/full_codex.py",
+      "source_sha256": "6a8531aa2bf16942902f3fd1a7621866f83c05b508d34b6efabe04665cd3d826",
+      "public": "rest_runtime/data/2026-11-13-joint-kcnq-pump-v2/full.py",
+      "public_sha256": "a1252bb054fe2876168478b78a4b4a8289c10961491255477e2326afbf85b62f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-13-joint-kcnq-pump-v2/capture_codex.py",
+      "source_sha256": "525ee5bb77742aeb3d3837d8f697e4db4c8ec5d5d5a8ecc2850f4b594a9303d2",
+      "public": "rest_runtime/data/2026-11-13-joint-kcnq-pump-v2/capture.py",
+      "public_sha256": "48aa1ebca9444e183b78f052ec07a590f41c38f6e6da21a31901a2a0792e3c0e",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-13-coupled-assumption-validation/run_codex.py",
+      "source_sha256": "a7323ad74c9e8e6dccf6e41f820089c4ffd2f225bd97522a0f1742f66352dcf6",
+      "public": "rest_runtime/data/2026-11-13-coupled-assumption-validation/run.py",
+      "public_sha256": "d744c9194840328db5f1a24b9e789d37d8b11cc771b43205cf372c416571a8f4",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-13-coupled-assumption-validation/scenarios_codex.py",
+      "source_sha256": "94d70357ae3d3db5698bcdc655841fc05040fa66a006073345b9bae3181c598e",
+      "public": "rest_runtime/data/2026-11-13-coupled-assumption-validation/scenarios.py",
+      "public_sha256": "94d70357ae3d3db5698bcdc655841fc05040fa66a006073345b9bae3181c598e",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-kcnq-passive/run_codex.py",
+      "source_sha256": "5ba1f38414745b9d59d48639123f991efd8552c63a01260e3176284b66eaa878",
+      "public": "rest_runtime/data/2026-11-11-kcnq-passive/run.py",
+      "public_sha256": "53774811f6339f30bc468dcce0d5309857f61eef133041d9933c8f39ad564052",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-joint-baseline-calibration/run_codex.py",
+      "source_sha256": "94700bd62c2d8caeac2d30af9d4ee7564d231dcee2b6f5e8bfa5458c7cbf1685",
+      "public": "rest_runtime/data/2026-11-04-joint-baseline-calibration/run.py",
+      "public_sha256": "1c92fa86bd86b327aa212540d40208a48a5994e73592854be02a2c615142b155",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-endolysosome-integration/adapter_codex.py",
+      "source_sha256": "1815e91741387e3f7fe4cbee1803d0eaf5a6e8bba6888c8baac9a7ea1034e160",
+      "public": "rest_runtime/data/2026-11-28-endolysosome-integration/adapter.py",
+      "public_sha256": "618af68978d94bb4163bad6f28260a723b7ed12e9a3efb76553a9fa7e6414e32",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-endolysosome-N1113-v3/endolysosome_v3_claude.py",
+      "source_sha256": "ad5643fe783d44cc1a91e5466f045734712c8df40e318035ce49538a38ee297f",
+      "public": "rest_runtime/data/2026-11-28-endolysosome-N1113-v3/endolysosome_v3.py",
+      "public_sha256": "9f0f1eb78d828ebaed77483abee4d9c158a02cf6bcc0ac9f6231742bfab00260",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-endolysosome-N1113-v3/branch_v3_claude.py",
+      "source_sha256": "8dc60c48b203bee038242828fdebbe770504ab0b279917aad6ce3994a4b07743",
+      "public": "rest_runtime/data/2026-11-28-endolysosome-N1113-v3/branch_v3.py",
+      "public_sha256": "990dc865c50415875b54cdb5175f37079c6101d289f9befcf72d2325be4d2f27",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-lysosome-acceptance/adapter_codex.py",
+      "source_sha256": "c50a12de46f9f97d4e3ad98516527b69264ced8bd80cc6c32371219d665ca2d3",
+      "public": "rest_runtime/data/2026-11-28-lysosome-acceptance/adapter.py",
+      "public_sha256": "561052ff67be4c965db2406d12e35c0d9aec5a385eac4615fb5809affd4ad794",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-lysosome-N1111-fixes/lysosome_branch_v2_claude.py",
+      "source_sha256": "7429b39e5e5d4f2e3bc8378ef99a54c7be94be9ee8b46a56c6524ad746b8fe2f",
+      "public": "rest_runtime/data/2026-11-28-lysosome-N1111-fixes/lysosome_branch_v2.py",
+      "public_sha256": "6ec086a11f5fef7297f31e63fceade2e1228dd314a753dd624e5d9ae99143915",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-24-lysosome-core/lysosome_core_claude.py",
+      "source_sha256": "0f5e42ded1507b424a0af7462cf7bac0255d7104bba98157a9615efd967d7d94",
+      "public": "rest_runtime/data/2026-11-24-lysosome-core/lysosome_core.py",
+      "public_sha256": "ed468cc40512cf501c4036a20422ee2493808a99e92a08458c670b50d1225e87",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-29-branched-transport-v25/transport_codex.py",
+      "source_sha256": "5949fcd35b924ab5a2588994cea948b9b0f9ef687389d145b5d99e235b3666a1",
+      "public": "rest_runtime/data/2026-11-29-branched-transport-v25/transport.py",
+      "public_sha256": "c07d3a72cfd0c58cfb14d7bb722ea58a0f3f7c4e61f9ec70bcf8583be0c02717",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-ion-pump-papers/ion_references_codex.py",
+      "source_sha256": "ac83899d7b4014bd5665b6865310b4c848bbdc20a26dfd689cd3465e94354fa6",
+      "public": "rest_runtime/data/2026-11-03-ion-pump-papers/ion_references.py",
+      "public_sha256": "e49469cdd7c0273afd4105ee4a053021f7523610056ad3a28fca5fa3c760e559",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/neuron-model/evidence_extensions_codex.py",
+      "source_sha256": "dc634a64ad7f8885b7db0f01e0886f8f6d3bd1dd4abd9db450810636b5a8ab5f",
+      "public": "rest_runtime/data/neuron-model/evidence_extensions.py",
+      "public_sha256": "dc634a64ad7f8885b7db0f01e0886f8f6d3bd1dd4abd9db450810636b5a8ab5f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-nucleus-ribosome/nucleus_ribosome_codex.py",
+      "source_sha256": "b7803531ecd1be603fb874867f50de1c0d98a4d990007890dadce85a8288fdd2",
+      "public": "rest_runtime/data/2026-10-30-nucleus-ribosome/nucleus_ribosome.py",
+      "public_sha256": "6bc24c4fafd649226f02353419277426e44cd5df87b08733bde3ca742f311e3e",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-nuclear-targets-cycle/nuclear_cycle_codex.py",
+      "source_sha256": "3a81f786f148584326d7ead9f3ab3aba618533b9ace610f3b247558e7c5a0107",
+      "public": "rest_runtime/data/2026-10-30-nuclear-targets-cycle/nuclear_cycle.py",
+      "public_sha256": "8d0a225ab3b12ada5757693de007654e7c8348cf1ab5d5af05d0b8295b854ee3",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-24-kcnq2-transport/transport_codex.py",
+      "source_sha256": "d3aa278f2e61272ed7db1b838dd1c447725492fab2aa4390d98e37955bd5c66d",
+      "public": "rest_runtime/data/2026-10-24-kcnq2-transport/transport.py",
+      "public_sha256": "d3aa278f2e61272ed7db1b838dd1c447725492fab2aa4390d98e37955bd5c66d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-ribosome-biogenesis/biogenesis_codex.py",
+      "source_sha256": "74967a9d5a37b619ca251a34b4aac70ee3e3203886f180d85da8bd0932466893",
+      "public": "rest_runtime/data/2026-10-30-ribosome-biogenesis/biogenesis.py",
+      "public_sha256": "5b7c3328a6e4e4f678ee269354a014263fe277d86c9d59da661c2dd5091bbb23",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-shared-translation/shared_translation_codex.py",
+      "source_sha256": "65f40729aa75315cdd42cf04f9274e047f94666c40f285754db921e5e4306208",
+      "public": "rest_runtime/data/2026-10-30-shared-translation/shared_translation.py",
+      "public_sha256": "8a6772b2331a011722d0e4b16698a6b5e65e9c809cd2bad4b9bdbff4c2216bd0",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-watt-liu-kiehn/source_extensions_codex.py",
+      "source_sha256": "ddcee17df87573216e2490f5d6771f1902591508462883144e5436d62c03cefc",
+      "public": "rest_runtime/data/2026-10-25-watt-liu-kiehn/source_extensions.py",
+      "public_sha256": "ddcee17df87573216e2490f5d6771f1902591508462883144e5436d62c03cefc",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-gerencser-fret/fret_bridge_codex.py",
+      "source_sha256": "c2559d4eeda0c529245f1e72633a75d76b9b0044c7549f779743a93155ece2ac",
+      "public": "rest_runtime/data/2026-10-25-gerencser-fret/fret_bridge.py",
+      "public_sha256": "740aa5b8b2f7532643a99c5d7ed187d25aca1e16c28b65ac6ec969aea2b2c5a2",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-gerencser-field-model/field_observer_codex.py",
+      "source_sha256": "adb638c245898bde399a9d55cfcf32e12c6bc3392007dd346a8b89a4a1ba663b",
+      "public": "rest_runtime/data/2026-10-25-gerencser-field-model/field_observer.py",
+      "public_sha256": "1cb8d387805f8e4cf99b2a74ccdd994777be8ff32e3373caf68616513dd4d1d4",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-rna-kcnq2-pmca2-model/rna_effectors_codex.py",
+      "source_sha256": "4b1c8aeaca8e2f697e2a42259396674006812e1b32cb662038e202c524c9cff6",
+      "public": "rest_runtime/data/2026-10-25-rna-kcnq2-pmca2-model/rna_effectors.py",
+      "public_sha256": "1282909ac2d0ab9983c7e0bf487bc426abca375c1025806af90464fe49b7fe7e",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-pmca-memory-model/pmca_memory_codex.py",
+      "source_sha256": "a03f40112e4d2f1d3855dbb9c7ae67052a2a92242cb3379a9d017690fc7ad5b9",
+      "public": "rest_runtime/data/2026-10-25-pmca-memory-model/pmca_memory.py",
+      "public_sha256": "5b2567699b7ac27690970b92bab9af1cf2e7b5a19164d8f4a1f2c4ef7d15728a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-pmca-geometry-model/surface_pmca_codex.py",
+      "source_sha256": "63120ad82bca7465d2934fb2d3ec5d7ff937a47d4d9de975e5920b158aa90864",
+      "public": "rest_runtime/data/2026-10-25-pmca-geometry-model/surface_pmca.py",
+      "public_sha256": "5eb719f11a8a25a5b1a68a86fc0e14e519ae6f31f9f6411d22cce348baf259f8",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-24-atp-calcium-feedback/energy_parameters_codex.py",
+      "source_sha256": "ea1186c9a4ed9c3be144eb894216b47032e3ec152ad8c557471419e88aa56a5d",
+      "public": "rest_runtime/data/2026-10-24-atp-calcium-feedback/energy_parameters.py",
+      "public_sha256": "ea1186c9a4ed9c3be144eb894216b47032e3ec152ad8c557471419e88aa56a5d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-pmca-geometry-model/bk_protocol_codex.py",
+      "source_sha256": "60dce0f1e6925bc085f5243aaee6438227df49cb3ac8a5d793f351f8faff1ab8",
+      "public": "rest_runtime/data/2026-10-25-pmca-geometry-model/bk_protocol.py",
+      "public_sha256": "bc93df7fc0b684cdbf3f9a8f1fa5ed7d674539128f5aba4e6bb9514ccf5f94de",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-pmca-memory-model/bk_observer_codex.py",
+      "source_sha256": "eba5edda0f5a3555987673586bea2216c3dcde70ebd298dcc2b9d1d56f48d266",
+      "public": "rest_runtime/data/2026-10-25-pmca-memory-model/bk_observer.py",
+      "public_sha256": "eba5edda0f5a3555987673586bea2216c3dcde70ebd298dcc2b9d1d56f48d266",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-pmca-spatial-model/spatial_pmca_codex.py",
+      "source_sha256": "ee9ad2fa30e651c9db84845d6bb8d4d98a8c7d6264e2fa96dd4322b34a74e234",
+      "public": "rest_runtime/data/2026-10-25-pmca-spatial-model/spatial_pmca.py",
+      "public_sha256": "5ee8da6146dad78187f27a661c19a8b8838d745bc39b590d7e141a861f81b125",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-pmca-memory-model/long_pmca_codex.py",
+      "source_sha256": "163097af7a78ccbfbcda522a7d590065f447937ebc8d52f95fb7893285b22ad9",
+      "public": "rest_runtime/data/2026-10-25-pmca-memory-model/long_pmca.py",
+      "public_sha256": "4af6c75041b9957a8b611f8f212d8a18aa4ad55fd09b1f9848a1f23fc0cd22bc",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-24-ncoa4-transport-update/model_api_codex.py",
+      "source_sha256": "eb2551717adb95467bb91f516081926b384e38f455e8c2c114ca46cafe1ecf1f",
+      "public": "rest_runtime/data/2026-10-24-ncoa4-transport-update/model_api.py",
+      "public_sha256": "b6b30887a4d7292bd6c36703937518ac7829799c5cfc79a77c2261614c2efa71",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-iron-neuron-network/model_api_codex.py",
+      "source_sha256": "be4d895ef521e1ee6bc9548a6735caa6cb581027fa423d0d54e3e102c34a9dc0",
+      "public": "rest_runtime/data/2026-10-23-iron-neuron-network/model_api.py",
+      "public_sha256": "c3b274bf8a8f17d10117122daf5289b1d3d8f32d1aa3b2a3e204436990a04ddd",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-pkn-organelle-network/model_api_codex.py",
+      "source_sha256": "14fed1b9631928e62069d3180e34fec3eb2713ba3174e0d3a51c692cc573e3ac",
+      "public": "rest_runtime/data/2026-10-23-pkn-organelle-network/model_api.py",
+      "public_sha256": "ee95de85958f001ab515b511613db1ee6c7bb0bba67f6c97905741e965915e4f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-ling-ayala-supplement/model_api_codex.py",
+      "source_sha256": "7379a549239c93d2f0ca662f1ee1319975d5b597d1b8e1cbf6ed54b83177106a",
+      "public": "rest_runtime/data/2026-10-23-ling-ayala-supplement/model_api.py",
+      "public_sha256": "f713799a89fc4372eb6b6072c7e87318b6264c9ba3ae0b64309345f7825b20bf",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-ling-ayala-synthesis/model_api_codex.py",
+      "source_sha256": "a61ccd6873f6414751ba1067ef3c21d57cd5fa2de62447723794054f072a107f",
+      "public": "rest_runtime/data/2026-10-23-ling-ayala-synthesis/model_api.py",
+      "public_sha256": "4ecca8e6f38c6d700e92eb54ec39c27fac1fe0c2e5ab2b59f2adf3fdb6b91070",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-tdp-homeostasis/model_api_codex.py",
+      "source_sha256": "4a45317c83d607f7b085d9ff7bf9bb1ac033c6e68aee42b9006af34ce27e906e",
+      "public": "rest_runtime/data/2026-10-23-tdp-homeostasis/model_api.py",
+      "public_sha256": "dc6eb74908e1b6ad74e6709400dfc3ead3a83df8e24e5e470a5d9ca4a63d9167",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-tdp-aggregation-chain/model_api_codex.py",
+      "source_sha256": "41312b745a5789ac57e3ccbef8ff6d90c2ada8de8489d0dde68e3c6ff29c5135",
+      "public": "rest_runtime/data/2026-10-23-tdp-aggregation-chain/model_api.py",
+      "public_sha256": "4a0582697e675cf471be976cba778b7605cf8242fb4d8061a1e3af09cb193c98",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-calpain-seven-papers/model_api_codex.py",
+      "source_sha256": "4f6522a92454fbbd3f436ed8eaf25310c46a607412529178ed228200948f9e1a",
+      "public": "rest_runtime/data/2026-10-23-calpain-seven-papers/model_api.py",
+      "public_sha256": "7ce93f66b0fe1046e728de2fe6a9a46dc7149f66a0c535e46a55f41fc5d59297",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-calpain-reactivation/model_api_codex.py",
+      "source_sha256": "ab4df1ffbd86bd43f626a944ac67736728537b73eb22bb48f70ec7e11e2a0234",
+      "public": "rest_runtime/data/2026-10-23-calpain-reactivation/model_api.py",
+      "public_sha256": "764ac3254e8a9cb9de57b8c401038fba183f4fd9309a7d7a38082663fef6417e",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-long-calcium-memory/model_api_codex.py",
+      "source_sha256": "262420135ffe4f7cca4e7923f0a7864365fa2c3f1fd5edb257e0f68fad4c2fe6",
+      "public": "rest_runtime/data/2026-10-23-long-calcium-memory/model_api.py",
+      "public_sha256": "68ac38f08ec171dfd3f23b2075331ef1ca2e4ab8a9ac64b658b5554da054af20",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-library-functional-update/model_api_codex.py",
+      "source_sha256": "b892091494c5607ca6a44f285c2e87089a29f8c1d7b4b82c2196ae19025a114c",
+      "public": "rest_runtime/data/2026-10-23-library-functional-update/model_api.py",
+      "public_sha256": "65e0ca65ae4aec278f6feebee6a92f21048387f2f1d420b8feb7c53f4aa4547e",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-yamashita-phospho/model_api_codex.py",
+      "source_sha256": "a93b25fee0622f968bf1391eff05ed913472be71157cc9737aa104314ce44e4a",
+      "public": "rest_runtime/data/2026-10-23-yamashita-phospho/model_api.py",
+      "public_sha256": "0929eb29fd2f1e899d1acff7777f6443a54767156780ea66cb8ffd0931e67090",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-six-papers-calpain-stmn2/model_api_codex.py",
+      "source_sha256": "49084c3368082d7927357195a300238b677836affaa5dbd5994a729007b36cf3",
+      "public": "rest_runtime/data/2026-10-23-six-papers-calpain-stmn2/model_api.py",
+      "public_sha256": "40f0d452f6fa9a64a1e54b835ee7dabf3f5bd9d91e5be796506f96a21ad053f1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-23-chou-cascella-supplement/model_api_codex.py",
+      "source_sha256": "740f9ca0c5b47e25fbb7c05d4d27edb532e97c185e634467c279723a7891998e",
+      "public": "rest_runtime/data/2026-10-23-chou-cascella-supplement/model_api.py",
+      "public_sha256": "3923f7e644a02a63006825ae5c3e43e30c3f0e537dc5291fc2efa5a2a467103a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-21-integrated-adar2-stmn2/model_api_codex.py",
+      "source_sha256": "df41f37911f2e196e764956f572d2565e565e10d4dafd697eb53ea6198f850e8",
+      "public": "rest_runtime/data/2026-10-21-integrated-adar2-stmn2/model_api.py",
+      "public_sha256": "bf6b093507f95094ec2af75e3efbbd4a0a7f8336c63a1129bc6c93a34ac20387",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-21-cascella-cast-source-update/model_api_codex.py",
+      "source_sha256": "be4150c268b9ef0beb12ac03ad57a2d4081a8ec285abb1171d5bf7501ea55bb9",
+      "public": "rest_runtime/data/2026-10-21-cascella-cast-source-update/model_api.py",
+      "public_sha256": "6549b1afbbe5db3845cdbe0f671a956fc71836623842f7fab8ce7271f7e582cb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-21-protease-memory-clearance/model_api_codex.py",
+      "source_sha256": "5065b1eb0b06b57ddaf79e38fd6365153887de0b420b8c15091f42b6f907e393",
+      "public": "rest_runtime/data/2026-10-21-protease-memory-clearance/model_api.py",
+      "public_sha256": "6831158f3012dc059e95c55b4a5aec23f0354e3e4c9a6b59553d755e5870e770",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-21-chan-stmn2-neurite/model_api_codex.py",
+      "source_sha256": "13dcb60449bb0c024774283a432698cfd9942b78c734d9842ff4cbab6cbfb5ba",
+      "public": "rest_runtime/data/2026-10-21-chan-stmn2-neurite/model_api.py",
+      "public_sha256": "f07d86b23fc66d52e13ac4d8bad1805c5446feb5129de80aeea0ee960d1100b7",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-21-tdp-transport-clearance/model_api_codex.py",
+      "source_sha256": "c4d2f00ab6802fb216e1ef6e873f1d5f1d31c116ed16b4ae0f91669243c327cc",
+      "public": "rest_runtime/data/2026-10-21-tdp-transport-clearance/model_api.py",
+      "public_sha256": "1ae0d5d3b410c31dc7a2b63144c7a9993cbd831857e9674034dd1f8c44f34359",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-21-calcium-protease-update/model_api_codex.py",
+      "source_sha256": "18d0a158f6f372d6f941b1fb15326079765ffe514da0224cada4e65bbf1fb2b7",
+      "public": "rest_runtime/data/2026-10-21-calcium-protease-update/model_api.py",
+      "public_sha256": "13dbb5564edfa017af6dbadaa05ef5878775f3d40c555359b45ec721c0de4590",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-21-spectrin-tdp-state-update/model_api_codex.py",
+      "source_sha256": "aef20928984a190ec73e2a6445bc45856946f8622255ad509ce888b63c7dc72a",
+      "public": "rest_runtime/data/2026-10-21-spectrin-tdp-state-update/model_api.py",
+      "public_sha256": "f04aa9db03ea11929131467394b24c4db8bbc4f6ef2309131e93f1677f0f0fe0",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-20-substrate-model-update/model_api_codex.py",
+      "source_sha256": "1072a352ac96f43f5b87acfaf0763d15cfae7f5b7b6c38e4084c9d3a256d0563",
+      "public": "rest_runtime/data/2026-10-20-substrate-model-update/model_api.py",
+      "public_sha256": "37c74f6b8a1c44849b0143168031af73d3ed55f23a1207f9d502116dd22290c3",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-20-coupled-calpain-tdp/model_api_codex.py",
+      "source_sha256": "16e8c39047dc1f53958a8410f8688ba15ff634f9e23b04927eb68254a1b2accf",
+      "public": "rest_runtime/data/2026-10-20-coupled-calpain-tdp/model_api.py",
+      "public_sha256": "552993b463478469ba48731615b118be584e5d6b3fae25e09a4a0bce09b83d29",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-20-coupled-ampa-calcium-spikes/model_api_codex.py",
+      "source_sha256": "ca3053f80dea42cd2a21bf6f2a3cb1b8d03aecd5d1d41ebc2b5e534253c8f852",
+      "public": "rest_runtime/data/2026-10-20-coupled-ampa-calcium-spikes/model_api.py",
+      "public_sha256": "846a5d0b7c9fc07926422b4016a7d160392569d107cdb15aa12ea207641664b7",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-20-ampa-current-permeability/model_api_codex.py",
+      "source_sha256": "42d63a72c827459ea2b373dc62c17a470a77bde131b3f2ec5cff1690706f05c4",
+      "public": "rest_runtime/data/2026-10-20-ampa-current-permeability/model_api.py",
+      "public_sha256": "9c6a22d0d15bcd10d46eab1c6368b57e4c2a6704fb4e324f53f0fa77afc7c216",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-adar2-qr-calibration/model_api_codex.py",
+      "source_sha256": "64aea3fa3175ed34ddff303daeff931399ecefd04f10f14dfedd20764a651423",
+      "public": "rest_runtime/data/2026-10-19-adar2-qr-calibration/model_api.py",
+      "public_sha256": "9255dbcbe36d681d0ceb93a1128bc5bd9ad0df5a27afce1d6531f504739d4482",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-adar2-ampa-chain/model_api_codex.py",
+      "source_sha256": "cdf4518fd66e5bc48556a94abc062e6dc6baad0370e4e0a9325fc49698fdb9d1",
+      "public": "rest_runtime/data/2026-10-19-adar2-ampa-chain/model_api.py",
+      "public_sha256": "082b70617f75d5567eafd9df932af350cb200233f1b4f5d06d1d3e34969e4fc1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-source-model-update/model_api_codex.py",
+      "source_sha256": "e17ae211fa9b01928671a88b85cd8ebe4f3122f5616eac31f3963d4997a06042",
+      "public": "rest_runtime/data/2026-10-19-source-model-update/model_api.py",
+      "public_sha256": "a58edad9d91254a0f387fa80defa5e45ac1d40b9d7c9978504d4c5259e98e554",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-equal-calcium-load/model_api_codex.py",
+      "source_sha256": "1891688e09e67b430ff6e99fa07cea77b5938fbb5a3991e9c75c6164f91c8e65",
+      "public": "rest_runtime/data/2026-10-19-equal-calcium-load/model_api.py",
+      "public_sha256": "1451611376133cb38d144a1d6fdaa334510f49f1072816106b0c7e6f1d811ede",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-equal-calcium-load/equal_load_codex.py",
+      "source_sha256": "f51afbad19e2ff32a51b938d05ebfd9ae09a61582439212443c3ec87f1dca954",
+      "public": "rest_runtime/data/2026-10-19-equal-calcium-load/equal_load.py",
+      "public_sha256": "d2420164b650a9f840a54360be80d4b46c768e811b33b22885828d8ee36b768e",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-calpain-tdp-scenarios/calpain_tdp_codex.py",
+      "source_sha256": "2f391d9b7fe21c567c80f4aa44abbdfdbf1487e17950d49083673f4b2093e450",
+      "public": "rest_runtime/data/2026-10-19-calpain-tdp-scenarios/calpain_tdp.py",
+      "public_sha256": "2f391d9b7fe21c567c80f4aa44abbdfdbf1487e17950d49083673f4b2093e450",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-calcium-buffer-calibration/calcium_calibration_codex.py",
+      "source_sha256": "ac5252a166fe1854f6f93bbb13b6e1e9b528122a5bd737fcbb348257f7a2471a",
+      "public": "rest_runtime/data/2026-10-19-calcium-buffer-calibration/calcium_calibration.py",
+      "public_sha256": "ac5252a166fe1854f6f93bbb13b6e1e9b528122a5bd737fcbb348257f7a2471a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-calpain-tdp-scenarios/model_api_codex.py",
+      "source_sha256": "6b8a7618da1e9cc51b4b8367ece202ceb382ebeb67d4198db5ad0b8c5b951eac",
+      "public": "rest_runtime/data/2026-10-19-calpain-tdp-scenarios/model_api.py",
+      "public_sha256": "c20cba77a9265296b56d4ae87179adf7d39bdd14d0e5eefbf061651f38b59e0a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-electrical-recovery-refinement/model_api_codex.py",
+      "source_sha256": "8b0b52464db1fc41d213c969d2bf6d469aef5623dc5d73e4af48fb285c22c772",
+      "public": "rest_runtime/data/2026-10-19-electrical-recovery-refinement/model_api.py",
+      "public_sha256": "5778a2389a265f1102b4048c847c43fd631c0023c7d1913305710a1f14ed1a88",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-recovery-protocols/model_api_codex.py",
+      "source_sha256": "c0857168b6de9f104812b72e27ec6a262ba5b362d8f40d17ec8f061548ce765d",
+      "public": "rest_runtime/data/2026-10-19-recovery-protocols/model_api.py",
+      "public_sha256": "75cad9339f38a8cca4ada1af3093d53b60f7638b0de5b18079dd903d33d29a1a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-recovery-protocols/recovery_model_codex.py",
+      "source_sha256": "16e87a65032cfba14f35f2ddea16e2415f493baa52b62167af66ba41c859c45f",
+      "public": "rest_runtime/data/2026-10-19-recovery-protocols/recovery_model.py",
+      "public_sha256": "c0a100e14c13fdcde0fd652a0d4ee3661142117a6933e94eed64b012eb4d0dbc",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-14-ipsc-electrical-multisource/neuron_replay_codex.py",
+      "source_sha256": "5325d5ed2761d535edc2b6363b48f67b935a74cde86dfb588eb92768cabeec65",
+      "public": "rest_runtime/data/2026-10-14-ipsc-electrical-multisource/neuron_replay.py",
+      "public_sha256": "9c39fb3382bb4e9243fc600badb32bbdc9c8158243d2cd3cbe9259c4ee3acf8f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-14-ipsc-electrical-multisource/electrical_model_codex.py",
+      "source_sha256": "ff142eebe75daaf8ae5803334a972281d91983497dc7cc1f526e615822e3354c",
+      "public": "rest_runtime/data/2026-10-14-ipsc-electrical-multisource/electrical_model.py",
+      "public_sha256": "bc5c7ed8f10f8e818272a937ea90d8d168fe9e8d91ecbaab31291f3853621354",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-14-healthy-ipsc-electrical/targets-frozen_codex.json",
+      "source_sha256": "e3dd464e5e71094613d9a2e500790a27e6b0fac02c42171fd78cfec89483c0c4",
+      "public": "rest_runtime/data/2026-10-14-healthy-ipsc-electrical/targets-frozen.json",
+      "public_sha256": "e3dd464e5e71094613d9a2e500790a27e6b0fac02c42171fd78cfec89483c0c4",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-recovery-protocols/er_exchange_codex.py",
+      "source_sha256": "ec904d8e870a9b25b1b2d690f84052bc88fbbfa86cc0ad39343c6637990870cb",
+      "public": "rest_runtime/data/2026-10-19-recovery-protocols/er_exchange.py",
+      "public_sha256": "ec904d8e870a9b25b1b2d690f84052bc88fbbfa86cc0ad39343c6637990870cb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-calcium-buffer-calibration/model_api_codex.py",
+      "source_sha256": "6f7cfa6265d660485f4816cac5a5686bf5967ceccd0c5d9d0243d426af6011c6",
+      "public": "rest_runtime/data/2026-10-19-calcium-buffer-calibration/model_api.py",
+      "public_sha256": "7454cf99d35df66e7b18d022ab73e9386a743b05086598a7aeaf38465fa9b8e0",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-16-calcium-data-integration/model_api_codex.py",
+      "source_sha256": "53e73c6f45115c9d963d8bf50235ab17dde8d58bf20261f84bdf64328a07be01",
+      "public": "rest_runtime/data/2026-10-16-calcium-data-integration/model_api.py",
+      "public_sha256": "43eeb234cee580500cc84b52ea1493df51b2739bcdd566d3b49fff790a545458",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-16-calcium-data-integration/cascade_observer_codex.py",
+      "source_sha256": "d8187255f5254ceb0264cd47f5a5eeec5a926ff96fd81c299cfba227afedfb52",
+      "public": "rest_runtime/data/2026-10-16-calcium-data-integration/cascade_observer.py",
+      "public_sha256": "86a0f99577a56d71cf114a080dbd826cf621750b5e982dafaaa10fec16a5e31a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-16-calcium-data-integration/dandrea_fit_codex.py",
+      "source_sha256": "7c5adb4c48896286d781c9fefec4cf35ebafb1accd384ee1a27cc9609ca68988",
+      "public": "rest_runtime/data/2026-10-16-calcium-data-integration/dandrea_fit.py",
+      "public_sha256": "ec6b375335080865f97e5caf5c8158614938072db8757c908e2558fd16797421",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-16-selvaraj-waveform/waveform_fit_codex.py",
+      "source_sha256": "9f1d14fa93a74e4c5f110c3806565a03d6858a1db540fdc9bb06c1b97d1a88d8",
+      "public": "rest_runtime/data/2026-10-16-selvaraj-waveform/waveform_fit.py",
+      "public_sha256": "57d8b9a34c6f13c89bca3672cb5c7a8a638ac6c14fe1fae0104ad82e6dd24a7a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-16-ipsc-expanded-calibration/profiles-frozen_codex.json",
+      "source_sha256": "64326b69a9e192e065563c815c7f5327999086ea858699d0e5d4a1c71946b90f",
+      "public": "rest_runtime/data/2026-10-16-ipsc-expanded-calibration/profiles-frozen.json",
+      "public_sha256": "804d72934356facb07f1166a5f3807fab00e000713cacf48bb6eb25e3c9ce9cf",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-source-model-update/assay_observers_codex.py",
+      "source_sha256": "88a6d7201c3ef72a70318fb72f1b229f7498854ed8683c0d32bce46d46b5806a",
+      "public": "rest_runtime/data/2026-10-19-source-model-update/assay_observers.py",
+      "public_sha256": "88a6d7201c3ef72a70318fb72f1b229f7498854ed8683c0d32bce46d46b5806a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-source-model-update/model_api_observers_codex.py",
+      "source_sha256": "5be080f2bfc4d6d05715046180a049483a60ccc168b84206159bd1b3af513980",
+      "public": "rest_runtime/data/2026-10-19-source-model-update/model_api_observers.py",
+      "public_sha256": "e671fdb2e3c00b07f1c452b44b50aa7c2acc82c5955a9f867b9916ef5db31dd9",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-source-model-update/source_observers_codex.py",
+      "source_sha256": "612b322513d853a346da235e30b013867300c53fa94b65b1412effb4bf358022",
+      "public": "rest_runtime/data/2026-10-19-source-model-update/source_observers.py",
+      "public_sha256": "612b322513d853a346da235e30b013867300c53fa94b65b1412effb4bf358022",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-source-model-update/optical_qc_codex.py",
+      "source_sha256": "7dca4deed3eeb8690178ce66db447e0bc7c4be0d19b07e17781d5719b0f1611f",
+      "public": "rest_runtime/data/2026-10-19-source-model-update/optical_qc.py",
+      "public_sha256": "7dca4deed3eeb8690178ce66db447e0bc7c4be0d19b07e17781d5719b0f1611f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-adar2-ampa-chain/adar2_ampa_codex.py",
+      "source_sha256": "9fa3eacd661e40e3a22c7f095e8a44cdf9f69b463406c1b06612b31fe95c4f14",
+      "public": "rest_runtime/data/2026-10-19-adar2-ampa-chain/adar2_ampa.py",
+      "public_sha256": "9fa3eacd661e40e3a22c7f095e8a44cdf9f69b463406c1b06612b31fe95c4f14",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-onodera-hirunagi/model_api_codex.py",
+      "source_sha256": "bf4d7f1192052ab03a5ec979a22af218fe7e5fa74e7d5cf6653dc19d0f994bf6",
+      "public": "rest_runtime/data/2026-10-19-onodera-hirunagi/model_api.py",
+      "public_sha256": "dbce57ea4209a19184160511b5b869adddec463c62de934bc34d2d1fdcfde240",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-19-adar2-qr-calibration/ampa_constraints_codex.py",
+      "source_sha256": "d0a4cba2702eeb1af488279d02cfbfaa453e7e60dcb1b493eb3636b52662245c",
+      "public": "rest_runtime/data/2026-10-19-adar2-qr-calibration/ampa_constraints.py",
+      "public_sha256": "881a3928abc2403016e05ef7a2681e20b7aa73dd647e14a7e8433000c1c961d0",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-spatial-electrical-injury/electrical_geometry_codex.py",
+      "source_sha256": "9e4b0a6f21e1061364cdbf03ae01b6b81d81e0d239abc61741fa3d6d2f47d271",
+      "public": "rest_runtime/data/2026-10-25-spatial-electrical-injury/electrical_geometry.py",
+      "public_sha256": "9e4b0a6f21e1061364cdbf03ae01b6b81d81e0d239abc61741fa3d6d2f47d271",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-25-spatial-electrical-injury/local_injury_codex.py",
+      "source_sha256": "178d2a634c746bfefb3d14662986192bd868e3492652095ac7dada1bf0755880",
+      "public": "rest_runtime/data/2026-10-25-spatial-electrical-injury/local_injury.py",
+      "public_sha256": "6817901f6fe7cca42bd048a257899d3b56147d645086192e3402e499accd6746",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-connected-spatial-neuron/connected_parameters_codex.py",
+      "source_sha256": "bd6c8cb8b1132c8551d0679ceba89e5d177fe8695204a4ca596b4a8316a2f9b2",
+      "public": "rest_runtime/data/2026-10-26-connected-spatial-neuron/connected_parameters.py",
+      "public_sha256": "d13f19ec7cf0f20dbcaa993d44e5380fda51fa9cb5a59c77c1eed2bdda5b2a3e",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-nak-energy-neuron/ion_parameters_codex.py",
+      "source_sha256": "af854a1cc0087492547c573211c3872b84873d51c94f47af456bb83e8cbcbd02",
+      "public": "rest_runtime/data/2026-10-26-nak-energy-neuron/ion_parameters.py",
+      "public_sha256": "09bca9977958a59256cae40542db15512f039b24e8d261a518abcfa8e53d0ba4",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-nak-energy-neuron/mito_parameters_codex.py",
+      "source_sha256": "b296b4a31c01d4b884568ca7e0cfab728774f49b869a8c7bef61a8b8eed21f6d",
+      "public": "rest_runtime/data/2026-10-26-nak-energy-neuron/mito_parameters.py",
+      "public_sha256": "b296b4a31c01d4b884568ca7e0cfab728774f49b869a8c7bef61a8b8eed21f6d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-nak-source-calibration/extension_parameters_codex.py",
+      "source_sha256": "70c148f271f6fb9f3f01f9ef759eaa5f9bfc300b107ece806df2980fe2b4fc9b",
+      "public": "rest_runtime/data/2026-10-26-nak-source-calibration/extension_parameters.py",
+      "public_sha256": "70c148f271f6fb9f3f01f9ef759eaa5f9bfc300b107ece806df2980fe2b4fc9b",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-nak-source-calibration/nmj_codex.py",
+      "source_sha256": "f73a4deafc18035ebf987050067bd2e9abbf670641872828d6aa1f044fd575ac",
+      "public": "rest_runtime/data/2026-10-26-nak-source-calibration/nmj.py",
+      "public_sha256": "f73a4deafc18035ebf987050067bd2e9abbf670641872828d6aa1f044fd575ac",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-nak-source-calibration/recovery_inputs_codex.py",
+      "source_sha256": "25f868a2ddc98a98cf053d691b9f1b3cbd3b2c479d53fdb71c0a3075a48210bd",
+      "public": "rest_runtime/data/2026-10-26-nak-source-calibration/recovery_inputs.py",
+      "public_sha256": "ef99792f08efcc9322264047cb4b8b4c984ba8793e308d9d76ce763991def896",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-proteasome-energy/proteostasis_parameters_codex.py",
+      "source_sha256": "60dc9269990fcb6c89c3434c7cbae5f07f8d3815777250ef57ab401019adb6c8",
+      "public": "rest_runtime/data/2026-10-26-proteasome-energy/proteostasis_parameters.py",
+      "public_sha256": "5d951f249dd144c9588a8a6c595d39ab8dcee36ab92c9af679b9085fea392098",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-proteasome-energy/source_assays_codex.py",
+      "source_sha256": "1e5dcdeafe232fc1cd0d3f27a3600a5da7102ffdc40a235276bc4519bc9f445a",
+      "public": "rest_runtime/data/2026-10-26-proteasome-energy/source_assays.py",
+      "public_sha256": "1e5dcdeafe232fc1cd0d3f27a3600a5da7102ffdc40a235276bc4519bc9f445a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-proteasome-ampa/proteasome_work_codex.py",
+      "source_sha256": "3c3bc97b636e2a982eaecc6616d8fee7c386dbe002aa55c22f88fe470eb4919d",
+      "public": "rest_runtime/data/2026-10-26-proteasome-ampa/proteasome_work.py",
+      "public_sha256": "bfbcc47217acb9e7c86f91638b7929f3786cdefe20fdc085e05af85652833bca",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-geometry-mito-nmj/energy_terminal_codex.py",
+      "source_sha256": "9fa71240cf9efdc05d20ec6b6481da2617e99391fccbff0c07d12c89a3cbf8e4",
+      "public": "rest_runtime/data/2026-10-26-geometry-mito-nmj/energy_terminal.py",
+      "public_sha256": "c947c1a3a6520dba5f39624334ea34374ec302d3b0068050da76822fa3b71c84",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-geometry-mito-nmj/inputs_codex.py",
+      "source_sha256": "4d8f044d63bd84d32e8f70dfd50745d0b3d7b57d244b5587b3b78387e71161b3",
+      "public": "rest_runtime/data/2026-10-26-geometry-mito-nmj/inputs.py",
+      "public_sha256": "53319ff7e07fd5d0ba2ed69bb460ce807e6e6d8ee6f1c50557c462e4623c18fd",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-geometry-mito-nmj/proteasome_sources_codex.py",
+      "source_sha256": "af0b1124b774c37ca1eb5efa816600373f2e15e0404cff4445a05d951d9416fd",
+      "public": "rest_runtime/data/2026-10-26-geometry-mito-nmj/proteasome_sources.py",
+      "public_sha256": "af0b1124b774c37ca1eb5efa816600373f2e15e0404cff4445a05d951d9416fd",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-prakash-activity-atp/activity_energy_codex.py",
+      "source_sha256": "e10738167fe98eeb91dd6cac462078598cc69c3084e7b35076424d4dd6adc2bb",
+      "public": "rest_runtime/data/2026-10-26-prakash-activity-atp/activity_energy.py",
+      "public_sha256": "e10738167fe98eeb91dd6cac462078598cc69c3084e7b35076424d4dd6adc2bb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-prakash-activity-atp/source_observers_codex.py",
+      "source_sha256": "14f4d44d48b25581a0b74ed09fd9f325fbca2ba150d31845f21438487a1997be",
+      "public": "rest_runtime/data/2026-10-26-prakash-activity-atp/source_observers.py",
+      "public_sha256": "14f4d44d48b25581a0b74ed09fd9f325fbca2ba150d31845f21438487a1997be",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-takeuchi-recycling-atp/recycling_energy_codex.py",
+      "source_sha256": "3953e9d8311f9469bd7b39409e0168045a2c7062cb39d067f5709f58c502cd73",
+      "public": "rest_runtime/data/2026-10-26-takeuchi-recycling-atp/recycling_energy.py",
+      "public_sha256": "17e1327382fd0f8e81c657bd8fb6d48596fa3039be6881197dfda689860e40d8",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-takeuchi-balaji/adaptive_recycling_codex.py",
+      "source_sha256": "3c9553eae5f02d127c2477a9b071b073f84eb9511148e828a86174c6fdfe6042",
+      "public": "rest_runtime/data/2026-10-28-takeuchi-balaji/adaptive_recycling.py",
+      "public_sha256": "3c4fb8a5e16b45321b89971e69d1e586013796f7edde95f095cf046a68af91f9",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-atluri-tabares/synaptic_observers_codex.py",
+      "source_sha256": "d944e40d002382e58ab6284015babdd47e85db5f913f8d05338591853cc01e44",
+      "public": "rest_runtime/data/2026-10-28-atluri-tabares/synaptic_observers.py",
+      "public_sha256": "d944e40d002382e58ab6284015babdd47e85db5f913f8d05338591853cc01e44",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-parsons-grabe/cholinergic_cargo_codex.py",
+      "source_sha256": "b0133f1ba37a5557efb2f5a0d91bc15ccadbdfd1e03bed01a87b9f2ee10085d0",
+      "public": "rest_runtime/data/2026-10-28-parsons-grabe/cholinergic_cargo.py",
+      "public_sha256": "b0133f1ba37a5557efb2f5a0d91bc15ccadbdfd1e03bed01a87b9f2ee10085d0",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-parsons-grabe/organelle_acidity_codex.py",
+      "source_sha256": "baca5c973e8291d016cb05a919ed5fd37a7ad7254409feb17ae1a5f147bcb071",
+      "public": "rest_runtime/data/2026-10-28-parsons-grabe/organelle_acidity.py",
+      "public_sha256": "baca5c973e8291d016cb05a919ed5fd37a7ad7254409feb17ae1a5f147bcb071",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-vesicle-supplements/uncoating_codex.py",
+      "source_sha256": "257a3f36bb75f73b0ffabd6f7e2306a62e8d11f6056298a461840e68cdbd0e2d",
+      "public": "rest_runtime/data/2026-10-28-vesicle-supplements/uncoating.py",
+      "public_sha256": "257a3f36bb75f73b0ffabd6f7e2306a62e8d11f6056298a461840e68cdbd0e2d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-vesicle-supplements/quantal_observer_codex.py",
+      "source_sha256": "ebec1d3b5852a585f2b9b9304c8c167e0d82c8ccb43646820b12fdcf4686ac11",
+      "public": "rest_runtime/data/2026-10-28-vesicle-supplements/quantal_observer.py",
+      "public_sha256": "ebec1d3b5852a585f2b9b9304c8c167e0d82c8ccb43646820b12fdcf4686ac11",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-vesicle-supplements/proton_surface_codex.py",
+      "source_sha256": "57cd86862ba4fda63eb1fdcb79fd8d3652ee1abe0d05b266847af5ace6b28faf",
+      "public": "rest_runtime/data/2026-10-28-vesicle-supplements/proton_surface.py",
+      "public_sha256": "57cd86862ba4fda63eb1fdcb79fd8d3652ee1abe0d05b266847af5ace6b28faf",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-donor-energy-integration/creatine_codex.py",
+      "source_sha256": "6529a3cb871927d2df099e8e7226b2016ee70d7a4c7bd928e1baadb9e780a958",
+      "public": "rest_runtime/data/2026-10-28-donor-energy-integration/creatine.py",
+      "public_sha256": "7db89421ea5ca1bebd4923df2434938c431517b1a4732ce66aadc91f63551477",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-donor-energy-integration/energy_observer_codex.py",
+      "source_sha256": "90cc1b93e74e0bdc350e0f999f8f52852b55c1a6ac228f32d8c5b418796a2442",
+      "public": "rest_runtime/data/2026-10-28-donor-energy-integration/energy_observer.py",
+      "public_sha256": "90cc1b93e74e0bdc350e0f999f8f52852b55c1a6ac228f32d8c5b418796a2442",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-29-rna-calcium-modules/rna_calcium_codex.py",
+      "source_sha256": "0da313cc7e360e9c5411e7977d4206eaa702928841188b613894af02cd8b84d5",
+      "public": "rest_runtime/data/2026-10-29-rna-calcium-modules/rna_calcium.py",
+      "public_sha256": "0da313cc7e360e9c5411e7977d4206eaa702928841188b613894af02cd8b84d5",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-translation-substrates/substrates_codex.py",
+      "source_sha256": "8dd86f6d00446500ba9b2cfc75ed428a402ed922e3f0ee2b3a5ecf6d7e60f737",
+      "public": "rest_runtime/data/2026-10-30-translation-substrates/substrates.py",
+      "public_sha256": "8dd86f6d00446500ba9b2cfc75ed428a402ed922e3f0ee2b3a5ecf6d7e60f737",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-nuclear-recycling/recycling_codex.py",
+      "source_sha256": "fa74ced4c87a7d1be799056b9852ea2fa0ccaf302723890a9a922355368ba264",
+      "public": "rest_runtime/data/2026-10-30-nuclear-recycling/recycling.py",
+      "public_sha256": "97bda24d01f47beaae7313f149afa7d1ecb86ce7a3f66b7d22824c6fe1fdb264",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-isr-selective/selective_isr_codex.py",
+      "source_sha256": "1eb9d146a7b34fca64975064c59deb2f53ef26e02442d9ffe44deb1f4efc3ab7",
+      "public": "rest_runtime/data/2026-10-30-isr-selective/selective_isr.py",
+      "public_sha256": "1eb9d146a7b34fca64975064c59deb2f53ef26e02442d9ffe44deb1f4efc3ab7",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-isr-selective/isr_observers_codex.py",
+      "source_sha256": "e6d335113a2fa6da78efe8b1f29213171811a671db560aa7c4ad5b47dd187113",
+      "public": "rest_runtime/data/2026-10-30-isr-selective/isr_observers.py",
+      "public_sha256": "e6d335113a2fa6da78efe8b1f29213171811a671db560aa7c4ad5b47dd187113",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-fusco-supplement/maturation_codex.py",
+      "source_sha256": "92e4241c5027f49ea4d3022af49fba30f92f37f9bd466258f3325953fa53cff8",
+      "public": "rest_runtime/data/2026-10-30-fusco-supplement/maturation.py",
+      "public_sha256": "76c8e0642f417608bd80f2a05c37e340dc5650b07641084f8b8e0659355b8ec1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-31-local-ribosomes/local_ribosomes_codex.py",
+      "source_sha256": "67827d76c057d5bf3e99236dc94b4bbbd252841a29c909fea09367a99859e446",
+      "public": "rest_runtime/data/2026-10-31-local-ribosomes/local_ribosomes.py",
+      "public_sha256": "67827d76c057d5bf3e99236dc94b4bbbd252841a29c909fea09367a99859e446",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-31-local-ribosomes/organelle_observers_codex.py",
+      "source_sha256": "8d3cbb0759def5b017927c0a807af3a695bc6d2411b94086487f89fb1eb5a20b",
+      "public": "rest_runtime/data/2026-10-31-local-ribosomes/organelle_observers.py",
+      "public_sha256": "26027b295a523635e30a77e3a74c94d74b2e81399fcc2b1f86c505c2ca4676e2",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-local-translation/local_translation_codex.py",
+      "source_sha256": "f8a42ff7f2b8a5d79d8fa9132708c7a5da075fbf710755f30fd025ed04171c3b",
+      "public": "rest_runtime/data/2026-11-02-local-translation/local_translation.py",
+      "public_sha256": "f8a42ff7f2b8a5d79d8fa9132708c7a5da075fbf710755f30fd025ed04171c3b",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-local-mrna/local_mrna_codex.py",
+      "source_sha256": "e2f9ddb2716dc10737bd201e1621e866d2d068cd3e64f254160c744419d9100e",
+      "public": "rest_runtime/data/2026-11-02-local-mrna/local_mrna.py",
+      "public_sha256": "4bff4100fead96b1eb23d0d014bed2e549f43f30b6c0400f83292956afaa97c5",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-gap43-regrowth/gap43_regrowth_codex.py",
+      "source_sha256": "5501dd35837eaefcfdf3729291d8491b962f225e745111cd5c81ea40983f2938",
+      "public": "rest_runtime/data/2026-11-02-gap43-regrowth/gap43_regrowth.py",
+      "public_sha256": "5501dd35837eaefcfdf3729291d8491b962f225e745111cd5c81ea40983f2938",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-axon-growth-supplements/growth_stages_codex.py",
+      "source_sha256": "c41616028d0446182aae6bbe5f2d50e8afcd23dc626708387c55cb48e5336d3a",
+      "public": "rest_runtime/data/2026-11-02-axon-growth-supplements/growth_stages.py",
+      "public_sha256": "514d7c74fab991387b11010c0753ccc15e2a987afd2141196c79ae41edfcdefe",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-local-rqc/local_rqc_codex.py",
+      "source_sha256": "6a9ea4a185a29ced12c1bdbc1355ac61a84b3027fb610b8fa6428a234955abb4",
+      "public": "rest_runtime/data/2026-11-02-local-rqc/local_rqc.py",
+      "public_sha256": "7afdf1d8865642a671ac0670d9e530e3222742e18ce42f3d6f54f0b464eb7db0",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-ribosome-maintenance/maintenance_codex.py",
+      "source_sha256": "daa57c4a45841710748b516df7788423f53e50b00a2abf916aa2384804f652a6",
+      "public": "rest_runtime/data/2026-11-02-ribosome-maintenance/maintenance.py",
+      "public_sha256": "daa57c4a45841710748b516df7788423f53e50b00a2abf916aa2384804f652a6",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-ribosome-renewal/renewal_codex.py",
+      "source_sha256": "cdc765a37dfb0004eb750c83ccd07f39a89aafb129b05a3fdf2be8f0e68e7db1",
+      "public": "rest_runtime/data/2026-11-02-ribosome-renewal/renewal.py",
+      "public_sha256": "cdc765a37dfb0004eb750c83ccd07f39a89aafb129b05a3fdf2be8f0e68e7db1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-ribosome-surplus/surplus_codex.py",
+      "source_sha256": "7d8837fc4f862450980ef16d3c29c7b406a5943cbcf6fad03340e7d8d2a7e4f8",
+      "public": "rest_runtime/data/2026-11-02-ribosome-surplus/surplus.py",
+      "public_sha256": "827c19d64a54f89af2ef22b130350b51eca22bc58d28306f69fd2e75390ae0e3",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-ribosome-surplus/human_RP_recipe_codex.json",
+      "source_sha256": "e1d56fe560aa954811500466f71507131d71d24713f68ec0931b1fd4c81f7210",
+      "public": "rest_runtime/data/2026-11-02-ribosome-surplus/human_RP_recipe.json",
+      "public_sha256": "1e1477b09864c2dddec41ff016fa89a81ec2e55345cbf242f086e90547ec0dee",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-precursor-quality/precursor_quality_codex.py",
+      "source_sha256": "4f2cfe323e7d080956c4b0c6079e2db0810fb25fdb1fc0ae04c716d0d9e36a97",
+      "public": "rest_runtime/data/2026-11-03-precursor-quality/precursor_quality.py",
+      "public_sha256": "4f2cfe323e7d080956c4b0c6079e2db0810fb25fdb1fc0ae04c716d0d9e36a97",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-rna-salvage/rna_salvage_codex.py",
+      "source_sha256": "b0b5aff598ad9fc387d131c77660d802d665c6de393042535bb6ba5598a18e2a",
+      "public": "rest_runtime/data/2026-11-03-rna-salvage/rna_salvage.py",
+      "public_sha256": "8691f7f403038df4f407ca0a44149e1d0499508073983771e215da441976b85c",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-rna-salvage/rna_recipe_codex.json",
+      "source_sha256": "423cd748ae95ee23ccea76ccfa14015a8aac68118b7ab00eac88323e725cac54",
+      "public": "rest_runtime/data/2026-11-03-rna-salvage/rna_recipe.json",
+      "public_sha256": "423cd748ae95ee23ccea76ccfa14015a8aac68118b7ab00eac88323e725cac54",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-codon-translation/codon_translation_codex.py",
+      "source_sha256": "72574639cf8f28caa11eadae362b0077af89cc2f06b2e8da6924fbb193441ea5",
+      "public": "rest_runtime/data/2026-11-03-codon-translation/codon_translation.py",
+      "public_sha256": "004a975b3f02dc2d0fbfa7d946d439d8c57afc9852399ee62896288d7d71c6f3",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-codon-translation/GAP43_recipe_codex.json",
+      "source_sha256": "a5ae695c73ad1f8681ce266e944c5c713ce66254f4c03581a09aeef83e987f2f",
+      "public": "rest_runtime/data/2026-11-03-codon-translation/GAP43_recipe.json",
+      "public_sha256": "a5ae695c73ad1f8681ce266e944c5c713ce66254f4c03581a09aeef83e987f2f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-translation-coupling/coupled_translation_codex.py",
+      "source_sha256": "6b9263124ab7013b93c311894251618d7685778c2d2b9841f862e025854d4425",
+      "public": "rest_runtime/data/2026-11-03-translation-coupling/coupled_translation.py",
+      "public_sha256": "aba83e1c691fec8f663f4743256af622ce7d05d2c4ac375755b6f2201bda5b0c",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-ion-homeostasis/ion_homeostasis_codex.py",
+      "source_sha256": "e0f2b162abbad8e5345465102b3b9f80af28b55da00637b38dcf26788c557c17",
+      "public": "rest_runtime/data/2026-11-03-ion-homeostasis/ion_homeostasis.py",
+      "public_sha256": "e0f2b162abbad8e5345465102b3b9f80af28b55da00637b38dcf26788c557c17",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-ion-homeostasis/potassium_sources_codex.py",
+      "source_sha256": "2081d4832100b47f68ee3877896972e7b6560d5641e345d8d5aa2175d7171f8a",
+      "public": "rest_runtime/data/2026-11-03-ion-homeostasis/potassium_sources.py",
+      "public_sha256": "2081d4832100b47f68ee3877896972e7b6560d5641e345d8d5aa2175d7171f8a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-rp-neuron-coupling/rp_coupling_codex.py",
+      "source_sha256": "56ae8285ad53dfd3ba6bb07351ed31f99fd73551e622345d6a83467c9dcf65bf",
+      "public": "rest_runtime/data/2026-11-03-rp-neuron-coupling/rp_coupling.py",
+      "public_sha256": "cba87bf3fa2b2551fa83561995218acbf5a9b51e743773e6f92224d85c5d95b9",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-individual-ribosomal-proteins/protein_inputs_codex.json",
+      "source_sha256": "d161ab1b835d92cdde0755289d606f6f63c7784a65add8569f3f90d8cdc38255",
+      "public": "rest_runtime/data/2026-11-03-individual-ribosomal-proteins/protein_inputs.json",
+      "public_sha256": "a5f8799fcfff5542b128ffd68b1a995899046fbbd519654bcdd0d0e4e56cd6f6",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-rp-production/production_codex.py",
+      "source_sha256": "2d8f08f8fb009e837a9faed6a5959d8cbb7f24e19eeb1f6af188a5cea8f7b968",
+      "public": "rest_runtime/data/2026-11-03-rp-production/production.py",
+      "public_sha256": "4536d9be361474ced75f3f50f733f984599a08d146c76d225c9b2d77b4e18798",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-rna-ribosome-transport/rna_transport_codex.py",
+      "source_sha256": "74f5a8668a6bb019827afb036d0813630d599667b93e03dd22c2942d1cd26386",
+      "public": "rest_runtime/data/2026-11-03-rna-ribosome-transport/rna_transport.py",
+      "public_sha256": "7dc67bba93fa1a3c107988a62afb17b66d2874c35146d2ad241b9dd77b9d0405",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-rp-mrna-kinetics/kinetics_codex.py",
+      "source_sha256": "0ebfe6cbf7bacbf6b468fa6646fa18c31042c432422cd72fc309d8e1bf4be173",
+      "public": "rest_runtime/data/2026-11-03-rp-mrna-kinetics/kinetics.py",
+      "public_sha256": "dded445fd43235274c26a23cb19c353c86ce45c31061d39bd6a70bd5d427ab0a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-U41-compartment-data/compartment_calibration_codex.py",
+      "source_sha256": "e6d1350ce27e849f3a2dac34791249b7b1e17962fda19c46d0e351c2b23487d8",
+      "public": "rest_runtime/data/2026-11-04-U41-compartment-data/compartment_calibration.py",
+      "public_sha256": "72461f8808126cecc0fb33b6f02526649c25364e7437d71127a7d372e5090a3d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/neuron-model/integrated_neuron_codex.py",
+      "source_sha256": "e7c80dcdf822ca97196a7b8add5e81f0da234274a624729c739d4b8fa73e99c3",
+      "public": "rest_runtime/data/neuron-model/integrated_neuron.py",
+      "public_sha256": "855c9130c0b2aa3836deaa0ed7f2565cbddd2d03c7ecaa9467555453255772c7",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-rna-supplied-papers/supplied_rna_evidence_codex.py",
+      "source_sha256": "691059cc75e866bfad9afd61745596dbcfeabb1476fe4e87c84c5b3e091aaee9",
+      "public": "rest_runtime/data/2026-11-04-rna-supplied-papers/supplied_rna_evidence.py",
+      "public_sha256": "c3869a0d8a0403899a4be5cff3602c918b747a6e83bcd343f82a1fb369621f9f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-protein-turnover-review/turnover_evidence_codex.py",
+      "source_sha256": "fc44a85b9a216798c13e538081279fe0a7eabe25406d2eead86d44cde30a6c1d",
+      "public": "rest_runtime/data/2026-11-04-protein-turnover-review/turnover_evidence.py",
+      "public_sha256": "98ee1275fa14e88a00ea52db34fd45265dd66a353fd6200aebcab01ca09eae2b",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-U41-Helton-Markmiller/human_mn_reference_codex.py",
+      "source_sha256": "5c6f7397ab621dc7fef552836611779d3b96d8e6b0d1d9422b098c0397d67170",
+      "public": "rest_runtime/data/2026-11-04-U41-Helton-Markmiller/human_mn_reference.py",
+      "public_sha256": "39bafde2e274bf516e59dc9e7b96def47e1f115bd286536336a8c19e66dea049",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-human-MN-rp-mrna/human_mn_evidence_codex.py",
+      "source_sha256": "b7113d9ec318dcf78088dee38ac81fe4365daaf7aadf1b19558ffd2f15fcda8b",
+      "public": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/human_mn_evidence.py",
+      "public_sha256": "4591673e56760906278967624e1af00c846acb118b579e69f3d5cfcdb5786972",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-human-pet-axon/human_reference_codex.py",
+      "source_sha256": "98748d15cdd52aa7d6e395c4154133ea94f804c9e054cfe30d829aae40c22a73",
+      "public": "rest_runtime/data/2026-11-04-human-pet-axon/human_reference.py",
+      "public_sha256": "dfd54eb0ee26f0427c1748537765c5904a10c8ca6cc5587e68ffed0b85383e8f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-calpain-baseline-evidence/baseline_observers_codex.py",
+      "source_sha256": "843f4c91b07e92a67a7e95e25e630546a58d78b0210c84d738092272faa237e9",
+      "public": "rest_runtime/data/2026-11-04-calpain-baseline-evidence/baseline_observers.py",
+      "public_sha256": "8ee868e110b8baf90aba4e969f9fffbaa3d61de739d77d0652b3c65f8992e722",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-U41-supplied-export/supplied_export_reference_codex.py",
+      "source_sha256": "75c0d8b54f31416b6ba5e9bee0786c523a27e8164474fbd2db40897af85e1678",
+      "public": "rest_runtime/data/2026-11-04-U41-supplied-export/supplied_export_reference.py",
+      "public_sha256": "67463194e6003ce7d0280aa170114711372db24fc5e08470edf6222a4f93f66f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-calpain-fulltext-integration/fragment_observers_codex.py",
+      "source_sha256": "a1631ef4b0f413f955ce08f30ef50882ae5d05a66e1a01dea669d584c7da89e7",
+      "public": "rest_runtime/data/2026-11-04-calpain-fulltext-integration/fragment_observers.py",
+      "public_sha256": "99c1de5196df42efefcbc5a29b2ad5f6f5149b9b7f0dd939980d6a1e283250c7",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-calpain-turnover-review/turnover_constraints_codex.py",
+      "source_sha256": "433a5e1af5a8a1d972966a1c4999a34c83340e77d336cf801a335e454868cb0c",
+      "public": "rest_runtime/data/2026-11-04-calpain-turnover-review/turnover_constraints.py",
+      "public_sha256": "006824d16a258ea17c96c11c4623f596ef2410e049a353005fcc0d905df149a3",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-resting-state-review/energy_baseline_codex.py",
+      "source_sha256": "db58413abb8cadfff67b33458b81c7cddd3ec23f052006fefd469f550045aea4",
+      "public": "rest_runtime/data/2026-11-04-resting-state-review/energy_baseline.py",
+      "public_sha256": "db58413abb8cadfff67b33458b81c7cddd3ec23f052006fefd469f550045aea4",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-joint-baseline-calibration/profile_codex.py",
+      "source_sha256": "7e0a9030c5138d3841790dd14efe8ce1e48ca1a94986497f7fe619f7a01b7321",
+      "public": "rest_runtime/data/2026-11-04-joint-baseline-calibration/profile.py",
+      "public_sha256": "c6f06de24001319286bdaea426accf0ebed796f223487c6f635727839b837818",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-Q1-control-passports/control_passports_codex.py",
+      "source_sha256": "a7c687b915d6edebb9f956765f827f8f1d6ea97e34110d60ab5407896815b399",
+      "public": "rest_runtime/data/2026-11-04-Q1-control-passports/control_passports.py",
+      "public_sha256": "e5fb1ea299a553f22a1f17595fea5ce6420562f0e180e03453dcc1877769404f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-Q2-ion-energy/ion_energy_codex.py",
+      "source_sha256": "536245df29cb1f722d4acab0359c13c2dd3b3df841ec2d4b57f6e2150f867748",
+      "public": "rest_runtime/data/2026-11-04-Q2-ion-energy/ion_energy.py",
+      "public_sha256": "536245df29cb1f722d4acab0359c13c2dd3b3df841ec2d4b57f6e2150f867748",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-05-Q3-nuclear-baseline/thermodynamics_codex.py",
+      "source_sha256": "f73dc5e0d54aa09b2f5c0c09e749cd7899ce64b56c62cefcd4d7c288006fc8e2",
+      "public": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/thermodynamics.py",
+      "public_sha256": "f73dc5e0d54aa09b2f5c0c09e749cd7899ce64b56c62cefcd4d7c288006fc8e2",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-05-Golding-Q3-recovery/source_chemistry_codex.py",
+      "source_sha256": "ef822a75a43118c727507286a0ab50ff7b95e29a348080887ba112f3ed2dff16",
+      "public": "rest_runtime/data/2026-11-05-Golding-Q3-recovery/source_chemistry.py",
+      "public_sha256": "ef822a75a43118c727507286a0ab50ff7b95e29a348080887ba112f3ed2dff16",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-05-Golding-Q3-recovery/prepared_state_codex.py",
+      "source_sha256": "e94cdbcb9b2bf333b8db45e0a2f3263a7208f924836b659c5cdf22c640bdca53",
+      "public": "rest_runtime/data/2026-11-05-Golding-Q3-recovery/prepared_state.py",
+      "public_sha256": "dbe4ce7329bc58ae09e386a56798144333f192d2065d7f5509abaad3d41f6fdf",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-05-Q3-nuclear-baseline/source_observers_codex.py",
+      "source_sha256": "c3fada2f1cded6fcbcd81d622f1fbb1e93d151f233923d0c9223af7d94c793b1",
+      "public": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/source_observers.py",
+      "public_sha256": "c3fada2f1cded6fcbcd81d622f1fbb1e93d151f233923d0c9223af7d94c793b1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-05-Q3-nuclear-baseline/profile_codex.py",
+      "source_sha256": "b2fc9b708eef2f3ff983a38bd3e444d4eeea77641d86b8475f860b258f539f56",
+      "public": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/profile.py",
+      "public_sha256": "4204892887fe8891ba6f2b7ff2787ef3c8fbcf2e8416a3baf9f8b825a4a05c7a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-Con2-neurite-energy/source_constraints_codex.py",
+      "source_sha256": "9c659426bc6027c53e47bd77941bb1f37b3348e10fa05c6d793752d9ffeb87c6",
+      "public": "rest_runtime/data/2026-11-11-Con2-neurite-energy/source_constraints.py",
+      "public_sha256": "86b11e6b07ad4d4fd39d7df2715dc286c852cd7760bfe510bf1ab064057324af",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-ion-balance/source_constraints_codex.py",
+      "source_sha256": "fae09571af62425a166f80ed74ef8ef6ec8181a4c5e0eb4c71581773db0a49aa",
+      "public": "rest_runtime/data/2026-11-11-ion-balance/source_constraints.py",
+      "public_sha256": "79a619212b670f0a273e0bb9ba851186291f3e4f07dce99b76a959005dd366e0",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-kcnq-passive/passive_chloride_codex.py",
+      "source_sha256": "dbab521e19d16eff9c2a16d44bab6e04e2c8dfa943edbeed34b6dd326eeaa459",
+      "public": "rest_runtime/data/2026-11-11-kcnq-passive/passive_chloride.py",
+      "public_sha256": "dbab521e19d16eff9c2a16d44bab6e04e2c8dfa943edbeed34b6dd326eeaa459",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-13-acid-extrusion/acid_extrusion_claude.py",
+      "source_sha256": "0ebae52b198f394ecb2e4f78f4a6e9b814f2de070f31b9845fd877187579c39f",
+      "public": "rest_runtime/data/2026-11-13-acid-extrusion/acid_extrusion.py",
+      "public_sha256": "0ebae52b198f394ecb2e4f78f4a6e9b814f2de070f31b9845fd877187579c39f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-kcnq-passive/source_constraints_codex.py",
+      "source_sha256": "7c1f7373cc99af018b24a72ef543a9255c5f3ade824d234bf5e11be2f7007721",
+      "public": "rest_runtime/data/2026-11-11-kcnq-passive/source_constraints.py",
+      "public_sha256": "3583a9f12799f99145a54419681916362237f73214657ee397d116f73d4c4e95",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-kcnq-passive/current_partition_codex.py",
+      "source_sha256": "4a3b59ab9ff591d25a6c3b18ef44f656a9f58cb819002f519e3b5631235100ac",
+      "public": "rest_runtime/data/2026-11-11-kcnq-passive/current_partition.py",
+      "public_sha256": "4a3b59ab9ff591d25a6c3b18ef44f656a9f58cb819002f519e3b5631235100ac",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-user-pdf-batch/source_assays_codex.py",
+      "source_sha256": "8d031b61f8a8fb20a6c9c0284de7e9ed42afac98418383f643934bc22dd912b6",
+      "public": "rest_runtime/data/2026-11-11-user-pdf-batch/source_assays.py",
+      "public_sha256": "33e0f16546433538ed4c485819f112b37947871da43eca2111b864c175777cb7",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-neuronal-maturity-assays/source_assays_codex.py",
+      "source_sha256": "13104b9f4a23d23649c269894ddec1f601438e736d7b14878a265555a34e106f",
+      "public": "rest_runtime/data/2026-11-11-neuronal-maturity-assays/source_assays.py",
+      "public_sha256": "87445ea00e88af3ff18cd84a1b986a6d0384bdefc941b11d086ebc572d2bf17d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-human-electrical-numbers/electrical_references_codex.py",
+      "source_sha256": "d1dbc8efc1eb63c5c1939d817310a0a922a97a31421cd792a79a5cca1a0ca8cb",
+      "public": "rest_runtime/data/2026-11-11-human-electrical-numbers/electrical_references.py",
+      "public_sha256": "e12395b8fa12ed07c48c909c856e506fc10d381135e396a2f9f4b9c29b7377ee",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-11-mn-pump-loads/source_assays_codex.py",
+      "source_sha256": "a3dae9be8501cc9d47830e24d297c0c29bb4a722986bb5e3890a8a1ff76a4987",
+      "public": "rest_runtime/data/2026-11-11-mn-pump-loads/source_assays.py",
+      "public_sha256": "ed29e059e2c2eadacdef3197d682ea9f5cac3d0eaedc7b9bf5d280909464172f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-12-potassium-flux-audit/ledger_audit_codex.py",
+      "source_sha256": "b184f9f75311de0cc63e476d51dccf8b030dde7ef91ed947ea0dc877205dbcaa",
+      "public": "rest_runtime/data/2026-11-12-potassium-flux-audit/ledger_audit.py",
+      "public_sha256": "58e6ccc151c993d0a1acb120f9c0aaf3d0ab5fe6d7206e8b0bef22355f31f595",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-12-potassium-flux-audit/instantaneous_codex.py",
+      "source_sha256": "9e20050073022c37223393b4fc62ce49fdcad02a8dbd26724f0a19f66f9b7056",
+      "public": "rest_runtime/data/2026-11-12-potassium-flux-audit/instantaneous.py",
+      "public_sha256": "4700924675f4804ba3238a22f1fdba3f25dd6e19f9ef4af68003caff55edcd98",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-12-potassium-flux-audit/source_assays_codex.py",
+      "source_sha256": "58e22654eb18e17060a81db3c5fc65b61302e7bb20e8d4aed101eced1382ec11",
+      "public": "rest_runtime/data/2026-11-12-potassium-flux-audit/source_assays.py",
+      "public_sha256": "7fa415723a3ec1da4066cdaa5d35fe4999c9aee1f2041ddb2d89997236184445",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-12-absolute-kcnq/absolute_kcnq_codex.py",
+      "source_sha256": "08c813232b3403b5a0b20aa668f5d542ffbde766d170bd638e032145538f4bad",
+      "public": "rest_runtime/data/2026-11-12-absolute-kcnq/absolute_kcnq.py",
+      "public_sha256": "f6003906e4a587a0ecf9c033a8a5bdfa124219dbb618c73f764881f345c7268d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-12-ion-water-kcnq/compartment_volumes_codex.py",
+      "source_sha256": "497e341f198f150907bff852e19b163fec32b29403adf5e30f9bfbb526e316fc",
+      "public": "rest_runtime/data/2026-11-12-ion-water-kcnq/compartment_volumes.py",
+      "public_sha256": "d466ca563ed5ad86dc0415ee08bd1143b040f994bbfd5848d14fee61416b24d6",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-12-ion-water-kcnq/absolute_current_coupling_codex.py",
+      "source_sha256": "7064d570421d5b7de3b67f2f09bdf073b8bc7b2bb31c44238e633e56ff7e9377",
+      "public": "rest_runtime/data/2026-11-12-ion-water-kcnq/absolute_current_coupling.py",
+      "public_sha256": "da8ae9cbb9ccaa57f6b84fd57a80259fdd09d67b07dd6975b6e028ba138a478c",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-13-pump-response-test/pump_response_codex.py",
+      "source_sha256": "76e56bfb8159b1fe5bd74bb4f014c4ca6ea567a81458b39a4b2329ff45831d38",
+      "public": "rest_runtime/data/2026-11-13-pump-response-test/pump_response.py",
+      "public_sha256": "76e56bfb8159b1fe5bd74bb4f014c4ca6ea567a81458b39a4b2329ff45831d38",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-12-kcnq-joint-calibration/source_constraints_codex.py",
+      "source_sha256": "7817a6ed68658fd15c026357e15985f06fa32f6c6adbf40e2813b5e141db292b",
+      "public": "rest_runtime/data/2026-11-12-kcnq-joint-calibration/source_constraints.py",
+      "public_sha256": "7817a6ed68658fd15c026357e15985f06fa32f6c6adbf40e2813b5e141db292b",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-12-kcnq-pump-primary/assay_constraints_codex.py",
+      "source_sha256": "6cdde13a0d0e0c09dee3d8d1def3686ceec77718386c514d58581ec77f805ff5",
+      "public": "rest_runtime/data/2026-11-12-kcnq-pump-primary/assay_constraints.py",
+      "public_sha256": "7bf338ba107e3b2d3d9bd572851bc0789a82d524fe000aa6adbf0f23104f52cb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-12-kcnq-kinetics-search/kinetic_assays_codex.py",
+      "source_sha256": "9f83f78b2edf0fc92c8f1b3e9d5eba1d58ac1e7d9363a567fb79949a3040a1c7",
+      "public": "rest_runtime/data/2026-11-12-kcnq-kinetics-search/kinetic_assays.py",
+      "public_sha256": "248241b853969b8d30d664ddc8a27e186f2f0e06136bcc17401af15e29f63411",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-13-mn-modulation-atp/source_assays_codex.py",
+      "source_sha256": "f9d4a1d9bce1c0bf0845ec5cdfd7de15c08edc45bf69d11bd804e3499d8285d3",
+      "public": "rest_runtime/data/2026-11-13-mn-modulation-atp/source_assays.py",
+      "public_sha256": "8704b68b49182eef76714569ce5d7f6b3b61479a431eba29d66ed202c8a5fae8",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-waveform-recovery/kinetics_codex.py",
+      "source_sha256": "874672858d6bddfff54c00d91553a4bea67da1a2c2a4aca3ff5396434a9c8fe4",
+      "public": "rest_runtime/data/2026-11-14-waveform-recovery/kinetics.py",
+      "public_sha256": "cc1d9ae109817c42a53e251956df5625ad86bb4d7e651cc38742154977125d79",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-phase-aware-waveform/kinetics_codex.py",
+      "source_sha256": "33ee89b53b9155fba8a32dfbd752fb6e65c82977b14d10066f9820de71686ac4",
+      "public": "rest_runtime/data/2026-11-14-phase-aware-waveform/kinetics.py",
+      "public_sha256": "ce17060a286537da08acae6269cf10baf0a3c88b6d1f271c3185f39cf8ea6da6",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-phase-aware-waveform/observer_codex.py",
+      "source_sha256": "9a77386a9ea3d8d0d60b2913fbeea2f6cec7b561ca2a9aa3b47491b1e0aeea04",
+      "public": "rest_runtime/data/2026-11-14-phase-aware-waveform/observer.py",
+      "public_sha256": "9a77386a9ea3d8d0d60b2913fbeea2f6cec7b561ca2a9aa3b47491b1e0aeea04",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-ribosome-gap43-balance/balance_observer_codex.py",
+      "source_sha256": "832e23e5c8bc3de26be8b94b0a8cf11e5b04862493172fdc31f57c181bfcf7c9",
+      "public": "rest_runtime/data/2026-11-14-ribosome-gap43-balance/balance_observer.py",
+      "public_sha256": "832e23e5c8bc3de26be8b94b0a8cf11e5b04862493172fdc31f57c181bfcf7c9",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-gap43-compensation/compensation_observer_codex.py",
+      "source_sha256": "62c49900d5b7ae2ecda883553fbc756bd934ba860cc5ccbdf40a591fd4cafe78",
+      "public": "rest_runtime/data/2026-11-14-gap43-compensation/compensation_observer.py",
+      "public_sha256": "62c49900d5b7ae2ecda883553fbc756bd934ba860cc5ccbdf40a591fd4cafe78",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-gsh-turnover-review/turnover_observer_codex.py",
+      "source_sha256": "ce1d330ab5363ffec7a060d1fae11e884e783a346ecfb7cf1482b510c78ed016",
+      "public": "rest_runtime/data/2026-11-15-gsh-turnover-review/turnover_observer.py",
+      "public_sha256": "ce1d330ab5363ffec7a060d1fae11e884e783a346ecfb7cf1482b510c78ed016",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-integrated-neuron/validate_codex.py",
+      "source_sha256": "5fbbeeed37552b315811fde7937553864c721cb7d8e643eaa3323127c10c34f5",
+      "public": "rest_runtime/data/2026-11-04-integrated-neuron/validate.py",
+      "public_sha256": "f0781cffea33c8c07078d8ae7426cd3315b53337224679740ead8017a7f312e1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-connected-spatial-neuron/compiled_kernels_codex.py",
+      "source_sha256": "c0dd29f1c4aebf1f6d40daf30e23bd1969f56722df028a0eaf970b4bb49448c3",
+      "public": "rest_runtime/data/2026-10-26-connected-spatial-neuron/compiled_kernels.py",
+      "public_sha256": "dcb2573f1b1e66adb0aab60f931d26e27dfb11f570a9c5c94625cbc4443398b1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-translation-coupling/validate_codex.py",
+      "source_sha256": "797c2a76f899b176297a70dc9d827b1f754647dbfd7cf12c47a2a99096e16cc2",
+      "public": "rest_runtime/data/2026-11-03-translation-coupling/validate.py",
+      "public_sha256": "7d4d848d270b353888db3ba27cb87863acfbb9d46f9db46d7d512048fcb9b355",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-rna-salvage/validate_codex.py",
+      "source_sha256": "e2e58ba3fd987d873c0cb157db931d02a14a0773884b97e177b934119f988126",
+      "public": "rest_runtime/data/2026-11-03-rna-salvage/validate.py",
+      "public_sha256": "b5277d529e4b9df6c4960e257bafcef2eccea12fa06fb15b1ed5975b025a2951",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-precursor-quality/validate_codex.py",
+      "source_sha256": "62d9761b39e5e756c28f9d88e832a3f267f9419b49db798b83181cdfba7c7017",
+      "public": "rest_runtime/data/2026-11-03-precursor-quality/validate.py",
+      "public_sha256": "1f8e125fa15da9833906e14ad39f845606871ac514ef16fe7fd478134cd00514",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-ribosome-surplus/validate_codex.py",
+      "source_sha256": "fe98d04baad9e6ae1c7ebdca3d4908be1410956bc1e0571031d5eed2344f9442",
+      "public": "rest_runtime/data/2026-11-02-ribosome-surplus/validate.py",
+      "public_sha256": "f22aba898604aa037cd74fbc89b0fc4123354cd5c465317282482fa9a2be104c",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-ribosome-renewal/validate_codex.py",
+      "source_sha256": "5951a3a04d0b7c056074e92b27fa37b5025f5e45818afb1da9e7e1e65461087c",
+      "public": "rest_runtime/data/2026-11-02-ribosome-renewal/validate.py",
+      "public_sha256": "a5aec78790d3077d6aa18aa323d78c3d0d997a7508a4d40131b1e192f4c3381d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-ribosome-maintenance/validate_codex.py",
+      "source_sha256": "e3bc5ad38b4ab61fe0831bf645f6a7c053d6b53c80a3ad12f0228f6f25274ce0",
+      "public": "rest_runtime/data/2026-11-02-ribosome-maintenance/validate.py",
+      "public_sha256": "34e1f1eaad374c0cdba1756656adf97680599313cb573b41642c0e62857191a5",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-local-rqc/validate_codex.py",
+      "source_sha256": "72ba6ea3ca3c992bb2e9ce03685d7635fd83662525329c367f66cde508c6a105",
+      "public": "rest_runtime/data/2026-11-02-local-rqc/validate.py",
+      "public_sha256": "5340435528d8792953e55deede182a4a96cafdcfa01f79b03413fbbb69a945bb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-gap43-regrowth/validate_codex.py",
+      "source_sha256": "6d6d8d0fc31d1da58c86c826a33f1c39f99c7d2cd9ebddd4cb7d77e3a28930b0",
+      "public": "rest_runtime/data/2026-11-02-gap43-regrowth/validate.py",
+      "public_sha256": "65737fbf08dd7dbc0439f54fcfd9ca2b86deb2172901101776d6bb67691013dc",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-local-mrna/validate_codex.py",
+      "source_sha256": "439d26904b96d6e3ee8e84f05278abcb33adc4f50e2ec216708c0607331cde32",
+      "public": "rest_runtime/data/2026-11-02-local-mrna/validate.py",
+      "public_sha256": "3130efffb6e600356f1afc09a7d14ff9a7d966a8eacf157f25518cbc6613b9e3",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-02-local-translation/validate_codex.py",
+      "source_sha256": "ab0737cd2ad59982fcc9b4cea25e1018e5f542ffec422d8b89f75ec27d1e6f03",
+      "public": "rest_runtime/data/2026-11-02-local-translation/validate.py",
+      "public_sha256": "c26b6c1695d4c37fee722f1dd95e65db5dfc47e460fae1fea29989f6def54845",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-31-local-ribosomes/validate_codex.py",
+      "source_sha256": "cdf873682e2c24303cbce94e1ec551ebcf458ebc98d2a9c387de74eb7516d8e0",
+      "public": "rest_runtime/data/2026-10-31-local-ribosomes/validate.py",
+      "public_sha256": "14b577e6bebe3acf41e8d71f4ca65162598063892a223bf042769655ab0f7260",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-fusco-supplement/validate_codex.py",
+      "source_sha256": "0cdb5b60c7098663422430ce362a6830e0accd89722457bc019c34814af00125",
+      "public": "rest_runtime/data/2026-10-30-fusco-supplement/validate.py",
+      "public_sha256": "a1d118fa473105d34420c90dbd820c011e92827f86500301036eff731f25327d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-isr-selective/validate_codex.py",
+      "source_sha256": "ae8aca514984547844e3d6ba38fcfc11e61b2ef38e39b44709234a21df4367d3",
+      "public": "rest_runtime/data/2026-10-30-isr-selective/validate.py",
+      "public_sha256": "1e967dacbe038f0b51d872a0f3cdfc91b9a54453d887fb661cdb4fbd2c68310f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-nuclear-recycling/validate_codex.py",
+      "source_sha256": "c7b44d6ad8dff0dba2181093751c70cff22c27a6ac08c1b333a9a0a761840221",
+      "public": "rest_runtime/data/2026-10-30-nuclear-recycling/validate.py",
+      "public_sha256": "01f3d35497a7ec7ae7c382181be0e7695bae7d6854031c50fe6f3300686b2f67",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-translation-substrates/validate_codex.py",
+      "source_sha256": "4db6acf32eadf097c14367b4f86e35224a394c3426040952022f2a06e87383ea",
+      "public": "rest_runtime/data/2026-10-30-translation-substrates/validate.py",
+      "public_sha256": "cb98f65941e6e2b2982b4582d4c656c40f134d4124fe331ac265c045e9d9067d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-shared-translation/validate_codex.py",
+      "source_sha256": "05672c4e2ac7ef7071343c274df6d5135068678fe4cf98792a45a6783be5eb89",
+      "public": "rest_runtime/data/2026-10-30-shared-translation/validate.py",
+      "public_sha256": "c10a5e3283f71b7de28b0a897d0d1206ce49e673bedc1811f19694a2eeeec15f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-ribosome-biogenesis/validate_codex.py",
+      "source_sha256": "ca6b824542194b4ed2fda7f9c055e56404b493095152a407b933d73c2b8ea0a3",
+      "public": "rest_runtime/data/2026-10-30-ribosome-biogenesis/validate.py",
+      "public_sha256": "b4ba1c67afec5e8651c9dfce23a6cd04fc96e2cb3d8ece3bab7f4f4224a5c92c",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-nuclear-targets-cycle/validate_codex.py",
+      "source_sha256": "0c04a892f33e76cbf2a92a2f8d22c844170c9333e2ed6581640f1b1bfb909bd6",
+      "public": "rest_runtime/data/2026-10-30-nuclear-targets-cycle/validate.py",
+      "public_sha256": "e94dc47f6f1378e36f5e9e7cf6bd496a0fd91f5ae74944d7ede7aa7666f42a43",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-30-nucleus-ribosome/validate_codex.py",
+      "source_sha256": "94d408ecfe48c673a87c2b7db17c198988688e2abf406bf05ecf1ada90e6a524",
+      "public": "rest_runtime/data/2026-10-30-nucleus-ribosome/validate.py",
+      "public_sha256": "2741f8a04f2f9a6497e8a7c9a8da92508ac9bffe7b5f5a300e8cbf9e6ed60f29",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-29-rna-calcium-modules/validate_codex.py",
+      "source_sha256": "b72500134ead6ac61a48e1d3403df510c49b77ed4094edf7c0b3a9caca1a7ae8",
+      "public": "rest_runtime/data/2026-10-29-rna-calcium-modules/validate.py",
+      "public_sha256": "e4ff6478b3ba62e5e06691390426476068ac9ff55bd89bb07705e09beb3f779c",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-nak-source-calibration/validate_model_codex.py",
+      "source_sha256": "b6f6a73c0a873344af7820c3bab5103f94c8905fdff57c6f837357c9ff19a5ac",
+      "public": "rest_runtime/data/2026-10-26-nak-source-calibration/validate_model.py",
+      "public_sha256": "c73eb14bba0e075b717bc70abd3c84c74ee28d86760a0557f052fe68dbc52f65",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-nak-source-calibration/energetic_neuron_codex.py",
+      "source_sha256": "b46d74d67a45d025f37f8a63d41a33b3124f5db2bef40fb0d221349c06e28705",
+      "public": "rest_runtime/data/2026-10-26-nak-source-calibration/energetic_neuron.py",
+      "public_sha256": "259ae80d244e4749f27b8b6c5d53526ec86fca5aa458877390f8d218e96ad7ba",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-nak-energy-neuron/mito_ion_model_codex.py",
+      "source_sha256": "fafd9db1a487adc5a6b9ea9748a794622cc1281911b11fc886a510e631d4ed81",
+      "public": "rest_runtime/data/2026-10-26-nak-energy-neuron/mito_ion_model.py",
+      "public_sha256": "8d289784c8eed31efce69df071cb6ca5c4e5ef7774a7eaed70daa7b1b25da648",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-13-joint-kcnq-pump-v2/options_codex.py",
+      "source_sha256": "3014b9033a927f20a636b9ed2c2a41c201debf59d4f1a9c0d43d5b3647d1fc0e",
+      "public": "rest_runtime/data/2026-11-13-joint-kcnq-pump-v2/options.py",
+      "public_sha256": "72e6814d1d6b0801885457994c74c234c00e6431e43b418280f99acee10ed60e",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-13-joint-kcnq-pump-v2/declared_candidates_codex.json",
+      "source_sha256": "0396c323b322b87d8223686dbd2034b53780e4076687abe06b8198639d972ecb",
+      "public": "rest_runtime/data/2026-11-13-joint-kcnq-pump-v2/declared_candidates.json",
+      "public_sha256": "0396c323b322b87d8223686dbd2034b53780e4076687abe06b8198639d972ecb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-phase-aware-waveform/accepted_codex.json",
+      "source_sha256": "4456cd0b217a29f1fb8014b7e8c78a78d92000bce454fa3bed9d6350dbab7fc5",
+      "public": "rest_runtime/data/2026-11-14-phase-aware-waveform/accepted.json",
+      "public_sha256": "4456cd0b217a29f1fb8014b7e8c78a78d92000bce454fa3bed9d6350dbab7fc5",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-prepared-loads-gap43/protocol_codex.json",
+      "source_sha256": "c3baca1229e20dbdb29fcf5d239b0c43bff6c7764ef67295a628a9730d94e8eb",
+      "public": "rest_runtime/data/2026-11-14-prepared-loads-gap43/protocol.json",
+      "public_sha256": "c3baca1229e20dbdb29fcf5d239b0c43bff6c7764ef67295a628a9730d94e8eb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-14-gap43-compensation/protocol_codex.json",
+      "source_sha256": "f8021e0e7c7a7329c6714a23a0ddc88a13e75a6f52eb1dbb1c40b17a787c7ac9",
+      "public": "rest_runtime/data/2026-11-14-gap43-compensation/protocol.json",
+      "public_sha256": "741d0dbbff1659341a207e4c663a3a6e77e4856fc0bc8c2c2430c92d76f4da0d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-redox-integration/adapter_codex.py",
+      "source_sha256": "493ed22474b830fb01cf88e2cec7eddd2ef57ce204a7f9a7b2a4a6c695750245",
+      "public": "rest_runtime/data/2026-11-28-redox-integration/adapter.py",
+      "public_sha256": "ef6c660c21e060e48b12d6ce6ee0372bf65f5806b9a21bb655c4ad557bb24201",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-redox-proton-v3/redox_contract_claude.py",
+      "source_sha256": "5c3cac3df9411ba0a114502edcbb2023e34c349a5b6938d9f775613320dde016",
+      "public": "rest_runtime/data/2026-11-28-redox-proton-v3/redox_contract.py",
+      "public_sha256": "59c70f70517f9c7ef171e04f3f69d83b58c9a3e80e757de2653e07eda4b5cc00",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-redox-integration/checkpoint_layout_codex.py",
+      "source_sha256": "1868537abcc9ba6933153d51cb399a28ee2aec742b6c817da211cd0636ee57ae",
+      "public": "rest_runtime/data/2026-11-28-redox-integration/checkpoint_layout.py",
+      "public_sha256": "1868537abcc9ba6933153d51cb399a28ee2aec742b6c817da211cd0636ee57ae",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-11-30-neuron-R32-S1-joint/stable_ring_gradients_codex.py",
+      "source_sha256": "9d117252d8bbca113e5f4157632e1928331e84f5b547f540ccf67401baf9b7ff",
+      "public": "rest_runtime/data/2026-11-30-neuron-R32-S1-joint/stable_ring_gradients.py",
+      "public_sha256": "0b8df3da4e182f2539d8b3c4f025ca94a4f1fac3fda4c57a7f673616a8aafcb8",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-11-21-mito-resource-review/resources_codex.py",
+      "source_sha256": "e797241e6dea50250a13216e14f7be40f02a144bbee9f38b63e77d281f59c99e",
+      "public": "rest_runtime/data/2026-11-21-mito-resource-review/resources.py",
+      "public_sha256": "f80ca65e8362f268f9d9f2b63125e647fd13b0152a2f3703918977f1e27cf4ec",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-11-21-mito-integration/coupling_codex.py",
+      "source_sha256": "d3eaa4a55448e7b487a8c66dca58f4b1dd8c5859adb017c6e8e5d3be87d603df",
+      "public": "rest_runtime/data/2026-11-21-mito-integration/coupling.py",
+      "public_sha256": "c6029ddf7e26f2d06b5e610483965da38cfff46c9efbc2bbd085db715ea1e29c",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-11-21-mitochondria-renewal/mito_renewal_claude.py",
+      "source_sha256": "490ed05174185ab74b3c8311a0f55f5a745e6fc9f05b68d4837fef5c5b5edf58",
+      "public": "rest_runtime/data/2026-11-21-mitochondria-renewal/mito_renewal.py",
+      "public_sha256": "f87bca03da35b5b7034145cd8d46b20926c644bf9b343e76581e959fe70f99c8",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-21-mito-integration/compiled_rates_codex.py",
+      "source_sha256": "3dbc1182e45f948855db104bb9a519f02fcf3f0f9590eb7073ad60b7f66e67ab",
+      "public": "rest_runtime/data/2026-11-21-mito-integration/compiled_rates.py",
+      "public_sha256": "3dbc1182e45f948855db104bb9a519f02fcf3f0f9590eb7073ad60b7f66e67ab",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-21-mito-integration/reference_closure_codex.py",
+      "source_sha256": "a95560da54a35f6297ef836d0f0c03d40428f6e5131f69d10ade2124a3002565",
+      "public": "rest_runtime/data/2026-11-21-mito-integration/reference_closure.py",
+      "public_sha256": "910b684271cb11e29129f75a4ab8dd3f4eae7c3d330729b602261517cafd00f3",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-26-connected-spatial-neuron/inherited_inputs_codex.json",
+      "source_sha256": "fda181d962c77e345dd4544ed61f23d67776e099fb0ca7c0a6477b4415218fc2",
+      "public": "rest_runtime/data/2026-10-26-connected-spatial-neuron/inherited_inputs.json",
+      "public_sha256": "fda181d962c77e345dd4544ed61f23d67776e099fb0ca7c0a6477b4415218fc2",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-05-Q3-nuclear-baseline/Q2_donor_constraints_codex.json",
+      "source_sha256": "131d559f0509b4d73a5ae270b78d87632c51935a6ae75fb97b764eaa1ca4f3e0",
+      "public": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/Q2_donor_constraints.json",
+      "public_sha256": "57726d65c5ce6754dd7648296749e5eaa20f38fe86dde3f71940e2a80d3d52b4",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-24-er-unified-neuron/er_parameters_codex.py",
+      "source_sha256": "85546d8402e5dea588faa3d90fe4eeae4e24cd9a8761cbd3b425a22f367373cc",
+      "public": "rest_runtime/data/2026-10-24-er-unified-neuron/er_parameters.py",
+      "public_sha256": "85546d8402e5dea588faa3d90fe4eeae4e24cd9a8761cbd3b425a22f367373cc",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-joint-baseline-calibration/Wiseman2023_beta_codex.json",
+      "source_sha256": "b6cc5e1e1d9750c23f04545bb62c28130fb13e18d71a3ea6818c39f8f676adb1",
+      "public": "rest_runtime/data/2026-11-04-joint-baseline-calibration/Wiseman2023_beta.json",
+      "public_sha256": "b6cc5e1e1d9750c23f04545bb62c28130fb13e18d71a3ea6818c39f8f676adb1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-rp-mrna-kinetics/model_profiles_codex.json",
+      "source_sha256": "8470af8b71cee283ee302f7dfd3b5c4cf37a19080c07433de566e0cf41d13e3f",
+      "public": "rest_runtime/data/2026-11-03-rp-mrna-kinetics/model_profiles.json",
+      "public_sha256": "a348d8484ae934b20245642fc35af897cdeb0940e6d9ab6c5f77a20bd31d9fd9",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-carbon-coupling/reference_Burley_codex.json",
+      "source_sha256": "d5c5e12fa9ac9429b95b52f193c5d752236a05972f95c62c6101a130cd604e73",
+      "public": "rest_runtime/data/2026-11-15-carbon-coupling/reference_Burley.json",
+      "public_sha256": "cc07748ff3743bb5f1586e8075ae6efc1563ecbb955617ce6d4abd141abea17a",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-22-mito-aa-exchange/AAX22claude_T300_N1A0G0_control_72h_config_codex.json",
+      "source_sha256": "c2380acb97d75b5d596e12604645fb78360641d54e81020b8ee6c6b83ef31d31",
+      "public": "rest_runtime/data/2026-11-22-mito-aa-exchange/AAX22claude_T300_N1A0G0_control_72h_config.json",
+      "public_sha256": "cc4843eb10d7e9ba89daa819f4929a764ecf10a8a39cb188175362f06820fe7d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-mito-N0624-fixes/candidate_export_claude.json",
+      "source_sha256": "1320352719f83676d91e2e9ea7891830f5149c5ac3f1c092dc994967768eaadd",
+      "public": "rest_runtime/data/2026-11-28-mito-N0624-fixes/candidate_export.json",
+      "public_sha256": "1cee7dea713c64f010d438cadf459a7f00d60e9b6a880c62be754ca8eac24110",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-branched-morphology-N0321-v3-results/chains_chains_v3_claude.json",
+      "source_sha256": "86c1996e1e16582180d4617e0279ba2c9808a9f96854484f29a8cc78598570ff",
+      "public": "rest_runtime/data/2026-11-28-branched-morphology-N0321-v3-results/chains_chains_v3.json",
+      "public_sha256": "1d71b6711d05bdfc4a4de5b76bac26d6b85b93706deafd33861ad0246ae59588",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-branched-morphology-N0321-v3/g7_interface_v3_claude.py",
+      "source_sha256": "1a2e850e3d9bd4e3cc42a84b6a13c739c0542a056d4466d500e55e326e7ea4e0",
+      "public": "rest_runtime/data/2026-11-28-branched-morphology-N0321-v3/g7_interface_v3.py",
+      "public_sha256": "1cb7c863173ffc9d9e5bea746e9be2f041a693fb637dbc3a3649317c0fb91b05",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-25-neuromorpho-morphometry/per_neuron_claude.csv",
+      "source_sha256": "8b60b4d85317ea8b32f1f5c06af9ea831b799b71f031d93b9312702e583460fe",
+      "public": "rest_runtime/data/2026-11-25-neuromorpho-morphometry/per_neuron.csv",
+      "public_sha256": "c3ab38bc8f7ee75a68e65e8b8ea8607abf41ff64f18ce7bc561a4abea20d9ada",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-30-fornasiero-model-integration/turnover_codex.py",
+      "source_sha256": "deb45e9fdbaf1c8e41922e63a1ca5d0bad5f8c0350e0fd35f6071882bfb7e573",
+      "public": "rest_runtime/data/2026-11-30-fornasiero-model-integration/turnover.py",
+      "public_sha256": "ef316a497703540d592e9852dbc651824cca7fad44b09c756ea04585a96ea406",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-11-30-fornasiero-model-integration/evidence_codex.json",
+      "source_sha256": "e599a23b32fedeac10774415e620a1801aa6e27ad69ae9a84d656f04e36640de",
+      "public": "rest_runtime/data/2026-11-30-fornasiero-model-integration/evidence.json",
+      "public_sha256": "e599a23b32fedeac10774415e620a1801aa6e27ad69ae9a84d656f04e36640de",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-01-yellen-energy/energy_codex.py",
+      "source_sha256": "87d264e6b6c795f6ec4425f5ed92b309fd34846f978fc9655598d71219308ccc",
+      "public": "rest_runtime/data/2026-12-01-yellen-energy/energy.py",
+      "public_sha256": "893b2da31876e082c0b082f7da86d7a8fa3ea901d462ec5296bc8e483e7c36fe",
+      "adaptation": "Filename normalization; evidence() reads retained provenance hashes instead of private correspondence. inputs() AST unchanged."
+    },
+    {
+      "source": "data/2026-11-04-Q1-control-passports/cell_passports_codex.json",
+      "source_sha256": "47ec9bd777c2cb351582b9fe635817652e802bc84862b6afd6229c513e74a1fd",
+      "public": "rest_runtime/data/2026-11-04-Q1-control-passports/cell_passports.json",
+      "public_sha256": "02d9064c43f74f51e8f22d91f0505fa7be329427d19039a281617efb36b377d1",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-12-01-telezhkin-model/reference_codex.py",
+      "source_sha256": "bf3c805f6973a42fb0db7d7322faa406111f6a7a262ae91ad00d0fb8f2a2401e",
+      "public": "rest_runtime/data/2026-12-01-telezhkin-model/reference.py",
+      "public_sha256": "f816638da153341bb8a8a2544cd54d64b5755060f0edf444e2784f98eeee50b8",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-11-14-prepared-loads-gap43/turnover_codex.py",
+      "source_sha256": "a4fa715d52d4acf1bba7b432b95483aabf59943cbc95943d06785660e3f470bd",
+      "public": "rest_runtime/data/2026-11-14-prepared-loads-gap43/turnover.py",
+      "public_sha256": "a4fa715d52d4acf1bba7b432b95483aabf59943cbc95943d06785660e3f470bd",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-05-Q3-nuclear-baseline/rna_initialization_codex.py",
+      "source_sha256": "01f49c1fef7ad68f9f15bfd6fc7da3a0f7291ec6784659e1b8c40238ab271e09",
+      "public": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/rna_initialization.py",
+      "public_sha256": "01f49c1fef7ad68f9f15bfd6fc7da3a0f7291ec6784659e1b8c40238ab271e09",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-28-lysosome-N1111-fixes/pump_grid4d_claude.json",
+      "source_sha256": "71b5da5d5ee44c17204d6580f75be5d2dac39e1b0e5baf567f1c7abf2905890d",
+      "public": "rest_runtime/data/2026-11-28-lysosome-N1111-fixes/pump_grid4d.json",
+      "public_sha256": "91f8715461f0472c9e1cf3f7a3bdee4a20d81503ca5c7e6e71c08d9eeccfd3e3",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-29-branched-transport-v25/legacy_sources_codex.json",
+      "source_sha256": "479809740bf222441d1a1b60e15002b25cd3a98c782040a56e771e2cd8375dd4",
+      "public": "rest_runtime/data/2026-11-29-branched-transport-v25/legacy_sources.json",
+      "public_sha256": "b97d5f27f9cfe865c9ddd133afa254a969bcd52cc9c8fb23d654f0f52ad66677",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/neuron-model/state_layout_v1_codex.json",
+      "source_sha256": "9749cb875209333eeac5a79288fbdaa25901c5327ba6170dd0640de0ca8fbd44",
+      "public": "rest_runtime/data/neuron-model/state_layout_v1.json",
+      "public_sha256": "3c618b32e7500893834e8a4f6931184276c9f49c72fce54aa25207c65be770d5",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-joint-baseline-calibration/sparse_solver_codex.py",
+      "source_sha256": "69504071d7ce3cca60c12318138fe70f74c78cfdd39de870d7df9b6e9e3f51ba",
+      "public": "rest_runtime/data/2026-11-04-joint-baseline-calibration/sparse_solver.py",
+      "public_sha256": "69504071d7ce3cca60c12318138fe70f74c78cfdd39de870d7df9b6e9e3f51ba",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-15-carbon-coupling/hk_diagnostics_codex.py",
+      "source_sha256": "67984b92237fe577e4fd7a89da100a94bc3e078bd1db5109ad12da1f74e88ae2",
+      "public": "rest_runtime/data/2026-11-15-carbon-coupling/hk_diagnostics.py",
+      "public_sha256": "af1f3c3259f48db718a8cf7a1bbaf6ffdc1beb749cdc7f730851a19a930b2612",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-03-rp-mrna-kinetics/human_MN_transfer_check_codex.json",
+      "source_sha256": "fc8f08ed6fc53abac78c195e14d33237ceac803aea7fe87b9ae8901a8558a764",
+      "public": "rest_runtime/data/2026-11-03-rp-mrna-kinetics/human_MN_transfer_check.json",
+      "public_sha256": "fc8f08ed6fc53abac78c195e14d33237ceac803aea7fe87b9ae8901a8558a764",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-human-MN-rp-mrna/actd_rp80_fits_codex.json",
+      "source_sha256": "d16cbbdbbfc84792a44d1ffa81687e5ead86b3d76adb207136becc8f40d84058",
+      "public": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/actd_rp80_fits.json",
+      "public_sha256": "d16cbbdbbfc84792a44d1ffa81687e5ead86b3d76adb207136becc8f40d84058",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-human-MN-rp-mrna/vargas_identifiability_codex.json",
+      "source_sha256": "00ecdc819dfb1f49f09f94b9b001660d4d2247622137291bcc5c7b9e889c1181",
+      "public": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/vargas_identifiability.json",
+      "public_sha256": "bc5c2e1e12f7b3955f749a2313d14d0ef347e62fa878e818ece90280ee25493c",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-human-MN-rp-mrna/li_supplement_metadata_codex.json",
+      "source_sha256": "9d1ba6ce7a0412fb230abadd6056a9978c52ea36611ad630d86ffe046b26d5d1",
+      "public": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/li_supplement_metadata.json",
+      "public_sha256": "ecec79e1f2d4f0ec4819cb1b11ad5ed9c0de41a90123bc5ce10f173a91d3c106",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-human-MN-rp-mrna/li_author_audit_codex.json",
+      "source_sha256": "ea88ba1d896405247302340a708fc1d2397a6e19ff64f26f6cf95fde3026ffd3",
+      "public": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/li_author_audit.json",
+      "public_sha256": "99dbc2716e2d18c5fb46138f25ba957f853d9716a154e69cac67743d45f1483f",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-human-MN-rp-mrna/ye_chua_RP80_fits_codex.json",
+      "source_sha256": "3d61d53a645dead95bae18088082d24ad859efd8a7016271d5c3cfaa7fc0f045",
+      "public": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/ye_chua_RP80_fits.json",
+      "public_sha256": "df5175aac70c4ed85092a0324c9dd721626181aecf0e150cf71d118924d261fb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-human-MN-rp-mrna/ye_chua_Chua_DataS1_codex.json",
+      "source_sha256": "abc10e62295cd4b6e25cdc0a5fa33094ec092aadc02ff48304e72be7d03633f0",
+      "public": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/ye_chua_Chua_DataS1.json",
+      "public_sha256": "bb2bcbc8bbb93e8a98d2ad666b6e48a4e67a1177b1f3cbeffe01b6dd2ec980ce",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-human-MN-rp-mrna/ercc_bru_recovery_codex.json",
+      "source_sha256": "31d14d0615e572514aff01aae57d6d2b1deeaecb6cdfb291a671a0d465c5d8a8",
+      "public": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/ercc_bru_recovery.json",
+      "public_sha256": "111271245e6ede6a79c9bd1c77fca8637a7ff094f7447884b5c4f86f03b269bd",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-Q1-control-passports/conditions_codex.json",
+      "source_sha256": "6317366e2804aae877e2dfeccb618d555f6c53b67d83b2598965faf4a8b8a18d",
+      "public": "rest_runtime/data/2026-11-04-Q1-control-passports/conditions.json",
+      "public_sha256": "6317366e2804aae877e2dfeccb618d555f6c53b67d83b2598965faf4a8b8a18d",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-11-04-Q1-control-passports/source_manifest_codex.json",
+      "source_sha256": "eacf4c967fe9410d61ec68c8d719a8693df957201890da7ef2fdc869e4bc8549",
+      "public": "rest_runtime/data/2026-11-04-Q1-control-passports/source_manifest.json",
+      "public_sha256": "eacf4c967fe9410d61ec68c8d719a8693df957201890da7ef2fdc869e4bc8549",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-12-02-rest-aa-review/launch_rest_guarded_codex.py",
+      "source_sha256": "880652e3a4d6bdac68d547a2cc3475c510981fe844798df447026f6be70bd403",
+      "public": "rest_runtime/data/2026-12-02-rest-aa-review/launch_rest_guarded.py",
+      "public_sha256": "727142dc20a64d0f94bd8c23393b0e95b0b447d53c3d768ca9851dc6f1ed9e84",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-02-rest-aa-review/execution_guard_codex.py",
+      "source_sha256": "4a723e10210466e82ba9a0b695ae0d04c8a4c213143e0c0096f7f10d69005294",
+      "public": "rest_runtime/data/2026-12-02-rest-aa-review/execution_guard.py",
+      "public_sha256": "013f887f6a0d2c35f82c1f446405820f2090f93b82bb0936a9d12608c5b29f5e",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-01-rest-equilibrium/run_rest_ndpkfix_claude.py",
+      "source_sha256": "f9cb2058cbff79dae4283b49f54d6a54cf94f80d867af5615630fa808bce85a7",
+      "public": "rest_runtime/data/2026-12-01-rest-equilibrium/run_rest_ndpkfix.py",
+      "public_sha256": "48bc74064e370200a37c228b9dcc3cc532226102e3e4cbbf6a6d57ce46259603",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-01-rest-equilibrium/run_rest_numfix_claude.py",
+      "source_sha256": "5ce2d35fe899321536ed8e80c742e88b1f463928f3a88608639b2a9f6a5cff9c",
+      "public": "rest_runtime/data/2026-12-01-rest-equilibrium/run_rest_numfix.py",
+      "public_sha256": "7477cad55ca8a5f5de1b891b14fbab89754c261a5ee11f655a5def0b6a40549c",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-01-rest-equilibrium/run_rest_fix_claude.py",
+      "source_sha256": "d3acba0a951cd38ed57dc4885c2cb8caf004d40c13f95f5610fd0f35b4f48675",
+      "public": "rest_runtime/data/2026-12-01-rest-equilibrium/run_rest_fix.py",
+      "public_sha256": "f9873a8c03439c481d922447b31c5288de0082319660112055a6ae90290abda6",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-04-rest-soma-exchange/run_exchange_codex.py",
+      "source_sha256": "75aec3b42cb286655d6f9bb051b10b90cd00e2672d42df08f6362f86395079ba",
+      "public": "rest_runtime/data/2026-12-04-rest-soma-exchange/run_exchange.py",
+      "public_sha256": "2ab3ec1b30959d43737dc72acc06014e238c596026ee031de9f23e73f8ee744d",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-03-rest-drift-diagnosis/run_flux_audit_codex.py",
+      "source_sha256": "e7a7bb8f4686e3fb42d95e3ba4976d7f1463d5e6087c90333f84540c5f9bc883",
+      "public": "rest_runtime/data/2026-12-03-rest-drift-diagnosis/run_flux_audit.py",
+      "public_sha256": "7bcbda5c966ccd1f6193c1b9432aef712dd8b338be4edd2d71dd9893e25c7adb",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-03-rest-drift-diagnosis/evaluate_replays_codex.py",
+      "source_sha256": "0422131373a57b8badfce6113bba77a42fd379769d416a51f43e7e92ff59f3ef",
+      "public": "rest_runtime/data/2026-12-03-rest-drift-diagnosis/evaluate_replays.py",
+      "public_sha256": "5fcec75b0bf54a0943c2c6624bb7b1a4a2717e10dbf0c35d2c267652ef836249",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-03-rest-aa-pairs/run_pairs_codex.py",
+      "source_sha256": "14ed2cace9e509345c32f89732b0023e11ae81f112a2234f9879d57ead4909c7",
+      "public": "rest_runtime/data/2026-12-03-rest-aa-pairs/run_pairs.py",
+      "public_sha256": "3d7cc87757d14b50f3af26db1b41f7d6940acd3cec218ee53286a12a30752420",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-04-rest-soma-exchange/continue_exchange_codex.py",
+      "source_sha256": "e8545c7a905c7f63969263794fd79ed5d1802b8172bbeee059e5f6b3cb82792a",
+      "public": "rest_runtime/data/2026-12-04-rest-soma-exchange/continue_exchange.py",
+      "public_sha256": "8e820288a98bf53b1fc8b507fd6ce1b12f9ef36cbdb6bcc89ab34710a73727b3",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-03-rest-aa-pairs/paired_ledger_codex.py",
+      "source_sha256": "74ca4518a30fa8cda7430e7484ee218a0c5a2c00a8e8550cd4d295f94f4339f0",
+      "public": "rest_runtime/data/2026-12-03-rest-aa-pairs/paired_ledger.py",
+      "public_sha256": "1ecc00fcff9f3f572e0300ae8605b116c78769c2ab481ca2e1df7095c11161c1",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-03-rest-aa-pairs/precision_pairs_codex.py",
+      "source_sha256": "77ae9969a3e45fa2b05b969df92cb6d0d0ec5f392acc4588e4273ae7109b5d7b",
+      "public": "rest_runtime/data/2026-12-03-rest-aa-pairs/precision_pairs.py",
+      "public_sha256": "1615f999c0d8a12e5d69129713530a9b6408afdfd258103ed82501a1a70aad9c",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-04-rest-import-analysis/analyze_import_codex.py",
+      "source_sha256": "cc15bf511b54b1d03b08eee67612237996d8ca0d686ab36f549e6f303473be5e",
+      "public": "rest_runtime/data/2026-12-04-rest-import-analysis/analyze_import.py",
+      "public_sha256": "904d5ac4f9d7c478fb353cd02e5a19febc5d5f7f68dff80cc83fa08bb840c4cf",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-03-rest-plateau-audit/plateau_audit_codex.py",
+      "source_sha256": "6fcedeec835605b7d46fd96c429fa577fc7aa0fb140700ff8f314313e2ad070b",
+      "public": "rest_runtime/data/2026-12-03-rest-plateau-audit/plateau_audit.py",
+      "public_sha256": "77e32849145b3ea35556a8a424253b21ce8a18715230b9eb0528b713315a9d6d",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-03-rest-aa-pairs/plateau_pairs_codex.py",
+      "source_sha256": "43b1c9978f56e4486f99f492515fec24a8b81b59d889b4c515afbd165413781d",
+      "public": "rest_runtime/data/2026-12-03-rest-aa-pairs/plateau_pairs.py",
+      "public_sha256": "21547531dfde00ec60ecfe28ef6b1f87da0bca8a56d17d4169d272c097e82282",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-04-rest-soma-exchange/run_plateau800_codex.py",
+      "source_sha256": "3d5315ea439071970e3554000c249a062c5855071e2d8cee7abd47ff98bbb3a1",
+      "public": "rest_runtime/data/2026-12-04-rest-soma-exchange/run_plateau800.py",
+      "public_sha256": "5dfe819fac089d7941af947303ecac67e49cc87b2e837af8ba0fcd4447aaefdc",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-05-rest-1112_codex/run_1112_codex.py",
+      "source_sha256": "e8106a8b0b8221a24167328a778d2f0e2e1044f7a0aedc1b7ff5e4c17493e417",
+      "public": "rest_runtime/data/2026-12-05-rest-1112_codex/run_1112.py",
+      "public_sha256": "f0bc95b04087f1f444334636d15a757dc9eac896b3d8b1bdaea0f0de6826e81d",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-04-rest-soma-exchange/analyze_exchange_codex.py",
+      "source_sha256": "23f4e9f14f3bb3593584e5f8d1730162aa98b5a53d40c87e16df744666d65564",
+      "public": "rest_runtime/data/2026-12-04-rest-soma-exchange/analyze_exchange.py",
+      "public_sha256": "f665d1d2f49a106e300cf3ee1ba3154d9accebb518680e65fbbca302b729efed",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-04-rest-soma-exchange/analyze_plateau800_codex.py",
+      "source_sha256": "22b0e4c10eb4de6fececcb9479180fe4d3ba5eb269f603ff45df36c203197d5d",
+      "public": "rest_runtime/data/2026-12-04-rest-soma-exchange/analyze_plateau800.py",
+      "public_sha256": "523641f0d080c699207441ba2f05cda89e8ab4689ccc5d3e58ed967e24c48a8a",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-05-rest-1112_codex/run_glucose_codex.py",
+      "source_sha256": "51d92923cd916fa97ed52e59c78a035a6a09aa007b349767ad6a38f4235a1ab6",
+      "public": "rest_runtime/data/2026-12-05-rest-1112_codex/run_glucose.py",
+      "public_sha256": "933dc4cb1cd870c4d67e911f0fddaa90cf0043f935f15af9594649b5b96f5418",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-02-rest-aa-review/wrapper_sources_codex.json",
+      "source_sha256": "0f80086aef083388690e532c92a4bdcd433a117aa4e2ff91a9ef7dc915ea4147",
+      "public": "rest_runtime/data/2026-12-02-rest-aa-review/wrapper_sources.json",
+      "public_sha256": "d89810568b4bf815e391d150b2b9f52f247bf30439b8818fa7fb10ead9a9f818",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-02-rest-review/carbon_reference_fix005_pinned_codex.json",
+      "source_sha256": "ee695e018b4da6957343c894c7d8c9975ce8bfd7ab155178148da9d651f197c5",
+      "public": "rest_runtime/data/2026-12-02-rest-review/carbon_reference_fix005_pinned.json",
+      "public_sha256": "f54b267c8ed460f0db04b69abfc26cff099a256c75c6658dd1ecd13255a03fb6",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-02-rest-review/derive_and_check_codex.py",
+      "source_sha256": "7e6446608ec1674e114abae5e87d55294f44f351b621e109623a3937d82e2a26",
+      "public": "rest_runtime/data/2026-12-02-rest-review/derive_and_check.py",
+      "public_sha256": "1e4884a6645c3f429456b21d805fd409d3819965ee6dc0bca4281360f435ee2c",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-02-rest-review/audit_host_codex.py",
+      "source_sha256": "e6b2bb40e3ad2c8cd0aa7e9272a7a216b10907392134a118a735c16a6edb2cb8",
+      "public": "rest_runtime/data/2026-12-02-rest-review/audit_host.py",
+      "public_sha256": "288b7a7602fa692ea92fbe3d75fadb937722c729b786222c5af363fa63ef0df6",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-01-rest-equilibrium/rest_fix_closure_claude.json",
+      "source_sha256": "4562590f5675c20f4e8d4e565a6c71527cde55e90eb4784ef2ddba40185dda20",
+      "public": "rest_runtime/data/2026-12-01-rest-equilibrium/rest_fix_closure.json",
+      "public_sha256": "b56e036ea2adb0384a378249c7a0c3e129b369cabf8c5df5d996057bb9d1911b",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-01-rest-equilibrium/ndpk_rest_fix004_claude.json",
+      "source_sha256": "dd55142572a2cb6ee79f70ac907401610e519a84fefe6de9b33720c3b26fddf9",
+      "public": "rest_runtime/data/2026-12-01-rest-equilibrium/ndpk_rest_fix004.json",
+      "public_sha256": "fdd501cfeb61765492ccd32fd66ec70bae5535bbe9bd7dc8b4c501ea2e23767e",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-12-01-rest-equilibrium/inert_mask_rest_num001_claude.json",
+      "source_sha256": "d39f521b7e9cd1c5b12871a6c2550c5032e9d4dd8805a6e2a9f24f132d2279b6",
+      "public": "rest_runtime/data/2026-12-01-rest-equilibrium/inert_mask_rest_num001.json",
+      "public_sha256": "8978de118917556892b6a62a06e4e4bb9e1b16fef4ea2055e0d3b948ba13213f",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/neuron-model/model_api_codex.py",
+      "source_sha256": "77238997fa1429e0b46fd9a4e33737efea4f567099cf44096c53d26d9ff22b94",
+      "public": "rest_runtime/data/neuron-model/model_api.py",
+      "public_sha256": "2de0df65998aaf8093b69b1faf41952f66a1b350f660299cf3ed06049e918e9e",
+      "adaptation": "filename normalization"
+    },
+    {
+      "source": "data/2026-11-03-nuclear-transport/transport_codex.py",
+      "source_sha256": "b57866d37277d877efceacb42ab5770606ea4251a98417a298cfa6532d00fabb",
+      "public": "rest_runtime/data/2026-11-03-nuclear-transport/transport.py",
+      "public_sha256": "b57866d37277d877efceacb42ab5770606ea4251a98417a298cfa6532d00fabb",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron_codex.py",
+      "source_sha256": "2019a33127c2e9a08171d409dbadd8867c47f561c0f45cf0a297aee19482109d",
+      "public": "rest_runtime/data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py",
+      "public_sha256": "3fed3c6c0ff1dce485846fe858ee2abc88ff8f1f20b7cda2eef7eec61306e18c",
+      "adaptation": "existing public portability adaptation, same original SHA256"
+    },
+    {
+      "source": "data/2026-12-01-rest-driver/run_rest_codex.py",
+      "source_sha256": "b63b071a8258c08b58a8822068f691875061cd959f20a1bc2a7a3f8db6625766",
+      "public": "rest_runtime/data/2026-12-01-rest-driver/run_rest.py",
+      "public_sha256": "a4e23312d6ca32d601e299daa7240f69b4ae54441a87ae4c202a2f42c379aa62",
+      "adaptation": "filename normalization; original pinned by historical protocol candidate.driver_sha256"
+    }
+  ],
+  "scope": "313 observed public model/code inputs plus the original driver pinned in the historical protocol. One private correspondence record is withheld; its identity and explicit numerical assumptions are retained without a file dependency.",
+  "withheld_correspondence": {
+    "source_sha256": "b4ce67e865be1eb56c530aef812e82c26feac7bf265e2c6f8bf125312754aee7",
+    "reason": "Private expert correspondence. Numerical assumptions remain explicit; no runtime read of the letter is required."
+  }
+}

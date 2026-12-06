@@ -1,0 +1,291 @@
+{
+  "configuration_changes": [
+    {
+      "path": [
+        "energy",
+        "provenance"
+      ],
+      "old": "Connolly2016 reference pools; stoichiometry PMCA1/SERCA2 Ca per ATP. Other parameters are hypotheses, not a human kinetic fit.; Joint candidate: fixed total adenylate/Cr/PCr, CK source-solution equation, explicitly assumed AK and ADP response.; yellen2026_brain_estimate; expert estimate, not human-MN measurement; b4ce67e865be1eb56c530aef812e82c26feac7bf265e2c6f8bf125312754aee7",
+      "new": "Connolly2016 reference pools; stoichiometry PMCA1/SERCA2 Ca per ATP. Other parameters are hypotheses, not a human kinetic fit.; Joint candidate: fixed total adenylate/Cr/PCr, CK source-solution equation, explicitly assumed AK and ADP response.; yellen2026_brain_estimate; expert estimate, not human-MN measurement; dc694f29d6f7e0d0e4a0d2233909d0b26826d05f783ef69a0c747f883890095c",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "geometry",
+        "provenance"
+      ],
+      "old": "G7 explicit export 75c44c44375f52fdaaf21e9dd24cc1973172e72fd2f9f517912d8766a90d4b57; equivalent cylinders only for aggregate owners; new reference, not old rest",
+      "new": "G7 explicit export ead557b74c3e7e6ff4d637da2967341b1419a2121afaba261b88ff1aed1c4410; equivalent cylinders only for aggregate owners; new reference, not old rest",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "creatine",
+        "provenance"
+      ],
+      "old": "Wiseman2023 source-solution thermodynamics; donor forward CK capacity retained, conditional human transfer; yellen2026_brain_estimate; expert estimate, not human-MN measurement; b4ce67e865be1eb56c530aef812e82c26feac7bf265e2c6f8bf125312754aee7",
+      "new": "Wiseman2023 source-solution thermodynamics; donor forward CK capacity retained, conditional human transfer; yellen2026_brain_estimate; expert estimate, not human-MN measurement; dc694f29d6f7e0d0e4a0d2233909d0b26826d05f783ef69a0c747f883890095c",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "RP_recipe",
+        "source"
+      ],
+      "old": "E:\\data_als\\downloads\\uniprot\\uniprot-human-reviewed-UP000005640.xml.gz",
+      "new": "downloads/uniprot/uniprot-human-reviewed-UP000005640.xml.gz",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "shared_redox",
+        "parameters",
+        "mito_resources",
+        "provenance"
+      ],
+      "old": "Factorial cell N1A0G0; fixed configuration_codex.json values; conditional scenario, not measured capacity | [claude] 2026-12-02 REST-FIX-004: k_per_uM_s re-derived by resources_codex.derive at t = 0 of the current build (WT20_2 uniform K4, Yellen x 5.28 d, REST-FIX-002/003); other fields unchanged.",
+      "new": "Factorial cell N1A0G0; fixed configuration.json values; conditional scenario, not measured capacity | [claude] 2026-12-02 REST-FIX-004: k_per_uM_s re-derived by resources_codex.derive at t = 0 of the current build (WT20_2 uniform K4, Yellen x 5.28 d, REST-FIX-002/003); other fields unchanged.",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "shared_redox",
+        "supply_parameters",
+        "mito_resources",
+        "provenance"
+      ],
+      "old": "Factorial cell N1A0G0; fixed configuration_codex.json values; conditional scenario, not measured capacity | [claude] 2026-12-02 REST-FIX-004: k_per_uM_s re-derived by resources_codex.derive at t = 0 of the current build (WT20_2 uniform K4, Yellen x 5.28 d, REST-FIX-002/003); other fields unchanged.",
+      "new": "Factorial cell N1A0G0; fixed configuration.json values; conditional scenario, not measured capacity | [claude] 2026-12-02 REST-FIX-004: k_per_uM_s re-derived by resources_codex.derive at t = 0 of the current build (WT20_2 uniform K4, Yellen x 5.28 d, REST-FIX-002/003); other fields unchanged.",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "shared_redox",
+        "carbon_parameters",
+        "mito_resources",
+        "provenance"
+      ],
+      "old": "Factorial cell N1A0G0; fixed configuration_codex.json values; conditional scenario, not measured capacity | [claude] 2026-12-02 REST-FIX-004: k_per_uM_s re-derived by resources_codex.derive at t = 0 of the current build (WT20_2 uniform K4, Yellen x 5.28 d, REST-FIX-002/003); other fields unchanged.",
+      "new": "Factorial cell N1A0G0; fixed configuration.json values; conditional scenario, not measured capacity | [claude] 2026-12-02 REST-FIX-004: k_per_uM_s re-derived by resources_codex.derive at t = 0 of the current build (WT20_2 uniform K4, Yellen x 5.28 d, REST-FIX-002/003); other fields unchanged.",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "shared_redox",
+        "mitochondria",
+        "resource_closure_codex",
+        "parameters",
+        "provenance"
+      ],
+      "old": "Factorial cell N1A0G0; fixed configuration_codex.json values; conditional scenario, not measured capacity | [claude] 2026-12-02 REST-FIX-004: k_per_uM_s re-derived by resources_codex.derive at t = 0 of the current build (WT20_2 uniform K4, Yellen x 5.28 d, REST-FIX-002/003); other fields unchanged.",
+      "new": "Factorial cell N1A0G0; fixed configuration.json values; conditional scenario, not measured capacity | [claude] 2026-12-02 REST-FIX-004: k_per_uM_s re-derived by resources_codex.derive at t = 0 of the current build (WT20_2 uniform K4, Yellen x 5.28 d, REST-FIX-002/003); other fields unchanged.",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "endolysosome",
+        "branch",
+        "code_sha256"
+      ],
+      "old": {
+        "endolysosome_v3_claude.py": "ad5643fe783d44cc1a91e5466f045734712c8df40e318035ce49538a38ee297f",
+        "branch_v3_claude.py": "8dc60c48b203bee038242828fdebbe770504ab0b279917aad6ce3994a4b07743"
+      },
+      "new": {
+        "endolysosome_v3.py": "9f0f1eb78d828ebaed77483abee4d9c158a02cf6bcc0ac9f6231742bfab00260",
+        "branch_v3.py": "990dc865c50415875b54cdb5175f37079c6101d289f9befcf72d2325be4d2f27"
+      },
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "endolysosome",
+        "configuration_digest"
+      ],
+      "old": "933e81f0ccc34441e9637bc97b28ab0885265d20cd535f12d45ab3d6a2e58777",
+      "new": "f557829edd1750a2f4a3613cff335fc227fb3ca1d6a2fb73b596cadf2528acf1",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "endolysosome",
+        "host_code"
+      ],
+      "old": {
+        "2026-11-28-endolysosome-integration/adapter_codex.py": "1815e91741387e3f7fe4cbee1803d0eaf5a6e8bba6888c8baac9a7ea1034e160",
+        "2026-10-23-pkn-organelle-network/model_api_codex.py": "14fed1b9631928e62069d3180e34fec3eb2713ba3174e0d3a51c692cc573e3ac",
+        "2026-10-28-takeuchi-balaji/adaptive_recycling_neuron_codex.py": "2019a33127c2e9a08171d409dbadd8867c47f561c0f45cf0a297aee19482109d"
+      },
+      "new": {
+        "2026-11-28-endolysosome-integration/adapter.py": "618af68978d94bb4163bad6f28260a723b7ed12e9a3efb76553a9fa7e6414e32",
+        "2026-10-23-pkn-organelle-network/model_api.py": "ee95de85958f001ab515b511613db1ee6c7bb0bba67f6c97905741e965915e4f",
+        "2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py": "3fed3c6c0ff1dce485846fe858ee2abc88ff8f1f20b7cda2eef7eec61306e18c"
+      },
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "lysosome",
+        "sources"
+      ],
+      "old": {
+        "2026-11-28-lysosome-acceptance/adapter_codex.py": "c50a12de46f9f97d4e3ad98516527b69264ced8bd80cc6c32371219d665ca2d3",
+        "2026-11-28-lysosome-N1111-fixes/lysosome_branch_v2_claude.py": "7429b39e5e5d4f2e3bc8378ef99a54c7be94be9ee8b46a56c6524ad746b8fe2f",
+        "2026-11-24-lysosome-core/lysosome_core_claude.py": "0f5e42ded1507b424a0af7462cf7bac0255d7104bba98157a9615efd967d7d94",
+        "2026-11-28-lysosome-N1111-fixes/pump_grid4d_claude.json": "71b5da5d5ee44c17204d6580f75be5d2dac39e1b0e5baf567f1c7abf2905890d",
+        "2026-10-30-nuclear-recycling/recycling_codex.py": "fa74ced4c87a7d1be799056b9852ea2fa0ccaf302723890a9a922355368ba264",
+        "2026-10-28-takeuchi-balaji/adaptive_recycling_neuron_codex.py": "2019a33127c2e9a08171d409dbadd8867c47f561c0f45cf0a297aee19482109d"
+      },
+      "new": {
+        "2026-11-28-lysosome-acceptance/adapter.py": "561052ff67be4c965db2406d12e35c0d9aec5a385eac4615fb5809affd4ad794",
+        "2026-11-28-lysosome-N1111-fixes/lysosome_branch_v2.py": "6ec086a11f5fef7297f31e63fceade2e1228dd314a753dd624e5d9ae99143915",
+        "2026-11-24-lysosome-core/lysosome_core.py": "ed468cc40512cf501c4036a20422ee2493808a99e92a08458c670b50d1225e87",
+        "2026-11-28-lysosome-N1111-fixes/pump_grid4d.json": "91f8715461f0472c9e1cf3f7a3bdee4a20d81503ca5c7e6e71c08d9eeccfd3e3",
+        "2026-10-30-nuclear-recycling/recycling.py": "97bda24d01f47beaae7313f149afa7d1ecb86ce7a3f66b7d22824c6fe1fdb264",
+        "2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py": "3fed3c6c0ff1dce485846fe858ee2abc88ff8f1f20b7cda2eef7eec61306e18c"
+      },
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "lysosome",
+        "branch",
+        "code_sha256"
+      ],
+      "old": "7429b39e5e5d4f2e3bc8378ef99a54c7be94be9ee8b46a56c6524ad746b8fe2f",
+      "new": "6ec086a11f5fef7297f31e63fceade2e1228dd314a753dd624e5d9ae99143915",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "lysosome",
+        "branch",
+        "pump_table",
+        "file"
+      ],
+      "old": "pump_grid4d_claude.json",
+      "new": "pump_grid4d.json",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "lysosome",
+        "branch",
+        "pump_table",
+        "sha256"
+      ],
+      "old": "71b5da5d5ee44c17204d6580f75be5d2dac39e1b0e5baf567f1c7abf2905890d",
+      "new": "91f8715461f0472c9e1cf3f7a3bdee4a20d81503ca5c7e6e71c08d9eeccfd3e3",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "lysosome",
+        "branch_digest"
+      ],
+      "old": "25210a6ef3c9ce646bc941cc66d61bd4a2bf7542004f73ec99ec5be804dcd65d",
+      "new": "7c897d8815d6f1c91b3ea3377beb8c56f10891f53338b4bbaf0a01c6cf567807",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "branched_transport",
+        "parameters",
+        "chain",
+        "contract",
+        "source"
+      ],
+      "old": "E:\\als-downloads\\NeuroMorpho-v8.8-Ortega-Leroy\\WT20_2.CNG.swc",
+      "new": "external-sources/NeuroMorpho-v8.8-Ortega-Leroy/WT20_2.CNG.swc",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "branched_transport",
+        "parameters",
+        "chain_sha256"
+      ],
+      "old": "75c44c44375f52fdaaf21e9dd24cc1973172e72fd2f9f517912d8766a90d4b57",
+      "new": "ead557b74c3e7e6ff4d637da2967341b1419a2121afaba261b88ff1aed1c4410",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "branched_transport",
+        "parameters",
+        "traffic_path",
+        "source"
+      ],
+      "old": "E:\\data_als\\data\\2026-11-25-neuromorpho-morphometry\\per_neuron_claude.csv",
+      "new": "{RUNTIME}\\data\\2026-11-25-neuromorpho-morphometry\\per_neuron.csv",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "branched_transport",
+        "parameters",
+        "traffic_path",
+        "source_sha256"
+      ],
+      "old": "8b60b4d85317ea8b32f1f5c06af9ea831b799b71f031d93b9312702e583460fe",
+      "new": "c3ab38bc8f7ee75a68e65e8b8ea8607abf41ff64f18ce7bc561a4abea20d9ada",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "branched_transport",
+        "code_sha256"
+      ],
+      "old": "5949fcd35b924ab5a2588994cea948b9b0f9ef687389d145b5d99e235b3666a1",
+      "new": "c07d3a72cfd0c58cfb14d7bb722ea58a0f3f7c4e61f9ec70bcf8583be0c02717",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "branched_transport",
+        "traffic_path",
+        "source"
+      ],
+      "old": "E:\\data_als\\data\\2026-11-25-neuromorpho-morphometry\\per_neuron_claude.csv",
+      "new": "{RUNTIME}\\data\\2026-11-25-neuromorpho-morphometry\\per_neuron.csv",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "branched_transport",
+        "traffic_path",
+        "source_sha256"
+      ],
+      "old": "8b60b4d85317ea8b32f1f5c06af9ea831b799b71f031d93b9312702e583460fe",
+      "new": "c3ab38bc8f7ee75a68e65e8b8ea8607abf41ff64f18ce7bc561a4abea20d9ada",
+      "metadata_only_allowed": true
+    },
+    {
+      "path": [
+        "branched_transport",
+        "legacy_sources"
+      ],
+      "old": {
+        "data/2026-10-26-connected-spatial-neuron/connected_parameters_codex.py::membrane_rhs": "bf9a5023eef8efda9fbf772ca31816fe55e00b7f48a57235f58dd45ed992cd19",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron_codex.py::connected_rhs_kernel": "fcf87b12a09ed90db32429562aa6ab0eeabec2df9ea3ad5875fc6c938e188086",
+        "data/2026-10-26-nak-energy-neuron/ion_parameters_codex.py::ion_extension": "fab8ace90356dec1dd5ae40b58766512430985aae7c5864041fb5161fc54cd95",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron_codex.py::run_adaptive_recycling_neuron/assign/ca_diffusion": "afac77ccfbdbf1c3501258ecda4e4f76568651a9ff2773b8eb08a4ff1a07e7f3",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron_codex.py::run_adaptive_recycling_neuron/assign/aden_diffusion": "ffa465e36a90da246a931b6508a54bf3b7dcbc09e486d0af3ee70dedd141fe15",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron_codex.py::run_adaptive_recycling_neuron/assign/ctx": "722d407a265dbc12fffa513484e2c1e028673f10d332e925399aea8a55a299e7",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron_codex.py::run_adaptive_recycling_neuron": "b802b413272a5788e283d8a0cbdce86acf78461065e480fb9fc8f007717f4fff"
+      },
+      "new": {
+        "data/2026-10-26-connected-spatial-neuron/connected_parameters.py::membrane_rhs": "bf9a5023eef8efda9fbf772ca31816fe55e00b7f48a57235f58dd45ed992cd19",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::connected_rhs_kernel": "fcf87b12a09ed90db32429562aa6ab0eeabec2df9ea3ad5875fc6c938e188086",
+        "data/2026-10-26-nak-energy-neuron/ion_parameters.py::ion_extension": "fab8ace90356dec1dd5ae40b58766512430985aae7c5864041fb5161fc54cd95",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron/assign/ca_diffusion": "afac77ccfbdbf1c3501258ecda4e4f76568651a9ff2773b8eb08a4ff1a07e7f3",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron/assign/aden_diffusion": "ffa465e36a90da246a931b6508a54bf3b7dcbc09e486d0af3ee70dedd141fe15",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron/assign/ctx": "722d407a265dbc12fffa513484e2c1e028673f10d332e925399aea8a55a299e7",
+        "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron": "cce86bb8f12019072a0218ca38e885651cbdf71e67fe5a967e14d44fcb4a199b"
+      },
+      "metadata_only_allowed": true
+    }
+  ],
+  "physical_values_changed": false,
+  "state_values_changed": false
+}

@@ -2,6 +2,8 @@ Codex, 2026-11-30. [0.8.0 six-topic smoke](six-topic-smoke.json) and [120 s rest
 
 # Motoneuron experiments
 
+**REST-FIX-005 (0.9.0): [Rest, signed oxidative perturbation and complete preparation](../rest/README.md).** Recalculate 1448–1520 h, start control and ±5% one-hour oxidant branches from the supplied 1520 h state, or reproduce the full preparation from hour 0. Each validation scenario reports explicit criteria and plots the compartment readouts.
+
 **Experiment 01: [Early calcium, calpain and TDP-43 response](calcium-tdp-early-response/README.md).** Four 120 s arms at two tolerances on the signed 0.8.0 runtime; includes the numerical contrasts, unresolved outcomes, compact input/output records and reproduction commands.
 
 Install the [pinned Python 3.12 environment](../README.md#quick-start) and run commands from the repository root. Each run needs a new output directory. Experiment records follow the [MIASE reporting checklist](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1001122) and specify the model, initialization, stimulus, solver, outputs, reference checks, and interpretation limits.

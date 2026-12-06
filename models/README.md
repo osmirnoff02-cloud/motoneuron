@@ -2,6 +2,8 @@ Codex, 2026-11-30. [0.8.0 six-topic configuration](six-topic-cases.json): 4,727 
 
 # Motoneuron model catalog
 
+**0.9.0: [REST-FIX-005](../rest/README.md)** is the 4,727-state resting configuration with effective somatic AA exchange 600 s and recovery yield 0.900. It includes both prepared checkpoints and a complete preparation protocol. [Effective configuration](../rest/effective_configuration.json) · [Source provenance](../rest/source_provenance.json). Use `run_rest.py`; the earlier engines below retain their own version attribution.
+
 The catalog describes two configurations in release 0.7.0. Choose a model, then open an experiment for the exact stimulus, solver, command, and expected result.
 
 | Model | Scope | Manifest | Evaluation |

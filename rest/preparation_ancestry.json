@@ -1,0 +1,377 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "start_h": 0,
+      "end_h": 24,
+      "block_count": 24,
+      "source": "tmp/runtime-rest-fix005_claude/prepare-fornasiero",
+      "protocol_sha256": "2b8b078c538b2d1515b34f82ef774fb331b64d8ae154d948297bd1dc7de1e467",
+      "endpoint_sha256": "5474d3821189431d8560664ae35992cc169dc3268bff54424c9cd4b26ead5c60",
+      "effective_somatic_AA_exchange_s": 3600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 24,
+      "end_h": 96,
+      "block_count": 72,
+      "source": "tmp/runtime-rest-fix005_claude/hold-fornasiero-normal",
+      "protocol_sha256": "869c2945e298fda4050beb9e537bfee715ddb032289314e220989b7431749b0e",
+      "endpoint_sha256": "740e1b1b6f9223059efaaced58d5a844701a276ab45f78f3d7f768e2819d706b",
+      "effective_somatic_AA_exchange_s": 3600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 96,
+      "end_h": 240,
+      "block_count": 144,
+      "source": "tmp/runtime-rest-fix005_claude/cont-fornasiero-normal",
+      "protocol_sha256": "e4bcfa1662dae7ffd37f65bdd6534e5745146f47a74e29d777f5febec58d3b2a",
+      "endpoint_sha256": "4f2a7e5d84b971ebf71055bb9fc5ab0c0017c8d072b1e1c2a69aaaebcdc8bc6a",
+      "effective_somatic_AA_exchange_s": 3600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 240,
+      "end_h": 728,
+      "block_count": 488,
+      "source": "tmp/runtime-rest-fix005_claude/cont2-fornasiero-normal",
+      "protocol_sha256": "039230e381ca6041e5ee5fdc113b96845f9421b5b7e7bd4526b7be2501c046f6",
+      "endpoint_sha256": "04682dff19e48057ad03732a94e2e049f9ab37707c280ee2a00c0a05183838ba",
+      "effective_somatic_AA_exchange_s": 3600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 728.0,
+      "end_h": 752.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-soma-exchange_codex/normal-600s_codex",
+      "protocol_sha256": "5782ee848da44f009ac23ff9c71208cce2b59a32a604a40799e910ce6291a152",
+      "endpoint_sha256": "7f610ba7b6d5a83d1bfccd72d98ed885bc8978d7d52a6836bf6b5bde303e3b4a",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 752.0,
+      "end_h": 776.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-soma-exchange_codex/followup-600s_codex/hours-752-776_codex",
+      "protocol_sha256": "2ac256c9b98b99dd6620f26d1d03f7c4100b76e6ca8669c9592577416f2695cb",
+      "endpoint_sha256": "d97d3bb4f1a2f12639f248e21bef3a6b05ba7353f2709c9023f16aae3745ec64",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 776.0,
+      "end_h": 800.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-soma-exchange_codex/followup-600s_codex/hours-776-800_codex",
+      "protocol_sha256": "c32f807a1507c710262ed15905de90c62f611714fbb0dc5c3a227334788032df",
+      "endpoint_sha256": "64f068cf136d4513dbc3feabfd750ffdb610e293bd76dd500dc33b56e68743bc",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 800.0,
+      "end_h": 824.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-800-824_codex",
+      "protocol_sha256": "f34362048e07e2a46790c55cacb7a8854212e2b39a88e4175114860350b26eb2",
+      "endpoint_sha256": "0876fe2ae6299ea6d4f59a7ca7bafd66f736eb203d849dddfb02c7a245490217",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 824.0,
+      "end_h": 848.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-824-848_codex",
+      "protocol_sha256": "982c6709fd394421d8cdafc8ca71ca81858591b34ae774fc9f876ac88d858e5a",
+      "endpoint_sha256": "40ab5b21f93db118fa2e3a1433ad0b043c7232ba1358b3f7526fb025cc451057",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 848.0,
+      "end_h": 872.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-848-872_codex",
+      "protocol_sha256": "2bbf2991fb3a5d012c6784e1a98b32ff87aeaeb99376ba4a67f2fff4b71ffe67",
+      "endpoint_sha256": "3f0a9719dfdd50cf3cfba4d2651c47aad6a93fbf66bdefe79a4b7485494da92d",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 872.0,
+      "end_h": 896.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-872-896_codex",
+      "protocol_sha256": "c7b7f965f9c9cebd351a081917c0a818ef9b6068f10e7adad8f18118e9c32058",
+      "endpoint_sha256": "c77030affd557951aca4c7624d1133263fa7d24d35ff7e0386f12a1c55425cbb",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 896.0,
+      "end_h": 920.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-896-920_codex",
+      "protocol_sha256": "a4dc5974e6a669ee4b3efc2d814f327b1df0e64cf9a7e6611cdbb6f0ddc25404",
+      "endpoint_sha256": "a3b8d01015cd92801fe193ecf6c565ce987a025803a2460bd7bd91f8c0470492",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 920.0,
+      "end_h": 944.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-920-944_codex",
+      "protocol_sha256": "fac4534ee44af4cf6323814aab4fb8c3cb51891acd4a501f8454e178123782ea",
+      "endpoint_sha256": "22e6728bca99923d000b7a9d050108f152e3f0d0aacf033eb1c1c09be03c299e",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 944.0,
+      "end_h": 968.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-944-968_codex",
+      "protocol_sha256": "8e7f6e6344df727dbfa2331e4af65fb2741108d42cffe69cc4c365c8b3703a23",
+      "endpoint_sha256": "3c5c50886884eada38ccaaec13a995f035f6b89d90b8c63d8e232008c412ce5d",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 968.0,
+      "end_h": 992.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-968-992_codex",
+      "protocol_sha256": "e33faecc61010532d101f14df1e64a642c697e300dd5a102124fcf439f3ce912",
+      "endpoint_sha256": "2502f6dcef2ea28de7e7ac83621de99f807d556e3bfdc5b8165170a11c78e7b2",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 992.0,
+      "end_h": 1016.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-992-1016_codex",
+      "protocol_sha256": "86b7a5092ce721241f89200287667294344e0ce95e9b429eb7236b3edf1bdbbe",
+      "endpoint_sha256": "0cc0f847280330c3334723291f9ec0f93c090492eb5f185d43125927f9cb9c03",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1016.0,
+      "end_h": 1040.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-1016-1040_codex",
+      "protocol_sha256": "ef5b88da6e9025e13c25d068d36f69b86a560f6de0eab3c22f84f453ef0bdbe9",
+      "endpoint_sha256": "18c8c6aeae8368544800be9c013b014b635709dbedba239a78aeee23655ce2ae",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1040.0,
+      "end_h": 1064.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-1040-1064_codex",
+      "protocol_sha256": "3fd8e5aa8be7e19c46d0b37df372c3dd6f4cd591aecaafca874fe55167011e09",
+      "endpoint_sha256": "6f92df6ef6bc80af3ba226fc7377a9224c62d59e99d74c1b3aac179d5e213f51",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1064.0,
+      "end_h": 1088.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-1064-1088_codex",
+      "protocol_sha256": "939d45a9363ac5d0dfd28dd1a8355ad779eccd36e217ea8e5e00f9eab7f2497c",
+      "endpoint_sha256": "3a5e92ad2d74b98a1f9adda5fbd5a1449d2b63fe3047010845828c70bec6093b",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1088.0,
+      "end_h": 1112.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-plateau600_codex/normal_codex/hours-1088-1112_codex",
+      "protocol_sha256": "3cb66a936da1c84f62223485b5681cc33603596bf413fedc24d5955952573e06",
+      "endpoint_sha256": "191cef0005bc9069514c0a52eea8569d6338396c7adc1cf2591eab7cc4a6f67d",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1112.0,
+      "end_h": 1136.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1112-1136_codex",
+      "protocol_sha256": "51345f743ef6fe3e64a022c026e47b4d984fdfc613bd8ef90bee777f21310145",
+      "endpoint_sha256": "b46ca06fa53047f4ccf2b42867af78239487a88ae35a23ef07adc791ad6a5870",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1136.0,
+      "end_h": 1160.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1136-1160_codex",
+      "protocol_sha256": "4067c5530531846dcca37051f51b299652568169926a842f0c0bcc7892bc8f34",
+      "endpoint_sha256": "894606fd42928c8cdc4bca2fc5b36a1cccaa47704f19825ffdd22c87f7910976",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1160.0,
+      "end_h": 1184.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1160-1184_codex",
+      "protocol_sha256": "d3b7e019aa151cfa6cb7be7ee1a6345c0ffc06394a031f25f747d8663f702481",
+      "endpoint_sha256": "66f2bc83f49690498af430c9f34416b4087f3b16819c8a7a99e3c3b35c94af3d",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1184.0,
+      "end_h": 1208.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1184-1208_codex",
+      "protocol_sha256": "5e77fe9a08eab30e0210ce0e50e1542d62ea43298d2fb2ee70fa46ce47ef7d6e",
+      "endpoint_sha256": "3ed26d54b8a91fb9c627e8874352f6f7aa21a1561b121c06934d1b317b1844ff",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1208.0,
+      "end_h": 1232.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1208-1232_codex",
+      "protocol_sha256": "5459994df36358f005b27490beb7b6d504363292450c50159be5ebd689326110",
+      "endpoint_sha256": "6b2880bd2dac892806f23ae9a183e44072bc04ce9268cf0b8aa2185b2b6205a4",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1232.0,
+      "end_h": 1256.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1232-1256_codex",
+      "protocol_sha256": "96ebb8c082f21fb3d6696ab704aa0a5904517a9c04a1a0e84b8fddf3284994fd",
+      "endpoint_sha256": "9fa96871dc3a95b3889e8cbf901fe995694a79855df971da3fd19f1321328145",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1256.0,
+      "end_h": 1280.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1256-1280_codex",
+      "protocol_sha256": "88282c8358c7220a161f200254688afbc7b41e588b22d874e2e7171c0e45516a",
+      "endpoint_sha256": "83930d28d0334c95db1692018edabb6f60bf6300ceceb91182ab86bb945499cb",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1280.0,
+      "end_h": 1304.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1280-1304_codex",
+      "protocol_sha256": "0de6361bca41629ae85012fa83805c63fb5a1eebe73fa379e9cb1bd73920b5c4",
+      "endpoint_sha256": "e28832517dcbcd2357273d323c38ebe6fd65563280c66c72f0284f2324be3afc",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1304.0,
+      "end_h": 1328.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1304-1328_codex",
+      "protocol_sha256": "aa98144d094a036ec7f6be7b1b4eea0c7e9bf383b1e2ed07e443d84586b00d70",
+      "endpoint_sha256": "61cac3951f70c2063c7b94ba418d851280737ccea207690c904956f567956fb9",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1328.0,
+      "end_h": 1352.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/normal_codex/hours-1328-1352_codex",
+      "protocol_sha256": "b27b5a46cd8a57163e418d85a895a05f7e8bff0fc629cd992c34ed74fc89ad8c",
+      "endpoint_sha256": "76b15b113753d9ace98837c9e7483acb1fd3bd844ad2396736c1534aef26af35",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1352.0,
+      "end_h": 1376.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1352-1376_codex",
+      "protocol_sha256": "29e5189b2488d4cd965aa7b8448e6f3bcfa99a154aafb4a38dc65041108fd64a",
+      "endpoint_sha256": "b2bcd22517ca8dbb09f38acf2b6fdfa94b4912b1ddbae93507a4809f401e24c8",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1376.0,
+      "end_h": 1400.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1376-1400_codex",
+      "protocol_sha256": "63ed8138d7c68802242c23821a3ebea4742ef88ac3bbee71e9c61d71bd9e1147",
+      "endpoint_sha256": "781af32928be89bc13428b7024a48bd303bac91097222dfe51a58067ad90da1c",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1400.0,
+      "end_h": 1424.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1400-1424_codex",
+      "protocol_sha256": "d5477452d3d0b523ad23289cd0403f8e3efd2e92673893bd533cb49ef9b39f00",
+      "endpoint_sha256": "e797f0af3988829a3f7eee2d9a173940f79660efb997feb6fe9444018a48ce7f",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1424.0,
+      "end_h": 1448.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1424-1448_codex",
+      "protocol_sha256": "0d292864090bd92886b3aebc69152db76cefb5407eab0868ce39fac5ab16b09b",
+      "endpoint_sha256": "4ebc1704f1afdca99bd235b6b668e7e9e76792f545b7045f0471cfc338f2899c",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1448.0,
+      "end_h": 1472.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1448-1472_codex",
+      "protocol_sha256": "c310530e4ff6a52f7a3e517d23fc8059588aaf6d243301d2bdfcfb33a31a86b8",
+      "endpoint_sha256": "2533bb5269c93d2ac03632fcb7cfa89fb04b3f50cbb402038657878b5c0514ab",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1472.0,
+      "end_h": 1496.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1472-1496_codex",
+      "protocol_sha256": "5e658490ba272e3b86a4f1937a117ba2b757a168822941a06766da8df7e4cd9b",
+      "endpoint_sha256": "faca7741e0182eccc2c657d04ee33fc5c82cb9ecd3476834f0ac1f882d74373f",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    },
+    {
+      "start_h": 1496.0,
+      "end_h": 1520.0,
+      "block_count": 1,
+      "source": "tmp/runtime-rest-1112_codex/glucose-after-focus_codex/hours-1496-1520_codex",
+      "protocol_sha256": "8418cf2e22c28dc525f4ae4b48d37f59ff2d0079236dc4b5136c487d1739a04b",
+      "endpoint_sha256": "e08fe6c9fe4f681640bb213cb5df431f6a0bf5afee37f7e306db560ab63bd61a",
+      "effective_somatic_AA_exchange_s": 600,
+      "biological_parameters_unchanged_except_runtime_exchange": true
+    }
+  ],
+  "total_blocks": 761,
+  "scope": "Checkpoint hashes, contiguous ancestry and consumed-source agreement; not a new 1520-hour integration"
+}

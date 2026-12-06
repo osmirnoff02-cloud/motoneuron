@@ -1,0 +1,91 @@
+{
+ "author": "claude",
+ "date": "2026-12-02",
+ "fix": "REST-FIX-004",
+ "status": "candidate; derivation only",
+ "rule": "k_per_uM_s := resources_codex.derive(t = 0 state of the current build, Yellen x 5.28 d, REST-FIX-002/003, ndpk_factor 1, aa_factor 0, rebase_gates False, equilibrium 1/1). Only k_per_uM_s is replaced; ndpk_factor, equilibrium, aa_uM_s, aa_factor, gate_reference unchanged. Same k for both turnover branches.",
+ "k_per_uM_s_before": [
+  1.1485893084077552e-06,
+  6.214458663995924e-07
+ ],
+ "k_per_uM_s_after": [
+  5.541040807137193e-06,
+  1.187283724266924e-08
+ ],
+ "ratio_after_to_before": [
+  4.824214161298892,
+  0.01910518338701919
+ ],
+ "derivation_rows_now": [
+  {
+   "force_uM2": 277894.73635134974,
+   "demand_uM_s": 1.5398260742114604,
+   "k_per_uM_s": 5.541040807137193e-06,
+   "Q_over_K": 0.04
+  },
+  {
+   "force_uM2": 277894.73635134974,
+   "demand_uM_s": 0.0032993989752940545,
+   "k_per_uM_s": 1.187283724266924e-08,
+   "Q_over_K": 0.04
+  }
+ ],
+ "derivation_rows_archived": "data/2026-11-21-mito-resource-review/configuration.json (CAR15 prepared state at 2678400 s, volumes 1451.05 / 4.736 / 1 um3; soma demand 0.44777 uM/s at force 389843 uM2; process demand 0.24407 uM/s at force 392745 uM2)",
+ "reference_volumes_now_um3": [
+  418.8790204786391,
+  347.7744943395305,
+  1.0
+ ],
+ "organelle_target_now": [
+  725.5,
+  12.9,
+  1.0
+ ],
+ "supply_at_t0_with_archived_k_uM_s": [
+  0.31918692303595225,
+  0.17269653519975084
+ ],
+ "demand_at_t0_uM_s": [
+  1.5398260742114604,
+  0.0032993989752940545
+ ],
+ "supply_to_demand_at_t0_with_archived_k": [
+  0.20728764656060703,
+  52.34181634076536
+ ],
+ "demand_with_host_ETC_request_uM_s": [
+  1.5398260742114604,
+  0.0032993989752940545
+ ],
+ "demand_relative_difference_host_ETC_vs_zeros": [
+  0.0,
+  0.0
+ ],
+ "aa_uM_s_derived_not_used": 0.11147419124518095,
+ "aa_uM_s_kept": 0.032417222341517095,
+ "checks": {
+  "state_equals_saved_t0": true,
+  "rhs_equals_saved_t0": true,
+  "n_states": 4727,
+  "redox_adapter": {
+   "parent_size": 4614,
+   "carbon_start": 4507,
+   "enabled": true,
+   "shadow_columns": [
+    4515,
+    4516
+   ]
+  }
+ },
+ "sources": {
+  "protocol": "tmp/runtime-rest-equilibrium_claude/c3-prepare24-yellen-prior-normal/protocol.json",
+  "protocol_sha256": "37b90d8bc882c866f6892533826f23fac0b98cdd202b251c4e9981de6e4603f5",
+  "t0_rhs": "tmp/runtime-rest-equilibrium_claude/c3-prepare24-yellen-prior-normal/block_00000_047a7adc2e/initial_rhs.npz",
+  "t0_rhs_sha256": "ea10c4500a37282f0097653639593639a4c27bd43bf5c8a3b92d0d86902d8458",
+  "resources_module": "data/2026-11-21-mito-resource-review/resources.py",
+  "resources_module_sha256": "e797241e6dea50250a13216e14f7be40f02a144bbee9f38b63e77d281f59c99e",
+  "script": "data/2026-12-01-rest-equilibrium/derive_ndpk_rest.py",
+  "script_sha256": "41349ba640f13f4d9adf9e1080c8528dde0472f9a88b0d1a0072bc424caebf08"
+ },
+ "limits": "Demand-matched scenario coefficient, not a measured NME capacity. Derived at the construction state (t = 0), whereas the archived value was derived at a 31-day prepared CAR15 state. organelle_target is not rescaled."
+}

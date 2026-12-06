@@ -1,0 +1,10 @@
+{
+ "author": "codex",
+ "date": "2026-12-02",
+ "sources": {
+  "data/2026-12-01-rest-equilibrium/run_rest_fix.py": "d3acba0a951cd38ed57dc4885c2cb8caf004d40c13f95f5610fd0f35b4f48675",
+  "data/2026-12-01-rest-equilibrium/run_rest_numfix.py": "5ce2d35fe899321536ed8e80c742e88b1f463928f3a88608639b2a9f6a5cff9c",
+  "data/2026-12-01-rest-equilibrium/run_rest_ndpkfix.py": "f9cb2058cbff79dae4283b49f54d6a54cf94f80d867af5615630fa808bce85a7"
+ },
+ "basis": "Existing sealed prepare-prior protocol; current bytes match recorded execution chain"
+}

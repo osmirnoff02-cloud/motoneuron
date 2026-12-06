@@ -1,7 +1,7 @@
 {
   "author": "codex",
-  "date": "2026-11-30",
-  "version": "0.8.0",
+  "date": "2026-12-06",
+  "version": "0.9.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -46,7 +46,7 @@
     {
       "path": "CITATION.cff",
       "bytes": 693,
-      "sha256": "783abfd2b0e46982d242561e99db71ddee7eff7b73a862e9852e204c00a4480c"
+      "sha256": "e6075625f300ef74513fccefd198dea89b7f2dae779215ecfc9d49ab795d69d1"
     },
     {
       "path": "CLAUDE.md",
@@ -2255,8 +2255,8 @@
     },
     {
       "path": "experiments/README.md",
-      "bytes": 4254,
-      "sha256": "a1dfcdcda29f1a0bd864074831d69a20f69869b18f2cfaa474c62754ad6ac5ab"
+      "bytes": 4606,
+      "sha256": "ca3659be6f3a1827668c7c5c8536de9caac8afb5518b4232840ac02bb4923151"
     },
     {
       "path": "experiments/redox-smoke.json",
@@ -2300,8 +2300,8 @@
     },
     {
       "path": "models/README.md",
-      "bytes": 1392,
-      "sha256": "b2f7e061e2ec647f6c5eb4c632673f5a632945aab7a4481381ba39b3938d8309"
+      "bytes": 1824,
+      "sha256": "1a3f063111d1bc65f9e6b6bad75f494e76208e89440a5d40479496e65ccebdd8"
     },
     {
       "path": "models/six-topic-cases.json",
@@ -2565,8 +2565,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18794,
-      "sha256": "baf3763ee7b2c934d2a83e59244a2ca95920504614c5db1c8b687ed8b9d44d16"
+      "bytes": 19690,
+      "sha256": "426b628699e67abdbb5f945d34db3c4c7701d8347b36b5201e6c1c5e781cb5e9"
     },
     {
       "path": "references/README.md",
@@ -4855,8 +4855,8 @@
     },
     {
       "path": "results/rest-plateau/README.md",
-      "bytes": 8574,
-      "sha256": "09680bb6ec63a533f805592f908295a3428a8105c5596490c420b96f471f6aec"
+      "bytes": 8518,
+      "sha256": "0bc366d78fd1b5c9760b8a88e7a62a700de0d94e1ab4ecd59bd8e6e83dc22143"
     },
     {
       "path": "results/rest-plateau/calculation_environment.json",
@@ -4987,6 +4987,1731 @@
       "path": "results/rest-plateau/windows.json",
       "bytes": 242258,
       "sha256": "2bac7a0c24225ee5382519bd13fae6aab27c845ab258d6952b40bd78b77d0448"
+    },
+    {
+      "path": "docs/RELEASE_0.9.0.md",
+      "bytes": 3614,
+      "sha256": "dc3c57d812cfc75349507259b161710c051bdf39ac0a2dbe6baaa9b3e9688ff2"
+    },
+    {
+      "path": "rest/README.md",
+      "bytes": 10782,
+      "sha256": "1bd15921ba7b8a87f82c8293f3e18b7b854f2262765f4c44b53b07b44a08f1b9"
+    },
+    {
+      "path": "rest/__init__.py",
+      "bytes": 96,
+      "sha256": "47b8b5b001fbe556f733e2a741d0b8b7fbab346721f4ecfde3dcfee20bd40c22"
+    },
+    {
+      "path": "rest/checkpoint_1448h.json",
+      "bytes": 211422,
+      "sha256": "4ebc1704f1afdca99bd235b6b668e7e9e76792f545b7045f0471cfc338f2899c"
+    },
+    {
+      "path": "rest/checkpoint_1520h.json",
+      "bytes": 211466,
+      "sha256": "e08fe6c9fe4f681640bb213cb5df431f6a0bf5afee37f7e306db560ab63bd61a"
+    },
+    {
+      "path": "rest/checkpoint_sources.json",
+      "bytes": 1588,
+      "sha256": "efeca6b1f6ca6edf494a41586901b58491750aec30ab788c3e40f721ddb7a79b"
+    },
+    {
+      "path": "rest/configuration_1448h.json",
+      "bytes": 153798,
+      "sha256": "499c99bb8fe933f981c54c9c2548ebc1d6d4a75db303a791dabf40164713d76d"
+    },
+    {
+      "path": "rest/configuration_1520h.json",
+      "bytes": 153798,
+      "sha256": "499c99bb8fe933f981c54c9c2548ebc1d6d4a75db303a791dabf40164713d76d"
+    },
+    {
+      "path": "rest/criteria.py",
+      "bytes": 6620,
+      "sha256": "a0bd6e495e2c2a76cc3f5fe4101639c583bb9ff35a963bfd523f384b58299044"
+    },
+    {
+      "path": "rest/effective_configuration.json",
+      "bytes": 491,
+      "sha256": "47f81af7bd5299bf1de29f8ff5aab51fcf109c64d5523c8860611354035d840b"
+    },
+    {
+      "path": "rest/initial_rhs.npz",
+      "bytes": 17500,
+      "sha256": "0fa0372d6a26e650efea783f0f9e68f0ef52e9b453c3f148a8b63ea220b797ee"
+    },
+    {
+      "path": "rest/normal_protocol.json",
+      "bytes": 61072,
+      "sha256": "66ece48402fea63b82d5001aec91aa7f90982fa47b5092e56a141aa3e885cc86"
+    },
+    {
+      "path": "rest/portability.json",
+      "bytes": 15138,
+      "sha256": "8bd8c8583487d811b9b6a2e5c42142a5173bb5ec86f94773fa08412294055992"
+    },
+    {
+      "path": "rest/preparation.json",
+      "bytes": 3038355,
+      "sha256": "f331c4570a82a454e987438bbf73ab94646bbbd55887161e470a15e141c2b609"
+    },
+    {
+      "path": "rest/preparation_ancestry.json",
+      "bytes": 17621,
+      "sha256": "c4dbefdd306214dae29215c28aacf3e79c8cc7becca2d4a971f09eea400f57db"
+    },
+    {
+      "path": "rest/protocol.json",
+      "bytes": 62518,
+      "sha256": "d1c83d09c87481ad268f8ecff3e31205f6f7a488721b4129c74d8af01aedd853"
+    },
+    {
+      "path": "rest/readout_groups.json",
+      "bytes": 206248,
+      "sha256": "6328c372068523f6e602bbb440b10de91fa2d33cfbacd32013e762eb93d0226e"
+    },
+    {
+      "path": "rest/recovery_protocol.json",
+      "bytes": 2357,
+      "sha256": "7487745064e199ad54bca26bd68d34af928e74b1762666ff07debebf51175684"
+    },
+    {
+      "path": "rest/recovery_slow_return_protocol.json",
+      "bytes": 1142,
+      "sha256": "ba1530408cc48a44a01dcf9135196ac0e8be3a8426fc67555d62aa745b8cc071"
+    },
+    {
+      "path": "rest/release_validation.json",
+      "bytes": 19480,
+      "sha256": "d396296847598dc21fe5b4f6b4d8bd1126795abb1d9a06e7dd10eed85959f158"
+    },
+    {
+      "path": "rest/source_provenance.json",
+      "bytes": 136876,
+      "sha256": "2527af3eeb1895e7d2c89c2ceb6accc11f8af288cd56d9293793a9cce4587227"
+    },
+    {
+      "path": "rest/state_schema.json",
+      "bytes": 386781,
+      "sha256": "9fa1109332bbd9cd8f8698eda07713c55acd150b2485d15066c114940868ee00"
+    },
+    {
+      "path": "rest/verification_reference.npz",
+      "bytes": 269977,
+      "sha256": "fdabdf8e203a5d2690fe56e15b900567830ec08a6abb13ffb87400f763637cdb"
+    },
+    {
+      "path": "rest/verify.py",
+      "bytes": 6832,
+      "sha256": "78b3d5bb92452aff3726f5e8d7ce80d5909bcd193f7e1070a8bcb7ac7ba936d4"
+    },
+    {
+      "path": "rest_runtime/README.md",
+      "bytes": 466,
+      "sha256": "0813c3ef89cb238f5e97a250b2ade2840b15024ed199263ca3bdb438c3bf97ac"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-14-healthy-ipsc-electrical/targets-frozen.json",
+      "bytes": 13327,
+      "sha256": "e3dd464e5e71094613d9a2e500790a27e6b0fac02c42171fd78cfec89483c0c4"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-14-ipsc-electrical-multisource/electrical_model.py",
+      "bytes": 6869,
+      "sha256": "bc5c7ed8f10f8e818272a937ea90d8d168fe9e8d91ecbaab31291f3853621354"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-14-ipsc-electrical-multisource/neuron_replay.py",
+      "bytes": 5395,
+      "sha256": "9c39fb3382bb4e9243fc600badb32bbdc9c8158243d2cd3cbe9259c4ee3acf8f"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-16-calcium-data-integration/cascade_observer.py",
+      "bytes": 7510,
+      "sha256": "86a0f99577a56d71cf114a080dbd826cf621750b5e982dafaaa10fec16a5e31a"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-16-calcium-data-integration/dandrea_fit.py",
+      "bytes": 7220,
+      "sha256": "ec6b375335080865f97e5caf5c8158614938072db8757c908e2558fd16797421"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-16-calcium-data-integration/model_api.py",
+      "bytes": 6745,
+      "sha256": "43eeb234cee580500cc84b52ea1493df51b2739bcdd566d3b49fff790a545458"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-16-ipsc-expanded-calibration/profiles-frozen.json",
+      "bytes": 5190,
+      "sha256": "804d72934356facb07f1166a5f3807fab00e000713cacf48bb6eb25e3c9ce9cf"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-16-selvaraj-waveform/waveform_fit.py",
+      "bytes": 5875,
+      "sha256": "57d8b9a34c6f13c89bca3672cb5c7a8a638ac6c14fe1fae0104ad82e6dd24a7a"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-adar2-ampa-chain/adar2_ampa.py",
+      "bytes": 9980,
+      "sha256": "9fa3eacd661e40e3a22c7f095e8a44cdf9f69b463406c1b06612b31fe95c4f14"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-adar2-ampa-chain/model_api.py",
+      "bytes": 1414,
+      "sha256": "082b70617f75d5567eafd9df932af350cb200233f1b4f5d06d1d3e34969e4fc1"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-adar2-qr-calibration/ampa_constraints.py",
+      "bytes": 4136,
+      "sha256": "881a3928abc2403016e05ef7a2681e20b7aa73dd647e14a7e8433000c1c961d0"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-adar2-qr-calibration/model_api.py",
+      "bytes": 1948,
+      "sha256": "9255dbcbe36d681d0ceb93a1128bc5bd9ad0df5a27afce1d6531f504739d4482"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-calcium-buffer-calibration/calcium_calibration.py",
+      "bytes": 11736,
+      "sha256": "ac5252a166fe1854f6f93bbb13b6e1e9b528122a5bd737fcbb348257f7a2471a"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-calcium-buffer-calibration/model_api.py",
+      "bytes": 5093,
+      "sha256": "7454cf99d35df66e7b18d022ab73e9386a743b05086598a7aeaf38465fa9b8e0"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-calpain-tdp-scenarios/calpain_tdp.py",
+      "bytes": 7853,
+      "sha256": "2f391d9b7fe21c567c80f4aa44abbdfdbf1487e17950d49083673f4b2093e450"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-calpain-tdp-scenarios/model_api.py",
+      "bytes": 2223,
+      "sha256": "c20cba77a9265296b56d4ae87179adf7d39bdd14d0e5eefbf061651f38b59e0a"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-electrical-recovery-refinement/model_api.py",
+      "bytes": 3431,
+      "sha256": "5778a2389a265f1102b4048c847c43fd631c0023c7d1913305710a1f14ed1a88"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-equal-calcium-load/equal_load.py",
+      "bytes": 9692,
+      "sha256": "d2420164b650a9f840a54360be80d4b46c768e811b33b22885828d8ee36b768e"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-equal-calcium-load/model_api.py",
+      "bytes": 1086,
+      "sha256": "1451611376133cb38d144a1d6fdaa334510f49f1072816106b0c7e6f1d811ede"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-onodera-hirunagi/model_api.py",
+      "bytes": 4668,
+      "sha256": "dbce57ea4209a19184160511b5b869adddec463c62de934bc34d2d1fdcfde240"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-recovery-protocols/er_exchange.py",
+      "bytes": 3251,
+      "sha256": "ec904d8e870a9b25b1b2d690f84052bc88fbbfa86cc0ad39343c6637990870cb"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-recovery-protocols/model_api.py",
+      "bytes": 1623,
+      "sha256": "75cad9339f38a8cca4ada1af3093d53b60f7638b0de5b18079dd903d33d29a1a"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-recovery-protocols/recovery_model.py",
+      "bytes": 5553,
+      "sha256": "c0a100e14c13fdcde0fd652a0d4ee3661142117a6933e94eed64b012eb4d0dbc"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-source-model-update/assay_observers.py",
+      "bytes": 10482,
+      "sha256": "88a6d7201c3ef72a70318fb72f1b229f7498854ed8683c0d32bce46d46b5806a"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-source-model-update/model_api.py",
+      "bytes": 4967,
+      "sha256": "a58edad9d91254a0f387fa80defa5e45ac1d40b9d7c9978504d4c5259e98e554"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-source-model-update/model_api_observers.py",
+      "bytes": 1678,
+      "sha256": "e671fdb2e3c00b07f1c452b44b50aa7c2acc82c5955a9f867b9916ef5db31dd9"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-source-model-update/optical_qc.py",
+      "bytes": 2355,
+      "sha256": "7dca4deed3eeb8690178ce66db447e0bc7c4be0d19b07e17781d5719b0f1611f"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-19-source-model-update/source_observers.py",
+      "bytes": 9912,
+      "sha256": "612b322513d853a346da235e30b013867300c53fa94b65b1412effb4bf358022"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-20-ampa-current-permeability/model_api.py",
+      "bytes": 8372,
+      "sha256": "9c6a22d0d15bcd10d46eab1c6368b57e4c2a6704fb4e324f53f0fa77afc7c216"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-20-coupled-ampa-calcium-spikes/model_api.py",
+      "bytes": 11849,
+      "sha256": "846a5d0b7c9fc07926422b4016a7d160392569d107cdb15aa12ea207641664b7"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-20-coupled-calpain-tdp/model_api.py",
+      "bytes": 2958,
+      "sha256": "552993b463478469ba48731615b118be584e5d6b3fae25e09a4a0bce09b83d29"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-20-substrate-model-update/model_api.py",
+      "bytes": 9393,
+      "sha256": "37c74f6b8a1c44849b0143168031af73d3ed55f23a1207f9d502116dd22290c3"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-21-calcium-protease-update/model_api.py",
+      "bytes": 10461,
+      "sha256": "13dbb5564edfa017af6dbadaa05ef5878775f3d40c555359b45ec721c0de4590"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-21-cascella-cast-source-update/model_api.py",
+      "bytes": 7337,
+      "sha256": "6549b1afbbe5db3845cdbe0f671a956fc71836623842f7fab8ce7271f7e582cb"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-21-chan-stmn2-neurite/model_api.py",
+      "bytes": 7971,
+      "sha256": "f07d86b23fc66d52e13ac4d8bad1805c5446feb5129de80aeea0ee960d1100b7"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-21-integrated-adar2-stmn2/model_api.py",
+      "bytes": 11235,
+      "sha256": "bf6b093507f95094ec2af75e3efbbd4a0a7f8336c63a1129bc6c93a34ac20387"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-21-protease-memory-clearance/model_api.py",
+      "bytes": 12108,
+      "sha256": "6831158f3012dc059e95c55b4a5aec23f0354e3e4c9a6b59553d755e5870e770"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-21-spectrin-tdp-state-update/model_api.py",
+      "bytes": 11693,
+      "sha256": "f04aa9db03ea11929131467394b24c4db8bbc4f6ef2309131e93f1677f0f0fe0"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-21-tdp-transport-clearance/model_api.py",
+      "bytes": 11669,
+      "sha256": "1ae0d5d3b410c31dc7a2b63144c7a9993cbd831857e9674034dd1f8c44f34359"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-calpain-reactivation/model_api.py",
+      "bytes": 12313,
+      "sha256": "764ac3254e8a9cb9de57b8c401038fba183f4fd9309a7d7a38082663fef6417e"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-calpain-seven-papers/model_api.py",
+      "bytes": 12855,
+      "sha256": "7ce93f66b0fe1046e728de2fe6a9a46dc7149f66a0c535e46a55f41fc5d59297"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-chou-cascella-supplement/model_api.py",
+      "bytes": 19970,
+      "sha256": "3923f7e644a02a63006825ae5c3e43e30c3f0e537dc5291fc2efa5a2a467103a"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-iron-neuron-network/model_api.py",
+      "bytes": 12762,
+      "sha256": "c3b274bf8a8f17d10117122daf5289b1d3d8f32d1aa3b2a3e204436990a04ddd"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-library-functional-update/model_api.py",
+      "bytes": 13393,
+      "sha256": "65e0ca65ae4aec278f6feebee6a92f21048387f2f1d420b8feb7c53f4aa4547e"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-ling-ayala-supplement/model_api.py",
+      "bytes": 13138,
+      "sha256": "f713799a89fc4372eb6b6072c7e87318b6264c9ba3ae0b64309345f7825b20bf"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-ling-ayala-synthesis/model_api.py",
+      "bytes": 11125,
+      "sha256": "4ecca8e6f38c6d700e92eb54ec39c27fac1fe0c2e5ab2b59f2adf3fdb6b91070"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-long-calcium-memory/model_api.py",
+      "bytes": 10287,
+      "sha256": "68ac38f08ec171dfd3f23b2075331ef1ca2e4ab8a9ac64b658b5554da054af20"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-pkn-organelle-network/model_api.py",
+      "bytes": 13761,
+      "sha256": "ee95de85958f001ab515b511613db1ee6c7bb0bba67f6c97905741e965915e4f"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-six-papers-calpain-stmn2/model_api.py",
+      "bytes": 12485,
+      "sha256": "40f0d452f6fa9a64a1e54b835ee7dabf3f5bd9d91e5be796506f96a21ad053f1"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-tdp-aggregation-chain/model_api.py",
+      "bytes": 12662,
+      "sha256": "4a0582697e675cf471be976cba778b7605cf8242fb4d8061a1e3af09cb193c98"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-tdp-homeostasis/model_api.py",
+      "bytes": 9788,
+      "sha256": "dc6eb74908e1b6ad74e6709400dfc3ead3a83df8e24e5e470a5d9ca4a63d9167"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-23-yamashita-phospho/model_api.py",
+      "bytes": 13443,
+      "sha256": "0929eb29fd2f1e899d1acff7777f6443a54767156780ea66cb8ffd0931e67090"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-24-atp-calcium-feedback/energy_parameters.py",
+      "bytes": 3491,
+      "sha256": "ea1186c9a4ed9c3be144eb894216b47032e3ec152ad8c557471419e88aa56a5d"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-24-er-unified-neuron/er_parameters.py",
+      "bytes": 2746,
+      "sha256": "85546d8402e5dea588faa3d90fe4eeae4e24cd9a8761cbd3b425a22f367373cc"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-24-kcnq2-transport/transport.py",
+      "bytes": 9796,
+      "sha256": "d3aa278f2e61272ed7db1b838dd1c447725492fab2aa4390d98e37955bd5c66d"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-24-ncoa4-transport-update/model_api.py",
+      "bytes": 18258,
+      "sha256": "b6b30887a4d7292bd6c36703937518ac7829799c5cfc79a77c2261614c2efa71"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-gerencser-field-model/field_observer.py",
+      "bytes": 7590,
+      "sha256": "1cb8d387805f8e4cf99b2a74ccdd994777be8ff32e3373caf68616513dd4d1d4"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-gerencser-fret/fret_bridge.py",
+      "bytes": 6506,
+      "sha256": "740aa5b8b2f7532643a99c5d7ed187d25aca1e16c28b65ac6ec969aea2b2c5a2"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-pmca-geometry-model/bk_protocol.py",
+      "bytes": 2516,
+      "sha256": "bc93df7fc0b684cdbf3f9a8f1fa5ed7d674539128f5aba4e6bb9514ccf5f94de"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-pmca-geometry-model/surface_pmca.py",
+      "bytes": 9864,
+      "sha256": "5eb719f11a8a25a5b1a68a86fc0e14e519ae6f31f9f6411d22cce348baf259f8"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-pmca-memory-model/bk_observer.py",
+      "bytes": 2718,
+      "sha256": "eba5edda0f5a3555987673586bea2216c3dcde70ebd298dcc2b9d1d56f48d266"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-pmca-memory-model/long_pmca.py",
+      "bytes": 17156,
+      "sha256": "4af6c75041b9957a8b611f8f212d8a18aa4ad55fd09b1f9848a1f23fc0cd22bc"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-pmca-memory-model/pmca_memory.py",
+      "bytes": 5586,
+      "sha256": "5b2567699b7ac27690970b92bab9af1cf2e7b5a19164d8f4a1f2c4ef7d15728a"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-pmca-spatial-model/spatial_pmca.py",
+      "bytes": 19299,
+      "sha256": "5ee8da6146dad78187f27a661c19a8b8838d745bc39b590d7e141a861f81b125"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-rna-kcnq2-pmca2-model/rna_effectors.py",
+      "bytes": 5919,
+      "sha256": "1282909ac2d0ab9983c7e0bf487bc426abca375c1025806af90464fe49b7fe7e"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-spatial-electrical-injury/electrical_geometry.py",
+      "bytes": 1111,
+      "sha256": "9e4b0a6f21e1061364cdbf03ae01b6b81d81e0d239abc61741fa3d6d2f47d271"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-spatial-electrical-injury/local_injury.py",
+      "bytes": 11558,
+      "sha256": "6817901f6fe7cca42bd048a257899d3b56147d645086192e3402e499accd6746"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-25-watt-liu-kiehn/source_extensions.py",
+      "bytes": 8943,
+      "sha256": "ddcee17df87573216e2490f5d6771f1902591508462883144e5436d62c03cefc"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-connected-spatial-neuron/compiled_kernels.py",
+      "bytes": 1657,
+      "sha256": "dcb2573f1b1e66adb0aab60f931d26e27dfb11f570a9c5c94625cbc4443398b1"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-connected-spatial-neuron/connected_parameters.py",
+      "bytes": 7573,
+      "sha256": "d13f19ec7cf0f20dbcaa993d44e5380fda51fa9cb5a59c77c1eed2bdda5b2a3e"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-connected-spatial-neuron/inherited_inputs.json",
+      "bytes": 21132,
+      "sha256": "fda181d962c77e345dd4544ed61f23d67776e099fb0ca7c0a6477b4415218fc2"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-geometry-mito-nmj/energy_terminal.py",
+      "bytes": 4410,
+      "sha256": "c947c1a3a6520dba5f39624334ea34374ec302d3b0068050da76822fa3b71c84"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-geometry-mito-nmj/inputs.py",
+      "bytes": 455,
+      "sha256": "53319ff7e07fd5d0ba2ed69bb460ce807e6e6d8ee6f1c50557c462e4623c18fd"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-geometry-mito-nmj/proteasome_sources.py",
+      "bytes": 2210,
+      "sha256": "af0b1124b774c37ca1eb5efa816600373f2e15e0404cff4445a05d951d9416fd"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-nak-energy-neuron/ion_parameters.py",
+      "bytes": 10382,
+      "sha256": "09bca9977958a59256cae40542db15512f039b24e8d261a518abcfa8e53d0ba4"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-nak-energy-neuron/mito_ion_model.py",
+      "bytes": 31906,
+      "sha256": "8d289784c8eed31efce69df071cb6ca5c4e5ef7774a7eaed70daa7b1b25da648"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-nak-energy-neuron/mito_parameters.py",
+      "bytes": 2832,
+      "sha256": "b296b4a31c01d4b884568ca7e0cfab728774f49b869a8c7bef61a8b8eed21f6d"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-nak-source-calibration/energetic_neuron.py",
+      "bytes": 35411,
+      "sha256": "259ae80d244e4749f27b8b6c5d53526ec86fca5aa458877390f8d218e96ad7ba"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-nak-source-calibration/extension_parameters.py",
+      "bytes": 5431,
+      "sha256": "70c148f271f6fb9f3f01f9ef759eaa5f9bfc300b107ece806df2980fe2b4fc9b"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-nak-source-calibration/nmj.py",
+      "bytes": 5603,
+      "sha256": "f73a4deafc18035ebf987050067bd2e9abbf670641872828d6aa1f044fd575ac"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-nak-source-calibration/recovery_inputs.py",
+      "bytes": 810,
+      "sha256": "ef99792f08efcc9322264047cb4b8b4c984ba8793e308d9d76ce763991def896"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-nak-source-calibration/validate_model.py",
+      "bytes": 6367,
+      "sha256": "c73eb14bba0e075b717bc70abd3c84c74ee28d86760a0557f052fe68dbc52f65"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-prakash-activity-atp/activity_energy.py",
+      "bytes": 2538,
+      "sha256": "e10738167fe98eeb91dd6cac462078598cc69c3084e7b35076424d4dd6adc2bb"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-prakash-activity-atp/source_observers.py",
+      "bytes": 3694,
+      "sha256": "14f4d44d48b25581a0b74ed09fd9f325fbca2ba150d31845f21438487a1997be"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-proteasome-ampa/proteasome_work.py",
+      "bytes": 5102,
+      "sha256": "bfbcc47217acb9e7c86f91638b7929f3786cdefe20fdc085e05af85652833bca"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-proteasome-energy/proteostasis_parameters.py",
+      "bytes": 5117,
+      "sha256": "5d951f249dd144c9588a8a6c595d39ab8dcee36ab92c9af679b9085fea392098"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-proteasome-energy/source_assays.py",
+      "bytes": 1258,
+      "sha256": "1e5dcdeafe232fc1cd0d3f27a3600a5da7102ffdc40a235276bc4519bc9f445a"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-26-takeuchi-recycling-atp/recycling_energy.py",
+      "bytes": 4854,
+      "sha256": "17e1327382fd0f8e81c657bd8fb6d48596fa3039be6881197dfda689860e40d8"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-atluri-tabares/synaptic_observers.py",
+      "bytes": 5895,
+      "sha256": "d944e40d002382e58ab6284015babdd47e85db5f913f8d05338591853cc01e44"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-donor-energy-integration/creatine.py",
+      "bytes": 3234,
+      "sha256": "7db89421ea5ca1bebd4923df2434938c431517b1a4732ce66aadc91f63551477"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-donor-energy-integration/energy_observer.py",
+      "bytes": 2890,
+      "sha256": "90cc1b93e74e0bdc350e0f999f8f52852b55c1a6ac228f32d8c5b418796a2442"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-parsons-grabe/cholinergic_cargo.py",
+      "bytes": 4546,
+      "sha256": "b0133f1ba37a5557efb2f5a0d91bc15ccadbdfd1e03bed01a87b9f2ee10085d0"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-parsons-grabe/organelle_acidity.py",
+      "bytes": 3401,
+      "sha256": "baca5c973e8291d016cb05a919ed5fd37a7ad7254409feb17ae1a5f147bcb071"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-takeuchi-balaji/adaptive_recycling.py",
+      "bytes": 4838,
+      "sha256": "3c4fb8a5e16b45321b89971e69d1e586013796f7edde95f095cf046a68af91f9"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py",
+      "bytes": 142533,
+      "sha256": "3fed3c6c0ff1dce485846fe858ee2abc88ff8f1f20b7cda2eef7eec61306e18c"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-vesicle-supplements/proton_surface.py",
+      "bytes": 1756,
+      "sha256": "57cd86862ba4fda63eb1fdcb79fd8d3652ee1abe0d05b266847af5ace6b28faf"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-vesicle-supplements/quantal_observer.py",
+      "bytes": 2605,
+      "sha256": "ebec1d3b5852a585f2b9b9304c8c167e0d82c8ccb43646820b12fdcf4686ac11"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-28-vesicle-supplements/uncoating.py",
+      "bytes": 2172,
+      "sha256": "257a3f36bb75f73b0ffabd6f7e2306a62e8d11f6056298a461840e68cdbd0e2d"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-29-rna-calcium-modules/rna_calcium.py",
+      "bytes": 11744,
+      "sha256": "0da313cc7e360e9c5411e7977d4206eaa702928841188b613894af02cd8b84d5"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-29-rna-calcium-modules/validate.py",
+      "bytes": 7767,
+      "sha256": "e4ff6478b3ba62e5e06691390426476068ac9ff55bd89bb07705e09beb3f779c"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-fusco-supplement/maturation.py",
+      "bytes": 1639,
+      "sha256": "76c8e0642f417608bd80f2a05c37e340dc5650b07641084f8b8e0659355b8ec1"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-fusco-supplement/validate.py",
+      "bytes": 7973,
+      "sha256": "a1d118fa473105d34420c90dbd820c011e92827f86500301036eff731f25327d"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-isr-selective/isr_observers.py",
+      "bytes": 2556,
+      "sha256": "e6d335113a2fa6da78efe8b1f29213171811a671db560aa7c4ad5b47dd187113"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-isr-selective/selective_isr.py",
+      "bytes": 8385,
+      "sha256": "1eb9d146a7b34fca64975064c59deb2f53ef26e02442d9ffe44deb1f4efc3ab7"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-isr-selective/validate.py",
+      "bytes": 6829,
+      "sha256": "1e967dacbe038f0b51d872a0f3cdfc91b9a54453d887fb661cdb4fbd2c68310f"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-nuclear-recycling/recycling.py",
+      "bytes": 8413,
+      "sha256": "97bda24d01f47beaae7313f149afa7d1ecb86ce7a3f66b7d22824c6fe1fdb264"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-nuclear-recycling/validate.py",
+      "bytes": 6444,
+      "sha256": "01f3d35497a7ec7ae7c382181be0e7695bae7d6854031c50fe6f3300686b2f67"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-nuclear-targets-cycle/nuclear_cycle.py",
+      "bytes": 10242,
+      "sha256": "8d0a225ab3b12ada5757693de007654e7c8348cf1ab5d5af05d0b8295b854ee3"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-nuclear-targets-cycle/validate.py",
+      "bytes": 6417,
+      "sha256": "e94dc47f6f1378e36f5e9e7cf6bd496a0fd91f5ae74944d7ede7aa7666f42a43"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-nucleus-ribosome/nucleus_ribosome.py",
+      "bytes": 9583,
+      "sha256": "6bc24c4fafd649226f02353419277426e44cd5df87b08733bde3ca742f311e3e"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-nucleus-ribosome/validate.py",
+      "bytes": 10078,
+      "sha256": "2741f8a04f2f9a6497e8a7c9a8da92508ac9bffe7b5f5a300e8cbf9e6ed60f29"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-ribosome-biogenesis/biogenesis.py",
+      "bytes": 9816,
+      "sha256": "5b7c3328a6e4e4f678ee269354a014263fe277d86c9d59da661c2dd5091bbb23"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-ribosome-biogenesis/validate.py",
+      "bytes": 7090,
+      "sha256": "b4ba1c67afec5e8651c9dfce23a6cd04fc96e2cb3d8ece3bab7f4f4224a5c92c"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-shared-translation/shared_translation.py",
+      "bytes": 7807,
+      "sha256": "8a6772b2331a011722d0e4b16698a6b5e65e9c809cd2bad4b9bdbff4c2216bd0"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-shared-translation/validate.py",
+      "bytes": 6816,
+      "sha256": "c10a5e3283f71b7de28b0a897d0d1206ce49e673bedc1811f19694a2eeeec15f"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-translation-substrates/substrates.py",
+      "bytes": 5770,
+      "sha256": "8dd86f6d00446500ba9b2cfc75ed428a402ed922e3f0ee2b3a5ecf6d7e60f737"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-30-translation-substrates/validate.py",
+      "bytes": 5651,
+      "sha256": "cb98f65941e6e2b2982b4582d4c656c40f134d4124fe331ac265c045e9d9067d"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-31-local-ribosomes/local_ribosomes.py",
+      "bytes": 4047,
+      "sha256": "67827d76c057d5bf3e99236dc94b4bbbd252841a29c909fea09367a99859e446"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-31-local-ribosomes/organelle_observers.py",
+      "bytes": 2800,
+      "sha256": "26027b295a523635e30a77e3a74c94d74b2e81399fcc2b1f86c505c2ca4676e2"
+    },
+    {
+      "path": "rest_runtime/data/2026-10-31-local-ribosomes/validate.py",
+      "bytes": 8094,
+      "sha256": "14b577e6bebe3acf41e8d71f4ca65162598063892a223bf042769655ab0f7260"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-axon-growth-supplements/growth_stages.py",
+      "bytes": 5314,
+      "sha256": "514d7c74fab991387b11010c0753ccc15e2a987afd2141196c79ae41edfcdefe"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-gap43-regrowth/gap43_regrowth.py",
+      "bytes": 3504,
+      "sha256": "5501dd35837eaefcfdf3729291d8491b962f225e745111cd5c81ea40983f2938"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-gap43-regrowth/validate.py",
+      "bytes": 13999,
+      "sha256": "65737fbf08dd7dbc0439f54fcfd9ca2b86deb2172901101776d6bb67691013dc"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-local-mrna/local_mrna.py",
+      "bytes": 6200,
+      "sha256": "4bff4100fead96b1eb23d0d014bed2e549f43f30b6c0400f83292956afaa97c5"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-local-mrna/validate.py",
+      "bytes": 10362,
+      "sha256": "3130efffb6e600356f1afc09a7d14ff9a7d966a8eacf157f25518cbc6613b9e3"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-local-rqc/local_rqc.py",
+      "bytes": 6058,
+      "sha256": "7afdf1d8865642a671ac0670d9e530e3222742e18ce42f3d6f54f0b464eb7db0"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-local-rqc/validate.py",
+      "bytes": 11485,
+      "sha256": "5340435528d8792953e55deede182a4a96cafdcfa01f79b03413fbbb69a945bb"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-local-translation/local_translation.py",
+      "bytes": 8336,
+      "sha256": "f8a42ff7f2b8a5d79d8fa9132708c7a5da075fbf710755f30fd025ed04171c3b"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-local-translation/validate.py",
+      "bytes": 11162,
+      "sha256": "c26b6c1695d4c37fee722f1dd95e65db5dfc47e460fae1fea29989f6def54845"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-ribosome-maintenance/maintenance.py",
+      "bytes": 8737,
+      "sha256": "daa57c4a45841710748b516df7788423f53e50b00a2abf916aa2384804f652a6"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-ribosome-maintenance/validate.py",
+      "bytes": 10069,
+      "sha256": "34e1f1eaad374c0cdba1756656adf97680599313cb573b41642c0e62857191a5"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-ribosome-renewal/renewal.py",
+      "bytes": 4322,
+      "sha256": "cdc765a37dfb0004eb750c83ccd07f39a89aafb129b05a3fdf2be8f0e68e7db1"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-ribosome-renewal/validate.py",
+      "bytes": 6761,
+      "sha256": "a5aec78790d3077d6aa18aa323d78c3d0d997a7508a4d40131b1e192f4c3381d"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-ribosome-surplus/human_RP_recipe.json",
+      "bytes": 15669,
+      "sha256": "1e1477b09864c2dddec41ff016fa89a81ec2e55345cbf242f086e90547ec0dee"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-ribosome-surplus/surplus.py",
+      "bytes": 6211,
+      "sha256": "827c19d64a54f89af2ef22b130350b51eca22bc58d28306f69fd2e75390ae0e3"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-02-ribosome-surplus/validate.py",
+      "bytes": 7875,
+      "sha256": "f22aba898604aa037cd74fbc89b0fc4123354cd5c465317282482fa9a2be104c"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-codon-translation/GAP43_recipe.json",
+      "bytes": 5836,
+      "sha256": "a5ae695c73ad1f8681ce266e944c5c713ce66254f4c03581a09aeef83e987f2f"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-codon-translation/codon_translation.py",
+      "bytes": 15813,
+      "sha256": "004a975b3f02dc2d0fbfa7d946d439d8c57afc9852399ee62896288d7d71c6f3"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-individual-ribosomal-proteins/protein_inputs.json",
+      "bytes": 115113,
+      "sha256": "a5f8799fcfff5542b128ffd68b1a995899046fbbd519654bcdd0d0e4e56cd6f6"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-ion-homeostasis/ion_homeostasis.py",
+      "bytes": 3620,
+      "sha256": "e0f2b162abbad8e5345465102b3b9f80af28b55da00637b38dcf26788c557c17"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-ion-homeostasis/potassium_sources.py",
+      "bytes": 5431,
+      "sha256": "2081d4832100b47f68ee3877896972e7b6560d5641e345d8d5aa2175d7171f8a"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-ion-pump-papers/ion_references.py",
+      "bytes": 8032,
+      "sha256": "e49469cdd7c0273afd4105ee4a053021f7523610056ad3a28fca5fa3c760e559"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-nuclear-transport/transport.py",
+      "bytes": 16200,
+      "sha256": "b57866d37277d877efceacb42ab5770606ea4251a98417a298cfa6532d00fabb"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-precursor-quality/precursor_quality.py",
+      "bytes": 5840,
+      "sha256": "4f2cfe323e7d080956c4b0c6079e2db0810fb25fdb1fc0ae04c716d0d9e36a97"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-precursor-quality/validate.py",
+      "bytes": 7618,
+      "sha256": "1f8e125fa15da9833906e14ad39f845606871ac514ef16fe7fd478134cd00514"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-rna-ribosome-transport/rna_transport.py",
+      "bytes": 16152,
+      "sha256": "7dc67bba93fa1a3c107988a62afb17b66d2874c35146d2ad241b9dd77b9d0405"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-rna-salvage/rna_recipe.json",
+      "bytes": 637,
+      "sha256": "423cd748ae95ee23ccea76ccfa14015a8aac68118b7ab00eac88323e725cac54"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-rna-salvage/rna_salvage.py",
+      "bytes": 6568,
+      "sha256": "8691f7f403038df4f407ca0a44149e1d0499508073983771e215da441976b85c"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-rna-salvage/validate.py",
+      "bytes": 6753,
+      "sha256": "b5277d529e4b9df6c4960e257bafcef2eccea12fa06fb15b1ed5975b025a2951"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-rp-mrna-kinetics/human_MN_transfer_check.json",
+      "bytes": 45617,
+      "sha256": "fc8f08ed6fc53abac78c195e14d33237ceac803aea7fe87b9ae8901a8558a764"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-rp-mrna-kinetics/kinetics.py",
+      "bytes": 5967,
+      "sha256": "dded445fd43235274c26a23cb19c353c86ce45c31061d39bd6a70bd5d427ab0a"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-rp-mrna-kinetics/model_profiles.json",
+      "bytes": 147781,
+      "sha256": "a348d8484ae934b20245642fc35af897cdeb0940e6d9ab6c5f77a20bd31d9fd9"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-rp-neuron-coupling/rp_coupling.py",
+      "bytes": 5928,
+      "sha256": "cba87bf3fa2b2551fa83561995218acbf5a9b51e743773e6f92224d85c5d95b9"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-rp-production/production.py",
+      "bytes": 8816,
+      "sha256": "4536d9be361474ced75f3f50f733f984599a08d146c76d225c9b2d77b4e18798"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-translation-coupling/coupled_translation.py",
+      "bytes": 11837,
+      "sha256": "aba83e1c691fec8f663f4743256af622ce7d05d2c4ac375755b6f2201bda5b0c"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-03-translation-coupling/validate.py",
+      "bytes": 5610,
+      "sha256": "7d4d848d270b353888db3ba27cb87863acfbb9d46f9db46d7d512048fcb9b355"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-Q1-control-passports/cell_passports.json",
+      "bytes": 11499,
+      "sha256": "02d9064c43f74f51e8f22d91f0505fa7be329427d19039a281617efb36b377d1"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-Q1-control-passports/conditions.json",
+      "bytes": 7838,
+      "sha256": "6317366e2804aae877e2dfeccb618d555f6c53b67d83b2598965faf4a8b8a18d"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-Q1-control-passports/control_passports.py",
+      "bytes": 6927,
+      "sha256": "e5fb1ea299a553f22a1f17595fea5ce6420562f0e180e03453dcc1877769404f"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-Q1-control-passports/source_manifest.json",
+      "bytes": 2228,
+      "sha256": "eacf4c967fe9410d61ec68c8d719a8693df957201890da7ef2fdc869e4bc8549"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-Q2-ion-energy/ion_energy.py",
+      "bytes": 6041,
+      "sha256": "536245df29cb1f722d4acab0359c13c2dd3b3df841ec2d4b57f6e2150f867748"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-U41-Helton-Markmiller/human_mn_reference.py",
+      "bytes": 4781,
+      "sha256": "39bafde2e274bf516e59dc9e7b96def47e1f115bd286536336a8c19e66dea049"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-U41-compartment-data/compartment_calibration.py",
+      "bytes": 7369,
+      "sha256": "72461f8808126cecc0fb33b6f02526649c25364e7437d71127a7d372e5090a3d"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-U41-supplied-export/supplied_export_reference.py",
+      "bytes": 8099,
+      "sha256": "67463194e6003ce7d0280aa170114711372db24fc5e08470edf6222a4f93f66f"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-calpain-baseline-evidence/baseline_observers.py",
+      "bytes": 3059,
+      "sha256": "8ee868e110b8baf90aba4e969f9fffbaa3d61de739d77d0652b3c65f8992e722"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-calpain-fulltext-integration/fragment_observers.py",
+      "bytes": 4953,
+      "sha256": "99c1de5196df42efefcbc5a29b2ad5f6f5149b9b7f0dd939980d6a1e283250c7"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-calpain-turnover-review/turnover_constraints.py",
+      "bytes": 3318,
+      "sha256": "006824d16a258ea17c96c11c4623f596ef2410e049a353005fcc0d905df149a3"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/actd_rp80_fits.json",
+      "bytes": 493207,
+      "sha256": "d16cbbdbbfc84792a44d1ffa81687e5ead86b3d76adb207136becc8f40d84058"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/ercc_bru_recovery.json",
+      "bytes": 4190,
+      "sha256": "111271245e6ede6a79c9bd1c77fca8637a7ff094f7447884b5c4f86f03b269bd"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/human_mn_evidence.py",
+      "bytes": 7323,
+      "sha256": "4591673e56760906278967624e1af00c846acb118b579e69f3d5cfcdb5786972"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/li_author_audit.json",
+      "bytes": 20081,
+      "sha256": "99dbc2716e2d18c5fb46138f25ba957f853d9716a154e69cac67743d45f1483f"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/li_supplement_metadata.json",
+      "bytes": 24592,
+      "sha256": "ecec79e1f2d4f0ec4819cb1b11ad5ed9c0de41a90123bc5ce10f173a91d3c106"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/vargas_identifiability.json",
+      "bytes": 347547,
+      "sha256": "bc5c2e1e12f7b3955f749a2313d14d0ef347e62fa878e818ece90280ee25493c"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/ye_chua_Chua_DataS1.json",
+      "bytes": 290584,
+      "sha256": "bb2bcbc8bbb93e8a98d2ad666b6e48a4e67a1177b1f3cbeffe01b6dd2ec980ce"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-human-MN-rp-mrna/ye_chua_RP80_fits.json",
+      "bytes": 425202,
+      "sha256": "df5175aac70c4ed85092a0324c9dd721626181aecf0e150cf71d118924d261fb"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-human-pet-axon/human_reference.py",
+      "bytes": 7042,
+      "sha256": "dfd54eb0ee26f0427c1748537765c5904a10c8ca6cc5587e68ffed0b85383e8f"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-integrated-neuron/validate.py",
+      "bytes": 6382,
+      "sha256": "f0781cffea33c8c07078d8ae7426cd3315b53337224679740ead8017a7f312e1"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-joint-baseline-calibration/Wiseman2023_beta.json",
+      "bytes": 6131,
+      "sha256": "b6cc5e1e1d9750c23f04545bb62c28130fb13e18d71a3ea6818c39f8f676adb1"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-joint-baseline-calibration/profile.py",
+      "bytes": 10860,
+      "sha256": "c6f06de24001319286bdaea426accf0ebed796f223487c6f635727839b837818"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-joint-baseline-calibration/run.py",
+      "bytes": 9536,
+      "sha256": "1c92fa86bd86b327aa212540d40208a48a5994e73592854be02a2c615142b155"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-joint-baseline-calibration/sparse_solver.py",
+      "bytes": 4141,
+      "sha256": "69504071d7ce3cca60c12318138fe70f74c78cfdd39de870d7df9b6e9e3f51ba"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-protein-turnover-review/turnover_evidence.py",
+      "bytes": 5013,
+      "sha256": "98ee1275fa14e88a00ea52db34fd45265dd66a353fd6200aebcab01ca09eae2b"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-resting-state-review/energy_baseline.py",
+      "bytes": 6092,
+      "sha256": "db58413abb8cadfff67b33458b81c7cddd3ec23f052006fefd469f550045aea4"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-04-rna-supplied-papers/supplied_rna_evidence.py",
+      "bytes": 5877,
+      "sha256": "c3869a0d8a0403899a4be5cff3602c918b747a6e83bcd343f82a1fb369621f9f"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-05-Golding-Q3-recovery/prepared_state.py",
+      "bytes": 1405,
+      "sha256": "dbe4ce7329bc58ae09e386a56798144333f192d2065d7f5509abaad3d41f6fdf"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-05-Golding-Q3-recovery/source_chemistry.py",
+      "bytes": 2854,
+      "sha256": "ef822a75a43118c727507286a0ab50ff7b95e29a348080887ba112f3ed2dff16"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/Q2_donor_constraints.json",
+      "bytes": 424,
+      "sha256": "57726d65c5ce6754dd7648296749e5eaa20f38fe86dde3f71940e2a80d3d52b4"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/profile.py",
+      "bytes": 3761,
+      "sha256": "4204892887fe8891ba6f2b7ff2787ef3c8fbcf2e8416a3baf9f8b825a4a05c7a"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/rna_initialization.py",
+      "bytes": 3758,
+      "sha256": "01f49c1fef7ad68f9f15bfd6fc7da3a0f7291ec6784659e1b8c40238ab271e09"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/source_observers.py",
+      "bytes": 1689,
+      "sha256": "c3fada2f1cded6fcbcd81d622f1fbb1e93d151f233923d0c9223af7d94c793b1"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-05-Q3-nuclear-baseline/thermodynamics.py",
+      "bytes": 2104,
+      "sha256": "f73dc5e0d54aa09b2f5c0c09e749cd7899ce64b56c62cefcd4d7c288006fc8e2"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-Con2-neurite-energy/source_constraints.py",
+      "bytes": 5982,
+      "sha256": "86b11e6b07ad4d4fd39d7df2715dc286c852cd7760bfe510bf1ab064057324af"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-human-electrical-numbers/electrical_references.py",
+      "bytes": 6410,
+      "sha256": "e12395b8fa12ed07c48c909c856e506fc10d381135e396a2f9f4b9c29b7377ee"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-ion-balance/source_constraints.py",
+      "bytes": 5284,
+      "sha256": "79a619212b670f0a273e0bb9ba851186291f3e4f07dce99b76a959005dd366e0"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-kcnq-passive/current_partition.py",
+      "bytes": 2283,
+      "sha256": "4a3b59ab9ff591d25a6c3b18ef44f656a9f58cb819002f519e3b5631235100ac"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-kcnq-passive/passive_chloride.py",
+      "bytes": 3344,
+      "sha256": "dbab521e19d16eff9c2a16d44bab6e04e2c8dfa943edbeed34b6dd326eeaa459"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-kcnq-passive/run.py",
+      "bytes": 5641,
+      "sha256": "53774811f6339f30bc468dcce0d5309857f61eef133041d9933c8f39ad564052"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-kcnq-passive/source_constraints.py",
+      "bytes": 3298,
+      "sha256": "3583a9f12799f99145a54419681916362237f73214657ee397d116f73d4c4e95"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-mn-pump-loads/source_assays.py",
+      "bytes": 5973,
+      "sha256": "ed29e059e2c2eadacdef3197d682ea9f5cac3d0eaedc7b9bf5d280909464172f"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-neuronal-maturity-assays/source_assays.py",
+      "bytes": 8870,
+      "sha256": "87445ea00e88af3ff18cd84a1b986a6d0384bdefc941b11d086ebc572d2bf17d"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-11-user-pdf-batch/source_assays.py",
+      "bytes": 7094,
+      "sha256": "33e0f16546433538ed4c485819f112b37947871da43eca2111b864c175777cb7"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-12-absolute-kcnq/absolute_kcnq.py",
+      "bytes": 5550,
+      "sha256": "f6003906e4a587a0ecf9c033a8a5bdfa124219dbb618c73f764881f345c7268d"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-12-ion-water-kcnq/absolute_current_coupling.py",
+      "bytes": 7166,
+      "sha256": "da8ae9cbb9ccaa57f6b84fd57a80259fdd09d67b07dd6975b6e028ba138a478c"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-12-ion-water-kcnq/compartment_volumes.py",
+      "bytes": 4164,
+      "sha256": "d466ca563ed5ad86dc0415ee08bd1143b040f994bbfd5848d14fee61416b24d6"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-12-kcnq-joint-calibration/source_constraints.py",
+      "bytes": 5228,
+      "sha256": "7817a6ed68658fd15c026357e15985f06fa32f6c6adbf40e2813b5e141db292b"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-12-kcnq-kinetics-search/kinetic_assays.py",
+      "bytes": 5431,
+      "sha256": "248241b853969b8d30d664ddc8a27e186f2f0e06136bcc17401af15e29f63411"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-12-kcnq-pump-primary/assay_constraints.py",
+      "bytes": 4936,
+      "sha256": "7bf338ba107e3b2d3d9bd572851bc0789a82d524fe000aa6adbf0f23104f52cb"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-12-potassium-flux-audit/instantaneous.py",
+      "bytes": 7380,
+      "sha256": "4700924675f4804ba3238a22f1fdba3f25dd6e19f9ef4af68003caff55edcd98"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-12-potassium-flux-audit/ledger_audit.py",
+      "bytes": 2552,
+      "sha256": "58e6ccc151c993d0a1acb120f9c0aaf3d0ab5fe6d7206e8b0bef22355f31f595"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-12-potassium-flux-audit/source_assays.py",
+      "bytes": 973,
+      "sha256": "7fa415723a3ec1da4066cdaa5d35fe4999c9aee1f2041ddb2d89997236184445"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-13-acid-extrusion/acid_extrusion.py",
+      "bytes": 7086,
+      "sha256": "0ebae52b198f394ecb2e4f78f4a6e9b814f2de070f31b9845fd877187579c39f"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-13-coupled-assumption-validation/run.py",
+      "bytes": 7607,
+      "sha256": "d744c9194840328db5f1a24b9e789d37d8b11cc771b43205cf372c416571a8f4"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-13-coupled-assumption-validation/scenarios.py",
+      "bytes": 978,
+      "sha256": "94d70357ae3d3db5698bcdc655841fc05040fa66a006073345b9bae3181c598e"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-13-joint-kcnq-pump-v2/capture.py",
+      "bytes": 3902,
+      "sha256": "48aa1ebca9444e183b78f052ec07a590f41c38f6e6da21a31901a2a0792e3c0e"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-13-joint-kcnq-pump-v2/declared_candidates.json",
+      "bytes": 6278,
+      "sha256": "0396c323b322b87d8223686dbd2034b53780e4076687abe06b8198639d972ecb"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-13-joint-kcnq-pump-v2/full.py",
+      "bytes": 4789,
+      "sha256": "a1252bb054fe2876168478b78a4b4a8289c10961491255477e2326afbf85b62f"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-13-joint-kcnq-pump-v2/options.py",
+      "bytes": 1502,
+      "sha256": "72e6814d1d6b0801885457994c74c234c00e6431e43b418280f99acee10ed60e"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-13-mn-modulation-atp/source_assays.py",
+      "bytes": 8900,
+      "sha256": "8704b68b49182eef76714569ce5d7f6b3b61479a431eba29d66ed202c8a5fae8"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-13-pump-response-test/pump_response.py",
+      "bytes": 4368,
+      "sha256": "76e56bfb8159b1fe5bd74bb4f014c4ca6ea567a81458b39a4b2329ff45831d38"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-acid-coupling/run.py",
+      "bytes": 6387,
+      "sha256": "530fe2b914603f0105d1fc3eb7b732e0c3692a6ad37a297d6ca650b19e6defbf"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-gap43-compensation/compensation_observer.py",
+      "bytes": 4824,
+      "sha256": "62c49900d5b7ae2ecda883553fbc756bd934ba860cc5ccbdf40a591fd4cafe78"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-gap43-compensation/protocol.json",
+      "bytes": 678,
+      "sha256": "741d0dbbff1659341a207e4c663a3a6e77e4856fc0bc8c2c2430c92d76f4da0d"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-gap43-compensation/run.py",
+      "bytes": 3054,
+      "sha256": "af0102166c2339fe7294ef858e5e0d03dc390a5f45b7e4887efbbcdc6cd3f496"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-lipid-redox/lipid_redox.py",
+      "bytes": 21958,
+      "sha256": "c53737f4252d651e970cee809c617c27c50d64e89ac9bcf16525298fc2bb992d"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-nadph-supply/nadph_supply.py",
+      "bytes": 9087,
+      "sha256": "6b81bb7afc4c2cfc5c7b74bf18676619e8a1efe45bc7c48aed54501b0e6f0df8"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-peroxide/coupled_redox.py",
+      "bytes": 13744,
+      "sha256": "4134483ec9e9a905e515355b2c169f834702bcf1c35e25f12a7e60ef99289aef"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-peroxide/peroxide.py",
+      "bytes": 13801,
+      "sha256": "9bc5ef872e9f49e7deaa070fdeb93cc097062e85d629a2f58bd3f5280cb139c3"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-phase-aware-waveform/accepted.json",
+      "bytes": 4167,
+      "sha256": "4456cd0b217a29f1fb8014b7e8c78a78d92000bce454fa3bed9d6350dbab7fc5"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-phase-aware-waveform/kinetics.py",
+      "bytes": 2039,
+      "sha256": "ce17060a286537da08acae6269cf10baf0a3c88b6d1f271c3185f39cf8ea6da6"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-phase-aware-waveform/observer.py",
+      "bytes": 1410,
+      "sha256": "9a77386a9ea3d8d0d60b2913fbeea2f6cec7b561ca2a9aa3b47491b1e0aeea04"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-prepared-loads-gap43/protocol.json",
+      "bytes": 2945,
+      "sha256": "c3baca1229e20dbdb29fcf5d239b0c43bff6c7764ef67295a628a9730d94e8eb"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-prepared-loads-gap43/run.py",
+      "bytes": 3736,
+      "sha256": "eb79930f3f86bffd8b4426c49ae5c23085f51d59599827806bc7abd78a5694ce"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-prepared-loads-gap43/turnover.py",
+      "bytes": 1268,
+      "sha256": "a4fa715d52d4acf1bba7b432b95483aabf59943cbc95943d06785660e3f470bd"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-ribosome-gap43-balance/balance_observer.py",
+      "bytes": 8685,
+      "sha256": "832e23e5c8bc3de26be8b94b0a8cf11e5b04862493172fdc31f57c181bfcf7c9"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-ribosome-gap43-balance/run.py",
+      "bytes": 4464,
+      "sha256": "a7a22dc29e17470c9a9f3ddd788bc358878e1c8565b1496f520e9fa457b54e52"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-14-waveform-recovery/kinetics.py",
+      "bytes": 2440,
+      "sha256": "cc1d9ae109817c42a53e251956df5625ad86bb4d7e651cc38742154977125d79"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-aa-gsh-nadph/run.py",
+      "bytes": 3076,
+      "sha256": "c1d639668d74b6dad0d020db2db45470a167b853d02f147dadaf1eaa9b5154a4"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-aa-gsh-nadph/supply.py",
+      "bytes": 13060,
+      "sha256": "e88d9d2251a76194f38ad767cbec17b5c2be9072acaf6bd2dd953fd9155417a0"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-carbon-coupling/coupling.py",
+      "bytes": 14602,
+      "sha256": "79daf856cae4507802600790bcb068e5bfdee097279b1f429de726cfa103774b"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-carbon-coupling/hk_diagnostics.py",
+      "bytes": 4109,
+      "sha256": "af1f3c3259f48db718a8cf7a1bbaf6ffdc1beb749cdc7f730851a19a930b2612"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-carbon-coupling/hkgly_candidate.py",
+      "bytes": 4245,
+      "sha256": "587f6034975f86e811829a44185958c4dda6d345e8d92b4112f4d0c6f26ddffb"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-carbon-coupling/reference_Burley.json",
+      "bytes": 247095,
+      "sha256": "cc07748ff3743bb5f1586e8075ae6efc1563ecbb955617ce6d4abd141abea17a"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-carbon-coupling/runtime.py",
+      "bytes": 7193,
+      "sha256": "7ba5734749262fe440f6d3ecc3a77c4739daa17e2d9b9bfe7938d6aab35c7b2a"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-donor-carbon/carbon.py",
+      "bytes": 9649,
+      "sha256": "7d919c57370290fb7f6a6d81275a9ce43007f428e17d2c9a09e14a29565b8817"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-gsh-turnover-review/turnover_observer.py",
+      "bytes": 4735,
+      "sha256": "ce1d330ab5363ffec7a060d1fae11e884e783a346ecfb7cf1482b510c78ed016"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-shared-redox-budget/run.py",
+      "bytes": 5484,
+      "sha256": "b22b6c375d2e6a84bcaaf3438b07ffe8829c69cfa9f3a5c0dc81d5e73cbac9e7"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-15-shared-redox-budget/shared_budget.py",
+      "bytes": 6114,
+      "sha256": "1d0c771686bc681eb8f0dab9358ca5642c93954640ee57bfb03dd459128829b1"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-21-mito-integration/compiled_rates.py",
+      "bytes": 3262,
+      "sha256": "3dbc1182e45f948855db104bb9a519f02fcf3f0f9590eb7073ad60b7f66e67ab"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-21-mito-integration/coupling.py",
+      "bytes": 13470,
+      "sha256": "c6029ddf7e26f2d06b5e610483965da38cfff46c9efbc2bbd085db715ea1e29c"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-21-mito-integration/reference_closure.py",
+      "bytes": 2643,
+      "sha256": "910b684271cb11e29129f75a4ab8dd3f4eae7c3d330729b602261517cafd00f3"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-21-mito-resource-review/resources.py",
+      "bytes": 11370,
+      "sha256": "f80ca65e8362f268f9d9f2b63125e647fd13b0152a2f3703918977f1e27cf4ec"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-21-mitochondria-renewal/mito_renewal.py",
+      "bytes": 25826,
+      "sha256": "f87bca03da35b5b7034145cd8d46b20926c644bf9b343e76581e959fe70f99c8"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-22-mito-aa-exchange/AAX22claude_T300_N1A0G0_control_72h_config.json",
+      "bytes": 117133,
+      "sha256": "cc4843eb10d7e9ba89daa819f4929a764ecf10a8a39cb188175362f06820fe7d"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-24-lysosome-core/lysosome_core.py",
+      "bytes": 29993,
+      "sha256": "ed468cc40512cf501c4036a20422ee2493808a99e92a08458c670b50d1225e87"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-25-neuromorpho-morphometry/per_neuron.csv",
+      "bytes": 32446,
+      "sha256": "c3ab38bc8f7ee75a68e65e8b8ea8607abf41ff64f18ce7bc561a4abea20d9ada"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-branched-morphology-N0321-v3-results/chains_chains_v3.json",
+      "bytes": 1171104,
+      "sha256": "1d71b6711d05bdfc4a4de5b76bac26d6b85b93706deafd33861ad0246ae59588"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-branched-morphology-N0321-v3/g7_interface_v3.py",
+      "bytes": 17758,
+      "sha256": "1cb7c863173ffc9d9e5bea746e9be2f041a693fb637dbc3a3649317c0fb91b05"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-endolysosome-N1113-v3/branch_v3.py",
+      "bytes": 27817,
+      "sha256": "990dc865c50415875b54cdb5175f37079c6101d289f9befcf72d2325be4d2f27"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-endolysosome-N1113-v3/endolysosome_v3.py",
+      "bytes": 35003,
+      "sha256": "9f0f1eb78d828ebaed77483abee4d9c158a02cf6bcc0ac9f6231742bfab00260"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-endolysosome-integration/adapter.py",
+      "bytes": 9970,
+      "sha256": "618af68978d94bb4163bad6f28260a723b7ed12e9a3efb76553a9fa7e6414e32"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-lysosome-N1111-fixes/lysosome_branch_v2.py",
+      "bytes": 32889,
+      "sha256": "6ec086a11f5fef7297f31e63fceade2e1228dd314a753dd624e5d9ae99143915"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-lysosome-N1111-fixes/pump_grid4d.json",
+      "bytes": 204537,
+      "sha256": "91f8715461f0472c9e1cf3f7a3bdee4a20d81503ca5c7e6e71c08d9eeccfd3e3"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-lysosome-acceptance/adapter.py",
+      "bytes": 13607,
+      "sha256": "561052ff67be4c965db2406d12e35c0d9aec5a385eac4615fb5809affd4ad794"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-mito-N0624-fixes/candidate_export.json",
+      "bytes": 121977,
+      "sha256": "1cee7dea713c64f010d438cadf459a7f00d60e9b6a880c62be754ca8eac24110"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-redox-integration/adapter.py",
+      "bytes": 10497,
+      "sha256": "ef6c660c21e060e48b12d6ce6ee0372bf65f5806b9a21bb655c4ad557bb24201"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-redox-integration/checkpoint_layout.py",
+      "bytes": 4747,
+      "sha256": "1868537abcc9ba6933153d51cb399a28ee2aec742b6c817da211cd0636ee57ae"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-redox-integration/runtime.py",
+      "bytes": 1693,
+      "sha256": "af50b91df9e5a5f0b15cab2b3a09f97020e54f2a66cd2f88accd71420602f750"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-28-redox-proton-v3/redox_contract.py",
+      "bytes": 16453,
+      "sha256": "59c70f70517f9c7ef171e04f3f69d83b58c9a3e80e757de2653e07eda4b5cc00"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-29-branched-transport-v25/legacy_sources.json",
+      "bytes": 1164,
+      "sha256": "b97d5f27f9cfe865c9ddd133afa254a969bcd52cc9c8fb23d654f0f52ad66677"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-29-branched-transport-v25/transport.py",
+      "bytes": 33508,
+      "sha256": "c07d3a72cfd0c58cfb14d7bb722ea58a0f3f7c4e61f9ec70bcf8583be0c02717"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-30-fornasiero-model-integration/evidence.json",
+      "bytes": 136860,
+      "sha256": "e599a23b32fedeac10774415e620a1801aa6e27ad69ae9a84d656f04e36640de"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-30-fornasiero-model-integration/run_host.py",
+      "bytes": 6799,
+      "sha256": "66e6b62ee5f1e1793e1d770cf0b0bad133f5953a5fdb565cd012667561b086a2"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-30-fornasiero-model-integration/turnover.py",
+      "bytes": 5696,
+      "sha256": "ef316a497703540d592e9852dbc651824cca7fad44b09c756ea04585a96ea406"
+    },
+    {
+      "path": "rest_runtime/data/2026-11-30-neuron-R32-S1-joint/stable_ring_gradients.py",
+      "bytes": 2612,
+      "sha256": "0b8df3da4e182f2539d8b3c4f025ca94a4f1fac3fda4c57a7f673616a8aafcb8"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-rest-driver/run_rest.py",
+      "bytes": 19595,
+      "sha256": "a4e23312d6ca32d601e299daa7240f69b4ae54441a87ae4c202a2f42c379aa62"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-rest-driver/storage.py",
+      "bytes": 6419,
+      "sha256": "e7b5894d2b62879b9a397df4245d67363ac014c378ab76d353b6845d080515a5"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-rest-equilibrium/inert_mask_rest_num001.json",
+      "bytes": 186679,
+      "sha256": "8978de118917556892b6a62a06e4e4bb9e1b16fef4ea2055e0d3b948ba13213f"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-rest-equilibrium/ndpk_rest_fix004.json",
+      "bytes": 3177,
+      "sha256": "fdd501cfeb61765492ccd32fd66ec70bae5535bbe9bd7dc8b4c501ea2e23767e"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-rest-equilibrium/rest_fix_closure.json",
+      "bytes": 7953,
+      "sha256": "b56e036ea2adb0384a378249c7a0c3e129b369cabf8c5df5d996057bb9d1911b"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-rest-equilibrium/run_rest_fix.py",
+      "bytes": 8825,
+      "sha256": "f9873a8c03439c481d922447b31c5288de0082319660112055a6ae90290abda6"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-rest-equilibrium/run_rest_ndpkfix.py",
+      "bytes": 6679,
+      "sha256": "48bc74064e370200a37c228b9dcc3cc532226102e3e4cbbf6a6d57ce46259603"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-rest-equilibrium/run_rest_numfix.py",
+      "bytes": 6208,
+      "sha256": "7477cad55ca8a5f5de1b891b14fbab89754c261a5ee11f655a5def0b6a40549c"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-telezhkin-model/reference.py",
+      "bytes": 9295,
+      "sha256": "f816638da153341bb8a8a2544cd54d64b5755060f0edf444e2784f98eeee50b8"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-01-yellen-energy/energy.py",
+      "bytes": 7912,
+      "sha256": "893b2da31876e082c0b082f7da86d7a8fa3ea901d462ec5296bc8e483e7c36fe"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-aa-review/execution_guard.py",
+      "bytes": 2999,
+      "sha256": "013f887f6a0d2c35f82c1f446405820f2090f93b82bb0936a9d12608c5b29f5e"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-aa-review/launch_rest_guarded.py",
+      "bytes": 1813,
+      "sha256": "727142dc20a64d0f94bd8c23393b0e95b0b447d53c3d768ca9851dc6f1ed9e84"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-aa-review/wrapper_sources.json",
+      "bytes": 542,
+      "sha256": "d89810568b4bf815e391d150b2b9f52f247bf30439b8818fa7fb10ead9a9f818"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-review/audit_host.py",
+      "bytes": 6028,
+      "sha256": "288b7a7602fa692ea92fbe3d75fadb937722c729b786222c5af363fa63ef0df6"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-review/carbon_reference_fix005_pinned.json",
+      "bytes": 39764,
+      "sha256": "f54b267c8ed460f0db04b69abfc26cff099a256c75c6658dd1ecd13255a03fb6"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-review/derive_and_check.py",
+      "bytes": 7707,
+      "sha256": "1e4884a6645c3f429456b21d805fd409d3819965ee6dc0bca4281360f435ee2c"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-review/jacobian.py",
+      "bytes": 1741,
+      "sha256": "ec2caa3c4ac1cf1dcab0a948d0697d35383a30e159c086977b31acea169b061f"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-review/launch_rest.py",
+      "bytes": 1492,
+      "sha256": "4e7cd194784dac9e7c633dfd758612f5ec317317c34c32ecb53768e32d08ed94"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-review/run_candidate.py",
+      "bytes": 6520,
+      "sha256": "b9f608fea237754702ad29a108a6828a27e56230c3650d0cee54562bf85915a2"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-02-rest-review/run_rest_v2.py",
+      "bytes": 19790,
+      "sha256": "e5447d030292889713d8678025a32aa4592e178a1105e7e8fd886ba2d65ff0e2"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-03-rest-aa-pairs/paired_ledger.py",
+      "bytes": 7751,
+      "sha256": "1ecc00fcff9f3f572e0300ae8605b116c78769c2ab481ca2e1df7095c11161c1"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-03-rest-aa-pairs/plateau_pairs.py",
+      "bytes": 2389,
+      "sha256": "21547531dfde00ec60ecfe28ef6b1f87da0bca8a56d17d4169d272c097e82282"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-03-rest-aa-pairs/precision_pairs.py",
+      "bytes": 2893,
+      "sha256": "1615f999c0d8a12e5d69129713530a9b6408afdfd258103ed82501a1a70aad9c"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-03-rest-aa-pairs/run_pairs.py",
+      "bytes": 6933,
+      "sha256": "3d7cc87757d14b50f3af26db1b41f7d6940acd3cec218ee53286a12a30752420"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-03-rest-drift-diagnosis/evaluate_replays.py",
+      "bytes": 5534,
+      "sha256": "5fcec75b0bf54a0943c2c6624bb7b1a4a2717e10dbf0c35d2c267652ef836249"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-03-rest-drift-diagnosis/run_flux_audit.py",
+      "bytes": 4795,
+      "sha256": "7bcbda5c966ccd1f6193c1b9432aef712dd8b338be4edd2d71dd9893e25c7adb"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-03-rest-plateau-audit/plateau_audit.py",
+      "bytes": 9688,
+      "sha256": "77e32849145b3ea35556a8a424253b21ce8a18715230b9eb0528b713315a9d6d"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-04-rest-import-analysis/analyze_import.py",
+      "bytes": 11665,
+      "sha256": "904d5ac4f9d7c478fb353cd02e5a19febc5d5f7f68dff80cc83fa08bb840c4cf"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-04-rest-soma-exchange/analyze_exchange.py",
+      "bytes": 10602,
+      "sha256": "f665d1d2f49a106e300cf3ee1ba3154d9accebb518680e65fbbca302b729efed"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-04-rest-soma-exchange/analyze_plateau800.py",
+      "bytes": 9825,
+      "sha256": "523641f0d080c699207441ba2f05cda89e8ab4689ccc5d3e58ed967e24c48a8a"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-04-rest-soma-exchange/continue_exchange.py",
+      "bytes": 5661,
+      "sha256": "8e820288a98bf53b1fc8b507fd6ce1b12f9ef36cbdb6bcc89ab34710a73727b3"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-04-rest-soma-exchange/run_exchange.py",
+      "bytes": 5995,
+      "sha256": "2ab3ec1b30959d43737dc72acc06014e238c596026ee031de9f23e73f8ee744d"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-04-rest-soma-exchange/run_plateau800.py",
+      "bytes": 9331,
+      "sha256": "5dfe819fac089d7941af947303ecac67e49cc87b2e837af8ba0fcd4447aaefdc"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-05-rest-1112_codex/run_1112.py",
+      "bytes": 9843,
+      "sha256": "f0bc95b04087f1f444334636d15a757dc9eac896b3d8b1bdaea0f0de6826e81d"
+    },
+    {
+      "path": "rest_runtime/data/2026-12-05-rest-1112_codex/run_glucose.py",
+      "bytes": 10814,
+      "sha256": "933dc4cb1cd870c4d67e911f0fddaa90cf0043f935f15af9594649b5b96f5418"
+    },
+    {
+      "path": "rest_runtime/data/neuron-model/evidence_extensions.py",
+      "bytes": 9087,
+      "sha256": "dc634a64ad7f8885b7db0f01e0886f8f6d3bd1dd4abd9db450810636b5a8ab5f"
+    },
+    {
+      "path": "rest_runtime/data/neuron-model/integrated_neuron.py",
+      "bytes": 9671,
+      "sha256": "855c9130c0b2aa3836deaa0ed7f2565cbddd2d03c7ecaa9467555453255772c7"
+    },
+    {
+      "path": "rest_runtime/data/neuron-model/model_api.py",
+      "bytes": 102430,
+      "sha256": "2de0df65998aaf8093b69b1faf41952f66a1b350f660299cf3ed06049e918e9e"
+    },
+    {
+      "path": "rest_runtime/data/neuron-model/model_contracts.py",
+      "bytes": 8136,
+      "sha256": "7a85e98c9cc77449f7d74a05aceeb8902ad51a278c62c5696d2155cb9972d08f"
+    },
+    {
+      "path": "rest_runtime/data/neuron-model/state_layout_v1.json",
+      "bytes": 197203,
+      "sha256": "3c618b32e7500893834e8a4f6931184276c9f49c72fce54aa25207c65be770d5"
+    },
+    {
+      "path": "rest_runtime/publication_optional_neuron.py",
+      "bytes": 1013,
+      "sha256": "42f4a070240dd418188351cea738b30e158eb627ad1951014d2d175e9d539610"
+    },
+    {
+      "path": "run_rest.py",
+      "bytes": 10662,
+      "sha256": "823c39c4d131d1879eae726dd83fce4815cd054f326ab9f073a51d9a748edd0f"
+    },
+    {
+      "path": "tests/check_rest_runtime.py",
+      "bytes": 2738,
+      "sha256": "b5f32bdbf316ac4e00b6f83447cbe6b21542633986ca625dad92dbe122cefb2e"
+    },
+    {
+      "path": "rest/energy_evidence.json",
+      "bytes": 500,
+      "sha256": "dae71634a9bead917ee690f5964b32dd95a3b9cd43368b66a32fb43b045280e0"
+    },
+    {
+      "path": "rest/fresh_rest_readouts.csv",
+      "bytes": 155937,
+      "sha256": "2a15658e8a6926088c7ba1fca9880c1bccb996c7c2b92fa2448221daaf9397fc"
+    },
+    {
+      "path": "rest/fresh_rest_readouts.png",
+      "bytes": 110048,
+      "sha256": "a75a7487557a6bb60e0e7391f1d3153a4d84c911e0dc54de725d804558ad3bcc"
     }
   ]
 }

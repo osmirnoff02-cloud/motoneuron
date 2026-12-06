@@ -1,0 +1,16 @@
+{
+  "model": "REST-FIX-005",
+  "states": 4727,
+  "energy": "yellen",
+  "turnover": "fornasiero",
+  "resources": "N1A0G0",
+  "somatic_AA_exchange_s": 600.0,
+  "proteolysis_AA_yield": 0.9,
+  "construction_somatic_AA_exchange_s": 3600.0,
+  "application": "Override native somatic append_substrates vector element 8 after construction, for import and export; retain all other pathways and checkpoint baseline.",
+  "checkpoint_hours": [
+    1448,
+    1520
+  ],
+  "preparation_switch_hour": 728
+}

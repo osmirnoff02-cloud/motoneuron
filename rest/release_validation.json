@@ -1,0 +1,666 @@
+{
+  "passed": true,
+  "date": "2026-12-06",
+  "model": "REST-FIX-005",
+  "release": "0.9.0",
+  "fresh_rest": {
+    "scenario": "rest_1448_1520h",
+    "daily": [
+      {
+        "hours": [
+          1448.0,
+          1472.0
+        ],
+        "outside": {
+          "original": [],
+          "additional_pools": [],
+          "signal_proxies": [],
+          "organelles": []
+        },
+        "reconstructed_failed": [],
+        "capacity_end": [
+          0.9834539649958688,
+          0.9833473804582731,
+          0.9833698217567228
+        ],
+        "capacity_min": [
+          0.9832728600604737,
+          0.9831651532618789,
+          0.9831876579389321
+        ],
+        "capacity_trend_pct": [
+          0.01841396883439442,
+          0.018530094584607575,
+          0.018523226455097526
+        ],
+        "capacity_final_rhs_pct_day": [
+          0.017531073621761727,
+          0.017641653382669497,
+          0.017635112654758485
+        ],
+        "passed": true
+      },
+      {
+        "hours": [
+          1472.0,
+          1496.0
+        ],
+        "outside": {
+          "original": [],
+          "additional_pools": [],
+          "signal_proxies": [],
+          "organelles": []
+        },
+        "reconstructed_failed": [],
+        "capacity_end": [
+          0.9836182276405626,
+          0.9835126615848216,
+          0.9835350453517885
+        ],
+        "capacity_min": [
+          0.9834539649958688,
+          0.9833473804582731,
+          0.9833698217567228
+        ],
+        "capacity_trend_pct": [
+          0.016698586310447246,
+          0.016803935370511027,
+          0.016797703386578468
+        ],
+        "capacity_final_rhs_pct_day": [
+          0.015898048174764867,
+          0.015998366664825354,
+          0.01599243158047416
+        ],
+        "passed": true
+      },
+      {
+        "hours": [
+          1496.0,
+          1520.0
+        ],
+        "outside": {
+          "original": [],
+          "additional_pools": [],
+          "signal_proxies": [],
+          "organelles": []
+        },
+        "reconstructed_failed": [],
+        "capacity_end": [
+          0.9837672139652817,
+          0.9836625721940395,
+          0.9836849037357033
+        ],
+        "capacity_min": [
+          0.9836182276405626,
+          0.9835126615848216,
+          0.9835350453517885
+        ],
+        "capacity_trend_pct": [
+          0.015143217660142084,
+          0.015238791743295056,
+          0.015233136644635095
+        ],
+        "capacity_final_rhs_pct_day": [
+          0.014417353630381343,
+          0.014508364893650157,
+          0.014502979030053618
+        ],
+        "passed": true
+      }
+    ],
+    "pooled": {
+      "hours": [
+        1448.0,
+        1520.0
+      ],
+      "outside": {
+        "original": [],
+        "additional_pools": [],
+        "signal_proxies": [],
+        "organelles": []
+      },
+      "reconstructed_failed": [],
+      "capacity_end": [
+        0.9837672139652817,
+        0.9836625721940395,
+        0.9836849037357033
+      ],
+      "capacity_min": [
+        0.9832728600604737,
+        0.9831651532618789,
+        0.9831876579389321
+      ],
+      "capacity_trend_pct": [
+        0.016730565698946032,
+        0.016836114490162427,
+        0.0168298706905617
+      ],
+      "capacity_final_rhs_pct_day": [
+        0.014417353630381343,
+        0.014508364893650157,
+        0.014502979030053618
+      ],
+      "passed": true
+    },
+    "readout_metrics": [
+      {
+        "hours": [
+          1448.0,
+          1472.0
+        ],
+        "observables": [
+          {
+            "name": "capacity_soma",
+            "mean": 0.9833648802889632,
+            "start": 0.9832728600604737,
+            "end": 0.9834539649958688,
+            "trend_pct_day": 0.018413968834394414,
+            "span_pct": 0.018416860213872982
+          },
+          {
+            "name": "capacity_process",
+            "mean": 0.983257743661519,
+            "start": 0.9831651532618789,
+            "end": 0.9833473804582731,
+            "trend_pct_day": 0.018530094584607564,
+            "span_pct": 0.018533003942137135
+          },
+          {
+            "name": "capacity_terminal",
+            "mean": 0.98328021613984,
+            "start": 0.9831876579389321,
+            "end": 0.9833698217567228,
+            "trend_pct_day": 0.018523226455097526,
+            "span_pct": 0.01852613474781583
+          },
+          {
+            "name": "carbon_soma_external_glucose_uM",
+            "mean": 928.0180330579707,
+            "start": 927.912886036998,
+            "end": 928.1198270681411,
+            "trend_pct_day": 0.022295723836724096,
+            "span_pct": 0.02229924675722835
+          },
+          {
+            "name": "carbon_process_external_glucose_uM",
+            "mean": 911.6903693289639,
+            "start": 911.2838966744437,
+            "end": 912.0839351240655,
+            "trend_pct_day": 0.08773974676206502,
+            "span_pct": 0.08775330710257717
+          },
+          {
+            "name": "carbon_terminal_external_glucose_uM",
+            "mean": 995.7514813085502,
+            "start": 995.7133742048,
+            "end": 995.7883646271608,
+            "trend_pct_day": 0.007529832713230721,
+            "span_pct": 0.007531037991762393
+          },
+          {
+            "name": "carbon_soma_glucose_uM",
+            "mean": 838.6135495294328,
+            "start": 838.5116158969493,
+            "end": 838.7122326312036,
+            "trend_pct_day": 0.023918650065841558,
+            "span_pct": 0.023922429391575985
+          },
+          {
+            "name": "carbon_process_glucose_uM",
+            "mean": 823.7007457152365,
+            "start": 823.3105830205648,
+            "end": 824.0785186002719,
+            "trend_pct_day": 0.09321551440825555,
+            "span_pct": 0.09322992405941061
+          },
+          {
+            "name": "carbon_terminal_glucose_uM",
+            "mean": 903.607476651793,
+            "start": 903.5672031326887,
+            "end": 903.6464568919968,
+            "trend_pct_day": 0.008769413691499505,
+            "span_pct": 0.008770817125338762
+          }
+        ]
+      },
+      {
+        "hours": [
+          1472.0,
+          1496.0
+        ],
+        "observables": [
+          {
+            "name": "capacity_soma",
+            "mean": 0.9835374276414649,
+            "start": 0.9834539649958688,
+            "end": 0.9836182276405626,
+            "trend_pct_day": 0.016698586310447246,
+            "span_pct": 0.016701209336560618
+          },
+          {
+            "name": "capacity_process",
+            "mean": 0.9834313605513076,
+            "start": 0.9833473804582731,
+            "end": 0.9835126615848216,
+            "trend_pct_day": 0.016803935370511027,
+            "span_pct": 0.016806574731957968
+          },
+          {
+            "name": "capacity_terminal",
+            "mean": 0.9834537726217012,
+            "start": 0.9833698217567228,
+            "end": 0.9835350453517885,
+            "trend_pct_day": 0.016797703386578468,
+            "span_pct": 0.01680034178171901
+          },
+          {
+            "name": "carbon_soma_external_glucose_uM",
+            "mean": 928.2152014638233,
+            "start": 928.1198270681411,
+            "end": 928.3075364248789,
+            "trend_pct_day": 0.020219419790272294,
+            "span_pct": 0.020222611786762185
+          },
+          {
+            "name": "carbon_process_external_glucose_uM",
+            "mean": 912.4527690860666,
+            "start": 912.0839351240655,
+            "end": 912.8098839328127,
+            "trend_pct_day": 0.07954783198651431,
+            "span_pct": 0.07956015186126017
+          },
+          {
+            "name": "carbon_terminal_external_glucose_uM",
+            "mean": 995.8229055489074,
+            "start": 995.7883646271608,
+            "end": 995.8563377347189,
+            "trend_pct_day": 0.00682473185058172,
+            "span_pct": 0.006825822862606745
+          },
+          {
+            "name": "carbon_soma_glucose_uM",
+            "mean": 838.8046923234203,
+            "start": 838.7122326312036,
+            "end": 838.8942054755679,
+            "trend_pct_day": 0.021690880263064743,
+            "span_pct": 0.021694304529965344
+          },
+          {
+            "name": "carbon_process_glucose_uM",
+            "mean": 824.4325505658991,
+            "start": 824.0785186002719,
+            "end": 824.7753330299917,
+            "trend_pct_day": 0.08450739932120861,
+            "span_pct": 0.08452048978918639
+          },
+          {
+            "name": "carbon_terminal_glucose_uM",
+            "mean": 903.682961705656,
+            "start": 903.6464568919968,
+            "end": 903.7182948091748,
+            "trend_pct_day": 0.007948189782753799,
+            "span_pct": 0.007949460178211404
+          }
+        ]
+      },
+      {
+        "hours": [
+          1496.0,
+          1520.0
+        ],
+        "observables": [
+          {
+            "name": "capacity_soma",
+            "mean": 0.9836939283187984,
+            "start": 0.9836182276405626,
+            "end": 0.9837672139652817,
+            "trend_pct_day": 0.015143217660142084,
+            "span_pct": 0.01514559767321885
+          },
+          {
+            "name": "capacity_process",
+            "mean": 0.9835888318536489,
+            "start": 0.9835126615848216,
+            "end": 0.9836625721940395,
+            "trend_pct_day": 0.015238791743295056,
+            "span_pct": 0.015241186597793674
+          },
+          {
+            "name": "capacity_terminal",
+            "mean": 0.9836111890884289,
+            "start": 0.9835350453517885,
+            "end": 0.9836849037357033,
+            "trend_pct_day": 0.015233136644635095,
+            "span_pct": 0.01523553062198024
+          },
+          {
+            "name": "carbon_soma_external_glucose_uM",
+            "mean": 928.3940521327976,
+            "start": 928.3075364248789,
+            "end": 928.4778126263341,
+            "trend_pct_day": 0.018338047605409826,
+            "span_pct": 0.018340940580565516
+          },
+          {
+            "name": "carbon_process_external_glucose_uM",
+            "mean": 913.1445446173212,
+            "start": 912.8098839328127,
+            "end": 913.4685661700122,
+            "trend_pct_day": 0.07212221000107082,
+            "span_pct": 0.07213340331300487
+          },
+          {
+            "name": "carbon_terminal_external_glucose_uM",
+            "mean": 995.8876476760828,
+            "start": 995.8563377347189,
+            "end": 995.9179530511826,
+            "trend_pct_day": 0.006185986709119015,
+            "span_pct": 0.006186974666021638
+          },
+          {
+            "name": "carbon_soma_glucose_uM",
+            "mean": 838.9780772276931,
+            "start": 838.8942054755679,
+            "end": 839.0592779720938,
+            "trend_pct_day": 0.01967232085945821,
+            "span_pct": 0.019675424305647157
+          },
+          {
+            "name": "carbon_process_glucose_uM",
+            "mean": 825.0965612525013,
+            "start": 824.7753330299917,
+            "end": 825.4075767987557,
+            "trend_pct_day": 0.07661474705458177,
+            "span_pct": 0.07662663965103748
+          },
+          {
+            "name": "carbon_terminal_glucose_uM",
+            "mean": 903.7513851166474,
+            "start": 903.7182948091748,
+            "end": 903.7834137891081,
+            "trend_pct_day": 0.0072042581818759785,
+            "span_pct": 0.007205408589755748
+          }
+        ]
+      },
+      {
+        "hours": [
+          1448.0,
+          1520.0
+        ],
+        "observables": [
+          {
+            "name": "capacity_soma",
+            "mean": 0.9835320694605667,
+            "start": 0.9832728600604737,
+            "end": 0.9837672139652817,
+            "trend_pct_day": 0.01673056569894603,
+            "span_pct": 0.050263120050487546
+          },
+          {
+            "name": "capacity_process",
+            "mean": 0.9834259693423916,
+            "start": 0.9831651532618789,
+            "end": 0.9836625721940395,
+            "trend_pct_day": 0.016836114490162427,
+            "span_pct": 0.05058021118694048
+          },
+          {
+            "name": "capacity_terminal",
+            "mean": 0.983448383273447,
+            "start": 0.9831876579389321,
+            "end": 0.9836849037357033,
+            "trend_pct_day": 0.0168298706905617,
+            "span_pct": 0.050561453476188165
+          },
+          {
+            "name": "carbon_soma_external_glucose_uM",
+            "mean": 928.2090849476109,
+            "start": 927.912886036998,
+            "end": 928.4778126263341,
+            "trend_pct_day": 0.02025835931448369,
+            "span_pct": 0.060861997420331354
+          },
+          {
+            "name": "carbon_process_external_glucose_uM",
+            "mean": 912.4291867945577,
+            "start": 911.2838966744437,
+            "end": 913.4685661700122,
+            "trend_pct_day": 0.07969965893158165,
+            "span_pct": 0.23943441608257404
+          },
+          {
+            "name": "carbon_terminal_external_glucose_uM",
+            "mean": 995.8206743096308,
+            "start": 995.7133742048,
+            "end": 995.9179530511826,
+            "trend_pct_day": 0.006838011223694105,
+            "span_pct": 0.020543743633812537
+          },
+          {
+            "name": "carbon_soma_glucose_uM",
+            "mean": 838.798762747018,
+            "start": 838.5116158969493,
+            "end": 839.0592779720938,
+            "trend_pct_day": 0.02173266370218646,
+            "span_pct": 0.06529123545091983
+          },
+          {
+            "name": "carbon_process_glucose_uM",
+            "mean": 824.4099132665799,
+            "start": 823.3105830205648,
+            "end": 825.4075767987557,
+            "trend_pct_day": 0.08466885910255001,
+            "span_pct": 0.25436299884871333
+          },
+          {
+            "name": "carbon_terminal_glucose_uM",
+            "mean": 903.6806037367774,
+            "start": 903.5672031326887,
+            "end": 903.7834137891081,
+            "trend_pct_day": 0.007963655473765256,
+            "span_pct": 0.023925561257514653
+          }
+        ]
+      }
+    ],
+    "endpoint_scaled_error": 0.0,
+    "endpoint_tolerance": 3e-05,
+    "passed": true
+  },
+  "fresh_trajectory_comparison": {
+    "passed": true,
+    "complete_72h": true,
+    "days": [
+      {
+        "hours": [
+          1448,
+          1472
+        ],
+        "common_samples": 358,
+        "max_scaled_error": 0.0,
+        "all_saved_values_exact": true,
+        "state_count": 4727,
+        "window": {
+          "hours": [
+            1448.0,
+            1472.0
+          ],
+          "outside": {
+            "original": [],
+            "additional_pools": [],
+            "signal_proxies": [],
+            "organelles": []
+          },
+          "reconstructed_failed": [],
+          "capacity_end": [
+            0.9834539649958688,
+            0.9833473804582731,
+            0.9833698217567228
+          ],
+          "capacity_min": [
+            0.9832728600604737,
+            0.9831651532618789,
+            0.9831876579389321
+          ],
+          "capacity_trend_pct": [
+            0.01841396883439442,
+            0.018530094584607575,
+            0.018523226455097526
+          ],
+          "capacity_final_rhs_pct_day": [
+            0.017531073621761727,
+            0.017641653382669497,
+            0.017635112654758485
+          ],
+          "passed": true
+        },
+        "wall_seconds": 1354.7809999999954
+      },
+      {
+        "hours": [
+          1472,
+          1496
+        ],
+        "common_samples": 358,
+        "max_scaled_error": 0.0,
+        "all_saved_values_exact": true,
+        "state_count": 4727,
+        "window": {
+          "hours": [
+            1472.0,
+            1496.0
+          ],
+          "outside": {
+            "original": [],
+            "additional_pools": [],
+            "signal_proxies": [],
+            "organelles": []
+          },
+          "reconstructed_failed": [],
+          "capacity_end": [
+            0.9836182276405626,
+            0.9835126615848216,
+            0.9835350453517885
+          ],
+          "capacity_min": [
+            0.9834539649958688,
+            0.9833473804582731,
+            0.9833698217567228
+          ],
+          "capacity_trend_pct": [
+            0.016698586310447246,
+            0.016803935370511027,
+            0.016797703386578468
+          ],
+          "capacity_final_rhs_pct_day": [
+            0.015898048174764867,
+            0.015998366664825354,
+            0.01599243158047416
+          ],
+          "passed": true
+        },
+        "wall_seconds": 881.4689999999973
+      },
+      {
+        "hours": [
+          1496,
+          1520
+        ],
+        "common_samples": 358,
+        "max_scaled_error": 0.0,
+        "all_saved_values_exact": true,
+        "state_count": 4727,
+        "window": {
+          "hours": [
+            1496.0,
+            1520.0
+          ],
+          "outside": {
+            "original": [],
+            "additional_pools": [],
+            "signal_proxies": [],
+            "organelles": []
+          },
+          "reconstructed_failed": [],
+          "capacity_end": [
+            0.9837672139652817,
+            0.9836625721940395,
+            0.9836849037357033
+          ],
+          "capacity_min": [
+            0.9836182276405626,
+            0.9835126615848216,
+            0.9835350453517885
+          ],
+          "capacity_trend_pct": [
+            0.015143217660142084,
+            0.015238791743295056,
+            0.015233136644635095
+          ],
+          "capacity_final_rhs_pct_day": [
+            0.014417353630381343,
+            0.014508364893650157,
+            0.014502979030053618
+          ],
+          "passed": true
+        },
+        "wall_seconds": 1063.015999999996
+      }
+    ]
+  },
+  "independent_fresh_runtime": {
+    "passed": true,
+    "fresh_initial_state_exact": true,
+    "fresh_initial_rhs_scaled_error": 0.0,
+    "branches": {
+      "control": {
+        "initial_rhs": 0.0,
+        "pulse_end": 0.0,
+        "withdrawal_rhs": 0.0
+      },
+      "plus": {
+        "initial_rhs": 0.0,
+        "pulse_end": 0.0,
+        "withdrawal_rhs": 0.0
+      },
+      "minus": {
+        "initial_rhs": 0.0,
+        "pulse_end": 0.0,
+        "withdrawal_rhs": 0.0
+      }
+    },
+    "tolerance": 3e-05,
+    "wall_seconds": 702.734000000004,
+    "scope": "Fresh hour-zero RHS and 1 s integration; full one-hour signed pulses and control from 1520 h, each with 120 s withdrawal restart; not a new 28-day recovery or 1520 h preparation"
+  },
+  "historical_reanalysis": {
+    "rest_72h_passed": true,
+    "recovery_28days_passed": true,
+    "new_ODE_integration": false
+  },
+  "preparation_ancestry": {
+    "passed": true,
+    "stages": 37,
+    "blocks": 761,
+    "new_full_preparation": false
+  },
+  "numerical_environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "numba": "0.68.0"
+  },
+  "source_json_numerical_values_unchanged": 90866,
+  "fresh_rest_wall_seconds": 3299.2659999999887,
+  "evidence_adapter": {
+    "private_letter_distributed": false,
+    "numerical_input_function_AST_unchanged": true,
+    "validated_in_independent_copy_without_letter": true
+  },
+  "not_newly_integrated": [
+    "complete 0–1520 h preparation",
+    "complete 28-day recovery triad"
+  ]
+}
