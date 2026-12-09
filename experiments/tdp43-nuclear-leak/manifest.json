@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-09",
+ "scope": "Every file in this experiment except manifest.json",
+ "files": [
+  {
+   "path": "analyze.py",
+   "bytes": 18034,
+   "sha256": "c30323c62d00b1cb2d966f84f6bf7b2e1c8afeb1d31fb11373e340b32ddee663"
+  },
+  {
+   "path": "check_reproduction.py",
+   "bytes": 5664,
+   "sha256": "57835255f4893007640704f35e9531a1aaa67a815acebf20d995d3081ab6d19f"
+  },
+  {
+   "path": "extract_reference.py",
+   "bytes": 13863,
+   "sha256": "246d8fae8ddee84bfaca59a3493179b74d30484eff0d50e3b98c8a5b94a2651c"
+  },
+  {
+   "path": "provenance.json",
+   "bytes": 9823,
+   "sha256": "c47db85b25a818c7d8dd879fe8b174e1d5b491644ae94a213c7564a25a2de48d"
+  },
+  {
+   "path": "README.md",
+   "bytes": 14266,
+   "sha256": "cd5f956890816d75240d067798c0f252f54b1d0c9c05ffcd8cf6dd67273b26d6"
+  },
+  {
+   "path": "reference/columns.json",
+   "bytes": 1038,
+   "sha256": "6d3325d9f66ac45c63506cff668d6b6bd56b543fc09df4ab6ec1acce4aa406a2"
+  },
+  {
+   "path": "reference/g2_release/blocks.csv",
+   "bytes": 11469,
+   "sha256": "8fb8f3b92bf5007238098612b04aa8b284f226d2b25b1a79ad07d386b3c4296e"
+  },
+  {
+   "path": "reference/g2_release/history_leakx10h00024.csv",
+   "bytes": 374447,
+   "sha256": "797c1c709672b9909d15999542a8d84e6a40588fe92229499d2d9d686fb97daf"
+  },
+  {
+   "path": "reference/g2_release/history_leakx3h00024.csv",
+   "bytes": 375414,
+   "sha256": "7665df4db554f9328623d8c88516db8292bdfb190f6cfc5dce27099726083714"
+  },
+  {
+   "path": "reference/g2_release/rule_checks.json",
+   "bytes": 2478,
+   "sha256": "d8098339aaebe2fe499c8a2f286780a7e3a3c784cee11205f36b1467efdd9ab5"
+  },
+  {
+   "path": "reference/g2_release/start_check.json",
+   "bytes": 365,
+   "sha256": "73a098b189b7bde0d8306329f43f4d2f07737a69c3525e39aad1ec0d88b45db7"
+  },
+  {
+   "path": "reproduction.json",
+   "bytes": 8869,
+   "sha256": "c59b52112ff65abc6e8c73fe125a30f5fd47c446fc637ad405a33be26f131ee3"
+  },
+  {
+   "path": "results/courses.csv",
+   "bytes": 1377738,
+   "sha256": "e74ac15016bc53469da1243ce149028fcd1b95c3c17e2baeb5d37192bcddd74e"
+  },
+  {
+   "path": "results/figure.png",
+   "bytes": 203418,
+   "sha256": "21492110a9243182f37e95c1949ddaf3b9063d364120c99bdc761d3d98cfa8f2"
+  },
+  {
+   "path": "results/summary.json",
+   "bytes": 94589,
+   "sha256": "0284d71418ca3c3f4a5120eecfa19fabc2ce1b0705eed325851c7e710d6c780b"
+  },
+  {
+   "path": "results/tables.md",
+   "bytes": 8696,
+   "sha256": "52fb6be97318dda3b1bd849caf748d8eff3fa6f24c3e85bf4deb0dc37a59592f"
+  },
+  {
+   "path": "run_experiment.py",
+   "bytes": 46009,
+   "sha256": "b38c359b7d4a727b2b10f6e59f64f90328a746cda7bf0448551c8823c29b8937"
+  }
+ ]
+}

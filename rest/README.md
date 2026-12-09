@@ -1,10 +1,10 @@
 # Run the resting-state experiment — REST-FIX-005
 
-This is the executable resting-state configuration distributed with **Motoneuron 0.9.0**. It has 4,727 states, Yellen energy settings, Fornasiero turnover, and the N1A0G0 resource configuration. It is separate from the retained 0.8.0 engine. Use `run_rest.py` for these experiments.
+This is the executable resting-state configuration of **Motoneuron**, first distributed with 0.9.0. It has 4,727 states, Yellen energy settings, Fornasiero turnover, and the N1A0G0 resource configuration. Use `run_rest.py` for these experiments; it runs on the experiment interface `rest_model.py` and the engine in `engine/` ([running guide](../docs/RUNNING.md)).
 
-**Effective somatic amino-acid exchange time: 600 s. Amino-acid recovery yield: 0.900.** The exchange override is applied to both native somatic import and export after construction. The nominal construction/checkpoint configuration retains 3600 s; other exchange pathways retain their own settings. The executable runner asserts the original value before applying the override. Changing the nominal configuration to 600 s would also change construction and would not reproduce this experiment.
+**Effective somatic amino-acid exchange time: 600 s. Amino-acid recovery yield: 0.900.** Since 0.10.0 the exchange time is a build setting (`rest_model.BuildSettings.aa_exchange_s`) that enters the configuration before construction and applies to native somatic import and export; other exchange pathways retain their own settings. The supplied checkpoints were recorded with the nominal 3600 s configuration; `rest_model.port_checkpoint` moves them to the 600 s build, where exactly one configuration entry (`translation_substrates.AA_exchange_s`) differs and the baseline state is identical. In 0.9.0 the runner instead overwrote the value after construction; both ways give identical results bit for bit (see [validation](../docs/VALIDATION.md)).
 
-[Main README](../README.md) · [Results and figures](../results/rest-plateau/README.md) · [Release notes](../docs/RELEASE_0.9.0.md)
+[Main README](../README.md) · [Results and figures](../results/rest-plateau/README.md) · [Release notes](../docs/RELEASE_0.10.0.md)
 
 ## Installation
 
@@ -15,7 +15,7 @@ python -m venv .venv
 # Linux/macOS: source .venv/bin/activate
 # Windows PowerShell: .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements-lock.txt
-python -B verify_package.py
+python -I -B -X utf8 verify_package.py
 ```
 
 Run the following commands from the repository root. Compilation and model construction can take several minutes. Use a new output directory for each invocation. An interrupted output directory is retained; the initial published checkpoints remain unchanged.
@@ -23,14 +23,14 @@ Run the following commands from the repository root. Compilation and model const
 ## 1. Recalculate the accepted rest window
 
 ```bash
-python -B run_rest.py rest --output outputs/rest-1448-1520
+python -I -B -X utf8 run_rest.py rest --output outputs/rest-1448-1520
 ```
 
 The command starts from the supplied **1448 h** checkpoint, computes three consecutive 24-hour blocks, and evaluates each day and the pooled **72-hour** window. It writes full trajectories, checkpoints, complete initial/final right-hand sides, effective protocols, solver diagnostics, 577 native balance checks per block, compiled-kernel counts, file hashes, `verdict.json`, `readouts.csv`, and `readouts.png`.
 
 Expected outcome: **PASS**. The plots and CSV contain intracellular and extracellular glucose and mitochondrial capacity for the **soma, process and terminal**. Historical endpoints are approximately 0.98376721, 0.98366257 and 0.98368490 of reference capacity, respectively. Process intracellular/extracellular glucose are approximately 825.408/913.469 µM. Compare trajectories using `abs(new-reference)/(1+abs(reference)) <= 3e-5`; bitwise equality is not required across platforms.
 
-The original final strict day took about **9.6 minutes**, suggesting approximately **30 minutes plus compilation** for these three days on that machine without competing jobs. CPU load and numerical-library/platform differences can increase this substantially. The release verification record reports the actual fresh-run time.
+The original final strict day took about **9.6 minutes**, suggesting approximately **30 minutes plus compilation** for these three days on that machine without competing jobs. With 0.10.0 the three days took **45 minutes** (916, 816 and 990 s) on one Windows desktop core, and the final state was identical to `checkpoint_1520h.json`. CPU load and numerical-library/platform differences can increase this substantially. The release verification record reports the 0.9.0 fresh-run time.
 
 ![Fresh 1448–1520 h replay: capacity and glucose in all three compartments](fresh_rest_readouts.png)
 
@@ -39,7 +39,7 @@ The original final strict day took about **9.6 minutes**, suggesting approximate
 ## 2. Apply and remove a small oxidative perturbation
 
 ```bash
-python -B run_rest.py recovery --days 28 --output outputs/recovery-28d
+python -I -B -X utf8 run_rest.py recovery --days 28 --output outputs/recovery-28d
 ```
 
 This computes three branches from the same supplied **1520 h** checkpoint: control (oxidant multiplier 1.00), +5% (1.05), and −5% (0.95). Only the oxidant input changes for one hour; all branches then use 1.00. The default command runs the branches sequentially, saves each daily continuation, and assesses the matched responses and final resting windows. Expected outcome at day 28: **PASS**. The historical full criteria first passed at day 26; the slowest capacity difference had declined by at least 90% at 25.75 days.
@@ -49,10 +49,10 @@ Allow roughly **14 hours plus compilation** for 84 recovery-day integrations if 
 For a shorter executable check of the same one-hour pulse and its removal in all three branches:
 
 ```bash
-python -B run_rest.py smoke --smoke-seconds 3600 --output outputs/pulse-smoke
+python -I -B -X utf8 run_rest.py smoke --smoke-seconds 3600 --output outputs/pulse-smoke
 ```
 
-It computes the pulse and 120 s after removal. It checks full-state integration, real JIT, balances and checkpoint continuation; it does **not** certify long-term recovery. Optional `--case control`, `--case plus`, or `--case minus` selects a single branch. A full recovery branch can also be calculated separately; each command writes a correspondingly named subfolder. The all-branch command is the simplest reproducible procedure.
+It computes the pulse and 120 s after removal. Check the output against the release reference with `python -I -B -X utf8 tests/check_smoke.py outputs/pulse-smoke`. It checks full-state integration, real JIT, balances and checkpoint continuation; it does **not** certify long-term recovery. Optional `--case control`, `--case plus`, or `--case minus` selects a single branch. A full recovery branch can also be calculated separately; each command writes a correspondingly named subfolder. The all-branch command is the simplest reproducible procedure.
 
 ## Criteria and interpretation
 
@@ -78,7 +78,7 @@ Both files preserve the original bytes. [State schema](state_schema.json) includ
 ## Reproduce the complete preparation history
 
 ```bash
-python -B run_rest.py prepare --output outputs/preparation-0-1520
+python -I -B -X utf8 run_rest.py prepare --output outputs/preparation-0-1520
 ```
 
 This command constructs the original fresh state at hour 0 and follows [all 37 ordered stages](preparation.json). The accompanying [ancestry verification](preparation_ancestry.json) records the original checkpoint chain. [Original initial state and RHS](initial_rhs.npz) is included for comparison.
@@ -98,7 +98,7 @@ This is a substantial computation: allow several hours to more than a day, depen
 
 ## Source and version boundaries
 
-The frozen engine is under `rest_runtime/`. Its provenance maps original source hashes to publication copies; filename/import adaptation and lazy optional NEURON imports are documented. Later TDP-43 changes in the working research tree are excluded. The retained `run_model.py` still runs the 0.8.0 R3.2 + S1 configuration, and its historical results retain that attribution.
+The frozen engine is under `engine/` (the `rest_runtime/` of 0.9.0; paths `rest_runtime/…` in [source provenance](source_provenance.json) refer to `engine/…`). Its provenance maps original source hashes to publication copies; filename/import adaptation and lazy optional NEURON imports are documented. Since 0.10.0 the host file has five explicit edits that add four keyword arguments, recorded in [host_extension.json](host_extension.json) and [engine_changes.json](engine_changes.json). Later TDP-43 changes in the working research tree are excluded. The 0.8.0 R3.2 + S1 engine is not part of this release; it remains at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0).
 
 The Yellen energy scenario uses explicitly stated expert estimates, not raw human motor-neuron measurements. The underlying private correspondence is not distributed or required at runtime. [Evidence identities and access status](energy_evidence.json) distinguish the original record from its publication-normalized provenance identity; neither hash represents an independently available experimental dataset.
 

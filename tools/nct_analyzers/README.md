@@ -12,4 +12,4 @@ The original 18-check historical acceptance used research trajectories that are 
 
 The GTP budget reader is not validated for the new mitochondrial/resource blocks and must retain `not_supported` there. A requested time window that is not fully covered remains `not_assessed`; a short trace cannot establish 72 h closure or stationarity. For the complete six-topic runtime, use its separate amount-ledger checks and execution receipts.
 
-[Provenance](../../provenance/nct_analyzers.json) · [Release scope](../../docs/RELEASE_0.8.0.md)
+[Provenance](../../provenance/nct_analyzers.json) · [Release scope](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.9.0/docs/RELEASE_0.8.0.md)

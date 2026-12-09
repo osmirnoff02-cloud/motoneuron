@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-09",
+ "experiment": "tdp43-stmn2-recovery",
+ "package": "Motoneuron 0.10.0 (draft)",
+ "reference_runs": "release 0.9.0 with the earlier drivers (reference_driver of run_experiment.py)",
+ "research_reports": [
+  {
+   "path": "research/2026-12-08-stmn2-tdp43-long-results_claude.md",
+   "sha256": "3754881fadc654e4468f1b976165bc339a4f9d4e6ec1925f7772d261b0c6648f"
+  },
+  {
+   "path": "research/2026-12-08-clean-rest-runner_claude.md",
+   "sha256": "89d51e28b7c1a0fdc1aba4eec69689fe57b7cf93d901e0e3e634c3ca4e9a20df"
+  }
+ ],
+ "research_analysis": {
+  "script": "data/2026-12-08-stmn2-tdp43-long2528_claude/analyze_stmn2_claude.py",
+  "script_sha256": "a3d1361f88e9150e5e2a56807c24df23bec2a06023575aaa3f8a11ebfb8e8c95",
+  "output": "data/2026-12-08-stmn2-tdp43-long2528_claude/stmn2_rest_20261209T100524_claude.json",
+  "output_sha256": "4e86bb3b1ab942ddb1420988405871b5fcbf28ab9dc6849413490ce89fb1da9b",
+  "check": "every number present in both summaries is equal (938 numbers)"
+ },
+ "start_state": "start/ of experiments/tdp43-kcnq2-threshold (rest point of the release build)",
+ "archive_lists": [
+  {
+   "path": "data/2026-12-08-tdp-kcnq2-publication_claude/collect_rest_20261209T095420_claude.csv",
+   "sha256": "267c5e6d7cae03e0fc093fc6d1d0eea52d33c7d51af85f86332b57cf731a5f2f"
+  },
+  {
+   "path": "data/2026-12-08-stmn2-tdp43-long2528_claude/collect_rest_20261208T152100_claude.csv",
+   "sha256": "ba81727c59222256718b14fd7608d69487439b67eac29e571ab9ae839b7140cd"
+  }
+ ],
+ "note": "Source paths are relative to the research project, which is not public. Public file names carry no author suffix; this file keeps the correspondence.",
+ "files": [
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/public_experiments__tdp43-stmn2-recovery__README_claude.md",
+   "source_sha256": "67a14e0c9003579acdf66223da565b3311858efe0ee15c9a17c410e3f908a6fa",
+   "public": "README.md",
+   "public_sha256": "581777aab54addfa62ac53c6be8653d15f75a46cbc29ea416e89705ce311a127",
+   "relation": "adapted",
+   "note": "English record written from the research reports listed in research_reports; placeholders filled by the replacements listed here",
+   "replacements": [
+    [
+     "@@REPRODUCTION@@",
+     "A partial fresh run with this package — the short check below, extended by the ×0.5 branch to 192 h and the return to 216 h — reproduced the reference: the history samples (7,320 values) are identical, the rule checks agree, every branch starts bit for bit from its parent, and all 15 stages are identical bit for bit to the stages of the reference runs (right-hand sides, trajectories, accepted steps, checkpoints, native checks, rule calls). The only recorded difference is a label: in stages with the rule off, the drivers of the reference runs wrote the last scale set by an earlier command into the protocol, while this driver writes none. Record: [reproduction.json](reproduction.json)."
+    ],
+    [
+     "@@SHORT_TIME@@",
+     "about 10 minutes"
+    ]
+   ]
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/run_exp03_r2_claude.py",
+   "source_sha256": "b34b39b4c64ac75996cda12d11e4159aaecc3225f4df2a293901fe087aaf10af",
+   "public": "run_experiment.py",
+   "public_sha256": "b34b39b4c64ac75996cda12d11e4159aaecc3225f4df2a293901fe087aaf10af",
+   "relation": "same bytes",
+   "note": "driver of Experiment 03: the Experiment 02 driver of this package (run_experiment_r2_claude.py) with the commands of the research driver of the STMN2 experiment, built by make_exp03_driver_claude.py; r2 by make_exp0304_drivers_r2_claude.py (a stage with the loss rule off records no loss scale)",
+   "reference_driver": {
+    "source": "data/2026-12-08-stmn2-tdp43-long2528_claude/stmn2_rest_claude.py",
+    "transforms": [
+     {
+      "path": "data/2026-12-08-stmn2-tdp43-long2528_claude/make_stmn2_rest_driver_claude.py",
+      "sha256": "43812778ea174766692974130eab1b3f0fe05ce30ac585e05599cfbba5f5d138"
+     }
+    ],
+    "note": "driver of the x0.25 and return runs, on release 0.9.0 (revision of the Experiment 02 public driver, which applied the scenario settings by replacing functions of the frozen runtime at run time); the control and x0.5 are the runs of Experiment 02",
+    "source_sha256": "fa15818165aa3cd90182a453bee566c64fb21ce008253f9c912cda994121427d"
+   }
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/analyze_exp03_claude.py",
+   "source_sha256": "b2ccdbeb85f4e80768ca34bb263a90d445a3aad664c6883d182eb1d3f2b556d0",
+   "public": "analyze.py",
+   "public_sha256": "b2ccdbeb85f4e80768ca34bb263a90d445a3aad664c6883d182eb1d3f2b556d0",
+   "relation": "same bytes",
+   "note": "port of analyze_stmn2_claude.py (--set rest) to the compact reference"
+  },
+  {
+   "source": "data/2026-12-07-stmn2-axon-delivery_claude/stmn2_axon_delivery_bench_claude.py",
+   "source_sha256": "b307d7c5af7406c444de7303071711724dae4e11b8d04f039eb29b9ed1166afd",
+   "public": "axon_delivery.py",
+   "public_sha256": "b307d7c5af7406c444de7303071711724dae4e11b8d04f039eb29b9ed1166afd",
+   "relation": "same bytes",
+   "note": "separate axonal delivery link and the STMN2 module formula (bench, not part of the neuron)"
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/extract_branches_claude.py",
+   "source_sha256": "246d8fae8ddee84bfaca59a3493179b74d30484eff0d50e3b98c8a5b94a2651c",
+   "public": "extract_reference.py",
+   "public_sha256": "246d8fae8ddee84bfaca59a3493179b74d30484eff0d50e3b98c8a5b94a2651c",
+   "relation": "same bytes",
+   "note": "compact records; the same file in Experiments 03 and 04"
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/check_branches_claude.py",
+   "source_sha256": "57835255f4893007640704f35e9531a1aaa67a815acebf20d995d3081ab6d19f",
+   "public": "check_reproduction.py",
+   "public_sha256": "57835255f4893007640704f35e9531a1aaa67a815acebf20d995d3081ab6d19f",
+   "relation": "same bytes",
+   "note": "comparison with the reference; the same file in Experiments 03 and 04"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-stmn2-tdp43-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/columns.json",
+   "public_sha256": "6d3325d9f66ac45c63506cff668d6b6bd56b543fc09df4ab6ec1acce4aa406a2",
+   "relation": "generated",
+   "transform": "extract_reference.py --write ctl,lossh00024,lossp75h00024,returnh00024h00192"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-stmn2-tdp43-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/blocks.csv",
+   "public_sha256": "7961fb8b477713d6c0e2a54a507d19a23943942fc9d69ff461288bf793d8f951",
+   "relation": "generated",
+   "transform": "extract_reference.py --write ctl,lossh00024,lossp75h00024,returnh00024h00192"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-stmn2-tdp43-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/history_ctl.csv",
+   "public_sha256": "8a6ee3db004ca4a18dbe10ac92eb38c624a9bd3f2e6ecd93c72e0d211e6d8370",
+   "relation": "generated",
+   "transform": "extract_reference.py --write ctl,lossh00024,lossp75h00024,returnh00024h00192"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-stmn2-tdp43-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/history_lossh00024.csv",
+   "public_sha256": "bdd19302aabff1d7475657caa0f9fd807a82ef52ccd6b6ae0e3cdf662a77aa6b",
+   "relation": "generated",
+   "transform": "extract_reference.py --write ctl,lossh00024,lossp75h00024,returnh00024h00192"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-stmn2-tdp43-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/history_lossp75h00024.csv",
+   "public_sha256": "c7c652f3c05f8a4e855f2716ad6f3f9b2a24589156c2d0495a1c27e528713641",
+   "relation": "generated",
+   "transform": "extract_reference.py --write ctl,lossh00024,lossp75h00024,returnh00024h00192"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-stmn2-tdp43-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/history_returnh00024h00192.csv",
+   "public_sha256": "1496dfe499957501d384ad257bd2f91f530f45a3e76623675ba7f1bb60f54dd4",
+   "relation": "generated",
+   "transform": "extract_reference.py --write ctl,lossh00024,lossp75h00024,returnh00024h00192"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-stmn2-tdp43-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/rule_checks.json",
+   "public_sha256": "74efe2ca885130ca1a45c0fff799b0a5ee845c446eb418e3f1349639ae027126",
+   "relation": "generated",
+   "transform": "extract_reference.py --write ctl,lossh00024,lossp75h00024,returnh00024h00192"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-stmn2-tdp43-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/start_check.json",
+   "public_sha256": "97112c12be1df442787fca972d7055218743e111db0c37c5987ffb1d2392c4ea",
+   "relation": "generated",
+   "transform": "extract_reference.py --write ctl,lossh00024,lossp75h00024,returnh00024h00192"
+  },
+  {
+   "source": "fresh partial run with this package (engine, rest_model.py and driver byte-identical) outside the research project",
+   "public": "reproduction.json",
+   "public_sha256": "ebf59a32dc04cb45dac412d29db5364d8ba945fac11a55598fa4a9066505e49c",
+   "relation": "generated",
+   "transform": "check_reproduction.py"
+  },
+  {
+   "source": "reference/",
+   "public": "results/courses.csv",
+   "public_sha256": "5651e8d17bfa3fefcbaec34779ecba549da454b50bcd072dc64759664c5ca257",
+   "relation": "generated",
+   "transform": "analyze.py"
+  },
+  {
+   "source": "reference/",
+   "public": "results/figure.png",
+   "public_sha256": "39fde245a9ae3a3375dbbfcafc1ddcd7690e09d7145044c87ed11a94aa81ade6",
+   "relation": "generated",
+   "transform": "analyze.py"
+  },
+  {
+   "source": "reference/",
+   "public": "results/summary.json",
+   "public_sha256": "d70b52a4e45f5b6e1838df404acc3599e51c4f1e9a7bd5729f8f3305ce18db10",
+   "relation": "generated",
+   "transform": "analyze.py"
+  },
+  {
+   "source": "reference/",
+   "public": "results/tables.md",
+   "public_sha256": "88402324b7772a1a7d407347f59a18a5a368dacc861a4d636e92bff6790aef64",
+   "relation": "generated",
+   "transform": "analyze.py"
+  }
+ ]
+}

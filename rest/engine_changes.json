@@ -1,0 +1,34 @@
+{
+ "author": "claude",
+ "date": "2026-12-08",
+ "description": "Engine of this package = release 0.9.0 REST-FIX-005 runtime with explicit extension points in the host (see host_extension.json).  The branched-transport guard records the AST pin of the whole host function in the configuration and the endolysosome and lysosome records hold the SHA-256 of the host file, so checkpoints of the release configuration move to this engine by these three reviewed configuration changes in addition to portability.json.",
+ "configuration_changes": [
+  {
+   "path": [
+    "branched_transport",
+    "legacy_sources",
+    "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron"
+   ],
+   "old": "cce86bb8f12019072a0218ca38e885651cbdf71e67fe5a967e14d44fcb4a199b",
+   "new": "f009721a4dadaf4cba0ac083095f09f094b012cde3194e9d884c709625043ac4"
+  },
+  {
+   "path": [
+    "endolysosome",
+    "host_code",
+    "2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py"
+   ],
+   "old": "3fed3c6c0ff1dce485846fe858ee2abc88ff8f1f20b7cda2eef7eec61306e18c",
+   "new": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912"
+  },
+  {
+   "path": [
+    "lysosome",
+    "sources",
+    "2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py"
+   ],
+   "old": "3fed3c6c0ff1dce485846fe858ee2abc88ff8f1f20b7cda2eef7eec61306e18c",
+   "new": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912"
+  }
+ ]
+}

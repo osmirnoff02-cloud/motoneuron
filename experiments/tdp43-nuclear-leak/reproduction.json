@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-09",
+ "experiment": "leak",
+ "platform": "Windows 10, pinned Python 3.12 environment of requirements-lock.txt, one core; another model run shared the computer",
+ "package": {
+  "engine": "0.10.0 engine with five host edits",
+  "host_file_sha256": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912",
+  "rest_model_sha256": "864601cfbfd57a3a80af9d32f70f4ef4f029143590faabbd49151c0c85004b47",
+  "run_experiment_sha256": "d69ed1b1f019ce6380fd3e666a68fa0001df31c998464e068e157055f8b5bdd6",
+  "note": "test build of the package made by the same build step from the same source files as this copy, outside the research project; driver byte-identical to run_experiment.py of this folder"
+ },
+ "commands": [
+  "python -I -B -X utf8 experiments/tdp43-nuclear-leak/run_experiment.py . experiments/tdp43-kcnq2-threshold/start/checkpoint_rest_2528h.json experiments/tdp43-kcnq2-threshold/start/final_rhs_rest_2528h.npz WORK g2_release 2 -27.3966 11.7788 1 leakrule:1 leakrule:3 leakrule:10 control:24 leak:24:48:10",
+  "python -I -B -X utf8 experiments/tdp43-nuclear-leak/extract_reference.py WORK/g2_release NEW_REFERENCE",
+  "python -I -B -X utf8 experiments/tdp43-nuclear-leak/check_reproduction.py experiments/tdp43-nuclear-leak/reference NEW_REFERENCE reproduction_new.json"
+ ],
+ "stages": [
+  {
+   "stage": "ctl-h00000-h00001",
+   "status": "completed",
+   "wall_seconds": 87.2,
+   "accepted_steps": 886,
+   "native_checks_max_abs": 1.4200224541127682e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00001-h00024",
+   "status": "completed",
+   "wall_seconds": 80.0,
+   "accepted_steps": 200,
+   "native_checks_max_abs": 1.4199817087501287e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "leakrule-off-1",
+   "status": "dry",
+   "wall_seconds": 111.1,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "leakrule-off-10",
+   "status": "dry",
+   "wall_seconds": 3.4,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "leakrule-off-3",
+   "status": "dry",
+   "wall_seconds": 3.6,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "leakrule-on-1",
+   "status": "dry",
+   "wall_seconds": 3.2,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "leakrule-on-10",
+   "status": "dry",
+   "wall_seconds": 3.3,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "leakrule-on-3",
+   "status": "dry",
+   "wall_seconds": 3.3,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "leakx10h00024-h00024-h00048",
+   "status": "completed",
+   "wall_seconds": 134.3,
+   "accepted_steps": 409,
+   "native_checks_max_abs": 1.4200224541127682e-05,
+   "branched_balance_validation": "pass"
+  }
+ ],
+ "compute_seconds": 429,
+ "stage_comparison": {
+  "against": "the stage of the same name in the archived reference runs (release 0.9.0 with the earlier drivers)",
+  "fields": "state and right-hand side at the start; trace (times and states); accepted steps (times and solver values); checkpoint state and time; native checks; record (status, spike times, accepted steps, rule calls, largest native check, branched-transport balance)",
+  "stages": 9,
+  "items": 179,
+  "identical": true,
+  "different": [],
+  "not_compared": [
+   [
+    "leakrule-off-1",
+    {
+     "rule off in both stages": {
+      "tdp_leak_factor": [
+       1.0,
+       1.0
+      ],
+      "protocol.tdp_leak.factor": [
+       1.0,
+       1.0
+      ],
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "leakrule-on-1",
+    {
+     "rule off in both stages": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "leakrule-off-3",
+    {
+     "rule off in both stages": {
+      "tdp_leak_factor": [
+       1.0,
+       1.0
+      ],
+      "protocol.tdp_leak.factor": [
+       1.0,
+       1.0
+      ],
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "leakrule-on-3",
+    {
+     "rule off in both stages": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "leakrule-off-10",
+    {
+     "rule off in both stages": {
+      "tdp_leak_factor": [
+       3.0,
+       1.0
+      ],
+      "protocol.tdp_leak.factor": [
+       3.0,
+       1.0
+      ],
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "leakrule-on-10",
+    {
+     "rule off in both stages": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "leakx10h00024-h00024-h00048",
+    {
+     "rule off in both stages": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "ctl-h00000-h00001",
+    {
+     "rule off in both stages": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     },
+     "field written in only one of the two stages": {
+      "tdp_leak_on": [
+       null,
+       false
+      ],
+      "tdp_leak_calls": [
+       null,
+       0
+      ],
+      "tdp_leak_factor": [
+       null,
+       1.0
+      ],
+      "protocol.tdp_leak.on": [
+       null,
+       false
+      ],
+      "protocol.tdp_leak.factor": [
+       null,
+       1.0
+      ]
+     }
+    }
+   ],
+   [
+    "ctl-h00001-h00024",
+    {
+     "rule off in both stages": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     },
+     "field written in only one of the two stages": {
+      "tdp_leak_on": [
+       null,
+       false
+      ],
+      "tdp_leak_calls": [
+       null,
+       0
+      ],
+      "tdp_leak_factor": [
+       null,
+       1.0
+      ],
+      "protocol.tdp_leak.on": [
+       null,
+       false
+      ],
+      "protocol.tdp_leak.factor": [
+       null,
+       1.0
+      ]
+     }
+    }
+   ]
+  ],
+  "not_compared_note": "record labels only, with the reason per stage. Rule off in both stages: the drivers of the reference runs wrote the last value set by an earlier command, the 0.10.0 drivers write null (loss scale) or 1 (leak factor); nothing is computed with a rule that is off. Field written in only one stage: the driver of that reference run did not write it (for example the leak fields in the runs of Experiment 02)."
+ },
+ "control_against_experiment_03_reference": {
+  "command": "check_reproduction.py experiments/tdp43-stmn2-recovery/reference NEW_REFERENCE OUT",
+  "passed": true,
+  "common_hours": [
+   0,
+   24
+  ],
+  "largest_scaled_difference": 0.0,
+  "bitwise_equal": true
+ },
+ "commands_note": "the control blocks 0-24 h are compared with the reference of Experiment 03, which holds the control history",
+ "comparison": {
+  "history_limit": 3e-05,
+  "variants": {
+   "g2_release": {
+    "history": {
+     "ctl": {
+      "compared": false,
+      "reason": "branch not in this reference"
+     },
+     "leakx10h00024": {
+      "compared": true,
+      "common_hours": [
+       24,
+       48
+      ],
+      "hours": 25,
+      "columns": 30,
+      "largest_scaled_difference": 0.0,
+      "at": {
+       "column": null,
+       "hour": null
+      },
+      "bitwise_equal": true,
+      "passed": true
+     }
+    },
+    "blocks": [
+     {
+      "folder": "ctl-h00000-h00001",
+      "native_checks_max_abs": 1.4200224541127682e-05,
+      "passed": true
+     },
+     {
+      "folder": "ctl-h00001-h00024",
+      "native_checks_max_abs": 1.4199817087501287e-05,
+      "passed": true
+     },
+     {
+      "folder": "leakx10h00024-h00024-h00048",
+      "native_checks_max_abs": 1.4200224541127682e-05,
+      "passed": true
+     }
+    ],
+    "start_check": {
+     "leakx10h00024": {
+      "parent": "ctl",
+      "hour": 24,
+      "compared": true,
+      "first_hour": 24,
+      "bitwise_equal": true,
+      "max_abs_difference": 0.0,
+      "passed": true
+     }
+    },
+    "rule_checks": {
+     "leakrule-on-1": {
+      "compared": true,
+      "changed_columns": [],
+      "passed": true
+     },
+     "leakrule-on-10": {
+      "compared": true,
+      "changed_columns": [
+       "nuclear_intact_TDP_fraction",
+       "nct_TDP_c_uM_cyt_equiv",
+       "nct_TDP_n_uM_cyt_equiv",
+       "nct_passive_TDP_in_uM_cyt_equiv",
+       "nct_passive_TDP_out_uM_cyt_equiv"
+      ],
+      "passed": true
+     },
+     "leakrule-on-3": {
+      "compared": true,
+      "changed_columns": [
+       "nuclear_intact_TDP_fraction",
+       "nct_TDP_c_uM_cyt_equiv",
+       "nct_TDP_n_uM_cyt_equiv",
+       "nct_passive_TDP_in_uM_cyt_equiv",
+       "nct_passive_TDP_out_uM_cyt_equiv"
+      ],
+      "passed": true
+     }
+    }
+   }
+  },
+  "values_compared": 750,
+  "passed": true
+ }
+}

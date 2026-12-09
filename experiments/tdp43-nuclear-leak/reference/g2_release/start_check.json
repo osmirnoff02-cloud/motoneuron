@@ -1,0 +1,21 @@
+{
+ "branches": {
+  "leakx3h00024": {
+   "parent": "ctl",
+   "hour": 24,
+   "compared": true,
+   "first_hour": 24,
+   "bitwise_equal": true,
+   "max_abs_difference": 0.0
+  },
+  "leakx10h00024": {
+   "parent": "ctl",
+   "hour": 24,
+   "compared": true,
+   "first_hour": 24,
+   "bitwise_equal": true,
+   "max_abs_difference": 0.0
+  }
+ },
+ "copied_parent_blocks": []
+}

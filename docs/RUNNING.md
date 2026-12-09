@@ -1,50 +1,66 @@
-Codex, 2026-11-30. [0.8.0 six-topic interface and clean installation](SIX_TOPIC_RUNNING.md). Earlier commands below describe the retained legacy configurations.
-
 # Running and interpreting experiments
 
-Codex, 2026-11-13. [Home](../README.md).
+[Home](../README.md) · [Resting-state commands](../rest/README.md) · [Experiment index](../experiments/README.md) · [Validation](VALIDATION.md)
 
-Use the root wrapper with Python 3.12 and `requirements-lock.txt`. Dependency installation uses the package index; the simulation itself requires no network. `-I` avoids inheriting workstation PYTHONPATH entries. Generated output directories must be new. The repository sources are protected against model writes; no cleanup is automatic.
+Use Python 3.12 and `requirements-lock.txt`. Installation uses the package index; the simulation itself needs no network. Run every command from the repository root. `-I` keeps workstation `PYTHONPATH` entries out of the run. Every output directory must be new, below `outputs/` or outside the repository; no output is replaced or cleaned up automatically.
 
-## Reference experiments
+## Entry points
 
-See the [experiment index](../experiments/README.md) for exact commands, settings, and expected results for the default smoke, Burley 25 pA pulse, and redox smoke runs. Pulse profiles also include Selvaraj-Con1 and Selvaraj-Con2.
+| Command | What it does | Approximate cost |
+| --- | --- | --- |
+| `python -I -B -X utf8 verify_package.py` | File hashes, syntax, JSON, documentation links, sensitive-pattern screen; standard library only | Seconds |
+| `python -I -B -X utf8 run_rest.py inspect --output DIR` | Builds the model and writes the effective configuration and state layout | About 2 minutes |
+| `python -I -B -X utf8 run_rest.py smoke --smoke-seconds 3600 --output DIR` | One-hour ±5 % oxidant pulse and 120 s after its removal, three branches, from the 1520 h checkpoint | About 3 minutes for the first branch (compilation, construction), under 1 minute for each further branch |
+| `python -I -B -X utf8 tests/check_smoke.py DIR` | Compares that smoke output with the release reference | Seconds |
+| `python -I -B -X utf8 run_rest.py rest --output DIR` | 72 h rest from the 1448 h checkpoint, three daily blocks, verdict against the rest criteria | About 45 minutes on one desktop core |
+| `python -I -B -X utf8 run_rest.py recovery --days 28 --output DIR` | Matched control, +5 % and −5 % one-hour pulses, then 28 days of recovery each | Planning estimate: half a day or more |
+| `python -I -B -X utf8 run_rest.py prepare --output DIR` | Complete preparation 0–1520 h in 37 stages | Days |
+| `python -I -B -X utf8 experiments/tdp43-kcnq2-threshold/run_experiment.py ...` | Experiment 02 stages | See the [experiment](../experiments/tdp43-kcnq2-threshold/README.md) |
+| `python -I -B -X utf8 experiments/tdp43-stmn2-recovery/run_experiment.py ...` | Experiment 03 stages | See the [experiment](../experiments/tdp43-stmn2-recovery/README.md) |
+| `python -I -B -X utf8 experiments/tdp43-nuclear-leak/run_experiment.py ...` | Experiment 04 stages | See the [experiment](../experiments/tdp43-nuclear-leak/README.md) |
 
-## Long protocols
+Runs are deliberately single-threaded (the runner sets the BLAS thread variables to 1). Times depend on hardware, competing load and the Numba cache.
 
-```powershell
-# Long preparation (much more expensive; not part of the quick check)
-.\.venv\Scripts\python.exe -I -B -X utf8 run_demo.py --protocol rest72 --profile Selvaraj-Con2 --candidate C08 --output outputs/rest-C08
+## How a run is built
 
-# Each branch starts from the SAME matching 72-hour checkpoint
-.\.venv\Scripts\python.exe -I -B -X utf8 run_demo.py --protocol load36 --profile Selvaraj-Con2 --candidate C08 --branch repeated --opening 0.001 --checkpoint outputs/rest-C08/checkpoint.json --output outputs/repeated-C08
-.\.venv\Scripts\python.exe -I -B -X utf8 run_demo.py --protocol load36 --profile Selvaraj-Con2 --candidate C08 --branch control --checkpoint outputs/rest-C08/checkpoint.json --output outputs/control-C08
-```
+`rest_model.py` is the interface between the runners and the engine in `engine/`:
 
-`continuous` applies six hours at the beginning; `repeated` applies six one-hour intervals starting at hours 0/4/8/12/16/20 over 36 hours. `control` has no AMPA activation. Equal integrated AMPA opening does not guarantee equal Ca entry. A load checkpoint must be at the end of its 72-hour preparation and match candidate, profile, state schema and configuration. The model rejects incompatible configurations; never edit checkpoint fingerprints to bypass this.
+- **`BuildSettings`** — somatic amino-acid exchange time (600 s by default), oxidant input multiplier, Kv7 conductance and steady-state gate, and a constant somatic current. Each setting enters the model configuration before construction, so the configuration and its fingerprint record it. Nothing is overwritten during a run.
+- **`Engine.describe`** — builds a configuration and reports its fingerprint, state schema, column names and baseline.
+- **`Engine.port` / `port_checkpoint`** — moves a checkpoint to another build. Only the configuration entries explained by the changed settings may differ (exchange time; Kv7 sections and, if the gate changes, the two Kv7 gate columns of the baseline and the three dependent digests), plus the documented filename and engine changes in `rest/portability.json` and `rest/engine_changes.json`. Every state value is kept; anything else is rejected.
+- **`Engine.run_block`** — integrates one block and writes its protocol, inputs, schema, initial and final right-hand sides, trace, checkpoint, configuration, native checks and summary into a new folder.
+- **`Hooks`** — solver settings and observation: Jacobian reuse, first step, integration of cumulative counters as increments, a step log, and a stop at the first somatic spike.
+- **Rules on the derivative** — a run can pass `derivative_adjustment`, a function that may change the derivative of selected states (Experiment 02 halves the production of the TARDBP precursor RNA this way), `kcnq_current_off`, which sets the Kv7 current to zero in the current equations, and `nuclear_transport_adjustment`, a function that receives the parameter vector of the nuclear-transport block and returns the vector used where that block is computed (Experiment 04 multiplies the passive pore permeability for TDP-43 this way). Experiment 03 uses `derivative_adjustment` with production factors 0.5 and 0.25.
 
-Long schedules follow the inherited protocol construction, but complete 72+36-hour revalidation is outside the export test. They may require hours or longer depending on hardware and solver behavior. Evaluate short runs first, monitor resources and retain failures. They are not background jobs launched by installation.
+States are addressed by name. The schema contains repeated biological names; `rest_model.column_index` accepts only names that occur once and raises an error otherwise.
 
-## Files written
+## Engine extension points
+
+The engine is the frozen REST-FIX-005 runtime of 0.9.0. Its host file `engine/data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py` has five explicit edits that add the keyword arguments `solver_extension`, `derivative_adjustment`, `kcnq_current_off` and `nuclear_transport_adjustment`. Without these arguments the execution path is the one of 0.9.0. The edits are listed with their hashes in `rest/host_extension.json`; the engine's own source pins (`legacy_sources.json`) and the three configuration entries that record the host file are updated as reviewed changes in `rest/engine_changes.json`.
+
+## Files written by a block
 
 | File | Purpose |
-|---|---|
-| `summary.json` | All-state numerical checks, protocol, runtime and electrical features when applicable |
-| `config.json` / `provenance.json` | Numerical configuration and its scientific qualifications |
-| `checkpoint.json` | Complete final state, original baseline, time and configuration contract |
-| `columns.json` | All analysis-state labels |
-| `timeseries.csv` | Selected voltage/ATP/PCr/K time series |
-| `figure.png` | Soma voltage and process potassium for inspection |
-| `runtime_reads.json` | Packaged files read by the tested run |
-| `trace.npz` | All states for smoke; for other protocols only with `--full-trace` |
+| --- | --- |
+| `protocol.json`, `inputs.json` | Effective protocol, build settings and input hashes |
+| `schema.json` | Column names and order of the state vector |
+| `initial_rhs.npz` | State and complete right-hand side at the start of the block |
+| `trace.npz` | Sampled trajectory of all states |
+| `final_rhs_0001.npz`, `raw_0001.npz`, `solver_0001.json` | Right-hand side at the end, raw solver output, solver statistics |
+| `checkpoint.json` | Final state with time, baseline, schema and configuration fingerprint |
+| `config.json` | Effective configuration |
+| `checks.json` | The 577 native end-of-block balance and consistency checks |
+| `summary.json`, `sources.json`, `completed.json` | Summary, hashes of the engine sources, completion record with all artifact hashes |
 
-Long runs also save per-segment progress checkpoints in their new output directory. A partial progress checkpoint is not a completed 72-hour preparation and cannot be supplied to load36.
+A stopped block (for example a threshold probe that ends at the first spike) writes `stopped.json` instead of `completed.json` and has no end-of-block checks.
 
-The compact CSV does not preserve every possible future analysis. Use `--full-trace` for experiments requiring full trajectory retention, then keep the large output outside ordinary Git. A checkpoint is sufficient for a compatible continuation, not for reconstructing the path that preceded it.
+## Interpreting results
 
-Solver: SciPy BDF, complete numerical Jacobian represented sparsely, with the inherited Numba kernels. Short tests use rtol 1e−8 / atol 1e−10; long protocols use the inherited per-state tolerance vector. Sparse storage is not removal of biological states. Source diagnostics can include additional solver points, so output sample counts need not equal duration/output_step.
+- Compare a perturbed run with a matched control from the same checkpoint and build. The control is not automatically a healthy human reference.
+- Compare trajectories with `abs(new-reference)/(1+abs(reference)) <= 3e-5`; bitwise equality is not required across platforms.
+- A passing smoke run shows numerical reproducibility over one hour. It does not establish long-term stability or biological validity.
+- Scenario values (for example the Kv7 conductances of Experiment 02) are not measurements; report them as scenarios.
 
+## Earlier engines
 
-## 0.7.0: redox-supply scenario
-
-`--redox-v15` runs the 4503-state branch for fresh `smoke` and `pulse` protocols only; see [the stage description](REDOX_STAGE_0.7.0.md) for commands, fixed settings and limits. Prepared long runs of this branch are not reproducible from the package alone.
+The 0.8.0 six-topic engine (`run_model.py`), the legacy `run_demo.py` configurations and their documentation remain available at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0). They are not part of this release.

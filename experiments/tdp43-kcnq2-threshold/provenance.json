@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-09",
+ "experiment": "tdp43-kcnq2-threshold",
+ "package": "Motoneuron 0.10.0 (draft)",
+ "reference_runs": "release 0.9.0 with the earlier driver (reference_driver of run_experiment.py)",
+ "research_reports": [
+  {
+   "path": "research/2026-12-08-tdp-kcnq-rest2528_claude.md",
+   "sha256": "8341b9a07180e267e4ccf52f146c235f38dbedcfc1bbf15e813778027d4b5c8c"
+  },
+  {
+   "path": "research/2026-12-08-clean-rest-runner_claude.md",
+   "sha256": "5f408229a1fb9ab0ea2c6e9a419fcec021a30c558263974cbc302d3514acecd4"
+  }
+ ],
+ "start_state": {
+  "rest_point": "data/2026-12-06-rest-fixed-point_claude/rest_point_start_final2_claude.npz",
+  "rest_point_sha256": "a9b915f27ccf120e9a00c927f82e1aa801300422eab775f9284a9ef85b3bb063",
+  "note": "the state vector of the start checkpoint equals the array x of this file bit for bit; the other checkpoint fields are those of the 2528 h control checkpoint of the research project"
+ },
+ "archive_lists": [
+  {
+   "path": "data/2026-12-08-tdp-kcnq2-publication_claude/collect_rest_20261209T095420_claude.csv",
+   "sha256": "267c5e6d7cae03e0fc093fc6d1d0eea52d33c7d51af85f86332b57cf731a5f2f"
+  }
+ ],
+ "note": "Source paths are relative to the research project, which is not public. Public file names carry no author suffix; this file keeps the correspondence.",
+ "files": [
+  {
+   "source": "data/2026-12-08-tdp-kcnq2-publication_claude/public_README_rest_claude.md",
+   "source_sha256": "3cf4cb6bdb121be80825bbb79987e84ce149f7f953b4d7e4df1828a0033c08e6",
+   "public": "README.md",
+   "public_sha256": "adb8f99f654c288d8d1789bc6a4139220d59b2c5231a95ddb4be03a7e1c1ae2d",
+   "relation": "adapted",
+   "note": "report of the Experiment 02 session; exact replacements for the 0.10.0 package listed here",
+   "replacements": [
+    [
+     "This is a computational experiment on **Motoneuron 0.9.0** (frozen REST-FIX-005 runtime, 4,727 states), started from the rest point of the release build.",
+     "This computational experiment runs on the **Motoneuron 0.10.0 engine** (the REST-FIX-005 runtime of release 0.9.0 with explicit extension points, 4,727 states), started from the rest point of the release build. The reference runs were computed on release 0.9.0 with an earlier driver; the driver of this package reproduces them (see [Numerical checks](#numerical-checks))."
+    ],
+    [
+     "The exact rules and the points where the build is changed at run time are described at the top of [run_experiment.py](run_experiment.py). No file of the release is changed.",
+     "The reduction is applied through the engine keyword `derivative_adjustment` and the switched-off Kv7 current through `kcnq_current_off`; the exact rules are described at the top of [run_experiment.py](run_experiment.py). No file of the package is changed at run time."
+    ],
+    [
+     "A deeper loss of TDP-43 and a dominant-negative action of the skipped isoform were not tested here.",
+     "A deeper loss of TDP-43 and a dominant-negative action of the skipped isoform were not tested here for the threshold. [Experiment 03](../tdp43-stmn2-recovery/README.md) and [Experiment 04](../tdp43-nuclear-leak/README.md) follow the molecular chain, including normal KCNQ2 channels, under a quarter of the production and under a leak of TDP-43 from the nucleus."
+    ],
+    [
+     "- The bundle was checked by a partial fresh run in a clean clone of this repository with the pinned environment: [reproduction.json](reproduction.json).",
+     "- The reference runs were computed on release 0.9.0 with an earlier driver that applied the scenario settings by replacing functions of the frozen runtime at run time. A partial fresh run with the driver of this package (build check, control 0–48 h, branch 24–48 h, threshold search at 24 h with the channel working and with the Kv7 current off) reproduced the reference: the history samples and both thresholds (11.794 and 9.317 pA) are identical, with one spike in each confirmation run, and all 36 stages are identical bit for bit to the stages of the reference run (right-hand sides, trajectories, accepted steps, checkpoints, native checks). That run used an earlier draft engine with four host edits; with the five-edit engine of this package the build check, the control to 24 h and the threshold search were repeated (34 stages, again identical bit for bit), and the branch blocks from 24 to 192 h are reproduced bit for bit in the check of [Experiment 03](../tdp43-stmn2-recovery/README.md). Record: [reproduction.json](reproduction.json)."
+    ],
+    [
+     "- **STMN2** falls by 7% in this run but does not act on the electrical part of this build.",
+     "- **STMN2** falls by 7% in this run but does not act on the electrical part of this build; its course, dose dependence and return are computed in [Experiment 03](../tdp43-stmn2-recovery/README.md)."
+    ],
+    [
+     "Short check, about 40 minutes on one core of a desktop computer",
+     "Short check, about one hour on one core of a desktop computer"
+    ],
+    [
+     "`check_reproduction.py` compares what the new run contains with the reference:",
+     "The `check` stage first compares the right-hand side at the start state with the one saved for the release build, where the Kv7 conductance is 0.05 nS. At 2 and 5 nS the larger Kv7 current changes the voltage rates and the ion, ATP and proton fluxes that follow from them, so the driver prints `CHECK rhs bitwise equal False changed 78` and writes the largest differences to `check/rhs_comparison.json` in the work folder. This is expected and the reference run printed the same line; with the release conductance (`WORK g0p05_release 0.05 -27.3966 11.7788 1 check`) the two right-hand sides are bitwise equal. The lines after it check the TDP-43 rule (only `TARDBP_precursor_RNA` changes, by the expected amount) and a 60 s block with the rule (accepted, native checks below 5e-5).\n\n`check_reproduction.py` compares what the new run contains with the reference:"
+    ]
+   ]
+  },
+  {
+   "source": "data/2026-12-08-tdp-kcnq2-publication_claude/extract_reference_r2_claude.py",
+   "source_sha256": "4184c03a05ec4e0dd066d185d2d0db68accb0a8458a025a29f0d9947687e2af0",
+   "public": "extract_reference.py",
+   "public_sha256": "4184c03a05ec4e0dd066d185d2d0db68accb0a8458a025a29f0d9947687e2af0",
+   "relation": "same bytes",
+   "note": "script of the Experiment 02 session; columns found by name (r2)"
+  },
+  {
+   "source": "data/2026-12-08-tdp-kcnq2-publication_claude/analyze_public_claude.py",
+   "source_sha256": "efb34ec53d7f357c73dc98cfac439af6272a70d03540627982bf7f800fd58a21",
+   "public": "analyze.py",
+   "public_sha256": "efb34ec53d7f357c73dc98cfac439af6272a70d03540627982bf7f800fd58a21",
+   "relation": "same bytes",
+   "note": "script of the Experiment 02 session"
+  },
+  {
+   "source": "data/2026-12-08-tdp-kcnq2-publication_claude/check_reproduction_claude.py",
+   "source_sha256": "057cf287f9f88c855cd38a27d86be855f8a47db5f75a3f50d5852e2f4569afa4",
+   "public": "check_reproduction.py",
+   "public_sha256": "057cf287f9f88c855cd38a27d86be855f8a47db5f75a3f50d5852e2f4569afa4",
+   "relation": "same bytes",
+   "note": "script of the Experiment 02 session"
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/run_experiment_r2_claude.py",
+   "source_sha256": "db2784ce89a04f6f0d79c41efa637c82942fb79c5ef2939008c282e6638bac56",
+   "public": "run_experiment.py",
+   "public_sha256": "db2784ce89a04f6f0d79c41efa637c82942fb79c5ef2939008c282e6638bac56",
+   "relation": "same bytes",
+   "note": "driver ported to the explicit engine interface of rest_model.py (r2); same commands, stage names and records as the driver of the reference runs",
+   "reference_driver": {
+    "source": "data/2026-12-07-tdp-kcnq-long2528_claude/tdp_kcnq_long_claude.py",
+    "transforms": [
+     {
+      "path": "data/2026-12-08-tdp-kcnq2-publication_claude/make_public_driver_claude.py",
+      "sha256": "9ffa3972c2f6a12ff80620735b5dee5d34705e620af0d387e185a50e0e93fa0b"
+     },
+     {
+      "path": "data/2026-12-08-tdp-kcnq2-publication_claude/make_public_driver_r2_claude.py",
+      "sha256": "8e4ffaebc01e075caa4f05e52346808796c107dbf3887a9464ecc9cdd40dc250"
+     }
+    ],
+    "note": "driver that computed the reference runs, on release 0.9.0, with the scenario settings applied by replacing functions of the frozen runtime at run time",
+    "source_sha256": "857432c468d9d5a1f180d75f82be39d84f7dd100fbf896d4cdbfb61760f7c118"
+   }
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/checkpoint_rest_2528h_claude.json",
+   "source_sha256": "22a8846ecfeb315db2c15fe10e91d1f56c6a16a8eb758b5316a1a7c844e6b1fa",
+   "public": "start/checkpoint_rest_2528h.json",
+   "public_sha256": "22a8846ecfeb315db2c15fe10e91d1f56c6a16a8eb758b5316a1a7c844e6b1fa",
+   "relation": "same bytes",
+   "note": "rest point of the release build; time label 2528 h and all other fields of the 2528 h control checkpoint"
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/final_rhs_rest_2528h_claude.npz",
+   "source_sha256": "1de4c5b49f2dfdb7bac334f2975f2cd78fbb486243890aaae8c8372ff893bec6",
+   "public": "start/final_rhs_rest_2528h.npz",
+   "public_sha256": "1de4c5b49f2dfdb7bac334f2975f2cd78fbb486243890aaae8c8372ff893bec6",
+   "relation": "same bytes",
+   "note": "right-hand side of the release build at that state"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/columns.json",
+   "public_sha256": "0e930d19600ba78fd1f43ec3142d781ed3720b78150b383213628e4831efd602",
+   "relation": "generated",
+   "transform": "extract_reference.py"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/blocks.csv",
+   "public_sha256": "eb3177ca14e19bfeb521dc4674baff8747573410706b20358cf11fe33ff58fea",
+   "relation": "generated",
+   "transform": "extract_reference.py"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/history_control.csv",
+   "public_sha256": "f30617d977e500ee76b7e7f64290aa806367efead9aa7c7aa794ba0622594849",
+   "relation": "generated",
+   "transform": "extract_reference.py"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/history_loss.csv",
+   "public_sha256": "ed9e78a9cd124a8b8c440c1a8535445647e9443cce864c597d83e9d28de35e77",
+   "relation": "generated",
+   "transform": "extract_reference.py"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/thresholds.json",
+   "public_sha256": "bf32d6e9383959d1ac87ffe9cd35b32e2bd628abb9bad9015ee8a3dc1a3799d4",
+   "relation": "generated",
+   "transform": "extract_reference.py"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g5_release/blocks.csv",
+   "public_sha256": "89de68780bb30f130b07b0a21e642f92194282ccb72cfb39b3ddc20e86938faf",
+   "relation": "generated",
+   "transform": "extract_reference.py"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g5_release/history_control.csv",
+   "public_sha256": "12112d9d69b9371202df90d54ccaac2ef0a541f4d670cbac74716f8b71cf3613",
+   "relation": "generated",
+   "transform": "extract_reference.py"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g5_release/history_loss.csv",
+   "public_sha256": "2cd01ed0253cd8aa9760bc73d2e8b210293fbc7491922d1d74f757fed09d8f7b",
+   "relation": "generated",
+   "transform": "extract_reference.py"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g5_release/thresholds.json",
+   "public_sha256": "d0218068c0ac7cbb2c326212c5c3488086b8d9b1982de4f8d2cd5cc6ce92d2bf",
+   "relation": "generated",
+   "transform": "extract_reference.py"
+  },
+  {
+   "source": "fresh partial run of this package (0.10.0 copy) outside the research project",
+   "public": "reproduction.json",
+   "public_sha256": "05dc367ea0dc63f8c9319965dbe6cfcd15cda44cebcc10e57eefef9bd23b6624",
+   "relation": "generated",
+   "transform": "check_reproduction.py"
+  },
+  {
+   "source": "reference/",
+   "public": "results/course_g2_release.png",
+   "public_sha256": "ac9e45641784a6ab969ceeba507c0fd3479c824a8d4fe1bad8857b260d93b2ad",
+   "relation": "generated",
+   "transform": "analyze.py"
+  },
+  {
+   "source": "reference/",
+   "public": "results/course_g5_release.png",
+   "public_sha256": "fe9e54da7aa2b30145c95294213e67cdcecf74280c44a28f48969dc022872aa5",
+   "relation": "generated",
+   "transform": "analyze.py"
+  },
+  {
+   "source": "reference/",
+   "public": "results/summary.json",
+   "public_sha256": "2cc832ba81474e91a6d192f0c45759735142b714b006fa7ae7840179e7ddf506",
+   "relation": "generated",
+   "transform": "analyze.py"
+  },
+  {
+   "source": "reference/",
+   "public": "results/tables.md",
+   "public_sha256": "51ddf3cb65c0b428e75a886598ee2a06f2426cf72d808fcefca938d24ae48d61",
+   "relation": "generated",
+   "transform": "analyze.py"
+  }
+ ]
+}

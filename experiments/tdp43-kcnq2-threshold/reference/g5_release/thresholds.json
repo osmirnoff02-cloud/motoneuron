@@ -1,0 +1,1702 @@
+[
+ {
+  "branch": "control",
+  "hour": 24,
+  "tdp_loss": false,
+  "g_total_nS": 5.0,
+  "gate": {
+   "vhalf_mV": -27.3966,
+   "slope_mV": 11.7788,
+   "open_probability_ceiling": 1.0
+  },
+  "step_s": 0.5,
+  "rest_before_step_s": 300.0,
+  "tolerance_pA": 0.02,
+  "fingerprint": "81f7ec62a3a4960bdeb5fd09a62b8742e13d820c393b5afc56f42c5d946a7600",
+  "state_before_rest": {
+   "soma_voltage_mV": -70.1328491296145,
+   "process_voltage_mV": -70.13296912876756,
+   "KCNQ_soma_gate": 0.025875701467185003,
+   "KCNQ_process_gate": 0.025875444675164408,
+   "nuclear_intact_TDP_fraction": 0.7386183052463771,
+   "TARDBP_precursor_RNA": 0.013888888888888888,
+   "TARDBP_nuclear_mature_RNA": 0.003574662325685626,
+   "KCNQ_WT_RNA": 0.9899999940477686,
+   "KCNQ_delta_RNA": 0.009999999940498962,
+   "KCNQ_WT_soma_surface": 0.5382492385591865,
+   "KCNQ_WT_process_surface": 0.206787497852171,
+   "KCNQ_delta_soma_surface": 0.0036472506886145247,
+   "KCNQ_delta_process_surface": 0.0014012269105419225
+  },
+  "arms": {
+   "channel_on": {
+    "bracket_pA": [
+     12.973633,
+     12.988281
+    ],
+    "threshold_pA": 12.980957,
+    "half_width_pA": 0.007324000000000552,
+    "probes": [
+     {
+      "current_pA": 10.0,
+      "fired": false
+     },
+     {
+      "current_pA": 25.0,
+      "fired": true
+     },
+     {
+      "current_pA": 17.5,
+      "fired": true
+     },
+     {
+      "current_pA": 13.75,
+      "fired": true
+     },
+     {
+      "current_pA": 11.875,
+      "fired": false
+     },
+     {
+      "current_pA": 12.8125,
+      "fired": false
+     },
+     {
+      "current_pA": 13.28125,
+      "fired": true
+     },
+     {
+      "current_pA": 13.046875,
+      "fired": true
+     },
+     {
+      "current_pA": 12.929688,
+      "fired": false
+     },
+     {
+      "current_pA": 12.988281,
+      "fired": true
+     },
+     {
+      "current_pA": 12.958984,
+      "fired": false
+     },
+     {
+      "current_pA": 12.973633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 12.988281,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4202087186276913e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   },
+   "kv7_current_off": {
+    "bracket_pA": [
+     7.353633,
+     7.373633
+    ],
+    "threshold_pA": 7.363633,
+    "half_width_pA": 0.009999999999999787,
+    "probes": [
+     {
+      "current_pA": 12.973633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.933633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.853633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.693633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 11.733633,
+      "fired": true
+     },
+     {
+      "current_pA": 10.453633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.893633,
+      "fired": true
+     },
+     {
+      "current_pA": 2.773633,
+      "fired": false
+     },
+     {
+      "current_pA": 5.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 6.613633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.253633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.573633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.413633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.353633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 7.373633,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4202611055225134e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   }
+  },
+  "checks": {
+   "runs": 33,
+   "runs_with_native_checks": 16,
+   "native_checks_max_abs": 1.420691842213273e-05,
+   "runs_above_5e_5": []
+  }
+ },
+ {
+  "branch": "control",
+  "hour": 72,
+  "tdp_loss": false,
+  "g_total_nS": 5.0,
+  "gate": {
+   "vhalf_mV": -27.3966,
+   "slope_mV": 11.7788,
+   "open_probability_ceiling": 1.0
+  },
+  "step_s": 0.5,
+  "rest_before_step_s": 300.0,
+  "tolerance_pA": 0.02,
+  "fingerprint": "81f7ec62a3a4960bdeb5fd09a62b8742e13d820c393b5afc56f42c5d946a7600",
+  "state_before_rest": {
+   "soma_voltage_mV": -70.13328906537257,
+   "process_voltage_mV": -70.1334152509854,
+   "KCNQ_soma_gate": 0.025874760039509656,
+   "KCNQ_process_gate": 0.025874490018413368,
+   "nuclear_intact_TDP_fraction": 0.7385895866968578,
+   "TARDBP_precursor_RNA": 0.013888888888888888,
+   "TARDBP_nuclear_mature_RNA": 0.003574673719984611,
+   "KCNQ_WT_RNA": 0.9899999986508766,
+   "KCNQ_delta_RNA": 0.009999999986995,
+   "KCNQ_WT_soma_surface": 0.5383350613104184,
+   "KCNQ_WT_process_surface": 0.2068198855943896,
+   "KCNQ_delta_soma_surface": 0.0036477497223882144,
+   "KCNQ_delta_process_surface": 0.0014014068600942354
+  },
+  "arms": {
+   "channel_on": {
+    "bracket_pA": [
+     12.973633,
+     12.988281
+    ],
+    "threshold_pA": 12.980957,
+    "half_width_pA": 0.007324000000000552,
+    "probes": [
+     {
+      "current_pA": 10.0,
+      "fired": false
+     },
+     {
+      "current_pA": 25.0,
+      "fired": true
+     },
+     {
+      "current_pA": 17.5,
+      "fired": true
+     },
+     {
+      "current_pA": 13.75,
+      "fired": true
+     },
+     {
+      "current_pA": 11.875,
+      "fired": false
+     },
+     {
+      "current_pA": 12.8125,
+      "fired": false
+     },
+     {
+      "current_pA": 13.28125,
+      "fired": true
+     },
+     {
+      "current_pA": 13.046875,
+      "fired": true
+     },
+     {
+      "current_pA": 12.929688,
+      "fired": false
+     },
+     {
+      "current_pA": 12.988281,
+      "fired": true
+     },
+     {
+      "current_pA": 12.958984,
+      "fired": false
+     },
+     {
+      "current_pA": 12.973633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 12.988281,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4201970770955086e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   },
+   "kv7_current_off": {
+    "bracket_pA": [
+     7.353633,
+     7.373633
+    ],
+    "threshold_pA": 7.363633,
+    "half_width_pA": 0.009999999999999787,
+    "probes": [
+     {
+      "current_pA": 12.973633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.933633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.853633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.693633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 11.733633,
+      "fired": true
+     },
+     {
+      "current_pA": 10.453633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.893633,
+      "fired": true
+     },
+     {
+      "current_pA": 2.773633,
+      "fired": false
+     },
+     {
+      "current_pA": 5.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 6.613633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.253633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.573633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.413633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.353633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 7.373633,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4202494639903307e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   }
+  },
+  "checks": {
+   "runs": 33,
+   "runs_with_native_checks": 16,
+   "native_checks_max_abs": 1.4204299077391624e-05,
+   "runs_above_5e_5": []
+  }
+ },
+ {
+  "branch": "loss",
+  "hour": 72,
+  "tdp_loss": true,
+  "g_total_nS": 5.0,
+  "gate": {
+   "vhalf_mV": -27.3966,
+   "slope_mV": 11.7788,
+   "open_probability_ceiling": 1.0
+  },
+  "step_s": 0.5,
+  "rest_before_step_s": 300.0,
+  "tolerance_pA": 0.02,
+  "fingerprint": "81f7ec62a3a4960bdeb5fd09a62b8742e13d820c393b5afc56f42c5d946a7600",
+  "state_before_rest": {
+   "soma_voltage_mV": -70.10556213822757,
+   "process_voltage_mV": -70.10569566335218,
+   "KCNQ_soma_gate": 0.025934158516210913,
+   "KCNQ_process_gate": 0.025933872151134185,
+   "nuclear_intact_TDP_fraction": 0.7334136286061742,
+   "TARDBP_precursor_RNA": 0.006944444444444444,
+   "TARDBP_nuclear_mature_RNA": 0.0017873096573746716,
+   "KCNQ_WT_RNA": 0.9409382010977239,
+   "KCNQ_delta_RNA": 0.059061796224957525,
+   "KCNQ_WT_soma_surface": 0.530769538393067,
+   "KCNQ_WT_process_surface": 0.2045169361363141,
+   "KCNQ_delta_soma_surface": 0.007811232028280041,
+   "KCNQ_delta_process_surface": 0.002679369093497643
+  },
+  "arms": {
+   "channel_on": {
+    "bracket_pA": [
+     12.91504,
+     12.929688
+    ],
+    "threshold_pA": 12.922364,
+    "half_width_pA": 0.007324000000000552,
+    "probes": [
+     {
+      "current_pA": 10.0,
+      "fired": false
+     },
+     {
+      "current_pA": 25.0,
+      "fired": true
+     },
+     {
+      "current_pA": 17.5,
+      "fired": true
+     },
+     {
+      "current_pA": 13.75,
+      "fired": true
+     },
+     {
+      "current_pA": 11.875,
+      "fired": false
+     },
+     {
+      "current_pA": 12.8125,
+      "fired": false
+     },
+     {
+      "current_pA": 13.28125,
+      "fired": true
+     },
+     {
+      "current_pA": 13.046875,
+      "fired": true
+     },
+     {
+      "current_pA": 12.929688,
+      "fired": true
+     },
+     {
+      "current_pA": 12.871094,
+      "fired": false
+     },
+     {
+      "current_pA": 12.900391,
+      "fired": false
+     },
+     {
+      "current_pA": 12.91504,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 12.929688,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4201796147972345e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   },
+   "kv7_current_off": {
+    "bracket_pA": [
+     7.35504,
+     7.36504
+    ],
+    "threshold_pA": 7.36004,
+    "half_width_pA": 0.004999999999999893,
+    "probes": [
+     {
+      "current_pA": 12.91504,
+      "fired": true
+     },
+     {
+      "current_pA": 12.87504,
+      "fired": true
+     },
+     {
+      "current_pA": 12.79504,
+      "fired": true
+     },
+     {
+      "current_pA": 12.63504,
+      "fired": true
+     },
+     {
+      "current_pA": 12.31504,
+      "fired": true
+     },
+     {
+      "current_pA": 11.67504,
+      "fired": true
+     },
+     {
+      "current_pA": 10.39504,
+      "fired": true
+     },
+     {
+      "current_pA": 7.83504,
+      "fired": true
+     },
+     {
+      "current_pA": 2.71504,
+      "fired": false
+     },
+     {
+      "current_pA": 5.27504,
+      "fired": false
+     },
+     {
+      "current_pA": 6.55504,
+      "fired": false
+     },
+     {
+      "current_pA": 7.19504,
+      "fired": false
+     },
+     {
+      "current_pA": 7.51504,
+      "fired": true
+     },
+     {
+      "current_pA": 7.35504,
+      "fired": false
+     },
+     {
+      "current_pA": 7.43504,
+      "fired": true
+     },
+     {
+      "current_pA": 7.39504,
+      "fired": true
+     },
+     {
+      "current_pA": 7.37504,
+      "fired": true
+     },
+     {
+      "current_pA": 7.36504,
+      "fired": true
+     }
+    ],
+    "confirmation": {
+     "current_pA": 7.36504,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4201912563294172e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   }
+  },
+  "checks": {
+   "runs": 34,
+   "runs_with_native_checks": 15,
+   "native_checks_max_abs": 1.4203309547156096e-05,
+   "runs_above_5e_5": []
+  }
+ },
+ {
+  "branch": "control",
+  "hour": 168,
+  "tdp_loss": false,
+  "g_total_nS": 5.0,
+  "gate": {
+   "vhalf_mV": -27.3966,
+   "slope_mV": 11.7788,
+   "open_probability_ceiling": 1.0
+  },
+  "step_s": 0.5,
+  "rest_before_step_s": 300.0,
+  "tolerance_pA": 0.02,
+  "fingerprint": "81f7ec62a3a4960bdeb5fd09a62b8742e13d820c393b5afc56f42c5d946a7600",
+  "state_before_rest": {
+   "soma_voltage_mV": -70.13354099575855,
+   "process_voltage_mV": -70.13367961865538,
+   "KCNQ_soma_gate": 0.02587422094255665,
+   "KCNQ_process_gate": 0.02587392431342451,
+   "nuclear_intact_TDP_fraction": 0.7385434995288298,
+   "TARDBP_precursor_RNA": 0.013888888888888888,
+   "TARDBP_nuclear_mature_RNA": 0.003574690956316018,
+   "KCNQ_WT_RNA": 0.9899999990941801,
+   "KCNQ_delta_RNA": 0.009999999991472821,
+   "KCNQ_WT_soma_surface": 0.5383653786961855,
+   "KCNQ_WT_process_surface": 0.20683417928985337,
+   "KCNQ_delta_soma_surface": 0.0036480971726312256,
+   "KCNQ_delta_process_surface": 0.0014015585574667622
+  },
+  "arms": {
+   "channel_on": {
+    "bracket_pA": [
+     12.973633,
+     12.988281
+    ],
+    "threshold_pA": 12.980957,
+    "half_width_pA": 0.007324000000000552,
+    "probes": [
+     {
+      "current_pA": 10.0,
+      "fired": false
+     },
+     {
+      "current_pA": 25.0,
+      "fired": true
+     },
+     {
+      "current_pA": 17.5,
+      "fired": true
+     },
+     {
+      "current_pA": 13.75,
+      "fired": true
+     },
+     {
+      "current_pA": 11.875,
+      "fired": false
+     },
+     {
+      "current_pA": 12.8125,
+      "fired": false
+     },
+     {
+      "current_pA": 13.28125,
+      "fired": true
+     },
+     {
+      "current_pA": 13.046875,
+      "fired": true
+     },
+     {
+      "current_pA": 12.929688,
+      "fired": false
+     },
+     {
+      "current_pA": 12.988281,
+      "fired": true
+     },
+     {
+      "current_pA": 12.958984,
+      "fired": false
+     },
+     {
+      "current_pA": 12.973633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 12.988281,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4200923033058643e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   },
+   "kv7_current_off": {
+    "bracket_pA": [
+     7.353633,
+     7.373633
+    ],
+    "threshold_pA": 7.363633,
+    "half_width_pA": 0.009999999999999787,
+    "probes": [
+     {
+      "current_pA": 12.973633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.933633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.853633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.693633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 11.733633,
+      "fired": true
+     },
+     {
+      "current_pA": 10.453633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.893633,
+      "fired": true
+     },
+     {
+      "current_pA": 2.773633,
+      "fired": false
+     },
+     {
+      "current_pA": 5.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 6.613633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.253633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.573633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.413633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.353633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 7.373633,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4201737940311432e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   }
+  },
+  "checks": {
+   "runs": 33,
+   "runs_with_native_checks": 16,
+   "native_checks_max_abs": 1.420674379914999e-05,
+   "runs_above_5e_5": []
+  }
+ },
+ {
+  "branch": "loss",
+  "hour": 168,
+  "tdp_loss": true,
+  "g_total_nS": 5.0,
+  "gate": {
+   "vhalf_mV": -27.3966,
+   "slope_mV": 11.7788,
+   "open_probability_ceiling": 1.0
+  },
+  "step_s": 0.5,
+  "rest_before_step_s": 300.0,
+  "tolerance_pA": 0.02,
+  "fingerprint": "81f7ec62a3a4960bdeb5fd09a62b8742e13d820c393b5afc56f42c5d946a7600",
+  "state_before_rest": {
+   "soma_voltage_mV": -70.0125620314701,
+   "process_voltage_mV": -70.01269879379316,
+   "KCNQ_soma_gate": 0.026134361050795116,
+   "KCNQ_process_gate": 0.02613406553958411,
+   "nuclear_intact_TDP_fraction": 0.7326506096018963,
+   "TARDBP_precursor_RNA": 0.006944444444444444,
+   "TARDBP_nuclear_mature_RNA": 0.0017873252503773454,
+   "KCNQ_WT_RNA": 0.9313648468119495,
+   "KCNQ_delta_RNA": 0.06863515198087623,
+   "KCNQ_WT_soma_surface": 0.5108980566687288,
+   "KCNQ_WT_process_surface": 0.1963479118430637,
+   "KCNQ_delta_soma_surface": 0.0237491499932816,
+   "KCNQ_delta_process_surface": 0.009056870231824029
+  },
+  "arms": {
+   "channel_on": {
+    "bracket_pA": [
+     12.724609,
+     12.739258
+    ],
+    "threshold_pA": 12.7319335,
+    "half_width_pA": 0.007324500000000178,
+    "probes": [
+     {
+      "current_pA": 10.0,
+      "fired": false
+     },
+     {
+      "current_pA": 25.0,
+      "fired": true
+     },
+     {
+      "current_pA": 17.5,
+      "fired": true
+     },
+     {
+      "current_pA": 13.75,
+      "fired": true
+     },
+     {
+      "current_pA": 11.875,
+      "fired": false
+     },
+     {
+      "current_pA": 12.8125,
+      "fired": true
+     },
+     {
+      "current_pA": 12.34375,
+      "fired": false
+     },
+     {
+      "current_pA": 12.578125,
+      "fired": false
+     },
+     {
+      "current_pA": 12.695312,
+      "fired": false
+     },
+     {
+      "current_pA": 12.753906,
+      "fired": true
+     },
+     {
+      "current_pA": 12.724609,
+      "fired": false
+     },
+     {
+      "current_pA": 12.739258,
+      "fired": true
+     }
+    ],
+    "confirmation": {
+     "current_pA": 12.739258,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4207325875759125e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   },
+   "kv7_current_off": {
+    "bracket_pA": [
+     7.344609,
+     7.364609
+    ],
+    "threshold_pA": 7.354609,
+    "half_width_pA": 0.009999999999999787,
+    "probes": [
+     {
+      "current_pA": 12.724609,
+      "fired": true
+     },
+     {
+      "current_pA": 12.684609,
+      "fired": true
+     },
+     {
+      "current_pA": 12.604609,
+      "fired": true
+     },
+     {
+      "current_pA": 12.444609,
+      "fired": true
+     },
+     {
+      "current_pA": 12.124609,
+      "fired": true
+     },
+     {
+      "current_pA": 11.484609,
+      "fired": true
+     },
+     {
+      "current_pA": 10.204609,
+      "fired": true
+     },
+     {
+      "current_pA": 7.644609,
+      "fired": true
+     },
+     {
+      "current_pA": 2.524609,
+      "fired": false
+     },
+     {
+      "current_pA": 5.084609,
+      "fired": false
+     },
+     {
+      "current_pA": 6.364609,
+      "fired": false
+     },
+     {
+      "current_pA": 7.004609,
+      "fired": false
+     },
+     {
+      "current_pA": 7.324609,
+      "fired": false
+     },
+     {
+      "current_pA": 7.484609,
+      "fired": true
+     },
+     {
+      "current_pA": 7.404609,
+      "fired": true
+     },
+     {
+      "current_pA": 7.364609,
+      "fired": true
+     },
+     {
+      "current_pA": 7.344609,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 7.364609,
+     "spikes": 1,
+     "native_checks_max_abs": 1.419801265001297e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   }
+  },
+  "checks": {
+   "runs": 33,
+   "runs_with_native_checks": 16,
+   "native_checks_max_abs": 1.4207325875759125e-05,
+   "runs_above_5e_5": []
+  }
+ },
+ {
+  "branch": "control",
+  "hour": 336,
+  "tdp_loss": false,
+  "g_total_nS": 5.0,
+  "gate": {
+   "vhalf_mV": -27.3966,
+   "slope_mV": 11.7788,
+   "open_probability_ceiling": 1.0
+  },
+  "step_s": 0.5,
+  "rest_before_step_s": 300.0,
+  "tolerance_pA": 0.02,
+  "fingerprint": "81f7ec62a3a4960bdeb5fd09a62b8742e13d820c393b5afc56f42c5d946a7600",
+  "state_before_rest": {
+   "soma_voltage_mV": -70.13322897551136,
+   "process_voltage_mV": -70.13338917785505,
+   "KCNQ_soma_gate": 0.02587488862423764,
+   "KCNQ_process_gate": 0.02587454581048934,
+   "nuclear_intact_TDP_fraction": 0.7384955004675554,
+   "TARDBP_precursor_RNA": 0.013888888888888888,
+   "TARDBP_nuclear_mature_RNA": 0.003574708670144001,
+   "KCNQ_WT_RNA": 0.9899999995611354,
+   "KCNQ_delta_RNA": 0.00999999999618949,
+   "KCNQ_WT_soma_surface": 0.5382699435247789,
+   "KCNQ_WT_process_surface": 0.2067977203142144,
+   "KCNQ_delta_soma_surface": 0.003647469443074406,
+   "KCNQ_delta_process_surface": 0.0014013200063280216
+  },
+  "arms": {
+   "channel_on": {
+    "bracket_pA": [
+     12.973633,
+     12.988281
+    ],
+    "threshold_pA": 12.980957,
+    "half_width_pA": 0.007324000000000552,
+    "probes": [
+     {
+      "current_pA": 10.0,
+      "fired": false
+     },
+     {
+      "current_pA": 25.0,
+      "fired": true
+     },
+     {
+      "current_pA": 17.5,
+      "fired": true
+     },
+     {
+      "current_pA": 13.75,
+      "fired": true
+     },
+     {
+      "current_pA": 11.875,
+      "fired": false
+     },
+     {
+      "current_pA": 12.8125,
+      "fired": false
+     },
+     {
+      "current_pA": 13.28125,
+      "fired": true
+     },
+     {
+      "current_pA": 13.046875,
+      "fired": true
+     },
+     {
+      "current_pA": 12.929688,
+      "fired": false
+     },
+     {
+      "current_pA": 12.988281,
+      "fired": true
+     },
+     {
+      "current_pA": 12.958984,
+      "fired": false
+     },
+     {
+      "current_pA": 12.973633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 12.988281,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4204299077391624e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   },
+   "kv7_current_off": {
+    "bracket_pA": [
+     7.353633,
+     7.373633
+    ],
+    "threshold_pA": 7.363633,
+    "half_width_pA": 0.009999999999999787,
+    "probes": [
+     {
+      "current_pA": 12.973633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.933633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.853633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.693633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 11.733633,
+      "fired": true
+     },
+     {
+      "current_pA": 10.453633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.893633,
+      "fired": true
+     },
+     {
+      "current_pA": 2.773633,
+      "fired": false
+     },
+     {
+      "current_pA": 5.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 6.613633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.253633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.573633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.413633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.353633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 7.373633,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4203600585460663e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   }
+  },
+  "checks": {
+   "runs": 33,
+   "runs_with_native_checks": 16,
+   "native_checks_max_abs": 1.420639455318451e-05,
+   "runs_above_5e_5": []
+  }
+ },
+ {
+  "branch": "loss",
+  "hour": 336,
+  "tdp_loss": true,
+  "g_total_nS": 5.0,
+  "gate": {
+   "vhalf_mV": -27.3966,
+   "slope_mV": 11.7788,
+   "open_probability_ceiling": 1.0
+  },
+  "step_s": 0.5,
+  "rest_before_step_s": 300.0,
+  "tolerance_pA": 0.02,
+  "fingerprint": "81f7ec62a3a4960bdeb5fd09a62b8742e13d820c393b5afc56f42c5d946a7600",
+  "state_before_rest": {
+   "soma_voltage_mV": -70.00449566866189,
+   "process_voltage_mV": -70.00463207710517,
+   "KCNQ_soma_gate": 0.026151796334820898,
+   "KCNQ_process_gate": 0.026151501396899545,
+   "nuclear_intact_TDP_fraction": 0.7325986947509687,
+   "TARDBP_precursor_RNA": 0.006944444444444444,
+   "TARDBP_nuclear_mature_RNA": 0.0017873355511097947,
+   "KCNQ_WT_RNA": 0.9313220946592013,
+   "KCNQ_delta_RNA": 0.06867790483515579,
+   "KCNQ_WT_soma_surface": 0.5092108282030782,
+   "KCNQ_WT_process_surface": 0.19563469186551138,
+   "KCNQ_delta_soma_surface": 0.0252551504885776,
+   "KCNQ_delta_process_surface": 0.00970214924190293
+  },
+  "arms": {
+   "channel_on": {
+    "bracket_pA": [
+     12.70996,
+     12.724609
+    ],
+    "threshold_pA": 12.7172845,
+    "half_width_pA": 0.00732449999999929,
+    "probes": [
+     {
+      "current_pA": 10.0,
+      "fired": false
+     },
+     {
+      "current_pA": 25.0,
+      "fired": true
+     },
+     {
+      "current_pA": 17.5,
+      "fired": true
+     },
+     {
+      "current_pA": 13.75,
+      "fired": true
+     },
+     {
+      "current_pA": 11.875,
+      "fired": false
+     },
+     {
+      "current_pA": 12.8125,
+      "fired": true
+     },
+     {
+      "current_pA": 12.34375,
+      "fired": false
+     },
+     {
+      "current_pA": 12.578125,
+      "fired": false
+     },
+     {
+      "current_pA": 12.695312,
+      "fired": false
+     },
+     {
+      "current_pA": 12.753906,
+      "fired": true
+     },
+     {
+      "current_pA": 12.724609,
+      "fired": true
+     },
+     {
+      "current_pA": 12.70996,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 12.724609,
+     "spikes": 1,
+     "native_checks_max_abs": 1.420977059751749e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   },
+   "kv7_current_off": {
+    "bracket_pA": [
+     7.34996,
+     7.36996
+    ],
+    "threshold_pA": 7.35996,
+    "half_width_pA": 0.009999999999999787,
+    "probes": [
+     {
+      "current_pA": 12.70996,
+      "fired": true
+     },
+     {
+      "current_pA": 12.66996,
+      "fired": true
+     },
+     {
+      "current_pA": 12.58996,
+      "fired": true
+     },
+     {
+      "current_pA": 12.42996,
+      "fired": true
+     },
+     {
+      "current_pA": 12.10996,
+      "fired": true
+     },
+     {
+      "current_pA": 11.46996,
+      "fired": true
+     },
+     {
+      "current_pA": 10.18996,
+      "fired": true
+     },
+     {
+      "current_pA": 7.62996,
+      "fired": true
+     },
+     {
+      "current_pA": 2.50996,
+      "fired": false
+     },
+     {
+      "current_pA": 5.06996,
+      "fired": false
+     },
+     {
+      "current_pA": 6.34996,
+      "fired": false
+     },
+     {
+      "current_pA": 6.98996,
+      "fired": false
+     },
+     {
+      "current_pA": 7.30996,
+      "fired": false
+     },
+     {
+      "current_pA": 7.46996,
+      "fired": true
+     },
+     {
+      "current_pA": 7.38996,
+      "fired": true
+     },
+     {
+      "current_pA": 7.34996,
+      "fired": false
+     },
+     {
+      "current_pA": 7.36996,
+      "fired": true
+     }
+    ],
+    "confirmation": {
+     "current_pA": 7.36996,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4197779819369316e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   }
+  },
+  "checks": {
+   "runs": 33,
+   "runs_with_native_checks": 16,
+   "native_checks_max_abs": 1.420977059751749e-05,
+   "runs_above_5e_5": []
+  }
+ },
+ {
+  "branch": "control",
+  "hour": 672,
+  "tdp_loss": false,
+  "g_total_nS": 5.0,
+  "gate": {
+   "vhalf_mV": -27.3966,
+   "slope_mV": 11.7788,
+   "open_probability_ceiling": 1.0
+  },
+  "step_s": 0.5,
+  "rest_before_step_s": 300.0,
+  "tolerance_pA": 0.02,
+  "fingerprint": "81f7ec62a3a4960bdeb5fd09a62b8742e13d820c393b5afc56f42c5d946a7600",
+  "state_before_rest": {
+   "soma_voltage_mV": -70.13299814481877,
+   "process_voltage_mV": -70.13320075306147,
+   "KCNQ_soma_gate": 0.025875382582105037,
+   "KCNQ_process_gate": 0.025874949017512805,
+   "nuclear_intact_TDP_fraction": 0.7384594595896775,
+   "TARDBP_precursor_RNA": 0.013888888888888888,
+   "TARDBP_nuclear_mature_RNA": 0.003574721367503847,
+   "KCNQ_WT_RNA": 0.9899999999205225,
+   "KCNQ_delta_RNA": 0.009999999999819808,
+   "KCNQ_WT_soma_surface": 0.5381668353488317,
+   "KCNQ_WT_process_surface": 0.20675758836367875,
+   "KCNQ_delta_soma_surface": 0.0036467427800620936,
+   "KCNQ_delta_process_surface": 0.001401037239921777
+  },
+  "arms": {
+   "channel_on": {
+    "bracket_pA": [
+     12.973633,
+     12.988281
+    ],
+    "threshold_pA": 12.980957,
+    "half_width_pA": 0.007324000000000552,
+    "probes": [
+     {
+      "current_pA": 10.0,
+      "fired": false
+     },
+     {
+      "current_pA": 25.0,
+      "fired": true
+     },
+     {
+      "current_pA": 17.5,
+      "fired": true
+     },
+     {
+      "current_pA": 13.75,
+      "fired": true
+     },
+     {
+      "current_pA": 11.875,
+      "fired": false
+     },
+     {
+      "current_pA": 12.8125,
+      "fired": false
+     },
+     {
+      "current_pA": 13.28125,
+      "fired": true
+     },
+     {
+      "current_pA": 13.046875,
+      "fired": true
+     },
+     {
+      "current_pA": 12.929688,
+      "fired": false
+     },
+     {
+      "current_pA": 12.988281,
+      "fired": true
+     },
+     {
+      "current_pA": 12.958984,
+      "fired": false
+     },
+     {
+      "current_pA": 12.973633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 12.988281,
+     "spikes": 1,
+     "native_checks_max_abs": 1.6477546978421742e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   },
+   "kv7_current_off": {
+    "bracket_pA": [
+     7.353633,
+     7.373633
+    ],
+    "threshold_pA": 7.363633,
+    "half_width_pA": 0.009999999999999787,
+    "probes": [
+     {
+      "current_pA": 12.973633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.933633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.853633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.693633,
+      "fired": true
+     },
+     {
+      "current_pA": 12.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 11.733633,
+      "fired": true
+     },
+     {
+      "current_pA": 10.453633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.893633,
+      "fired": true
+     },
+     {
+      "current_pA": 2.773633,
+      "fired": false
+     },
+     {
+      "current_pA": 5.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 6.613633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.253633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.573633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.413633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.333633,
+      "fired": false
+     },
+     {
+      "current_pA": 7.373633,
+      "fired": true
+     },
+     {
+      "current_pA": 7.353633,
+      "fired": false
+     }
+    ],
+    "confirmation": {
+     "current_pA": 7.373633,
+     "spikes": 1,
+     "native_checks_max_abs": 1.6220127008637064e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   }
+  },
+  "checks": {
+   "runs": 33,
+   "runs_with_native_checks": 16,
+   "native_checks_max_abs": 1.7425783653379767e-05,
+   "runs_above_5e_5": []
+  }
+ },
+ {
+  "branch": "loss",
+  "hour": 672,
+  "tdp_loss": true,
+  "g_total_nS": 5.0,
+  "gate": {
+   "vhalf_mV": -27.3966,
+   "slope_mV": 11.7788,
+   "open_probability_ceiling": 1.0
+  },
+  "step_s": 0.5,
+  "rest_before_step_s": 300.0,
+  "tolerance_pA": 0.02,
+  "fingerprint": "81f7ec62a3a4960bdeb5fd09a62b8742e13d820c393b5afc56f42c5d946a7600",
+  "state_before_rest": {
+   "soma_voltage_mV": -70.00367607777171,
+   "process_voltage_mV": -70.00381132567446,
+   "KCNQ_soma_gate": 0.026153568496354324,
+   "KCNQ_process_gate": 0.02615327604841836,
+   "nuclear_intact_TDP_fraction": 0.7325590198675054,
+   "TARDBP_precursor_RNA": 0.006944444444444444,
+   "TARDBP_nuclear_mature_RNA": 0.0017873431329885974,
+   "KCNQ_WT_RNA": 0.9312925150771405,
+   "KCNQ_delta_RNA": 0.06870748480767065,
+   "KCNQ_WT_soma_surface": 0.5090437663863276,
+   "KCNQ_WT_process_surface": 0.19556890893207263,
+   "KCNQ_delta_soma_surface": 0.025273868463426174,
+   "KCNQ_delta_process_surface": 0.009709911518843583
+  },
+  "arms": {
+   "channel_on": {
+    "bracket_pA": [
+     12.695312,
+     12.70996
+    ],
+    "threshold_pA": 12.702636,
+    "half_width_pA": 0.007324000000000552,
+    "probes": [
+     {
+      "current_pA": 10.0,
+      "fired": false
+     },
+     {
+      "current_pA": 25.0,
+      "fired": true
+     },
+     {
+      "current_pA": 17.5,
+      "fired": true
+     },
+     {
+      "current_pA": 13.75,
+      "fired": true
+     },
+     {
+      "current_pA": 11.875,
+      "fired": false
+     },
+     {
+      "current_pA": 12.8125,
+      "fired": true
+     },
+     {
+      "current_pA": 12.34375,
+      "fired": false
+     },
+     {
+      "current_pA": 12.578125,
+      "fired": false
+     },
+     {
+      "current_pA": 12.695312,
+      "fired": false
+     },
+     {
+      "current_pA": 12.753906,
+      "fired": true
+     },
+     {
+      "current_pA": 12.724609,
+      "fired": true
+     },
+     {
+      "current_pA": 12.70996,
+      "fired": true
+     }
+    ],
+    "confirmation": {
+     "current_pA": 12.70996,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4197197742760181e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   },
+   "kv7_current_off": {
+    "bracket_pA": [
+     7.355312,
+     7.365312
+    ],
+    "threshold_pA": 7.360312,
+    "half_width_pA": 0.0050000000000003375,
+    "probes": [
+     {
+      "current_pA": 12.695312,
+      "fired": true
+     },
+     {
+      "current_pA": 12.655312,
+      "fired": true
+     },
+     {
+      "current_pA": 12.575312,
+      "fired": true
+     },
+     {
+      "current_pA": 12.415312,
+      "fired": true
+     },
+     {
+      "current_pA": 12.095312,
+      "fired": true
+     },
+     {
+      "current_pA": 11.455312,
+      "fired": true
+     },
+     {
+      "current_pA": 10.175312,
+      "fired": true
+     },
+     {
+      "current_pA": 7.615312,
+      "fired": true
+     },
+     {
+      "current_pA": 2.495312,
+      "fired": false
+     },
+     {
+      "current_pA": 5.055312,
+      "fired": false
+     },
+     {
+      "current_pA": 6.335312,
+      "fired": false
+     },
+     {
+      "current_pA": 6.975312,
+      "fired": false
+     },
+     {
+      "current_pA": 7.295312,
+      "fired": false
+     },
+     {
+      "current_pA": 7.455312,
+      "fired": true
+     },
+     {
+      "current_pA": 7.375312,
+      "fired": true
+     },
+     {
+      "current_pA": 7.335312,
+      "fired": false
+     },
+     {
+      "current_pA": 7.355312,
+      "fired": false
+     },
+     {
+      "current_pA": 7.365312,
+      "fired": true
+     }
+    ],
+    "confirmation": {
+     "current_pA": 7.365312,
+     "spikes": 1,
+     "native_checks_max_abs": 1.4198943972587585e-05,
+     "native_checks_above_5e_5": 0,
+     "branched_balance_validation": "pass"
+    }
+   }
+  },
+  "checks": {
+   "runs": 34,
+   "runs_with_native_checks": 16,
+   "native_checks_max_abs": 1.4203833416104317e-05,
+   "runs_above_5e_5": []
+  }
+ }
+]

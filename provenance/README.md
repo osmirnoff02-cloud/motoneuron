@@ -1,36 +1,28 @@
-Codex, 2026-11-30. [0.8.0 runtime source mapping](six_topic_runtime.json), [evidence](six_topic_evidence.json), [AST/path adaptations](six_topic_portability.json), [clean validation](six_topic_validation.json).
-
 # Provenance
 
-The [package manifest](package_manifest.json) lists the current files and checksums. The [0.5.0 path map](public_path_map.json), [0.4.0 path map](publication_path_map.json), and [0.4.0 merge record](parallel_release_merge.json) preserve paths and checksums from their respective releases.
+[Home](../README.md)
 
-[codex] 2026-11-13. [Home](../README.md).
+## Current package
 
-- [source_manifest.json](source_manifest.json)
+- [package_manifest.json](package_manifest.json) — every file of the repository except itself, with byte size and SHA-256; `verify_package.py` fails on any mismatch.
+- [release_0.10.0_sources.json](release_0.10.0_sources.json) — origin of every file of 0.10.0: unchanged from the 0.9.0 release (with its 0.9.0 path), or new or changed in 0.10.0, with the SHA-256 of the origin and of the published file.
+- [../rest/host_extension.json](../rest/host_extension.json) and [../rest/engine_changes.json](../rest/engine_changes.json) — the four edits of the engine host file, their hashes, and the configuration entries that change with them.
+- [../rest/source_provenance.json](../rest/source_provenance.json) — origin of the engine files in the research project (paths `rest_runtime/…` of 0.9.0 are now `engine/…`).
+- [nct_analyzers.json](nct_analyzers.json) — origin of the nuclear-transport readers in `tools/nct_analyzers`.
 
-<!-- publication-file-index_codex -->
+## Historical records
 
-## Files
+These files describe earlier releases and are kept unchanged; paths `data/<component>/…` in them refer to components that are now in `engine/data/<component>/…` or available at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0).
 
-- [license_adoption.json](license_adoption.json)
-
-- [source_manifest.json](source_manifest.json)
-- [validation.json](validation.json)
+- [source_manifest.json](source_manifest.json), [validation.json](validation.json), [source_recheck.json](source_recheck.json), [static_checks.json](static_checks.json) — the earlier tested export.
+- [public_path_map.json](public_path_map.json) (0.5.0), [publication_path_map.json](publication_path_map.json) and [parallel_release_merge.json](parallel_release_merge.json) (0.4.0), [data_requests_validation.json](data_requests_validation.json) (0.4.0).
+- Provenance records of stages 0.3–0.8 (acid, phase, redox, waveform, six-topic) are at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0/provenance).
 
 ## License history
 
 - [Original project mission](MISSION.md)
 - [Publication record and release checklist](PUBLICATION_CHECKLIST.md)
-
 - [license_transition_0.2.0.json](license_transition_0.2.0.json) — adoption of the research and commercial-use terms. Its license hash identifies the original 0.2.0 license file.
 - [license_notice_2026-11-15.json](license_notice_2026-11-15.json) — removal of the named copyright notice from the current license file after 0.7.0, with hashes before and after.
 - [AGPL-3.0-0.1.2.txt](AGPL-3.0-0.1.2.txt) — unchanged historical license.
-- `license_adoption.json` records the earlier 0.1.1 adoption event, not the current license or current rightsholder information.
-- `validation.json` records the older tested snapshot and its historical documentation metadata; consult the transition record for current licensing.
-
-
-## Current 0.3.0 evidence
-
-[Current package hashes](package_manifest.json), [acid release provenance](acid_release.json), [independent package tests](acid_validation.json). `source_manifest.json` and `validation.json` are retained historical records of the earlier export; their source hashes are not the current acid runtime manifest.
-
-[codex] 2026-11-14: [Filename mapping](publication_path_map.json) · [0.4.0 validation](data_requests_validation.json).
+- [license_adoption.json](license_adoption.json) — the earlier 0.1.1 adoption event, not the current license or current rightsholder information.

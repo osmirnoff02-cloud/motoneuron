@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-09",
+ "experiment": "stmn2",
+ "platform": "Windows 10, pinned Python 3.12 environment of requirements-lock.txt, one core; another model run shared the computer",
+ "package": {
+  "engine": "0.10.0 engine with five host edits",
+  "host_file_sha256": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912",
+  "rest_model_sha256": "864601cfbfd57a3a80af9d32f70f4ef4f029143590faabbd49151c0c85004b47",
+  "run_experiment_sha256": "82f7211433c6df6594ca2cd4229db3e5f26c279f932af44665fafc0dcabc82fb",
+  "note": "test build of the package made by the same build step from the same source files as this copy, outside the research project; driver byte-identical to run_experiment.py of this folder"
+ },
+ "commands": [
+  "python -I -B -X utf8 experiments/tdp43-stmn2-recovery/run_experiment.py . experiments/tdp43-kcnq2-threshold/start/checkpoint_rest_2528h.json experiments/tdp43-kcnq2-threshold/start/final_rhs_rest_2528h.npz WORK g2_release 2 -27.3966 11.7788 1 rule:0 rule:0.75 control:24 loss:24:48:0.75 loss:24:192 return:24:192:216",
+  "python -I -B -X utf8 experiments/tdp43-stmn2-recovery/extract_reference.py WORK/g2_release NEW_REFERENCE",
+  "python -I -B -X utf8 experiments/tdp43-stmn2-recovery/check_reproduction.py experiments/tdp43-stmn2-recovery/reference NEW_REFERENCE reproduction_new.json"
+ ],
+ "stages": [
+  {
+   "stage": "ctl-h00000-h00001",
+   "status": "completed",
+   "wall_seconds": 104.4,
+   "accepted_steps": 886,
+   "native_checks_max_abs": 1.4200224541127682e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00001-h00024",
+   "status": "completed",
+   "wall_seconds": 88.6,
+   "accepted_steps": 200,
+   "native_checks_max_abs": 1.4199817087501287e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "lossh00024-h00024-h00048",
+   "status": "completed",
+   "wall_seconds": 107.8,
+   "accepted_steps": 417,
+   "native_checks_max_abs": 1.4199875295162201e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "lossh00024-h00048-h00072",
+   "status": "completed",
+   "wall_seconds": 454.1,
+   "accepted_steps": 393,
+   "native_checks_max_abs": 1.4200457371771336e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "lossh00024-h00072-h00096",
+   "status": "completed",
+   "wall_seconds": 489.2,
+   "accepted_steps": 378,
+   "native_checks_max_abs": 1.4200981240719557e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "lossh00024-h00096-h00120",
+   "status": "completed",
+   "wall_seconds": 478.7,
+   "accepted_steps": 428,
+   "native_checks_max_abs": 1.420103944838047e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "lossh00024-h00120-h00144",
+   "status": "completed",
+   "wall_seconds": 376.7,
+   "accepted_steps": 345,
+   "native_checks_max_abs": 1.4200573787093163e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "lossh00024-h00144-h00168",
+   "status": "completed",
+   "wall_seconds": 255.4,
+   "accepted_steps": 399,
+   "native_checks_max_abs": 1.4200631994754076e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "lossh00024-h00168-h00192",
+   "status": "completed",
+   "wall_seconds": 233.7,
+   "accepted_steps": 354,
+   "native_checks_max_abs": 1.4199758879840374e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "lossp75h00024-h00024-h00048",
+   "status": "completed",
+   "wall_seconds": 171.4,
+   "accepted_steps": 508,
+   "native_checks_max_abs": 1.4199409633874893e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "returnh00024h00192-h00192-h00216",
+   "status": "completed",
+   "wall_seconds": 175.7,
+   "accepted_steps": 606,
+   "native_checks_max_abs": 1.4202785678207874e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "rule-off-0",
+   "status": "dry",
+   "wall_seconds": 115.0,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "rule-off-0p75",
+   "status": "dry",
+   "wall_seconds": 4.3,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "rule-on-0",
+   "status": "dry",
+   "wall_seconds": 3.9,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "rule-on-0p75",
+   "status": "dry",
+   "wall_seconds": 4.0,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  }
+ ],
+ "compute_seconds": 3063,
+ "stage_comparison": {
+  "against": "the stage of the same name in the archived reference runs (release 0.9.0 with the earlier drivers)",
+  "fields": "state and right-hand side at the start; trace (times and states); accepted steps (times and solver values); checkpoint state and time; native checks; record (status, spike times, accepted steps, rule calls, largest native check, branched-transport balance)",
+  "stages": 15,
+  "items": 290,
+  "identical": true,
+  "different": [],
+  "not_compared": [
+   [
+    "rule-off-0",
+    {
+     "reason": "rule off in both stages",
+     "values": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "rule-off-0p75",
+    {
+     "reason": "rule off in both stages",
+     "values": {
+      "protocol.tdp_loss.scale": [
+       0.0,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "ctl-h00000-h00001",
+    {
+     "reason": "rule off in both stages",
+     "values": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "ctl-h00001-h00024",
+    {
+     "reason": "rule off in both stages",
+     "values": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ],
+   [
+    "returnh00024h00192-h00192-h00216",
+    {
+     "reason": "rule off in both stages",
+     "values": {
+      "protocol.tdp_loss.scale": [
+       0.5,
+       null
+      ]
+     }
+    }
+   ]
+  ],
+  "not_compared_note": "settings of a rule that is off in both stages: the drivers of the reference runs wrote the last value set by an earlier command, the 0.10.0 drivers write null (loss scale) or 1 (leak factor); nothing is computed with a rule that is off"
+ },
+ "comparison": {
+  "history_limit": 3e-05,
+  "variants": {
+   "g2_release": {
+    "history": {
+     "ctl": {
+      "compared": true,
+      "common_hours": [
+       0,
+       24
+      ],
+      "hours": 25,
+      "columns": 30,
+      "largest_scaled_difference": 0.0,
+      "at": {
+       "column": null,
+       "hour": null
+      },
+      "bitwise_equal": true,
+      "passed": true
+     },
+     "lossh00024": {
+      "compared": true,
+      "common_hours": [
+       24,
+       192
+      ],
+      "hours": 169,
+      "columns": 30,
+      "largest_scaled_difference": 0.0,
+      "at": {
+       "column": null,
+       "hour": null
+      },
+      "bitwise_equal": true,
+      "passed": true
+     },
+     "lossp75h00024": {
+      "compared": true,
+      "common_hours": [
+       24,
+       48
+      ],
+      "hours": 25,
+      "columns": 30,
+      "largest_scaled_difference": 0.0,
+      "at": {
+       "column": null,
+       "hour": null
+      },
+      "bitwise_equal": true,
+      "passed": true
+     },
+     "returnh00024h00192": {
+      "compared": true,
+      "common_hours": [
+       192,
+       216
+      ],
+      "hours": 25,
+      "columns": 30,
+      "largest_scaled_difference": 0.0,
+      "at": {
+       "column": null,
+       "hour": null
+      },
+      "bitwise_equal": true,
+      "passed": true
+     }
+    },
+    "blocks": [
+     {
+      "folder": "ctl-h00000-h00001",
+      "native_checks_max_abs": 1.4200224541127682e-05,
+      "passed": true
+     },
+     {
+      "folder": "ctl-h00001-h00024",
+      "native_checks_max_abs": 1.4199817087501287e-05,
+      "passed": true
+     },
+     {
+      "folder": "lossh00024-h00024-h00048",
+      "native_checks_max_abs": 1.4199875295162201e-05,
+      "passed": true
+     },
+     {
+      "folder": "lossh00024-h00048-h00072",
+      "native_checks_max_abs": 1.4200457371771336e-05,
+      "passed": true
+     },
+     {
+      "folder": "lossh00024-h00072-h00096",
+      "native_checks_max_abs": 1.4200981240719557e-05,
+      "passed": true
+     },
+     {
+      "folder": "lossh00024-h00096-h00120",
+      "native_checks_max_abs": 1.420103944838047e-05,
+      "passed": true
+     },
+     {
+      "folder": "lossh00024-h00120-h00144",
+      "native_checks_max_abs": 1.4200573787093163e-05,
+      "passed": true
+     },
+     {
+      "folder": "lossh00024-h00144-h00168",
+      "native_checks_max_abs": 1.4200631994754076e-05,
+      "passed": true
+     },
+     {
+      "folder": "lossh00024-h00168-h00192",
+      "native_checks_max_abs": 1.4199758879840374e-05,
+      "passed": true
+     },
+     {
+      "folder": "lossp75h00024-h00024-h00048",
+      "native_checks_max_abs": 1.4199409633874893e-05,
+      "passed": true
+     },
+     {
+      "folder": "returnh00024h00192-h00192-h00216",
+      "native_checks_max_abs": 1.4202785678207874e-05,
+      "passed": true
+     }
+    ],
+    "start_check": {
+     "lossh00024": {
+      "parent": "ctl",
+      "hour": 24,
+      "compared": true,
+      "first_hour": 24,
+      "bitwise_equal": true,
+      "max_abs_difference": 0.0,
+      "passed": true
+     },
+     "lossp75h00024": {
+      "parent": "ctl",
+      "hour": 24,
+      "compared": true,
+      "first_hour": 24,
+      "bitwise_equal": true,
+      "max_abs_difference": 0.0,
+      "passed": true
+     },
+     "returnh00024h00192": {
+      "parent": "lossh00024",
+      "hour": 192,
+      "compared": true,
+      "first_hour": 192,
+      "bitwise_equal": true,
+      "max_abs_difference": 0.0,
+      "passed": true
+     }
+    },
+    "rule_checks": {
+     "rule-on-0": {
+      "compared": true,
+      "changed_columns": [],
+      "passed": true
+     },
+     "rule-on-0p75": {
+      "compared": true,
+      "changed_columns": [
+       "TARDBP_precursor_RNA"
+      ],
+      "passed": true
+     }
+    }
+   }
+  },
+  "values_compared": 7320,
+  "passed": true
+ }
+}

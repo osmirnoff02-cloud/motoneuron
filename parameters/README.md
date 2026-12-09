@@ -11,7 +11,7 @@ The inventory is not a complete certificate of calibration: implicit constants m
 [English invitation and all 43 groups](../DATA_REQUESTS.md) · [Catalogue of 1,044 records](data_requests.json). This wider snapshot includes unbundled research branches and protocol/optimization entries. It supplements, rather than replaces, the released-runtime inventory.
 
 
-[Current waveform stage](../docs/WAVEFORM_STAGE_0.5.0.md).
+[Current waveform stage](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.9.0/docs/WAVEFORM_STAGE_0.5.0.md).
 
 
 0.6.0 supplement: [seven effective-gate search bounds and active factors](phase_ranges.json). These supplement the historical inventory; they are not human calibration.

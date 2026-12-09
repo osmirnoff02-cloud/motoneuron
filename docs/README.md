@@ -1,27 +1,16 @@
 # Documentation
 
-[codex] 2026-11-13. [Home](../README.md).
+[Home](../README.md)
 
-- [ASSUMPTIONS.md](ASSUMPTIONS.md)
-- [DATA.md](DATA.md)
-- [LICENSE_SCOPE.md](LICENSE_SCOPE.md)
-- [MODEL.md](MODEL.md)
-- [RUNNING.md](RUNNING.md)
-- [Reference experiments and historical studies](../experiments/README.md)
-- [SCOPE.md](SCOPE.md)
+- [RUNNING.md](RUNNING.md) — entry points, the experiment interface, outputs and interpretation
+- [RELEASE_0.10.0.md](RELEASE_0.10.0.md) — what changed in 0.10.0, checks and limits
+- [VALIDATION.md](VALIDATION.md) — numerical checks of this release
+- [MODEL.md](MODEL.md) — model and equations
+- [ASSUMPTIONS.md](ASSUMPTIONS.md) — assumptions and their status
+- [DATA.md](DATA.md) — data sources
+- [SCOPE.md](SCOPE.md) — scope of the model
+- [LICENSE_SCOPE.md](LICENSE_SCOPE.md) — what the license covers
+- [DATA_REQUESTS_RELEASE.md](DATA_REQUESTS_RELEASE.md) — data requests and the 0.4.0 filename migration
+- [RELEASE_0.9.0.md](RELEASE_0.9.0.md) — the executable resting-state release (historical)
 
-<!-- publication-file-index_codex -->
-
-## Files
-
-- [ASSUMPTIONS.md](ASSUMPTIONS.md)
-- [DATA.md](DATA.md)
-- [MODEL.md](MODEL.md)
-- [RUNNING.md](RUNNING.md)
-- [SCOPE.md](SCOPE.md)
-- [VALIDATION.md](VALIDATION.md)
-
-[codex] 2026-11-14: [Data requests and filename migration 0.4.0](DATA_REQUESTS_RELEASE.md).
-
-
-[Current waveform stage](../docs/WAVEFORM_STAGE_0.5.0.md).
+Stage notes of 0.3.0–0.8.0 and the 0.8.0 running guide are available at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0/docs).

@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-09",
+ "experiment": "tdp43-nuclear-leak",
+ "package": "Motoneuron 0.10.0 (draft)",
+ "reference_runs": "release 0.9.0 with the earlier drivers (reference_driver of run_experiment.py)",
+ "research_reports": [
+  {
+   "path": "research/2026-12-08-tdp43-nuclear-leak-results_claude.md",
+   "sha256": "56e644feddc0b5bcaf897eea11d73e8c5d192ab9f15ee7a32532e3a3f389e9c6"
+  },
+  {
+   "path": "research/2026-12-08-clean-rest-runner_claude.md",
+   "sha256": "89d51e28b7c1a0fdc1aba4eec69689fe57b7cf93d901e0e3e634c3ca4e9a20df"
+  }
+ ],
+ "research_analysis": {
+  "script": "data/2026-12-08-tdp43-nuclear-leak_claude/analyze_leak_claude.py",
+  "script_sha256": "304074d3a4db340ef5af9a026735b7698e107e6b68535d231d4657d967c5b724",
+  "output": "data/2026-12-08-tdp43-nuclear-leak_claude/leak_20261208T180851_claude.json",
+  "output_sha256": "330b88c3f09d585fb15ae68c398eb3fe6ed759639cd8c86fc91e1063e10d414c",
+  "check": "every number present in both summaries is equal (2014 numbers)"
+ },
+ "start_state": "start/ of experiments/tdp43-kcnq2-threshold (rest point of the release build)",
+ "archive_lists": [
+  {
+   "path": "data/2026-12-08-tdp-kcnq2-publication_claude/collect_rest_20261209T095420_claude.csv",
+   "sha256": "267c5e6d7cae03e0fc093fc6d1d0eea52d33c7d51af85f86332b57cf731a5f2f"
+  },
+  {
+   "path": "data/2026-12-08-tdp43-nuclear-leak_claude/collect_20261208T180601_claude.csv",
+   "sha256": "e339847c36e462ba3155a48a31315ae46c48be5e68e498858501648ba3e235f0"
+  }
+ ],
+ "note": "Source paths are relative to the research project, which is not public. Public file names carry no author suffix; this file keeps the correspondence.",
+ "files": [
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/public_experiments__tdp43-nuclear-leak__README_claude.md",
+   "source_sha256": "1457932b50d36a8dcc3505da5b0c7de6ba96f9ff0fef0a15a761cbbf14da7a4c",
+   "public": "README.md",
+   "public_sha256": "cd5f956890816d75240d067798c0f252f54b1d0c9c05ffcd8cf6dd67273b26d6",
+   "relation": "adapted",
+   "note": "English record written from the research reports listed in research_reports; placeholders filled by the replacements listed here",
+   "replacements": [
+    [
+     "@@REPRODUCTION@@",
+     "A partial fresh run with this package (the short check below) reproduced the reference: the leak checks of the right-hand side agree for factors 1, 3 and 10, the leak ×10 samples from 24 to 48 h are identical to the reference, the control from 0 to 24 h is identical to the reference of [Experiment 03](../tdp43-stmn2-recovery/README.md), and all 9 stages are identical bit for bit to the stages of the reference runs (right-hand sides, trajectories, accepted steps, checkpoints, native checks, leak calls). Record labels differ only where a rule is off: the drivers of the reference runs wrote the last value set by an earlier command there, or no leak fields at all. Record: [reproduction.json](reproduction.json)."
+    ],
+    [
+     "@@SHORT_TIME@@",
+     "about 10 minutes"
+    ]
+   ]
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/run_exp04_r2_claude.py",
+   "source_sha256": "b38c359b7d4a727b2b10f6e59f64f90328a746cda7bf0448551c8823c29b8937",
+   "public": "run_experiment.py",
+   "public_sha256": "b38c359b7d4a727b2b10f6e59f64f90328a746cda7bf0448551c8823c29b8937",
+   "relation": "same bytes",
+   "note": "driver of Experiment 04: the Experiment 03 driver of this package with the commands of the research driver of the leak experiment, applied through the engine keyword nuclear_transport_adjustment; built by make_exp04_driver_r2_claude.py (make_exp04_driver_claude.py with the r2 parent)",
+   "reference_driver": {
+    "source": "data/2026-12-08-tdp43-nuclear-leak_claude/leak_rest_r2_claude.py",
+    "transforms": [
+     {
+      "path": "data/2026-12-08-tdp43-nuclear-leak_claude/make_leak_driver_claude.py",
+      "sha256": "d50e9a3f06962d6a2f75efea9bba84fa467e7a1f426cc3edab2a0e1e2154a97f"
+     },
+     {
+      "path": "data/2026-12-08-tdp43-nuclear-leak_claude/make_leak_driver_r2_claude.py",
+      "sha256": "0991e9db71159f82b72e2a039246d6a86346116abb9d969d3dc80aab947cf48a"
+     }
+    ],
+    "note": "driver of the leak runs, on release 0.9.0; the leak was applied by replacing the finish function of the nuclear-transport module at run time",
+    "source_sha256": "afd80e4b83797e36d38a02718f5c5d792cdcc13f55c6184091c14c7a439898f2"
+   }
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/analyze_exp04_claude.py",
+   "source_sha256": "c30323c62d00b1cb2d966f84f6bf7b2e1c8afeb1d31fb11373e340b32ddee663",
+   "public": "analyze.py",
+   "public_sha256": "c30323c62d00b1cb2d966f84f6bf7b2e1c8afeb1d31fb11373e340b32ddee663",
+   "relation": "same bytes",
+   "note": "port of analyze_leak_claude.py to the compact references, with the TARDBP mRNA of the leak report added"
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/extract_branches_claude.py",
+   "source_sha256": "246d8fae8ddee84bfaca59a3493179b74d30484eff0d50e3b98c8a5b94a2651c",
+   "public": "extract_reference.py",
+   "public_sha256": "246d8fae8ddee84bfaca59a3493179b74d30484eff0d50e3b98c8a5b94a2651c",
+   "relation": "same bytes",
+   "note": "compact records; the same file in Experiments 03 and 04"
+  },
+  {
+   "source": "data/2026-12-08-rest-start-clean-runner_claude/check_branches_claude.py",
+   "source_sha256": "57835255f4893007640704f35e9531a1aaa67a815acebf20d995d3081ab6d19f",
+   "public": "check_reproduction.py",
+   "public_sha256": "57835255f4893007640704f35e9531a1aaa67a815acebf20d995d3081ab6d19f",
+   "relation": "same bytes",
+   "note": "comparison with the reference; the same file in Experiments 03 and 04"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-tdp43-leak-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/columns.json",
+   "public_sha256": "6d3325d9f66ac45c63506cff668d6b6bd56b543fc09df4ab6ec1acce4aa406a2",
+   "relation": "generated",
+   "transform": "extract_reference.py --write leakx3h00024,leakx10h00024"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-tdp43-leak-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/blocks.csv",
+   "public_sha256": "8fb8f3b92bf5007238098612b04aa8b284f226d2b25b1a79ad07d386b3c4296e",
+   "relation": "generated",
+   "transform": "extract_reference.py --write leakx3h00024,leakx10h00024"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-tdp43-leak-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/history_leakx10h00024.csv",
+   "public_sha256": "797c1c709672b9909d15999542a8d84e6a40588fe92229499d2d9d686fb97daf",
+   "relation": "generated",
+   "transform": "extract_reference.py --write leakx3h00024,leakx10h00024"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-tdp43-leak-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/history_leakx3h00024.csv",
+   "public_sha256": "7665df4db554f9328623d8c88516db8292bdfb190f6cfc5dce27099726083714",
+   "relation": "generated",
+   "transform": "extract_reference.py --write leakx3h00024,leakx10h00024"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-tdp43-leak-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/rule_checks.json",
+   "public_sha256": "d8098339aaebe2fe499c8a2f286780a7e3a3c784cee11205f36b1467efdd9ab5",
+   "relation": "generated",
+   "transform": "extract_reference.py --write leakx3h00024,leakx10h00024"
+  },
+  {
+   "source": "tmp/runtime-tdp-kcnq-rest2528_claude/g2_release + tmp/runtime-tdp43-leak-rest2528_claude/g2_release (block records of the reference runs; lists with SHA-256 of every file are named in archive_lists)",
+   "public": "reference/g2_release/start_check.json",
+   "public_sha256": "73a098b189b7bde0d8306329f43f4d2f07737a69c3525e39aad1ec0d88b45db7",
+   "relation": "generated",
+   "transform": "extract_reference.py --write leakx3h00024,leakx10h00024"
+  },
+  {
+   "source": "fresh partial run with this package (engine, rest_model.py and driver byte-identical) outside the research project",
+   "public": "reproduction.json",
+   "public_sha256": "c59b52112ff65abc6e8c73fe125a30f5fd47c446fc637ad405a33be26f131ee3",
+   "relation": "generated",
+   "transform": "check_reproduction.py"
+  },
+  {
+   "source": "reference/ and ../tdp43-stmn2-recovery/reference/",
+   "public": "results/courses.csv",
+   "public_sha256": "e74ac15016bc53469da1243ce149028fcd1b95c3c17e2baeb5d37192bcddd74e",
+   "relation": "generated",
+   "transform": "analyze.py"
+  },
+  {
+   "source": "reference/ and ../tdp43-stmn2-recovery/reference/",
+   "public": "results/figure.png",
+   "public_sha256": "21492110a9243182f37e95c1949ddaf3b9063d364120c99bdc761d3d98cfa8f2",
+   "relation": "generated",
+   "transform": "analyze.py"
+  },
+  {
+   "source": "reference/ and ../tdp43-stmn2-recovery/reference/",
+   "public": "results/summary.json",
+   "public_sha256": "0284d71418ca3c3f4a5120eecfa19fabc2ce1b0705eed325851c7e710d6c780b",
+   "relation": "generated",
+   "transform": "analyze.py"
+  },
+  {
+   "source": "reference/ and ../tdp43-stmn2-recovery/reference/",
+   "public": "results/tables.md",
+   "public_sha256": "52fb6be97318dda3b1bd849caf748d8eff3fa6f24c3e85bf4deb0dc37a59592f",
+   "relation": "generated",
+   "transform": "analyze.py"
+  }
+ ]
+}

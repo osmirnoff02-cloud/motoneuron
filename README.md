@@ -6,13 +6,13 @@ Motoneuron is a mechanistic computational model in Python developed in the conte
 
 Our goal is to investigate how a defined molecular disturbance—such as reduced protein function, altered RNA processing, or limited resource supply—can disrupt cellular function, and which interventions could restore function or compensate for the disturbance. A further goal is to connect these model-based interventions to experimental compound databases and prioritize molecules for laboratory testing.
 
-**Status:** research prototype. Release **0.9.0** adds the executable REST-FIX-005 resting-state experiment, prepared checkpoints and complete preparation protocol. The 0.8.0 R3.2 + S1 engine and earlier 0.7.0 scenarios remain available separately. Whole-model calibration against matched human motor-neuron data remains open. Automated compound selection is a planned capability, not a feature of this release.
+**Status:** research prototype. Release **0.10.0** contains one engine, the REST-FIX-005 resting configuration, with an explicit experiment interface (`rest_model.py`) and runner (`run_rest.py`). It adds Experiments 02–04 on the role of TDP-43, which start from a resting state supplied in the package. The earlier 0.8.0 engine, its experiments and the records of stages 0.3–0.8 are no longer included; they remain available at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0). Whole-model calibration against matched human motor-neuron data remains open. Automated compound selection is a planned capability, not a feature of this release.
 
-[Model and equations](docs/MODEL.md) · [Runnable experiments](experiments/README.md) · [Experimental data requests](DATA_REQUESTS.md)
+[Model and equations](docs/MODEL.md) · [Run the model](docs/RUNNING.md) · [Experiments](experiments/README.md) · [Release notes](docs/RELEASE_0.10.0.md) · [Experimental data requests](DATA_REQUESTS.md)
 
-## Resting-state milestone — December 2026
+## Resting state
 
-**Resting-state criteria have now passed in the REST-FIX-005 working configuration.** The original 867 physical-state checks passed at model hour 1352; the last two glucose pools passed by hour **1520**, including three consecutive daily windows and the combined 72-hour window. Mitochondrial capacity ended near **98.4%** of its model reference in all three compartments.
+**Resting-state criteria have passed in the REST-FIX-005 configuration.** The original 867 physical-state checks passed at model hour 1352; the last two glucose pools passed by hour **1520**, including three consecutive daily windows and the combined 72-hour window. Mitochondrial capacity ended near **98.4%** of its model reference in all three compartments.
 
 ![Resting-state checks, capacity and glucose trends in REST-FIX-005](results/rest-plateau/rest_plateau.png)
 
@@ -22,24 +22,7 @@ The top panel counts failures among the original 867 states; the middle shows mi
 
 From the same resting state, a one-hour oxidant-input change of **±5%** was compared with continued unperturbed rest. The figure shows the remaining capacity difference from the matched control as a percentage of its peak. Points are saved assessments, with lines joining them; the shaded band is at least 90% recovery. The complete criteria were confirmed for both signs at **26 model days** after removal (dotted line). This result is specific to that perturbation; other loads need separate checks.
 
-**Version scope:** these results come from the later **REST-FIX-005** research configuration: Yellen energy settings, Fornasiero turnover, somatic amino-acid exchange **600 s**, amino-acid recovery yield **0.900**. Release **0.9.0** includes the frozen executable, checkpoints at **1448 h and 1520 h**, commands to recalculate rest and matched oxidative perturbations, and the full preparation history from hour 0. [Run the experiment](rest/README.md) · [Results and figures](results/rest-plateau/README.md) · [Release checks and limitations](docs/RELEASE_0.9.0.md).
-
-<details>
-<summary>Earlier load and fuel results — historical R3 configuration</summary>
-
-### Load, recovery and fuel availability — historical R3 results
-
-![Load and recovery in R3 with transport v2.5](results/six-topic/load_recovery.png)
-
-**Load and recovery.** Six one-hour AMPA loads are compared with one six-hour load from the same 300 s prepared state (R3, transport v2.5; Burley/Ziller WT20_2 K4 conditional geometry). Soma ATP falls during pulses and partly recovers between them. Soma mitochondrial capacity declines under both schedules to about **73% of its reference after 72 h**. The 95% minimum and 98% endpoint are **project criteria**, not measured healthy-human curves, and both criteria are missed. [Repeated-load samples](results/six-topic/load72.csv) · [Continuous-load samples](results/six-topic/continuous72.csv).
-
-![Mobile ATP, ADP and AMP under full and limited fuel supply](results/six-topic/fuel_adenylates.png)
-
-**Fuel availability.** At 21 h 1 min, ATP accounts for **95.28%** of the mobile adenylate pool under full supply; with carbon supply ×0.25 and hexokinase activity ×0.5, **99.56% is AMP**. Each arm has its own 300 s preparation. Total ATP+ADP+AMP is conserved while usable ATP becomes scarce. Full supply is a **control mode of the same R3 model**, not an experimental healthy neuron. [Full-supply samples](results/six-topic/adenylates_full.csv) · [Limited-supply samples](results/six-topic/adenylates_limited.csv).
-
-These figures use signed **R3** histories. The combined **R3.2 + S1** revision has separate short-run acceptance; the long curves must not be attributed to it. A measured healthy human motor-neuron trajectory for these protocols is not yet available. [Release evidence and limits](docs/RELEASE_0.8.0.md) · [28 deferred research tasks](docs/DEFERRED_0.8.0.md).
-
-</details>
+**Configuration:** Yellen energy settings, Fornasiero turnover, somatic amino-acid exchange **600 s**, amino-acid recovery yield **0.900**, 4,727 states. Checkpoints at **1448 h** and **1520 h** and the full preparation protocol from hour 0 are included. [Run the resting-state experiments](rest/README.md) · [Results and figures](results/rest-plateau/README.md).
 
 ## Research workflow
 
@@ -51,13 +34,13 @@ Our goal is to investigate how a defined disturbance develops into motor-neuron 
 4. **Connect the mechanism to candidate molecules:** use experimental compound data to identify relevant targets and directions of action.
 5. **Evaluate candidates and prioritize experiments:** translate supported concentration–effect relationships into model perturbations, examine uncertainty, and select hypotheses for laboratory testing.
 
-The current model supports constructing perturbation and correction experiments for selected implemented mechanisms. Each experiment still needs an explicit protocol, compatible configuration, matched control, and numerical checks; a general protein-knockout or rescue interface is not provided. Connecting compound databases to model parameters and automating candidate evaluation remain development goals.
+The model supports perturbation and correction experiments for selected implemented mechanisms. `rest_model.py` provides the building blocks: build settings (amino-acid exchange, oxidant input, Kv7 conductance and gate, a constant somatic current), solver hooks, a rule on the derivative for production changes, checkpoint transfer between builds, and state access by unique column names. Each experiment still needs an explicit protocol, a matched control and numerical checks; a general protein-knockout or rescue interface is not provided.
 
 ## Model architecture
 
 **The electrical core is a compartmental model using Hodgkin–Huxley-type equations.** It couples membrane activity to ion handling, energy supply, and selected molecular processes. Some electrical parameters are constrained by published iPSC motor-neuron recordings; this does not establish calibration of the complete model.
 
-The current six-topic configuration adds transport of selected chemical pools across four regions of the neuronal process. This spatial transport layer is distinct from the electrical compartment model: local channel distributions and organelle chemistry are not yet fully resolved throughout the process.
+The configuration adds transport of selected chemical pools across four regions of the neuronal process. This spatial transport layer is distinct from the electrical compartment model: local channel distributions and organelle chemistry are not yet fully resolved throughout the process.
 
 | Layer | Represented processes |
 | --- | --- |
@@ -69,9 +52,7 @@ The current six-topic configuration adds transport of selected chemical pools ac
 | TDP-43, RNA and protein maintenance | Selected TDP-43-dependent RNA-processing relationships, including STMN2 and KCNQ2 branches; RNA/protein production and turnover, ribosome processes, and local translation |
 | Lysosomal and endolysosomal processes | A lysosomal chemical core and an endolysosomal population/cargo module with optional early aggregate coupling |
 
-Implemented connections share resources and track material flows: pumps consume ATP, translation uses amino acids and energy, and changes in functional channel availability can affect electrical responses. Some connections remain incomplete. For example, endolysosomal population number and volume do not yet determine lysosomal pump activity and pH in the coupled model. Geometry, reaction detail, and enabled branches depend on the chosen configuration.
-
-Earlier antioxidant scenarios remain available separately. Measurements, transferred values, effective relationships, and scenario assumptions are documented with their respective limitations in the model and release notes.
+Implemented connections share resources and track material flows: pumps consume ATP, translation uses amino acids and energy, and changes in functional channel availability can affect electrical responses. Some connections remain incomplete. For example, endolysosomal population number and volume do not yet determine lysosomal pump activity and pH in the coupled model.
 
 ## Perturbations and possible correction
 
@@ -81,28 +62,9 @@ We distinguish **loss of function**, **loss of production**, and **increased rem
 
 Correction is evaluated against a matched model control through several outcomes: electrical responses, ion recovery, energy availability, molecular maintenance, and stability over the specified interval. Improvement in one outcome is insufficient to claim overall recovery. The control is not automatically a healthy human reference, and a simulated correction remains a hypothesis requiring experimental testing.
 
-For future compound screening, each compound-to-model link will need experimental support for its target, direction of action, concentration–effect relationship, assay context, and uncertainty. Binding affinity alone is insufficient to specify a cellular response. The intended result is a set of mechanistically justified candidates for experimental evaluation.
-
-## Current and retained configurations
-
-| Configuration | Scope |
-| --- | --- |
-| **0.9.0: REST-FIX-005** | 4,727-state resting configuration; AA exchange 600 s and recovery yield 0.900; prepared checkpoints and rest/pulse/preparation scenarios. Use [run_rest.py](rest/README.md). |
-| Retained 0.8.0: R3.2 + S1 | 4,727 states; spatial transport, energy and mitochondrial modules, nuclear transport, and lysosomal/endolysosomal coupling. Use `run_model.py`. |
-| Retained from 0.7.0: C08 / Burley | 4,425 states; earlier reference configuration for integration, checkpoint continuation, and current-clamp experiments. Use `run_demo.py`. |
-| Retained from 0.7.0: C08 / Burley with redox supply | 4,503 states; earlier opt-in antioxidant/resource configuration, including amino-acid, GSH and NADPH supply. Use the documented redox options of `run_demo.py`. |
-
-These earlier configurations remain in the current repository; they are distinct scenarios, not interchangeable settings of the new interface. C08 is a parameter-search candidate. State counts include bookkeeping counters and do not measure biological completeness.
-
-The historical 72-hour load and fuel figures above belong to **R3 with transport v2.5**. The combined **R3.2 + S1** revision has its own short-run acceptance and clean-install checks, including a 120-second comparison. The historical long curves do not establish long-run validation of the combined revision. Whole-model human calibration remains open.
-
-See the [REST-FIX-005 instructions](rest/README.md) and [0.9.0 release notes](docs/RELEASE_0.9.0.md). For the retained 0.8.0 engine, see the [run instructions](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/SIX_TOPIC_RUNNING.md), [release evidence and limitations](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/docs/RELEASE_0.8.0.md), and [model catalog](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.8.0/models/README.md).
-
 ## Quick start
 
-Use Python **3.12** and the pinned dependencies. Simulations run locally; the export validation was performed on Windows.
-
-Clone the repository:
+Use Python **3.12** and the pinned dependencies. Simulations run locally.
 
 ```bash
 git clone https://github.com/osmirnoff02-cloud/motoneuron.git
@@ -123,43 +85,35 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-From the repository root, install the dependencies and check the REST-FIX-005 checkpoint:
+From the repository root, install the dependencies, verify the package and run the one-hour pulse check:
 
 ```bash
 python -m pip install -r requirements-lock.txt
 python -I -B -X utf8 verify_package.py
-python -B run_rest.py smoke --case control --smoke-seconds 120 --output outputs/rest-smoke
+python -I -B -X utf8 run_rest.py smoke --smoke-seconds 3600 --output outputs/pulse-smoke
+python -I -B -X utf8 tests/check_smoke.py outputs/pulse-smoke
 ```
 
-This advances the full 4,727-state model for 120 s from the supplied 1520 h checkpoint, then checks a further 120 s restart, with genuine Numba JIT. Compilation may take several minutes. Use a new output directory for every run. [Full 72 h rest, signed oxidative perturbations and complete preparation commands](rest/README.md). The retained 0.8.0 engine has [separate instructions](docs/SIX_TOPIC_RUNNING.md).
+The smoke run advances the full 4,727-state model from the supplied 1520 h checkpoint through a one-hour ±5% oxidant pulse and 120 s after its removal, in three branches, with genuine Numba JIT. Compilation and model construction take several minutes. `tests/check_smoke.py` compares the result with the release reference. Use a new output directory for every run. [All commands, runtimes and outputs](docs/RUNNING.md).
 
-## Run an experiment
+## Experiments
 
-**Experiment 01: [Early calcium, calpain and TDP-43 response](experiments/calcium-tdp-early-response/README.md).** A four-arm, two-minute perturbation study with matched controls, tighter-tolerance repeats, scripts, model time series and three figures.
+- **Resting state** — [rest/README.md](rest/README.md): recalculate the accepted 72-hour rest window, a matched ±5% oxidant pulse with 28 days of recovery, or the complete 0–1520 h preparation.
+- **Experiment 02: [Reduced TDP-43 production, KCNQ2 mis-splicing and the firing threshold](experiments/tdp43-kcnq2-threshold/README.md).** Halved TDP-43 production for four weeks with a matched control, at two scenario Kv7 conductances, followed by threshold searches with the Kv7 current on and off. It starts from the rest point of the release build at 2528 model hours, supplied in the package.
+- **Experiment 03: [STMN2 under reduced TDP-43 production, and its return](experiments/tdp43-stmn2-recovery/README.md).** TDP-43 production at ×0.5 and ×0.25 for four weeks, and ×0.5 for one week followed by full production; STMN2 RNA, STMN2 protein in the cell body and the axon, and the regrowth support index of the model.
+- **Experiment 04: [TDP-43 leaves the nucleus through the pore](experiments/tdp43-nuclear-leak/README.md).** The passive pore permeability for TDP-43 alone ×3 and ×10 for four weeks with production unchanged; nuclear, cytoplasmic and total TDP-43, its synthesis, STMN2 and KCNQ2, compared with Experiment 03.
 
-The retained 0.7.0 [experiment index](experiments/README.md) supplies complete commands, initial conditions, expected results, and reproduction status for:
-
-- the default smoke and checkpoint-restart check;
-- a Burley 25 pA current step;
-- the 4,503-state redox smoke and restart check.
-
-It also distinguishes runnable long protocols from historical studies that require checkpoints outside the public checkout. Dated scripts under `data` are not all standalone applications; use `run_rest.py` for REST-FIX-005, `run_model.py` for 0.8.0 and `run_demo.py` for the retained legacy scenarios.
-
-The 0.8.0 interface saves the full state trajectory, initial right-hand side, schema, checkpoint, numerical summary, compiled-kernel signatures and execution hashes. The legacy `run_demo.py` also produces figures and selected time series; its `--full-trace` option is specific to that entry point. Report the version or commit, configuration, initial state, intervention, and solver settings when comparing results.
-
-Long AMPA protocols use average receptor-opening schedules. Separate electrical probes after a load do not mean that every action potential was simulated continuously throughout the preceding hours or days.
-
-[Extended protocols and outputs](docs/RUNNING.md) · [Validation record](docs/VALIDATION.md) · [Bundled results](results/README.md)
+Experiment 01 (early calcium, calpain and TDP-43 response) ran on the 0.8.0 engine and remains at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0/experiments/calcium-tdp-early-response).
 
 ## Evidence and limitations
 
-- **Implementation, numerical verification, and experimental validation are distinct.** Historical spike-count targets are regression references, not new independent human measurements.
+- **Implementation, numerical verification, and experimental validation are distinct.** The checks of this release establish numerical reproducibility, not biological validity.
 - **Human calibration is incomplete.** Parameters combine measurements, fits, transfers from other systems, and explicit assumptions. Not all protein functions, metabolic pathways, cell interactions, or neuromuscular functions are represented.
-- **Rest has passed for a defined working configuration.** REST-FIX-005 meets the reported finite-window criteria and recovers from the specified small oxidative perturbation. This does not establish an exact equilibrium, a calibrated healthy human reference, or stability under every load. Earlier redox configurations retain their documented GSH drift; use matched controls and the correct version.
+- **Rest has passed for a defined working configuration.** REST-FIX-005 meets the reported finite-window criteria and recovers from the specified small oxidative perturbation. This does not establish an exact equilibrium, a calibrated healthy human reference, or stability under every load.
 - **Conclusions depend on the represented mechanisms and parameter uncertainty.** An absent effect in the model does not establish that a protein is biologically unimportant.
 - **The model supports hypothesis testing.** It does not yet establish the cause of ALS in an individual or predict the clinical efficacy or safety of an intervention.
 
-[Model assumptions](docs/ASSUMPTIONS.md) · [Redox scenario and limitations](docs/REDOX_STAGE_0.7.0.md)
+[Model assumptions](docs/ASSUMPTIONS.md) · [Validation record](docs/VALIDATION.md)
 
 ## Contribute or cite
 
@@ -173,18 +127,17 @@ When citing Motoneuron, identify the version and, where relevant, the commit and
 
 | Path | Contents |
 | --- | --- |
-| [models](models) | Supported configurations, parameter sources, and evaluations |
-| [experiments](experiments) | Protocols, commands, reference checks, and reproduction status |
-| [run_rest.py](run_rest.py) | REST-FIX-005 rest, perturbation and complete preparation entry point |
-| [rest/README.md](rest/README.md) | Checkpoints, configuration, commands, criteria and expected runtime |
-| [run_model.py](run_model.py) | Retained six-topic 0.8.0 simulation entry point |
-| [motoneuron](motoneuron) / [runtime/data](runtime/data) | Public interface and signed six-topic runtime inputs |
-| [run_demo.py](run_demo.py) | Retained 0.7.0 simulation entry point |
-| [data/neuron-model](data/neuron-model) | Integrated interface and state layout |
-| [data](data) | Dated components and source-linked inputs |
+| [run_rest.py](run_rest.py) | Resting-state experiments: inspect, smoke, rest, recovery, prepare |
+| [rest_model.py](rest_model.py) | Experiment interface: build settings, solver hooks, checkpoint transfer, named states |
+| [engine](engine) | The REST-FIX-005 engine: dated model components and inputs (the `rest_runtime` of 0.9.0 with explicit extension points) |
+| [rest](rest) | Checkpoints, protocols, configuration, criteria and verification of the resting state |
+| [experiments](experiments) | Experiments 02–04 and the experiment index |
+| [results](results) | Resting-state results and figures |
+| [tests](tests) | Numerical checks of outputs against release references |
+| [tools/nct_analyzers](tools/nct_analyzers) | Readers for nuclear-transport analyses (no model import) |
 | [parameters](parameters) | Parameter inventories, ranges, and scenario settings |
-| [docs](docs) | Model documentation, assumptions, and validation |
-| [provenance](provenance) | Source records, checksums, and release verification |
+| [docs](docs) | Model documentation, assumptions, running guide and validation |
+| [provenance](provenance) | Package manifest, source records and license history |
 | [CHANGELOG.md](CHANGELOG.md) | Release history |
 
 ## Mission

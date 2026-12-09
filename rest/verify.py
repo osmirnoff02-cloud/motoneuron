@@ -1,9 +1,18 @@
-"""Recalculate the accepted rest/recovery criteria from newly integrated trajectories."""
+"""Recalculate the accepted rest/recovery criteria from newly integrated trajectories.
+
+[claude] 2026-12-08: adapted from release 0.9.0 for the single engine folder engine/; glucose readouts addressed by
+column name.  The criteria themselves (criteria.py) are unchanged."""
 from pathlib import Path
 import argparse,json,hashlib,sys,csv
 import numpy as np
 from . import criteria as c
-ROOT=Path(__file__).resolve().parents[1];RUNTIME=ROOT/'rest_runtime'
+ROOT=Path(__file__).resolve().parents[1];RUNTIME=ROOT/'engine'
+GLUCOSE=tuple(f'carbon_{s}_{q}glucose_uM' for q in ('external_','') for s in ('soma','process','terminal'))
+def glucose(blocks):
+    cols=[str(x) for x in blocks[0]['columns']]
+    found=[[i for i,x in enumerate(cols) if x==n] for n in GLUCOSE]
+    assert all(len(f)==1 for f in found),'glucose columns must be unique'
+    return [f[0] for f in found]
 def read(p):return json.loads(Path(p).read_bytes())
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def match(control,branch):
@@ -49,12 +58,12 @@ def plot(blocks,out):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
-    t,x,cap=joined(blocks);h=t/3600
+    t,x,cap=joined(blocks);h=t/3600;g=glucose(blocks)
     fig,axs=plt.subplots(3,1,figsize=(10,9),sharex=True,constrained_layout=True)
     for j,side in enumerate(('soma','process','terminal')):
         axs[0].plot(h,cap[:,j]*100,label=side)
-        axs[1].plot(h,x[:,4507+j],label=side)
-        axs[2].plot(h,x[:,4510+j],label=side)
+        axs[1].plot(h,x[:,g[j]],label=side)
+        axs[2].plot(h,x[:,g[3+j]],label=side)
     axs[0].set_ylabel('Mitochondrial capacity (% reference)');axs[0].axhline(95,color='gray',ls='--',label='Project minimum')
     axs[1].set_ylabel('External glucose (µM)');axs[2].set_ylabel('Intracellular glucose (µM)');axs[2].set_xlabel('Model time (h)')
     for ax in axs:ax.legend();ax.grid(alpha=.2)
@@ -62,15 +71,15 @@ def plot(blocks,out):
     fig.savefig(out/'readouts.png',dpi=150);plt.close(fig)
     with (out/'readouts.csv').open('w',newline='',encoding='utf8') as f:
         w=csv.writer(f);w.writerow(['time_h',*[f'capacity_{s}' for s in ('soma','process','terminal')],*[f'external_glucose_{s}_uM' for s in ('soma','process','terminal')],*[f'glucose_{s}_uM' for s in ('soma','process','terminal')]])
-        w.writerows(np.column_stack((h,cap,x[:,4507:4513])))
+        w.writerows(np.column_stack((h,cap,x[:,g])))
 
 def assess_rest(out):
     blocks=[load_block(out/f'hours-{h}-{h+24}') for h in range(1448,1520,24)];joined(blocks)
     args=context(blocks[0]);daily=[c.window([b],*args) for b in blocks];pooled=c.window(blocks,*args)
     readouts=[]
     for selection in [[b] for b in blocks]+[blocks]:
-        t,x,cap=joined(selection);values=np.column_stack((cap,x[:,4507:4513]));m=c.metrics(t,values)
-        names=[f'capacity_{s}' for s in ('soma','process','terminal')]+[str(blocks[0]['columns'][i]) for i in range(4507,4513)]
+        t,x,cap=joined(selection);values=np.column_stack((cap,x[:,glucose(blocks)]));m=c.metrics(t,values)
+        names=[f'capacity_{s}' for s in ('soma','process','terminal')]+list(GLUCOSE)
         readouts.append(dict(hours=(t[[0,-1]]/3600).tolist(),observables=[dict(name=n,mean=float(m['mean'][i]),start=float(m['start'][i]),end=float(m['end'][i]),trend_pct_day=float(m['trend'][i]),span_pct=float(m['span'][i])) for i,n in enumerate(names)]))
     reference=np.asarray(read(ROOT/'rest/checkpoint_1520h.json')['state']);actual=blocks[-1]['state'][-1]
     endpoint_error=float(max(np.max(abs(actual-reference)/(1+abs(reference))),np.max(abs(actual-reference)/(1+abs(actual)))))

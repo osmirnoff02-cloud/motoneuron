@@ -1,0 +1,42 @@
+{
+ "branches": {
+  "lossh00024": {
+   "parent": "ctl",
+   "hour": 24,
+   "compared": true,
+   "first_hour": 24,
+   "bitwise_equal": true,
+   "max_abs_difference": 0.0
+  },
+  "lossp75h00024": {
+   "parent": "ctl",
+   "hour": 24,
+   "compared": true,
+   "first_hour": 24,
+   "bitwise_equal": true,
+   "max_abs_difference": 0.0
+  },
+  "returnh00024h00192": {
+   "parent": "lossh00024",
+   "hour": 192,
+   "compared": true,
+   "first_hour": 192,
+   "bitwise_equal": true,
+   "max_abs_difference": 0.0
+  }
+ },
+ "copied_parent_blocks": [
+  {
+   "branch": "ctl",
+   "folder": "ctl-h00001-h00024",
+   "copy_in_argument": 2,
+   "read_from_argument": 1
+  },
+  {
+   "branch": "lossh00024",
+   "folder": "lossh00024-h00168-h00192",
+   "copy_in_argument": 2,
+   "read_from_argument": 1
+  }
+ ]
+}

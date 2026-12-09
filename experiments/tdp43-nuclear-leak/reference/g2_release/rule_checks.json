@@ -1,0 +1,95 @@
+{
+ "leakrule-on-1": {
+  "factor": 1.0,
+  "native_passive_TDP_permeability_s_inv": 1e-05,
+  "allowed_columns": [
+   "nuclear_intact_TDP_fraction",
+   "nct_TDP_c_uM_cyt_equiv",
+   "nct_TDP_n_uM_cyt_equiv",
+   "nct_passive_TDP_in_uM_cyt_equiv",
+   "nct_passive_TDP_out_uM_cyt_equiv"
+  ],
+  "changed_columns": [],
+  "bitwise_equal": true,
+  "passive_in": [
+   1.9940913689473082e-06,
+   1.9940913689473082e-06
+  ],
+  "passive_out": [
+   2.7510914185820766e-05,
+   2.7510914185820766e-05
+  ],
+  "net_passive_inward": -2.5516822816873458e-05,
+  "expected_nuclear_shift": -0.0,
+  "nuclear_shift": 0.0,
+  "cytoplasmic_shift": 0.0,
+  "leak_calls": 1,
+  "check": "leak_rule_check"
+ },
+ "leakrule-on-10": {
+  "factor": 10.0,
+  "native_passive_TDP_permeability_s_inv": 1e-05,
+  "allowed_columns": [
+   "nuclear_intact_TDP_fraction",
+   "nct_TDP_c_uM_cyt_equiv",
+   "nct_TDP_n_uM_cyt_equiv",
+   "nct_passive_TDP_in_uM_cyt_equiv",
+   "nct_passive_TDP_out_uM_cyt_equiv"
+  ],
+  "changed_columns": [
+   "nuclear_intact_TDP_fraction",
+   "nct_TDP_c_uM_cyt_equiv",
+   "nct_TDP_n_uM_cyt_equiv",
+   "nct_passive_TDP_in_uM_cyt_equiv",
+   "nct_passive_TDP_out_uM_cyt_equiv"
+  ],
+  "bitwise_equal": false,
+  "passive_in": [
+   1.9940913689473082e-06,
+   1.9940913689473082e-05
+  ],
+  "passive_out": [
+   2.7510914185820766e-05,
+   0.00027510914185820763
+  ],
+  "net_passive_inward": -2.5516822816873458e-05,
+  "expected_nuclear_shift": -0.0002296514053518611,
+  "nuclear_shift": -0.0002296514053518611,
+  "cytoplasmic_shift": 0.0002296514053518611,
+  "leak_calls": 1,
+  "check": "leak_rule_check"
+ },
+ "leakrule-on-3": {
+  "factor": 3.0,
+  "native_passive_TDP_permeability_s_inv": 1e-05,
+  "allowed_columns": [
+   "nuclear_intact_TDP_fraction",
+   "nct_TDP_c_uM_cyt_equiv",
+   "nct_TDP_n_uM_cyt_equiv",
+   "nct_passive_TDP_in_uM_cyt_equiv",
+   "nct_passive_TDP_out_uM_cyt_equiv"
+  ],
+  "changed_columns": [
+   "nuclear_intact_TDP_fraction",
+   "nct_TDP_c_uM_cyt_equiv",
+   "nct_TDP_n_uM_cyt_equiv",
+   "nct_passive_TDP_in_uM_cyt_equiv",
+   "nct_passive_TDP_out_uM_cyt_equiv"
+  ],
+  "bitwise_equal": false,
+  "passive_in": [
+   1.9940913689473082e-06,
+   5.982274106841925e-06
+  ],
+  "passive_out": [
+   2.7510914185820766e-05,
+   8.25327425574623e-05
+  ],
+  "net_passive_inward": -2.5516822816873458e-05,
+  "expected_nuclear_shift": -5.1033645633746916e-05,
+  "nuclear_shift": -5.1033645633746916e-05,
+  "cytoplasmic_shift": 5.1033645633746916e-05,
+  "leak_calls": 1,
+  "check": "leak_rule_check"
+ }
+}

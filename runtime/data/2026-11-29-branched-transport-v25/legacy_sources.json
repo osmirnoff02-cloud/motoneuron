@@ -1,9 +1,0 @@
-{
-  "data/2026-10-26-connected-spatial-neuron/connected_parameters.py::membrane_rhs": "bf9a5023eef8efda9fbf772ca31816fe55e00b7f48a57235f58dd45ed992cd19",
-  "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::connected_rhs_kernel": "fcf87b12a09ed90db32429562aa6ab0eeabec2df9ea3ad5875fc6c938e188086",
-  "data/2026-10-26-nak-energy-neuron/ion_parameters.py::ion_extension": "fab8ace90356dec1dd5ae40b58766512430985aae7c5864041fb5161fc54cd95",
-  "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron/assign/ca_diffusion": "afac77ccfbdbf1c3501258ecda4e4f76568651a9ff2773b8eb08a4ff1a07e7f3",
-  "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron/assign/aden_diffusion": "ffa465e36a90da246a931b6508a54bf3b7dcbc09e486d0af3ee70dedd141fe15",
-  "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron/assign/ctx": "722d407a265dbc12fffa513484e2c1e028673f10d332e925399aea8a55a299e7",
-  "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron": "cce86bb8f12019072a0218ca38e885651cbdf71e67fe5a967e14d44fcb4a199b"
-}

@@ -1,0 +1,770 @@
+{
+ "date": "2026-12-09",
+ "experiment": "kcnq2",
+ "platform": "Windows 10, pinned Python 3.12 environment of requirements-lock.txt, one core; another model run shared the computer",
+ "package": {
+  "engine": "0.10.0 engine with four host edits (earlier draft of this copy, without nuclear_transport_adjustment)",
+  "host_file_sha256": "b5742e497cfbca70567e0d0cf867afffb9ff135363c7909fa0c64f99401b050d",
+  "rest_model_sha256": "61dfefc0aef76524c6ae42622e541f98388ba37ebc3544fbf19c2803140ed198",
+  "run_experiment_sha256": "db2784ce89a04f6f0d79c41efa637c82942fb79c5ef2939008c282e6638bac56",
+  "note": "earlier draft copy of this package outside the research project; run_experiment.py, extract_reference.py, check_reproduction.py and start/ byte-identical to this folder"
+ },
+ "commands": [
+  "python -I -B -X utf8 experiments/tdp43-kcnq2-threshold/run_experiment.py . experiments/tdp43-kcnq2-threshold/start/checkpoint_rest_2528h.json experiments/tdp43-kcnq2-threshold/start/final_rhs_rest_2528h.npz WORK g2_release 2 -27.3966 11.7788 1 check control:48 loss:24:48 probe:ctl:24",
+  "python -I -B -X utf8 experiments/tdp43-kcnq2-threshold/extract_reference.py WORK NEW_REFERENCE",
+  "python -I -B -X utf8 experiments/tdp43-kcnq2-threshold/check_reproduction.py experiments/tdp43-kcnq2-threshold/reference NEW_REFERENCE reproduction_new.json"
+ ],
+ "stages": [
+  {
+   "stage": "check",
+   "status": "dry",
+   "wall_seconds": 121.7,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "check-loss",
+   "status": "dry",
+   "wall_seconds": 5.2,
+   "accepted_steps": 0,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "check-loss60",
+   "status": "completed",
+   "wall_seconds": 45.8,
+   "accepted_steps": 401,
+   "native_checks_max_abs": 1.4201155863702297e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00000-h00001",
+   "status": "completed",
+   "wall_seconds": 117.5,
+   "accepted_steps": 886,
+   "native_checks_max_abs": 1.4200224541127682e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00001-h00024",
+   "status": "completed",
+   "wall_seconds": 99.5,
+   "accepted_steps": 200,
+   "native_checks_max_abs": 1.4199817087501287e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-confirm-block-9p327109",
+   "status": "completed",
+   "wall_seconds": 283.4,
+   "accepted_steps": 1075,
+   "native_checks_max_abs": 1.4202494639903307e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-confirm-control-11p801758",
+   "status": "completed",
+   "wall_seconds": 381.5,
+   "accepted_steps": 1119,
+   "native_checks_max_abs": 1.4203833416104317e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-h00048",
+   "status": "completed",
+   "wall_seconds": 188.4,
+   "accepted_steps": 206,
+   "native_checks_max_abs": 1.4199933502823114e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-pre300-block",
+   "status": "completed",
+   "wall_seconds": 58.9,
+   "accepted_steps": 699,
+   "native_checks_max_abs": 1.4200282748788595e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-pre300-control",
+   "status": "completed",
+   "wall_seconds": 51.8,
+   "accepted_steps": 332,
+   "native_checks_max_abs": 1.4199933502823114e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-probe-block-10p547109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 77.7,
+   "accepted_steps": 497,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-11p187109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 97.0,
+   "accepted_steps": 489,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-11p507109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 81.6,
+   "accepted_steps": 490,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-11p667109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 80.1,
+   "accepted_steps": 486,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-11p747109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 82.4,
+   "accepted_steps": 486,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-11p787109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 88.1,
+   "accepted_steps": 486,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-9p267109",
+   "status": "completed",
+   "wall_seconds": 69.3,
+   "accepted_steps": 483,
+   "native_checks_max_abs": 1.419970067217946e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-probe-block-9p307109",
+   "status": "completed",
+   "wall_seconds": 83.5,
+   "accepted_steps": 571,
+   "native_checks_max_abs": 1.4203251339495182e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-probe-block-9p327109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 78.4,
+   "accepted_steps": 537,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-9p347109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 92.0,
+   "accepted_steps": 527,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-9p427109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 76.5,
+   "accepted_steps": 518,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-9p587109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 87.8,
+   "accepted_steps": 513,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-block-9p907109",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 81.4,
+   "accepted_steps": 507,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-control-10",
+   "status": "completed",
+   "wall_seconds": 34.8,
+   "accepted_steps": 419,
+   "native_checks_max_abs": 1.4199991710484028e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-probe-control-10p9375",
+   "status": "completed",
+   "wall_seconds": 58.4,
+   "accepted_steps": 453,
+   "native_checks_max_abs": 1.4202261809259653e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-probe-control-11p40625",
+   "status": "completed",
+   "wall_seconds": 85.2,
+   "accepted_steps": 466,
+   "native_checks_max_abs": 1.420237822458148e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-probe-control-11p640625",
+   "status": "completed",
+   "wall_seconds": 93.1,
+   "accepted_steps": 467,
+   "native_checks_max_abs": 1.4200806617736816e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-probe-control-11p757812",
+   "status": "completed",
+   "wall_seconds": 105.4,
+   "accepted_steps": 514,
+   "native_checks_max_abs": 1.4199642464518547e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-probe-control-11p787109",
+   "status": "completed",
+   "wall_seconds": 115.3,
+   "accepted_steps": 596,
+   "native_checks_max_abs": 1.4201155863702297e-05,
+   "branched_balance_validation": "pass"
+  },
+  {
+   "stage": "ctl-h00024-probe-control-11p801758",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 105.9,
+   "accepted_steps": 548,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-control-11p816406",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 135.2,
+   "accepted_steps": 539,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-control-11p875",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 111.0,
+   "accepted_steps": 528,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-control-13p75",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 78.6,
+   "accepted_steps": 489,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-control-17p5",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 82.2,
+   "accepted_steps": 473,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "ctl-h00024-probe-control-25",
+   "status": "stopped_at_first_soma_crossing",
+   "wall_seconds": 74.8,
+   "accepted_steps": 456,
+   "native_checks_max_abs": null,
+   "branched_balance_validation": null
+  },
+  {
+   "stage": "lossh00024-h00024-h00048",
+   "status": "completed",
+   "wall_seconds": 119.4,
+   "accepted_steps": 417,
+   "native_checks_max_abs": 1.4199875295162201e-05,
+   "branched_balance_validation": "pass"
+  }
+ ],
+ "compute_seconds": 3629,
+ "stage_comparison": {
+  "against": "the stage of the same name in the archived reference runs (release 0.9.0 with the earlier drivers)",
+  "fields": "state and right-hand side at the start; trace (times and states); accepted steps (times and solver values); checkpoint state and time; native checks; record (status, spike times, accepted steps, rule calls, largest native check, branched-transport balance)",
+  "stages": 36,
+  "items": 481,
+  "identical": true,
+  "different": []
+ },
+ "note": "Main run: the short check of the README on an earlier draft engine with four host edits. five_edit_engine: the build check, the control to 24 h and the threshold search at 24 h repeated with the five-edit engine of this package. The branch blocks 24-192 h with the five-edit engine are reproduced bit for bit in the check of Experiment 03 (experiments/tdp43-stmn2-recovery/reproduction.json).",
+ "five_edit_engine": {
+  "date": "2026-12-09",
+  "experiment": "kcnq2",
+  "platform": "Windows 10, pinned Python 3.12 environment of requirements-lock.txt, one core; another model run shared the computer",
+  "package": {
+   "engine": "0.10.0 engine with five host edits",
+   "host_file_sha256": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912",
+   "rest_model_sha256": "864601cfbfd57a3a80af9d32f70f4ef4f029143590faabbd49151c0c85004b47",
+   "run_experiment_sha256": "db2784ce89a04f6f0d79c41efa637c82942fb79c5ef2939008c282e6638bac56",
+   "note": "test build of the package made by the same build step from the same source files as this copy, outside the research project; driver byte-identical to run_experiment.py of this folder"
+  },
+  "commands": [
+   "python -I -B -X utf8 experiments/tdp43-kcnq2-threshold/run_experiment.py . experiments/tdp43-kcnq2-threshold/start/checkpoint_rest_2528h.json experiments/tdp43-kcnq2-threshold/start/final_rhs_rest_2528h.npz WORK g2_release 2 -27.3966 11.7788 1 check control:24 probe:ctl:24"
+  ],
+  "stages": [
+   {
+    "stage": "check",
+    "status": "dry",
+    "wall_seconds": 133.7,
+    "accepted_steps": 0,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "check-loss",
+    "status": "dry",
+    "wall_seconds": 4.0,
+    "accepted_steps": 0,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "check-loss60",
+    "status": "completed",
+    "wall_seconds": 42.6,
+    "accepted_steps": 401,
+    "native_checks_max_abs": 1.4201155863702297e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00000-h00001",
+    "status": "completed",
+    "wall_seconds": 118.1,
+    "accepted_steps": 886,
+    "native_checks_max_abs": 1.4200224541127682e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00001-h00024",
+    "status": "completed",
+    "wall_seconds": 108.5,
+    "accepted_steps": 200,
+    "native_checks_max_abs": 1.4199817087501287e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-confirm-block-9p327109",
+    "status": "completed",
+    "wall_seconds": 256.8,
+    "accepted_steps": 1075,
+    "native_checks_max_abs": 1.4202494639903307e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-confirm-control-11p801758",
+    "status": "completed",
+    "wall_seconds": 444.6,
+    "accepted_steps": 1119,
+    "native_checks_max_abs": 1.4203833416104317e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-pre300-block",
+    "status": "completed",
+    "wall_seconds": 63.5,
+    "accepted_steps": 699,
+    "native_checks_max_abs": 1.4200282748788595e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-pre300-control",
+    "status": "completed",
+    "wall_seconds": 53.2,
+    "accepted_steps": 332,
+    "native_checks_max_abs": 1.4199933502823114e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-probe-block-10p547109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 142.2,
+    "accepted_steps": 497,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-11p187109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 177.7,
+    "accepted_steps": 489,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-11p507109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 152.9,
+    "accepted_steps": 490,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-11p667109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 150.4,
+    "accepted_steps": 486,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-11p747109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 147.8,
+    "accepted_steps": 486,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-11p787109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 146.8,
+    "accepted_steps": 486,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-9p267109",
+    "status": "completed",
+    "wall_seconds": 118.4,
+    "accepted_steps": 483,
+    "native_checks_max_abs": 1.419970067217946e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-probe-block-9p307109",
+    "status": "completed",
+    "wall_seconds": 76.3,
+    "accepted_steps": 571,
+    "native_checks_max_abs": 1.4203251339495182e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-probe-block-9p327109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 72.0,
+    "accepted_steps": 537,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-9p347109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 75.8,
+    "accepted_steps": 527,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-9p427109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 92.4,
+    "accepted_steps": 518,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-9p587109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 140.6,
+    "accepted_steps": 513,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-block-9p907109",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 141.2,
+    "accepted_steps": 507,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-control-10",
+    "status": "completed",
+    "wall_seconds": 35.8,
+    "accepted_steps": 419,
+    "native_checks_max_abs": 1.4199991710484028e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-probe-control-10p9375",
+    "status": "completed",
+    "wall_seconds": 37.2,
+    "accepted_steps": 453,
+    "native_checks_max_abs": 1.4202261809259653e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-probe-control-11p40625",
+    "status": "completed",
+    "wall_seconds": 54.4,
+    "accepted_steps": 466,
+    "native_checks_max_abs": 1.420237822458148e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-probe-control-11p640625",
+    "status": "completed",
+    "wall_seconds": 54.3,
+    "accepted_steps": 467,
+    "native_checks_max_abs": 1.4200806617736816e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-probe-control-11p757812",
+    "status": "completed",
+    "wall_seconds": 59.9,
+    "accepted_steps": 514,
+    "native_checks_max_abs": 1.4199642464518547e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-probe-control-11p787109",
+    "status": "completed",
+    "wall_seconds": 68.0,
+    "accepted_steps": 596,
+    "native_checks_max_abs": 1.4201155863702297e-05,
+    "branched_balance_validation": "pass"
+   },
+   {
+    "stage": "ctl-h00024-probe-control-11p801758",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 67.1,
+    "accepted_steps": 548,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-control-11p816406",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 81.3,
+    "accepted_steps": 539,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-control-11p875",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 78.8,
+    "accepted_steps": 528,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-control-13p75",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 69.4,
+    "accepted_steps": 489,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-control-17p5",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 66.3,
+    "accepted_steps": 473,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   },
+   {
+    "stage": "ctl-h00024-probe-control-25",
+    "status": "stopped_at_first_soma_crossing",
+    "wall_seconds": 60.8,
+    "accepted_steps": 456,
+    "native_checks_max_abs": null,
+    "branched_balance_validation": null
+   }
+  ],
+  "compute_seconds": 3593,
+  "stage_comparison": {
+   "against": "the stage of the same name in the archived reference runs (release 0.9.0 with the earlier drivers)",
+   "fields": "state and right-hand side at the start; trace (times and states); accepted steps (times and solver values); checkpoint state and time; native checks; record (status, spike times, accepted steps, rule calls, largest native check, branched-transport balance)",
+   "stages": 34,
+   "items": 449,
+   "identical": true,
+   "different": [],
+   "not_compared": [],
+   "not_compared_note": "settings of a rule that is off in both stages: the drivers of the reference runs wrote the last value set by an earlier command, the 0.10.0 drivers write null (loss scale) or 1 (leak factor); nothing is computed with a rule that is off"
+  },
+  "comparison": {
+   "history_limit": 3e-05,
+   "threshold_limit_pA": 0.02,
+   "variants": {
+    "g2_release": {
+     "history": {
+      "control": {
+       "common_hours": [
+        0,
+        24
+       ],
+       "hours": 25,
+       "columns": 22,
+       "largest_scaled_difference": 0.0,
+       "at": {
+        "column": null,
+        "hour": null
+       },
+       "largest_relative_difference": 0.0,
+       "passed": true
+      }
+     },
+     "thresholds": [
+      {
+       "branch": "control",
+       "hour": 24,
+       "channel_on": {
+        "new_pA": 11.7944335,
+        "reference_pA": 11.7944335,
+        "difference_pA": 0.0,
+        "spikes": [
+         1,
+         1
+        ]
+       },
+       "kv7_current_off": {
+        "new_pA": 9.317109,
+        "reference_pA": 9.317109,
+        "difference_pA": 0.0,
+        "spikes": [
+         1,
+         1
+        ]
+       },
+       "passed": true
+      }
+     ],
+     "blocks": [
+      {
+       "folder": "ctl-h00000-h00001",
+       "native_checks_max_abs": 1.4200224541127682e-05,
+       "passed": true
+      },
+      {
+       "folder": "ctl-h00001-h00024",
+       "native_checks_max_abs": 1.4199817087501287e-05,
+       "passed": true
+      }
+     ]
+    }
+   },
+   "values_compared": 550,
+   "passed": true
+  }
+ },
+ "comparison": {
+  "history_limit": 3e-05,
+  "threshold_limit_pA": 0.02,
+  "variants": {
+   "g2_release": {
+    "history": {
+     "control": {
+      "common_hours": [
+       0,
+       48
+      ],
+      "hours": 49,
+      "columns": 22,
+      "largest_scaled_difference": 0.0,
+      "at": {
+       "column": null,
+       "hour": null
+      },
+      "largest_relative_difference": 0.0,
+      "passed": true
+     },
+     "loss": {
+      "common_hours": [
+       24,
+       48
+      ],
+      "hours": 25,
+      "columns": 22,
+      "largest_scaled_difference": 0.0,
+      "at": {
+       "column": null,
+       "hour": null
+      },
+      "largest_relative_difference": 0.0,
+      "passed": true
+     }
+    },
+    "thresholds": [
+     {
+      "branch": "control",
+      "hour": 24,
+      "channel_on": {
+       "new_pA": 11.7944335,
+       "reference_pA": 11.7944335,
+       "difference_pA": 0.0,
+       "spikes": [
+        1,
+        1
+       ]
+      },
+      "kv7_current_off": {
+       "new_pA": 9.317109,
+       "reference_pA": 9.317109,
+       "difference_pA": 0.0,
+       "spikes": [
+        1,
+        1
+       ]
+      },
+      "passed": true
+     }
+    ],
+    "blocks": [
+     {
+      "folder": "ctl-h00000-h00001",
+      "native_checks_max_abs": 1.4200224541127682e-05,
+      "passed": true
+     },
+     {
+      "folder": "ctl-h00001-h00024",
+      "native_checks_max_abs": 1.4199817087501287e-05,
+      "passed": true
+     },
+     {
+      "folder": "ctl-h00024-h00048",
+      "native_checks_max_abs": 1.4199933502823114e-05,
+      "passed": true
+     },
+     {
+      "folder": "lossh00024-h00024-h00048",
+      "native_checks_max_abs": 1.4199875295162201e-05,
+      "passed": true
+     }
+    ]
+   }
+  },
+  "values_compared": 1628,
+  "passed": true
+ }
+}

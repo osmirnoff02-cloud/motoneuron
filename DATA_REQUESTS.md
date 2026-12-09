@@ -13,7 +13,7 @@ This document summarizes **43 request groups (U01–U43)** from our unknown-para
 
 ## Measurements relevant to release 0.7.0
 
-Matched time series from human iPSC-derived motor neurons would help evaluate the opt-in redox scenario. If available, include unstimulated controls and measurements before, during, and after a defined stimulation protocol. The modeled GSH pool declines even without stimulation, so the controls can help assess baseline drift separately from the response to stimulation. [Redox scenario and limitations](docs/REDOX_STAGE_0.7.0.md)
+Matched time series from human iPSC-derived motor neurons would help evaluate the opt-in redox scenario. If available, include unstimulated controls and measurements before, during, and after a defined stimulation protocol. The modeled GSH pool declines even without stimulation, so the controls can help assess baseline drift separately from the response to stimulation. [Redox scenario and limitations](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.9.0/docs/REDOX_STAGE_0.7.0.md)
 
 - **Amino-acid supply and GSH turnover.** Track labelled cysteine, glutamate, and glycine uptake and their incorporation into glutathione in pulse-chase experiments to constrain precursor delivery and recycling.
 - **Glutathione pools.** Measure reduced and oxidized glutathione (GSH and GSSG) in the soma and axon or neurites to constrain pool sizes and compartment-specific changes.

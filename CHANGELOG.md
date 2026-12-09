@@ -1,4 +1,18 @@
-# Unreleased
+# 0.10.0 — 2026-12-09
+
+One engine, an explicit experiment interface and Experiments 02–04. [Release notes, checks and limits](docs/RELEASE_0.10.0.md).
+
+- `engine/` is the REST-FIX-005 runtime of 0.9.0 (`rest_runtime/`) with five explicit edits in its host file that add four keyword arguments (`solver_extension`, `derivative_adjustment`, `kcnq_current_off`, `nuclear_transport_adjustment`); without them it runs as in 0.9.0. The host source pin and two configuration entries that record the host file hash are updated as reviewed changes in `rest/engine_changes.json`.
+- New experiment interface `rest_model.py`; `run_rest.py` rewritten on it without run-time substitution of engine functions, solver interception or reading caller frames. The 600 s amino-acid exchange is a build setting instead of a positional overwrite after construction; states are addressed by unique names. Right-hand sides, the one-hour pulse and the 72 h rest are identical bit for bit to 0.9.0.
+- Add Experiment 02 (reduced TDP-43 production, KCNQ2 mis-splicing and the firing threshold) with its driver and start state, the rest point of the release build at 2528 h. Its reference runs were recalculated from that start state; compact reference, results, figures and a reproduction record are in the experiment folder.
+- Add Experiment 03 (STMN2 under reduced TDP-43 production, and its return) and Experiment 04 (TDP-43 leaves the nucleus through the pore), with drivers on the new interface, compact references, results, figures and reproduction records. Experiment 04 uses the new keyword `nuclear_transport_adjustment`, which changes the parameter vector of the nuclear-transport block in the call that computes that block only.
+- Add `tests/check_smoke.py`; the workflow runs the package check and the one-hour pulse on Linux, Windows and macOS.
+- Remove the 0.8.0 six-topic engine (`runtime/`, `data/`, `run_model.py`, `run_demo.py`), code and records that run only through it (`motoneuron/`, `models/`, the 0.7.0/0.8.0 protocols, Experiment 01, their tests, the optional NEURON replay) and the results, stage notes and provenance of stages 0.3–0.8. They remain at the v0.9.0 tag.
+- Move the Apache-2.0 license and notice files of the code adapted from Blue Brain Project/EPFL next to that code in `engine/data/`; the third-party notices point there.
+
+# 0.9.0 — 2026-12-06
+
+Executable REST-FIX-005 resting-state experiment: frozen engine, checkpoints at 1448 h and 1520 h, rest, oxidant-pulse recovery and complete preparation protocols. [Release notes](docs/RELEASE_0.9.0.md). The entries below were listed as unreleased before the tag.
 
 - Publish the REST-FIX-005 resting-state milestone, numerical evidence and two reproducible figures; update README rest status while preserving historical R3/v0.8.0 limits. This is a result publication, not a new executable model release.
 
@@ -8,7 +22,7 @@
 
 # 0.8.0 — 2026-11-30
 
-Six-topic R3.2 + S1 package; conservative ring adenylates, energy/mitochondria, NCT and lysosomal integration. [Evidence, negative results and scope](docs/RELEASE_0.8.0.md).
+Six-topic R3.2 + S1 package; conservative ring adenylates, energy/mitochondria, NCT and lysosomal integration. [Evidence, negative results and scope](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.9.0/docs/RELEASE_0.8.0.md).
 
 ## Earlier main-branch updates included in 0.8.0
 
@@ -16,7 +30,7 @@ These earlier changes are included in 0.8.0 and were not part of the v0.7.0 tag.
 
 - Licence notice: the copyright line naming individuals was removed from `LICENSE.txt` and the Licensors are now defined without names. The terms are otherwise unchanged and earlier releases keep their published text. [Record](provenance/license_notice_2026-11-15.json)
 - The repository is English-only. Parameter registry labels were translated; no numeric value changed.
-- Added [experiment records](experiments/README.md), a [model catalog](models/README.md), a redox smoke reference and a verification workflow that runs both smoke experiments on Linux, macOS and Windows.
+- Added [experiment records](experiments/README.md), a [model catalog](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.9.0/models/README.md), a redox smoke reference and a verification workflow that runs both smoke experiments on Linux, macOS and Windows.
 - `run_demo.py` accepts only declared candidate names such as `C08`; forms such as `C8` or `C-1` are rejected before an output directory is created. `summary.json` gains `checkpoint_used` and the restart tolerances that were applied.
 - `tests/check_output.py` takes `--experiment ID`, compares the initial baseline within a tolerance instead of bitwise, and requires the restart tolerances used by a run to equal the experiment record.
 - Experiment records and model manifests name the runtime state-schema hash `state_schema_sha256` (previously `state_layout_sha256`); it is not the hash of `state_layout_v1.json`. `tests/check_catalog.py` checks that the catalog and the records agree.
@@ -24,15 +38,15 @@ These earlier changes are included in 0.8.0 and were not part of the v0.7.0 tag.
 
 # 0.7.0 — 2026-11-15
 
-Opt-in 4503-state branch: GAP43/ribosomal budgets, lipid and peroxide blocks, shared antioxidant budget, finite amino-acid/GSH recycling and explicit NADPH supply; new `--redox-v15` run option. Out-of-turn snapshot; open items and limits are listed in the [details](docs/REDOX_STAGE_0.7.0.md). Earlier scenarios, license terms and prior AGPL rights unchanged.
+Opt-in 4503-state branch: GAP43/ribosomal budgets, lipid and peroxide blocks, shared antioxidant budget, finite amino-acid/GSH recycling and explicit NADPH supply; new `--redox-v15` run option. Out-of-turn snapshot; open items and limits are listed in the [details](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.9.0/docs/REDOX_STAGE_0.7.0.md). Earlier scenarios, license terms and prior AGPL rights unchanged.
 
 # 0.6.0 — phase-aware recovery
 
-Added full stimulus-offset comparisons, corrected actual-last-spike recovery, and expanded kinetic search with full acceptance. [Details](docs/PHASE_STAGE_0.6.0.md).
+Added full stimulus-offset comparisons, corrected actual-last-spike recovery, and expanded kinetic search with full acceptance. [Details](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.9.0/docs/PHASE_STAGE_0.6.0.md).
 
 # 0.5.0 - 2026-11-14
 
-Optional effective-gate waveform refinement, preserved historical counts and paired long potassium recovery. [Validation and limits](docs/WAVEFORM_STAGE_0.5.0.md). The 0.4.0 data-request work below is retained.
+Optional effective-gate waveform refinement, preserved historical counts and paired long potassium recovery. [Validation and limits](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.9.0/docs/WAVEFORM_STAGE_0.5.0.md). The 0.4.0 data-request work below is retained.
 
 # 0.4.0 — 2026-11-14
 
@@ -44,7 +58,7 @@ Optional effective-gate waveform refinement, preserved historical counts and pai
 
 # 0.3.0 — 2026-11-14
 
-Optional PMCA proton/Na-H exchange closure, full-state restart, historical electrical panel and long conditional recovery results. [Details](docs/ACID_STAGE_0.3.0.md). Existing license and earlier AGPL rights preserved; no human calibration claim.
+Optional PMCA proton/Na-H exchange closure, full-state restart, historical electrical panel and long conditional recovery results. [Details](https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.9.0/docs/ACID_STAGE_0.3.0.md). Existing license and earlier AGPL rights preserved; no human calibration claim.
 
 # 0.2.0 — 2026-11-14
 

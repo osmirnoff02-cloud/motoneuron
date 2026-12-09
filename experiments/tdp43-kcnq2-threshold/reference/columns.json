@@ -1,0 +1,28 @@
+{
+ "time_origin": "hours after the 2528 h start state",
+ "time_origin_s": 9100800.0,
+ "state_index": {
+  "TDP_U": 6,
+  "TDP_P": 7,
+  "STMN2_mRNA": 10,
+  "STMN2_body_proxy": 11,
+  "STMN2_axon_proxy": 12,
+  "effective_TDP_synthesis_capacity": 50,
+  "soma_voltage_mV": 185,
+  "process_voltage_mV": 192,
+  "nuclear_intact_TDP_fraction": 320,
+  "TARDBP_precursor_RNA": 321,
+  "TARDBP_nuclear_mature_RNA": 322,
+  "STMN2_precursor_RNA": 323,
+  "STMN2_nuclear_productive_RNA": 324,
+  "STMN2_cryptic_RNA": 325,
+  "KCNQ_WT_RNA": 342,
+  "KCNQ_delta_RNA": 343,
+  "KCNQ_WT_soma_surface": 346,
+  "KCNQ_WT_process_surface": 348,
+  "KCNQ_delta_soma_surface": 352,
+  "KCNQ_delta_process_surface": 354,
+  "KCNQ_soma_gate": 362,
+  "KCNQ_process_gate": 363
+ }
+}

@@ -1,13 +1,12 @@
 # Verification
 
-The [experiment index](../experiments/README.md) gives the reference simulation and verification commands. Pass `--experiment ID` to require a particular reference. For other configurations, the checker reports its numerical checks and whether it found a matching reference.
+[Home](../README.md) · [Validation record](../docs/VALIDATION.md)
 
-[GitHub Actions](../.github/workflows/verify.yml) runs package integrity, phase unit checks, candidate and checkpoint rejection tests, and both smoke experiments on Linux, Windows, and macOS. The longer Burley 25 pA pulse runs on Linux when a release is published or the workflow is started manually. Start the workflow manually to check the pulse before publishing a release.
+- `python -I -B -X utf8 verify_package.py` — hashes of every file against [provenance/package_manifest.json](../provenance/package_manifest.json), Python syntax, JSON, relative documentation links and a sensitive-pattern screen. Standard library only.
+- `python -I -B -X utf8 tests/check_smoke.py OUTPUT` — checks the output of `run_rest.py smoke --smoke-seconds 3600` against `rest/verification_reference.npz`: start state, right-hand side at the start, state at the end of the pulse and right-hand side after its removal, for every branch present, within `abs(new-reference)/(1+abs(reference)) <= 3e-5`; every block must have passed its native checks.
+- `run_rest.py rest` and `run_rest.py recovery` write their own verdicts (`verdict.json`) with the rest and recovery criteria of `rest/criteria.py`; exit code 2 means a criterion failed.
+- Experiment 02 has a `check` command and [check_reproduction.py](../experiments/tdp43-kcnq2-threshold/check_reproduction.py); Experiments 03 and 04 have rule checks in their drivers and a shared [check_reproduction.py](../experiments/tdp43-stmn2-recovery/check_reproduction.py) (the same file in [Experiment 04](../experiments/tdp43-nuclear-leak/check_reproduction.py)). Each experiment records its partial fresh run in `reproduction.json`.
 
-`python -I -B -X utf8 tests/check_catalog.py` checks that the [model manifests](../models/README.md) and experiment records agree with each other and that every file they name exists. It needs no dependencies and no simulation output.
+The [GitHub Actions workflow](../.github/workflows/verify.yml) runs `verify_package.py` and the one-hour smoke with its check on Linux, Windows and macOS.
 
-The local rejection checks use the completed default smoke output.
-
-```bash
-python -I -B -X utf8 tests/check_rejected_inputs.py outputs/default-smoke
-```
+Never loosen a tolerance or regenerate a reference to make a check pass; a reference changes only when the owner decides that the model changed, with a record of the commit, platform and reason.

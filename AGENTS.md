@@ -1,14 +1,10 @@
-## 0.8.0 interface supplement (Codex, 2026-11-30)
-
-The owner explicitly authorized this six-topic release. For 0.8.0 use `run_model.py` and `motoneuron.interface`; the `run_demo.py` rules below apply to legacy configurations. Read [the six-topic guide](docs/SIX_TOPIC_RUNNING.md) and [release scope](docs/RELEASE_0.8.0.md). The new opt-in runtime is isolated under `runtime/`; do not mix old/new module loaders in one process. The signed 4,727-state configuration includes the carbon/redox and organelle branches described there. State counts do not measure biological completeness.
-
-For this interface validate real JIT/full RHS, the positive-somatic-NDPK smoke and independent restart, and the documented 120 s rest reference. Use `tests/check_six_topic.py`; the legacy output checker is for legacy experiments. The package includes selected immutable reference trajectories from the approved release plan; generated user outputs and caches remain excluded from Git. Reference data must never be regenerated to hide a failure. Preserve the distinct R3 and R3.2 + S1 evidence labels and all 28 deferred rows. No numerical tolerance is relaxed by this supplement.
-
 # Agent instructions
 
 These rules apply to every coding agent working in this repository, including Claude and Codex. Read them before changing anything.
 
 Motoneuron is a published research model of a motor neuron in the context of ALS. Its value depends on three things staying true: results are reproducible byte for byte, historical records are never silently altered, and no text claims more than the evidence supports. Most pitfalls below are ways of breaking one of those.
+
+Since 0.10.0 the repository contains one engine, REST-FIX-005, in `engine/`, driven through `rest_model.py` and `run_rest.py`. The earlier 0.8.0 six-topic engine, the legacy `run_demo.py` configurations and the records of stages 0.3–0.8 are at the v0.9.0 tag; do not restore them into this tree.
 
 ## Before you start
 
@@ -22,8 +18,8 @@ Before editing, read the guides for the area you’re changing. Start with the r
 
 | Area | Read first |
 | --- | --- |
-| Model equations, parameters, or state layout | [Model](docs/MODEL.md), [Assumptions](docs/ASSUMPTIONS.md), and the relevant dated stage note |
-| Runner, protocols, or experiment definitions | [Running guide](docs/RUNNING.md) and [Experiment index](experiments/README.md) |
+| Model equations, parameters, or state layout | [Model](docs/MODEL.md), [Assumptions](docs/ASSUMPTIONS.md) |
+| Runner, experiment interface, or experiment definitions | [Running guide](docs/RUNNING.md), [Resting-state experiments](rest/README.md) and [Experiment index](experiments/README.md) |
 | Package integrity, release records, or archived results | [Provenance](provenance/README.md) and [Validation](docs/VALIDATION.md) |
 
 If a guide, the implementation, and a reference result disagree, identify the discrepancy before relying on any of them for the change.
@@ -31,43 +27,41 @@ If a guide, the implementation, and a reference result disagree, identify the di
 ## Running the model
 
 - Use Python 3.12 and `requirements-lock.txt` only. Do not upgrade, add, or unpin dependencies; numerical references depend on the exact versions.
-- `run_demo.py` is the only supported entry point. Always invoke it as `python -I -B -X utf8 run_demo.py ...` from the repository root.
-- Do not run scripts inside `data/` directly. Many are historical: they expect files that are not in the package, and some write result files next to themselves. The two phase unit tests named in the CI workflow are the exception.
+- Supported entry points: `run_rest.py` and the experiment drivers under `experiments/`. Invoke them as `python -I -B -X utf8 ...` from the repository root.
+- Write experiments against `rest_model.py` (build settings, hooks, `derivative_adjustment`, `kcnq_current_off`, `nuclear_transport_adjustment`, `Engine.port`). Do not replace engine functions at run time, intercept the solver, or read caller frames.
+- Do not run scripts inside `engine/data/` directly. Many are historical: they expect files that are not in the package, and some write result files next to themselves.
 - `--output` must be a directory that does not exist yet, below `outputs/` or outside the repository. Reusing a name fails. Never delete an earlier output to free the name; pick a new one.
 - Know the cost before launching a run:
 
 | Run | Approximate cost |
 | --- | --- |
-| Smoke (20 ms) with restart check | A few minutes, longer on a cold Numba cache |
-| Burley 25 pA pulse | About 11 minutes and several GB of RAM |
-| Redox pulse | 15 to 20 minutes on one core |
-| `rest72`, `load36` | Hours or longer; never start these unless asked |
+| `run_rest.py inspect` | About 2 minutes |
+| `run_rest.py smoke --smoke-seconds 3600`, three branches | About 5 minutes |
+| `run_rest.py rest` (72 h) | About 45 minutes on one core |
+| `run_rest.py recovery`, `prepare`; full Experiments 02–04 | Many hours to days; never start these unless asked |
 
 - Runs are deliberately single-threaded. Do not raise thread limits or parallelise the solver to save time.
-- The 72-hour redox studies cannot be reproduced from this checkout because their prepared checkpoint is not distributed. Do not try to substitute another checkpoint.
 - NEURON is optional and not installed. Never emulate it or fabricate its output.
 
-Exact commands and expected results are in the [experiment index](experiments/README.md) and [running guide](docs/RUNNING.md).
+Exact commands and expected results are in the [running guide](docs/RUNNING.md), the [resting-state instructions](rest/README.md) and the [experiment index](experiments/README.md).
 
 ## Verification
 
-Run the checks that cover the change. If several rows apply, run the checks from each. See the [CI workflow](.github/workflows/verify.yml) for the automated checks and the [experiment index](experiments/README.md) for exact commands and expected results.
+Run the checks that cover the change. If several rows apply, run the checks from each. See the [CI workflow](.github/workflows/verify.yml) for the automated checks.
 
 | What changed | What to run |
 | --- | --- |
 | Any packaged file, including documentation | Update the affected manifest entries, then run `python -I -B -X utf8 verify_package.py`. |
-| Anything under `models/` or `experiments/` | Also run `python -I -B -X utf8 tests/check_catalog.py` to check that the catalogs agree. |
-| Runtime code, model inputs, or numerical behavior | Run the applicable smoke scenario with `--check-restart`, then check its output with `tests/check_output.py OUTPUT --experiment ID`. If the change concerns behavior the smoke run does not exercise, use the relevant documented regression and follow the run limits above. |
-| Argument validation, checkpoint acceptance, or output-path guards | Also run `tests/check_rejected_inputs.py OUTPUT` using the default smoke output. |
-| Phase kinetics or the recovery observer | Also run the applicable focused test listed in the CI workflow. |
+| Engine code, model inputs, `rest_model.py`, `run_rest.py` or numerical behavior | Run `run_rest.py smoke --smoke-seconds 3600` and `tests/check_smoke.py` on its output. If the change concerns behavior the smoke run does not exercise, use the relevant documented regression and follow the run limits above. |
+| Experiment driver (02, 03 or 04) | Run the short check of the experiment README and compare with the experiment reference using its `check_reproduction.py`. |
 
 Rules that follow from this:
 
-- A passing smoke test shows the integration is numerically reproducible over 20 ms. It says nothing about biology or long-term stability, so never report it as validation of the model.
-- Never loosen a tolerance in `experiments/*.json`, `run_demo.py`, or `tests/` to make a check pass. Find the cause.
-- Never regenerate a reference file in `results/` to match new output. A reference changes only when the owner decides the model changed, and the record must state the commit, platform, and reason.
+- A passing smoke test shows the integration is numerically reproducible over one hour. It says nothing about biology or long-term stability, so never report it as validation of the model.
+- Never loosen a tolerance in `tests/`, `rest/` or an experiment driver to make a check pass. Find the cause.
+- Never regenerate a reference file in `rest/`, `results/` or an experiment folder to match new output. A reference changes only when the owner decides the model changed, and the record must state the commit, platform, and reason.
 - Small floating-point differences between platforms are expected. Compare with the recorded tolerances, never with bitwise equality across platforms.
-- Report what you actually ran. If you skipped the pulse because it is slow, say so.
+- Report what you actually ran. If you skipped a long run, say so.
 
 ## The package manifest
 
@@ -84,32 +78,29 @@ Rules that follow from this:
 
 ## Bytes are part of the record
 
-- `.gitattributes` sets `* -text`, so Git stores files exactly as written. About half the files use CRLF and the rest LF. Keep each file's existing line endings and encoding.
-- Do not run formatters, linters with autofix, or import sorters over inherited code. The dense style in `data/` and `run_demo.py` is inherited, and exported function bodies were compared against the original source.
+- `.gitattributes` sets `* -text`, so Git stores files exactly as written. Files use CRLF or LF. Keep each file's existing line endings and encoding.
+- Do not run formatters, linters with autofix, or import sorters over inherited code. The dense style in `engine/` is inherited, and its sources are pinned by hash.
 - Do not make cosmetic edits to files you are not otherwise changing. Every changed byte needs a manifest update and a reason.
 
 ## Model code
 
-- The dated directories under `data/` are import dependencies, not an archive. Modules load each other through `sys.path` insertion and path-based imports with short names such as `full`, `capture`, `options`, and `run`. Do not rename, move, merge, or delete these directories or files, and do not convert them into a package.
-- Add new work in a new dated directory rather than editing an earlier stage.
-- State order and the checkpoint schema are fixed. Code reads states by number; index 185 is soma voltage. Append new states at the end and never reorder or remove existing ones.
-- State counts identify the configuration: 4,425 by default, 4,431 with acid extrusion, 4,503 with the redox scenario. A different count means you changed the model.
-- Never change a historical default or an existing parameter value. A new mechanism or value must be an explicit opt-in flag that leaves earlier scenarios bit-for-bit unchanged.
-- `run_demo.py` rejects untested flag combinations on purpose. Do not relax those guards to make a command work.
-- Never edit a checkpoint or its fingerprints so that it will be accepted. `load36` needs a completed `rest72` checkpoint with matching candidate, profile, schema, and configuration.
-- Do not enable the dormant modules for donor carbon, carbon coupling, and GSH turnover. They are imported but off by default and are not part of any validated run.
+- The dated directories under `engine/data/` are import dependencies, not an archive. Modules load each other through `sys.path` insertion and path-based imports with short names. Do not rename, move, merge, or delete these directories or files, and do not convert them into a package.
+- The engine checks its own sources: `transport.verify_legacy_sources()` compares AST hashes in `engine/data/2026-11-29-branched-transport-v25/legacy_sources.json`, and the configuration records the host file hash. An engine change needs a new reviewed record in `rest/engine_changes.json` (and, for the host, `rest/host_extension.json`), with evidence that earlier results are unchanged. Never update a pin to silence the guard.
+- State order and the checkpoint schema are fixed. Address states by unique names (`rest_model.column_index`); the schema repeats some biological names, so a name that occurs more than once is rejected. Append new states at the end and never reorder or remove existing ones.
+- The REST-FIX-005 configuration has 4,727 states. A different count means you changed the model.
+- Never change an existing parameter value or default. A new mechanism or value must be an explicit build setting or rule that leaves earlier runs bit-for-bit unchanged when it is not used.
+- Never edit a checkpoint or its fingerprints so that it will be accepted. Move a checkpoint between builds only with `Engine.port` / `port_checkpoint`, which accept only differences explained by the changed settings.
 - Do not turn an unmeasured quantity into zero, and do not remove a mechanism because human data are missing.
 - Fix numerical defects separately from scientific changes, in separate commits.
 
 ## Scientific claims
 
-- The model is not calibrated to human motor neurons. `human_calibrated` is `False` in every summary and the checker requires it. Never set it to true.
+- The model is not calibrated to human motor neurons. Never claim otherwise.
 - C08 is a candidate from a parameter search. Do not call it a default, healthy, validated, or accepted parameter set.
 - The simulations cannot establish what causes ALS or predict whether a treatment works. Do not write text that implies either.
 - Keep four things distinct in code comments, documentation, and reports: published measurements, values transferred from other cell types, numerical results, and hypotheses.
-- Scenario grids and search bounds are not measured intervals or confidence intervals. Do not relabel them.
-- Historical spike counts are regression targets. They are not independent human observations.
-- Report negative results and limitations next to positive ones. For example, the redox scenario's GSH pool declines without any stimulation, and most of its 72-hour branches fail the pre-declared screen.
+- Scenario grids and search bounds are not measured intervals or confidence intervals. Do not relabel them. The Kv7 conductances of Experiment 02, the production factors of Experiments 02 and 03 and the leak factors of Experiment 04 are scenario values.
+- Report negative results and limitations next to positive ones.
 - Record every new value with units, source DOI or URL, species and cell type, whether it is measured or assumed, and the test that could falsify it.
 - Never infer a unit from a number. Schedules use seconds, voltage mV, current pA, conductance nS, and concentrations mostly micromolar, but some historical routines use milliseconds or normalised states.
 - Never invent a citation, a measurement, or a result you did not run.
@@ -117,11 +108,9 @@ Rules that follow from this:
 ## Documentation and provenance
 
 - All content is English.
-- Older documents carry stacked headers from past releases. For example, several open with "Current 0.3.0 stage", which is out of date. Check `CHANGELOG.md` and the newest stage note in `docs/` for the current release rather than trusting a heading.
-- Files in `provenance/` and the dated stage notes are historical records. Add a new record for new work; do not rewrite an old one to match the present.
-- Do not hand-edit `parameters/registry.csv` or `parameters/registry.json`. They are generated exports and must stay consistent with each other.
-- When behaviour changes, update the documents that describe it: the root README, `docs/RUNNING.md`, the experiment index, the model catalog in `models/`, and the changelog. Changes made after a tagged release go under the "Unreleased" heading in `CHANGELOG.md`.
-- State counts and schema hashes appear in both `models/*.json` and `experiments/*.json`. Change them together.
+- Files in `provenance/` and dated records in `rest/` and `results/` are historical records. Add a new record for new work; do not rewrite an old one to match the present.
+- Do not hand-edit `parameters/registry.csv` or `parameters/registry.json`. They are generated exports and must stay consistent with each other. Their paths `data/<component>/…` refer to `engine/data/<component>/…`.
+- When behaviour changes, update the documents that describe it: the root README, `docs/RUNNING.md`, `rest/README.md`, the experiment index, and the changelog. Changes made after a tagged release go under the "Unreleased" heading in `CHANGELOG.md`.
 - Start commit subjects with `[claude]` or `[codex]` so the history records which agent made the change.
 
 ## Privacy and licensing
@@ -129,7 +118,7 @@ Rules that follow from this:
 - Never add patient records, correspondence, contact details, email addresses, or downloaded copies of journal articles.
 - Do not change `LICENSE.txt`, the preserved AGPL text, or third-party notices unless the owner asks. Do not invent prices or commercial terms.
 - The owner removed the licensors' personal names from the current files on purpose. Do not add them back to any file, and do not restore them in older records.
-- Do not import code whose licence conflicts with the Motoneuron Noncommercial Research License. Code adapted from Blue Brain Project/EPFL must keep its Apache-2.0 licence and notice files.
+- Do not import code whose licence conflicts with the Motoneuron Noncommercial Research License. Code adapted from Blue Brain Project/EPFL must keep its Apache-2.0 licence and notice files next to it (in `engine/data/`).
 - Keep generated trajectories, caches, and virtual environments out of Git. `outputs/` is ignored for this reason.
 
 Further background: [contributing](CONTRIBUTING.md), [scope](docs/SCOPE.md), [assumptions](docs/ASSUMPTIONS.md), [validation](docs/VALIDATION.md).

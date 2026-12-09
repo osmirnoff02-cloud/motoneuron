@@ -1,0 +1,31 @@
+{
+ "check-loss": {
+  "changed_columns": [
+   "TARDBP_precursor_RNA"
+  ],
+  "gross_transcription": 4.6296296296296294e-05,
+  "difference_to_expected": 0.0,
+  "tdp_loss_calls": 1,
+  "check": "loss_rule_check"
+ },
+ "rule-on-0": {
+  "scale": 0.0,
+  "changed_columns": [],
+  "bitwise_equal": true,
+  "gross_transcription": 4.6296296296296294e-05,
+  "difference_to_expected": 0.0,
+  "tdp_loss_calls": 1,
+  "check": "loss_rule_check"
+ },
+ "rule-on-0p75": {
+  "scale": 0.75,
+  "changed_columns": [
+   "TARDBP_precursor_RNA"
+  ],
+  "bitwise_equal": false,
+  "gross_transcription": 4.6296296296296294e-05,
+  "difference_to_expected": 0.0,
+  "tdp_loss_calls": 1,
+  "check": "loss_rule_check"
+ }
+}
