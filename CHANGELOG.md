@@ -1,3 +1,7 @@
+# Unreleased
+
+- README: the experiments section now follows the research workflow and gives, for Experiments 02–04, what is changed and the main result, with links. Documentation only: the engine, the experiments and their results are unchanged.
+
 # 0.10.0 — 2026-12-09
 
 One engine, an explicit experiment interface and Experiments 02–04. [Release notes, checks and limits](docs/RELEASE_0.10.0.md).

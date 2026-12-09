@@ -36,6 +36,18 @@ Our goal is to investigate how a defined disturbance develops into motor-neuron 
 
 The model supports perturbation and correction experiments for selected implemented mechanisms. `rest_model.py` provides the building blocks: build settings (amino-acid exchange, oxidant input, Kv7 conductance and gate, a constant somatic current), solver hooks, a rule on the derivative for production changes, checkpoint transfer between builds, and state access by unique column names. Each experiment still needs an explicit protocol, a matched control and numerical checks; a general protein-knockout or rescue interface is not provided.
 
+## Experiments
+
+Computational experiments on the role of TDP-43 in the model motor neuron. Each starts from the rest point of the release build (model hour 2528, supplied in the package), follows a changed branch and a matched control for up to four weeks of model time, and reports one time series for one parameter set: a scenario calculation, not a measurement or a calibration against human motor neurons. [Experiment index, entry points and checks](experiments/README.md).
+
+| Experiment | What is changed | Main result |
+| --- | --- | --- |
+| [02: Reduced TDP-43 production, KCNQ2 mis-splicing and the firing threshold](experiments/tdp43-kcnq2-threshold/README.md) | TDP-43 production halved for four weeks; scenario Kv7 conductance 2 or 5 nS | Nuclear TDP-43 settled 17% below the control within about one week; KCNQ2 RNA without exon 5 rose from 1.0% to 6.9%; the firing threshold fell by only 1–2%, all of it through the Kv7 current |
+| [03: STMN2 under reduced TDP-43 production, and its return](experiments/tdp43-stmn2-recovery/README.md) | Production ×0.5 and ×0.25 for four weeks; ×0.5 for one week, then full production | STMN2 fell about half as far as nuclear TDP-43 and reached its new level within about one week; after production returned, every reported quantity came back to the control within one to two weeks |
+| [04: TDP-43 leaves the nucleus through the pore](experiments/tdp43-nuclear-leak/README.md) | Passive pore permeability for TDP-43 ×3 and ×10 for four weeks; production unchanged | Autoregulation raised TDP-43 synthesis: nuclear TDP-43 came back to −2% and −8% of the control, cytoplasmic TDP-43 rose ×1.26 and ×2.14, and STMN2 followed nuclear TDP-43 as in Experiment 03 |
+
+Resting-state runs — the 72-hour rest window, a ±5% oxidant pulse with 28 days of recovery, and the complete 0–1520 h preparation — are described in [rest/README.md](rest/README.md). Experiment 01 (early calcium, calpain and TDP-43 response) ran on the 0.8.0 engine and remains at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0/experiments/calcium-tdp-early-response).
+
 ## Model architecture
 
 **The electrical core is a compartmental model using Hodgkin–Huxley-type equations.** It couples membrane activity to ion handling, energy supply, and selected molecular processes. Some electrical parameters are constrained by published iPSC motor-neuron recordings; this does not establish calibration of the complete model.
@@ -95,15 +107,6 @@ python -I -B -X utf8 tests/check_smoke.py outputs/pulse-smoke
 ```
 
 The smoke run advances the full 4,727-state model from the supplied 1520 h checkpoint through a one-hour ±5% oxidant pulse and 120 s after its removal, in three branches, with genuine Numba JIT. Compilation and model construction take several minutes. `tests/check_smoke.py` compares the result with the release reference. Use a new output directory for every run. [All commands, runtimes and outputs](docs/RUNNING.md).
-
-## Experiments
-
-- **Resting state** — [rest/README.md](rest/README.md): recalculate the accepted 72-hour rest window, a matched ±5% oxidant pulse with 28 days of recovery, or the complete 0–1520 h preparation.
-- **Experiment 02: [Reduced TDP-43 production, KCNQ2 mis-splicing and the firing threshold](experiments/tdp43-kcnq2-threshold/README.md).** Halved TDP-43 production for four weeks with a matched control, at two scenario Kv7 conductances, followed by threshold searches with the Kv7 current on and off. It starts from the rest point of the release build at 2528 model hours, supplied in the package.
-- **Experiment 03: [STMN2 under reduced TDP-43 production, and its return](experiments/tdp43-stmn2-recovery/README.md).** TDP-43 production at ×0.5 and ×0.25 for four weeks, and ×0.5 for one week followed by full production; STMN2 RNA, STMN2 protein in the cell body and the axon, and the regrowth support index of the model.
-- **Experiment 04: [TDP-43 leaves the nucleus through the pore](experiments/tdp43-nuclear-leak/README.md).** The passive pore permeability for TDP-43 alone ×3 and ×10 for four weeks with production unchanged; nuclear, cytoplasmic and total TDP-43, its synthesis, STMN2 and KCNQ2, compared with Experiment 03.
-
-Experiment 01 (early calcium, calpain and TDP-43 response) ran on the 0.8.0 engine and remains at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0/experiments/calcium-tdp-early-response).
 
 ## Evidence and limitations
 
