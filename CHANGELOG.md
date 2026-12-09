@@ -1,6 +1,10 @@
-# Unreleased
+# 0.10.1 — 2026-12-09
 
-- README: the experiments section now follows the research workflow and gives, for Experiments 02–04, what is changed and the main result, with links. Documentation only: the engine, the experiments and their results are unchanged.
+The engine now builds on computers whose processor or BLAS/numpy kernels differ from the reference machine; README section on the experiments. [Release notes, checks and limits](docs/RELEASE_0.10.1.md).
+
+- Fix: the GitHub workflow of 0.10.0 failed on Linux, Windows and macOS at `run_rest.py inspect` with `REST-FIX-003 changed the solved block reference: k_damage_s`. The build solves the mitochondrial renewal reference numerically, and its last digits depend on the CPU and BLAS/numpy kernels. The check in `engine/data/2026-12-01-rest-equilibrium/run_rest_fix.py` required exact equality with the sealed values; it now compares within 1e-9 relative. `rest_model.port_checkpoint` likewise accepts such differences in the configuration and baseline state of the release checkpoints: numbers within 1e-9 relative, solver residuals below 1e-9, and the baseline digests then follow the build. On the reference machine nothing changes and results are identical bit for bit to 0.10.0. The same check was present, unchanged, in the `rest_runtime/` of 0.9.0, whose workflow did not build it.
+- `run_rest.py` writes `port_record.json` with the deviations found when a release checkpoint is moved to the build; `prepare` compares the fresh initial state within 1e-9 and reports the deviation.
+- README: the experiments section follows the research workflow and gives, for Experiments 02–04, what is changed and the main result, with links.
 
 # 0.10.0 — 2026-12-09
 

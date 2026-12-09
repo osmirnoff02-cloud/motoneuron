@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Release notes](RELEASE_0.10.0.md) · [Running guide](RUNNING.md)
 
+Checks of the 0.10.1 fix are listed in [RELEASE_0.10.1.md](RELEASE_0.10.1.md#checks).
+
 This record lists what was actually run for 0.10.0. It concerns **numerical reproducibility** of the REST-FIX-005 engine under the new interface, not biological validation or human calibration.
 
 ## Environment

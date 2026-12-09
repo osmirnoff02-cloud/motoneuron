@@ -3,6 +3,7 @@
 [Home](../README.md)
 
 - [RUNNING.md](RUNNING.md) — entry points, the experiment interface, outputs and interpretation
+- [RELEASE_0.10.1.md](RELEASE_0.10.1.md) — what changed in 0.10.1 (portable engine build), checks and limits
 - [RELEASE_0.10.0.md](RELEASE_0.10.0.md) — what changed in 0.10.0, checks and limits
 - [VALIDATION.md](VALIDATION.md) — numerical checks of this release
 - [MODEL.md](MODEL.md) — model and equations

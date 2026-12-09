@@ -4,7 +4,7 @@ This is the executable resting-state configuration of **Motoneuron**, first dist
 
 **Effective somatic amino-acid exchange time: 600 s. Amino-acid recovery yield: 0.900.** Since 0.10.0 the exchange time is a build setting (`rest_model.BuildSettings.aa_exchange_s`) that enters the configuration before construction and applies to native somatic import and export; other exchange pathways retain their own settings. The supplied checkpoints were recorded with the nominal 3600 s configuration; `rest_model.port_checkpoint` moves them to the 600 s build, where exactly one configuration entry (`translation_substrates.AA_exchange_s`) differs and the baseline state is identical. In 0.9.0 the runner instead overwrote the value after construction; both ways give identical results bit for bit (see [validation](../docs/VALIDATION.md)).
 
-[Main README](../README.md) · [Results and figures](../results/rest-plateau/README.md) · [Release notes](../docs/RELEASE_0.10.0.md)
+[Main README](../README.md) · [Results and figures](../results/rest-plateau/README.md) · [Release notes](../docs/RELEASE_0.10.1.md)
 
 ## Installation
 
@@ -99,6 +99,8 @@ This is a substantial computation: allow several hours to more than a day, depen
 ## Source and version boundaries
 
 The frozen engine is under `engine/` (the `rest_runtime/` of 0.9.0; paths `rest_runtime/…` in [source provenance](source_provenance.json) refer to `engine/…`). Its provenance maps original source hashes to publication copies; filename/import adaptation and lazy optional NEURON imports are documented. Since 0.10.0 the host file has five explicit edits that add four keyword arguments, recorded in [host_extension.json](host_extension.json) and [engine_changes.json](engine_changes.json). Later TDP-43 changes in the working research tree are excluded. The 0.8.0 R3.2 + S1 engine is not part of this release; it remains at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0).
+
+**Other computers (since 0.10.1).** The build solves some reference values numerically (mitochondrial renewal reference, RNA initialization, baseline state). Their last digits depend on the processor and the BLAS/numpy kernels, so on another computer the build differs from the release configuration at the level of rounding. `rest_model.port_checkpoint` accepts numbers within 1e-9 relative and solver residuals below 1e-9, uses the baseline of the build, and records what it found in `port_record.json` of each run. Bit-for-bit reproduction of the saved references is therefore specific to the reference machine; elsewhere `tests/check_smoke.py` and the reproduction checks of the experiments apply their tolerances.
 
 The Yellen energy scenario uses explicitly stated expert estimates, not raw human motor-neuron measurements. The underlying private correspondence is not distributed or required at runtime. [Evidence identities and access status](energy_evidence.json) distinguish the original record from its publication-normalized provenance identity; neither hash represents an independently available experimental dataset.
 

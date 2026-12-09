@@ -1,0 +1,86 @@
+{
+ "author": "claude",
+ "date": "2026-12-09",
+ "version": "0.10.1",
+ "base": "0.10.0 (tag v0.10.0, commit 185a7cd7e9913afc6ebd6974849739f2142cb429)",
+ "note": "Files changed or added against 0.10.0. The package manifest is rebuilt for 0.10.1 and this record lists itself without a hash.",
+ "changed": [
+  {
+   "path": "CHANGELOG.md",
+   "sha256_0_10_0": "d51a18c7ba4fee77f42d79b260cf0797189837d68dc7fbaf8a67a571fdbc34df",
+   "sha256_0_10_1": "112405c39e5da86d7471377a64da72bf6510274456acacc1f34bb3ec7574a42d",
+   "reason": "entry for 0.10.1"
+  },
+  {
+   "path": "CITATION.cff",
+   "sha256_0_10_0": "86cc94d2742703583eefa2d343ba8d29963de5c1b451030896d39d0fb6c646e5",
+   "sha256_0_10_1": "c700749da1981f2c94aa045330a8d967cb95c7daa3e6fa06ec10c8685b89791d",
+   "reason": "version 0.10.1 and its URLs"
+  },
+  {
+   "path": "docs/README.md",
+   "sha256_0_10_0": "179f872ea34763f77f25e725813006e2d7d6221dd0a66ff33970fb59a0ddb63f",
+   "sha256_0_10_1": "0c64e0e5364a9dbd2ea66322e8990cb612e64554c60f01c4dbea685680eaed3c",
+   "reason": "link to the 0.10.1 release notes"
+  },
+  {
+   "path": "docs/VALIDATION.md",
+   "sha256_0_10_0": "569142c71f141ed7eecc3ae0265eecebf811ab0712bf53f5d85baa45e418178f",
+   "sha256_0_10_1": "2464876d0e219e25152139f1deb995a7e6296e8ee4919f62dc5d699e3f4d1cd8",
+   "reason": "pointer to the checks of 0.10.1"
+  },
+  {
+   "path": "engine/data/2026-12-01-rest-equilibrium/run_rest_fix.py",
+   "sha256_0_10_0": "f9873a8c03439c481d922447b31c5288de0082319660112055a6ae90290abda6",
+   "sha256_0_10_1": "f7d585db49f855e03644d0a84b3f1420d4f5258cc5a2d8b9e2a98a767beeff39",
+   "reason": "REST-FIX-003 check of the solved block reference within 1e-9 relative instead of exact (portable build)"
+  },
+  {
+   "path": "engine/README.md",
+   "sha256_0_10_0": "0813c3ef89cb238f5e97a250b2ade2840b15024ed199263ca3bdb438c3bf97ac",
+   "sha256_0_10_1": "404f33cee8abdaac30baad16a9fab885893cf6b2da5fd2c7dcd19f7e2f8cd8a0",
+   "reason": "note on the 0.10.1 edit of run_rest_fix.py"
+  },
+  {
+   "path": "provenance/README.md",
+   "sha256_0_10_0": "413d4e0cfa521f65fb444d0aa4e9e1d78c6cb9f4eff10e24667bf6d04a8e5164",
+   "sha256_0_10_1": "22d703bb630183d9a56949175ae40085eeaf73514df7d7f656b4750b950f5484",
+   "reason": "link to release_0.10.1_changes.json"
+  },
+  {
+   "path": "README.md",
+   "sha256_0_10_0": "9c59399190dc441f282fa7081b32d1ad37fb8e44e95a99320dd05066ee708f74",
+   "sha256_0_10_1": "a53cb640e7906ffd719c2e79f5abd7d95bafadb6d437a7fdfa48f4ddcded30a2",
+   "reason": "experiments section after the research workflow (commit e4ad21a); status and release-notes link for 0.10.1"
+  },
+  {
+   "path": "rest/README.md",
+   "sha256_0_10_0": "08e4622030f5c2c5d47f7707d355bab59b5f2bc1e6929f60d0d055ef2bd0b82e",
+   "sha256_0_10_1": "6d5d2caf8cb372c65d315cc9642ad860514fa9c702d4b946ae40ee32ca6453eb",
+   "reason": "paragraph on builds on other computers; release-notes link"
+  },
+  {
+   "path": "rest_model.py",
+   "sha256_0_10_0": "864601cfbfd57a3a80af9d32f70f4ef4f029143590faabbd49151c0c85004b47",
+   "sha256_0_10_1": "53e2a0b96dd46326fa802dabb2d424eb61426bc755d6d1cf486101dd5dcb4c9b",
+   "reason": "port_checkpoint accepts rounding-level differences of solved values (PORT_RTOL, PORT_RESIDUAL, baseline digests) and reports them"
+  },
+  {
+   "path": "run_rest.py",
+   "sha256_0_10_0": "1d11a1dc8361c5c3f3cec6b7c0ec6f3b8c2b14828ae7867eb404d966ebfe375d",
+   "sha256_0_10_1": "b9d81c93d70aca65abfa553cf0db269566b61bfa43f377a46a3045c37f08ad44",
+   "reason": "writes port_record.json; prepare compares the fresh initial state within 1e-9"
+  }
+ ],
+ "added": [
+  {
+   "path": "docs/RELEASE_0.10.1.md",
+   "sha256": "c7a73f485e4d6a8ff1b03aba4a8c086cf2e1164c21ac2c9e53fbd352fc2b828d",
+   "reason": "release notes of 0.10.1"
+  },
+  {
+   "path": "provenance/release_0.10.1_changes.json",
+   "reason": "this record"
+  }
+ ]
+}

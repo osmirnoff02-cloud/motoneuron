@@ -1,7 +1,7 @@
 {
   "author": "claude",
   "date": "2026-12-09",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "files": [
     {
       "path": ".gitattributes",
@@ -40,13 +40,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 10282,
-      "sha256": "2b1b7d4874680bcd585a68ed0aac59d51d0e267943439723db7ca06d28fb50b1"
+      "bytes": 11494,
+      "sha256": "112405c39e5da86d7471377a64da72bf6510274456acacc1f34bb3ec7574a42d"
     },
     {
       "path": "CITATION.cff",
       "bytes": 696,
-      "sha256": "86cc94d2742703583eefa2d343ba8d29963de5c1b451030896d39d0fb6c646e5"
+      "sha256": "c700749da1981f2c94aa045330a8d967cb95c7daa3e6fa06ec10c8685b89791d"
     },
     {
       "path": "CLAUDE.md",
@@ -95,13 +95,18 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 918,
-      "sha256": "179f872ea34763f77f25e725813006e2d7d6221dd0a66ff33970fb59a0ddb63f"
+      "bytes": 1029,
+      "sha256": "0c64e0e5364a9dbd2ea66322e8990cb612e64554c60f01c4dbea685680eaed3c"
     },
     {
       "path": "docs/RELEASE_0.10.0.md",
       "bytes": 7889,
       "sha256": "2fe0ad8b5c4e06e052c03d793a8d72f7c71ab0c32b4ec6af531625da5c130ef7"
+    },
+    {
+      "path": "docs/RELEASE_0.10.1.md",
+      "bytes": 5805,
+      "sha256": "c7a73f485e4d6a8ff1b03aba4a8c086cf2e1164c21ac2c9e53fbd352fc2b828d"
     },
     {
       "path": "docs/RELEASE_0.9.0.md",
@@ -120,8 +125,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 5207,
-      "sha256": "569142c71f141ed7eecc3ae0265eecebf811ab0712bf53f5d85baa45e418178f"
+      "bytes": 5294,
+      "sha256": "2464876d0e219e25152139f1deb995a7e6296e8ee4919f62dc5d699e3f4d1cd8"
     },
     {
       "path": "engine/data/2026-10-14-healthy-ipsc-electrical/targets-frozen.json",
@@ -1540,8 +1545,8 @@
     },
     {
       "path": "engine/data/2026-12-01-rest-equilibrium/run_rest_fix.py",
-      "bytes": 8825,
-      "sha256": "f9873a8c03439c481d922447b31c5288de0082319660112055a6ae90290abda6"
+      "bytes": 9741,
+      "sha256": "f7d585db49f855e03644d0a84b3f1420d4f5258cc5a2d8b9e2a98a767beeff39"
     },
     {
       "path": "engine/data/2026-12-01-rest-equilibrium/run_rest_ndpkfix.py",
@@ -1720,8 +1725,8 @@
     },
     {
       "path": "engine/README.md",
-      "bytes": 466,
-      "sha256": "0813c3ef89cb238f5e97a250b2ade2840b15024ed199263ca3bdb438c3bf97ac"
+      "bytes": 782,
+      "sha256": "404f33cee8abdaac30baad16a9fab885893cf6b2da5fd2c7dcd19f7e2f8cd8a0"
     },
     {
       "path": "experiments/README.md",
@@ -2160,13 +2165,18 @@
     },
     {
       "path": "provenance/README.md",
-      "bytes": 2633,
-      "sha256": "413d4e0cfa521f65fb444d0aa4e9e1d78c6cb9f4eff10e24667bf6d04a8e5164"
+      "bytes": 2780,
+      "sha256": "22d703bb630183d9a56949175ae40085eeaf73514df7d7f656b4750b950f5484"
     },
     {
       "path": "provenance/release_0.10.0_sources.json",
       "bytes": 282409,
       "sha256": "31dd089102fa131706ac01bed355a699c65fd98d0f96130d8504dcec9c7f2831"
+    },
+    {
+      "path": "provenance/release_0.10.1_changes.json",
+      "bytes": 3803,
+      "sha256": "435b311bbece8c6929dcd0e0df4eae2e5f317933fa913c7a2c5b24d72f678cf4"
     },
     {
       "path": "provenance/source_manifest.json",
@@ -2191,7 +2201,7 @@
     {
       "path": "README.md",
       "bytes": 15819,
-      "sha256": "e689479303b76ab4732eb6211c4750a41bbe6cac916596f50ea6e01eb2e3e794"
+      "sha256": "a53cb640e7906ffd719c2e79f5abd7d95bafadb6d437a7fdfa48f4ddcded30a2"
     },
     {
       "path": "references/README.md",
@@ -2310,8 +2320,8 @@
     },
     {
       "path": "rest/README.md",
-      "bytes": 11780,
-      "sha256": "08e4622030f5c2c5d47f7707d355bab59b5f2bc1e6929f60d0d055ef2bd0b82e"
+      "bytes": 12500,
+      "sha256": "6d5d2caf8cb372c65d315cc9642ad860514fa9c702d4b946ae40ee32ca6453eb"
     },
     {
       "path": "rest/readout_groups.json",
@@ -2355,8 +2365,8 @@
     },
     {
       "path": "rest_model.py",
-      "bytes": 28947,
-      "sha256": "864601cfbfd57a3a80af9d32f70f4ef4f029143590faabbd49151c0c85004b47"
+      "bytes": 32682,
+      "sha256": "53e2a0b96dd46326fa802dabb2d424eb61426bc755d6d1cf486101dd5dcb4c9b"
     },
     {
       "path": "results/README.md",
@@ -2500,8 +2510,8 @@
     },
     {
       "path": "run_rest.py",
-      "bytes": 6717,
-      "sha256": "1d11a1dc8361c5c3f3cec6b7c0ec6f3b8c2b14828ae7867eb404d966ebfe375d"
+      "bytes": 6973,
+      "sha256": "b9d81c93d70aca65abfa553cf0db269566b61bfa43f377a46a3045c37f08ad44"
     },
     {
       "path": "tests/check_smoke.py",

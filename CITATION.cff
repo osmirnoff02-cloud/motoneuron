@@ -2,11 +2,11 @@ cff-version: 1.2.0
 message: "Please cite this research software using the project attribution below."
 title: "Motoneuron"
 type: software
-version: 0.10.0
+version: 0.10.1
 repository-code: "https://github.com/osmirnoff02-cloud/motoneuron"
 date-released: 2026-12-09
-url: "https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.10.0"
-license-url: "https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.10.0/LICENSE.txt"
+url: "https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.10.1"
+license-url: "https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.10.1/LICENSE.txt"
 authors:
   - name: "Motoneuron project"
 abstract: "Conditional coupled neuron research model with explicit assumptions, source provenance and numerical checks; not a human-calibrated predictor of treatment response."

@@ -5,6 +5,7 @@
 ## Current package
 
 - [package_manifest.json](package_manifest.json) — every file of the repository except itself, with byte size and SHA-256; `verify_package.py` fails on any mismatch.
+- [release_0.10.1_changes.json](release_0.10.1_changes.json) — files changed in 0.10.1, with the SHA-256 of 0.10.0 and of 0.10.1 and the reason.
 - [release_0.10.0_sources.json](release_0.10.0_sources.json) — origin of every file of 0.10.0: unchanged from the 0.9.0 release (with its 0.9.0 path), or new or changed in 0.10.0, with the SHA-256 of the origin and of the published file.
 - [../rest/host_extension.json](../rest/host_extension.json) and [../rest/engine_changes.json](../rest/engine_changes.json) — the four edits of the engine host file, their hashes, and the configuration entries that change with them.
 - [../rest/source_provenance.json](../rest/source_provenance.json) — origin of the engine files in the research project (paths `rest_runtime/…` of 0.9.0 are now `engine/…`).

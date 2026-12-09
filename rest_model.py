@@ -42,6 +42,13 @@ KV7_BASELINE = ('KCNQ_soma_gate', 'KCNQ_process_gate')
 # Digests of the baseline host state kept by the endolysosome and lysosome records; they follow any baseline change
 BASELINE_DIGESTS = (('endolysosome', 'branch', 'connection', 'host_state_sha256'), ('endolysosome', 'configuration_digest'),
                     ('lysosome', 'initial_host_state_sha256'))
+# [claude] 2026-12-09 (0.10.1). Values that the build solves numerically (mitochondrial renewal reference, RNA
+# initialization, baseline state) differ in their last digits between CPUs and BLAS/numpy kernels (measured up to
+# 5e-12 relative).  A checkpoint of the release configuration is accepted when they agree within PORT_RTOL; solver
+# residuals (SOLVER_RESIDUALS) need only stay below PORT_RESIDUAL; the baseline digests then follow the build.
+PORT_RTOL = 1e-9
+PORT_RESIDUAL = 1e-9
+SOLVER_RESIDUALS = ('residual', 'constraint_residual', 'RP_total_max_error_uM', 'max_RNA_carrier_rate_uM_s')
 
 
 def read(path):
@@ -81,6 +88,47 @@ def differences(a, b, path=()):
             out += differences(x, y, path + (i,))
         return out
     return [] if a == b else [path]
+
+
+def _number(x):
+    return isinstance(x, (int, float)) and not isinstance(x, bool)
+
+
+def numerical_differences(a, b, path=(), worst=None):
+    """differences() with numbers equal within PORT_RTOL (relative) and solver residuals (SOLVER_RESIDUALS) equal
+    while both stay below PORT_RESIDUAL.  `worst` (a dict) receives the largest relative deviation and its path."""
+    if isinstance(a, dict) and isinstance(b, dict):
+        out = [path + (k,) for k in sorted(set(a) ^ set(b), key=str)]
+        for k in sorted(set(a) & set(b), key=str):
+            out += numerical_differences(a[k], b[k], path + (k,), worst)
+        return out
+    if isinstance(a, list) and isinstance(b, list) and len(a) == len(b):
+        out = []
+        for i, (x, y) in enumerate(zip(a, b)):
+            out += numerical_differences(x, y, path + (i,), worst)
+        return out
+    if a == b:
+        return []
+    if _number(a) and _number(b):
+        if path and path[-1] in SOLVER_RESIDUALS:
+            return [] if max(abs(a), abs(b)) <= PORT_RESIDUAL else [path]
+        rel = abs(a - b) / max(abs(a), abs(b))
+        if worst is not None and rel > worst.get('relative', 0.):
+            worst.update(relative=rel, path=list(path))
+        return [] if rel <= PORT_RTOL else [path]
+    return [path]
+
+
+def baseline_deviation(a, b):
+    """Largest relative deviation between two baseline vectors; 0 where all values are equal, inf on a shape change."""
+    import numpy as np
+    a, b = np.asarray(a, float), np.asarray(b, float)
+    if a.shape != b.shape:
+        return float('inf')
+    d = np.abs(a - b)
+    with np.errstate(invalid='ignore', divide='ignore'):
+        r = np.where(d == 0., 0., d / np.maximum(np.abs(a), np.abs(b)))
+    return float(np.max(r)) if r.size else 0.
 
 
 def column_index(columns, name):
@@ -452,12 +500,18 @@ def engine_sources():
     return dict(sorted(out.items()))
 
 
-def port_checkpoint(cp, built, exchange_s=600.):
+def port_checkpoint(cp, built, exchange_s=600., record=None):
     """Reviewed metadata port of a release checkpoint to a build of this package; every state value is preserved.
 
     Accepted: a checkpoint of this build (same fingerprint), or one of the release configuration
     rest/configuration_1520h.json, whose configuration must become the current one by the reviewed changes in
-    rest/portability.json and rest/engine_changes.json plus the exchange time of the build (release value 3600 s)."""
+    rest/portability.json and rest/engine_changes.json plus the exchange time of the build (release value 3600 s).
+
+    Since 0.10.1 the values that the build solves numerically may differ from the release configuration in their
+    last digits (other CPUs or BLAS/numpy kernels): numbers within PORT_RTOL, solver residuals below PORT_RESIDUAL
+    and, when the baseline moved within PORT_RTOL, the baseline digests are accepted and the baseline of the build
+    is used.  On the reference machine everything is equal and the checkpoint is ported exactly as in 0.10.0.
+    `record` (a dict) receives the deviations found."""
     import numpy as np
     if cp['fingerprint'] == built['fingerprint']:
         assert cp['state_schema'] == built['schema'] and np.array_equal(cp['baseline_state'], built['base'])
@@ -465,7 +519,9 @@ def port_checkpoint(cp, built, exchange_s=600.):
     original = read(ASSETS / 'configuration_1520h.json')
     old = hashlib.sha256(json.dumps(original, sort_keys=True).encode()).hexdigest()
     assert cp['fingerprint'] == old, 'unknown checkpoint configuration'
-    assert cp['state_schema'] == built['schema'] and np.array_equal(cp['baseline_state'], built['base'])
+    assert cp['state_schema'] == built['schema']
+    base_dev = baseline_deviation(cp['baseline_state'], built['base'])
+    assert base_dev <= PORT_RTOL, 'baseline of the build differs from the checkpoint by %g (relative)' % base_dev
     expected = copy.deepcopy(original)
     changes = [dict(path=c['path'], old=c['old'], new=c['new']) for name in ('portability.json', 'engine_changes.json')
                for c in read(ASSETS / name)['configuration_changes']]
@@ -483,14 +539,24 @@ def port_checkpoint(cp, built, exchange_s=600.):
                 if value.startswith(token):
                     value = str(folder / value[len(token):].lstrip('\\/').replace('\\', '/'))
         cursor[key] = value
-    stray = differences(expected, as_json(built['config']))
+    current = as_json(built['config'])
+    worst = {}
+    allowed = list(BASELINE_DIGESTS) if base_dev > 0. else []
+    stray = [p for p in numerical_differences(expected, current, worst=worst) if not any(p[:len(q)] == q for q in allowed)]
     assert not stray, 'unreviewed configuration change: %s' % stray[:10]
+    within = differences(expected, current)
     out = copy.deepcopy(cp)
     out['fingerprint'] = built['fingerprint']
     for owner in ('endolysosome', 'lysosome', 'branched_transport'):
         assert cp[owner] == original[owner]
         out[owner] = copy.deepcopy(built['config'][owner])
-    assert out['state'] == cp['state'] and out['baseline_state'] == cp['baseline_state']
+    if base_dev > 0.:
+        out['baseline_state'] = [float(v) for v in built['base']]
+    assert out['state'] == cp['state'] and (base_dev > 0. or out['baseline_state'] == cp['baseline_state'])
+    if record is not None:
+        record.update(exact=not within and base_dev == 0., configuration_paths_within_tolerance=[list(p) for p in within],
+                      configuration_max_relative=worst.get('relative', 0.), configuration_max_relative_path=worst.get('path'),
+                      baseline_max_relative=base_dev, port_rtol=PORT_RTOL, solver_residual_limit=PORT_RESIDUAL)
     return out
 
 

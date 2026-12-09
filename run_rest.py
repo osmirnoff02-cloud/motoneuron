@@ -52,8 +52,10 @@ def main():
         prepare(engine, out)
         return
     hour = 1448 if args.scenario == 'rest' else 1520
-    cp = rm.port_checkpoint(rm.read(rm.ASSETS / f'checkpoint_{hour}h.json'), built, settings.aa_exchange_s)
+    port = {}
+    cp = rm.port_checkpoint(rm.read(rm.ASSETS / f'checkpoint_{hour}h.json'), built, settings.aa_exchange_s, record=port)
     rm.save(out / 'initial_checkpoint.json', cp)
+    rm.save(out / 'port_record.json', port)
     if args.scenario == 'smoke':
         pr = dict(protocol, sample_s=min(10., args.smoke_seconds / 2))
         for case in cases:
@@ -116,12 +118,14 @@ def prepare(engine, out):
     rm.save(out / 'final_checkpoint.json', cp)
     with np.load(out / 'hours-0-1/initial_rhs.npz', allow_pickle=False) as fresh, \
             np.load(rm.ASSETS / 'initial_rhs.npz', allow_pickle=False) as original:
-        assert np.array_equal(fresh['state'], original['state'])
+        state_dev = rm.baseline_deviation(fresh['state'], original['state'])   # 0.10.1: last digits may differ between CPUs
+        assert state_dev <= rm.PORT_RTOL, state_dev
         initial_error = float(np.max(abs(fresh['rhs'] - original['rhs']) / (1 + abs(original['rhs']))))
     assert initial_error <= 3e-5
     from rest.verify import assess_rest
     report = assess_rest(out)
-    report.update(scenario='complete_preparation_0_1520h', fresh_initial_state_exact=True, initial_rhs_scaled_error=initial_error)
+    report.update(scenario='complete_preparation_0_1520h', fresh_initial_state_exact=state_dev == 0.,
+                  fresh_initial_state_max_relative=state_dev, initial_rhs_scaled_error=initial_error)
     rm.save(out / 'verdict.json', report)
     if not report['passed']:
         raise SystemExit(2)

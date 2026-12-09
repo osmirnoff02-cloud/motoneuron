@@ -38,6 +38,21 @@ import math
 from pathlib import Path
 import sys
 
+# [claude] 2026-12-09 (Motoneuron 0.10.1). The block reference is solved at build time (scipy root, tol 1e-13);
+# other CPUs and BLAS/numpy kernels change its last digits (measured up to ~5e-12 relative), so the check that
+# REST-FIX-003 left it unchanged compares within REFERENCE_RTOL instead of exactly.  A change caused by the fix
+# itself would be many orders of magnitude larger.
+REFERENCE_RTOL = 1e-9
+
+
+def _close(a, b, rtol=REFERENCE_RTOL):
+    if isinstance(a, (list, tuple)) or isinstance(b, (list, tuple)):
+        return (isinstance(a, (list, tuple)) and isinstance(b, (list, tuple)) and len(a) == len(b)
+                and all(_close(x, y, rtol) for x, y in zip(a, b)))
+    if isinstance(a, bool) or isinstance(b, bool) or not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
+        return a == b
+    return a == b or abs(a - b) <= rtol * max(abs(a), abs(b))
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 DRIVER = ROOT / 'data/2026-12-01-rest-driver/run_rest.py'
@@ -134,9 +149,9 @@ def fixed_verify(config, bio):
         raise ValueError('REST-FIX-003 ATP reference not present in the final host config')
     ref = mito['reference']
     for k, v in fix['unfixed_reference'].items():
-        # Live config keeps tuples; the sealed protocol holds JSON lists. Compare values exactly.
+        # Live config keeps tuples; the sealed protocol holds JSON lists. Compare within REFERENCE_RTOL (0.10.1).
         live = list(ref[k]) if isinstance(ref[k], (list, tuple)) else ref[k]
-        if live != v:
+        if not _close(live, v):
             raise ValueError('REST-FIX-003 changed the solved block reference: ' + k)
     if not _patched_rest:
         raise ValueError('REST patch not applied')
