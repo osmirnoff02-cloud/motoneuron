@@ -10,6 +10,8 @@ Nothing in the engine is replaced at run time.  Every setting reaches the model 
   * scenario rules on the right-hand side: host keywords derivative_adjustment, kcnq_current_off and
     nuclear_transport_adjustment (a callable that receives the parameter vector of the nuclear-transport block in its
     finish call and returns the vector to use there).
+  * optional tdp_seeded_capture_schedule rows [start_s, end_s, k, active_fraction], one per block.
+    Omitting the schedule stops recruitment and preserves any accumulated capture on restart.
 State columns are addressed by name.  The build information (columns, schema, configuration, baseline, fingerprint)
 comes from the host's before_solve hook, not from the caller's frame.  Checkpoints move between builds only by
 port_checkpoint (release configuration -> this build) and Engine.port (one build -> another), which assert that
@@ -277,7 +279,7 @@ class Engine:
 
     # ---- one native block ---------------------------------------------------------------------------------------
     def run_block(self, protocol, settings, cp, start, end, out, hooks, *, sample_s=None, max_step_s=None,
-                  derivative_adjustment=None, kcnq_current_off=False, nuclear_transport_adjustment=None, record=None,
+                  derivative_adjustment=None, kcnq_current_off=False, nuclear_transport_adjustment=None, tdp_seeded_capture_schedule=None, record=None,
                   require_checks=True):
         """Integrate one block.  With require_checks=False a block whose native end-of-block checks fail is still
         saved and returned (status 'completed', info['checks_passed'] False) for the caller to judge."""
@@ -292,6 +294,10 @@ class Engine:
                     getattr(derivative_adjustment, 'description', repr(derivative_adjustment)), record=record)
         if nuclear_transport_adjustment is not None:          # recorded only when used: unchanged records otherwise
             desc['nuclear_transport_adjustment'] = getattr(nuclear_transport_adjustment, 'description', repr(nuclear_transport_adjustment))
+        if tdp_seeded_capture_schedule is not None:
+            rows = np.asarray(tdp_seeded_capture_schedule, dtype=float)
+            opt['tdp_seeded_capture_schedule'] = rows
+            desc['tdp_seeded_capture_schedule'] = rows.tolist()
         save(out / 'protocol.json', desc)
         save(out / 'inputs.json', dict(options=opt, energy_record=energy_record, transport_arithmetic=self.m.arithmetic_record))
         hooks.attach(self, desc, bio, cp, out)
@@ -325,7 +331,9 @@ class Engine:
             raise ArithmeticError('Incomplete block')
         if cp is not None and not np.array_equal(state[0], cp['state']):
             raise ValueError('Physical discontinuity at block boundary')
-        np.savez_compressed(out / 'trace.npz', time_s=t, state=state, columns=np.asarray(result['columns']))
+        ledgers = {k: result[k] for k in ('tdp_seeded_capture_cumulative', 'aggregate_primary_formation_cumulative')
+                   if k in result}
+        np.savez_compressed(out / 'trace.npz', time_s=t, state=state, columns=np.asarray(result['columns']), **ledgers)
         save(out / 'checkpoint.json', result['checkpoint'])
         save(out / 'config.json', result['config'])
         checks = {k: v for k, v in result.items() if k == 'checks' or k.endswith('_validation') or k == 'solver_settings'}
@@ -407,7 +415,8 @@ class Hooks:
             initial = np.asarray(ctx['state'], float)
             if self.cp is not None and not np.array_equal(initial, self.cp['state']):
                 raise ValueError('Restart changed physical state')
-            rate = ctx['fun'](0., initial - np.asarray(ctx['anchor']))
+            # Solver coordinates may include the optional capture integral after all physical columns.
+            rate = ctx['fun'](0., ctx['solver_state'] - np.asarray(ctx['anchor']))[:len(initial)]
             if not np.isfinite(rate).all():
                 raise ArithmeticError('Nonfinite initial RHS')
             np.savez_compressed(self.out / 'initial_rhs.npz', time_s=self.offset, state=initial, rhs=rate)
@@ -421,8 +430,8 @@ class Hooks:
 
     def jacobian(self, fun, atol, rtol, stats, anchor):
         np = self.engine.np
-        # The protocol's tolerances, as given to the host (the host passes the same values in array form).
-        exact = self.engine.c.signed_jacobian.make_jacobian(fun, self.desc['atol'], self.desc['rtol'], stats, physical_offset=anchor)
+        # The host includes the tolerance of the capture quadrature only when needed.
+        exact = self.engine.c.signed_jacobian.make_jacobian(fun, atol, rtol, stats, physical_offset=anchor)
         if self.reuse_s is None and self.reuse_mV is None:
             return exact
         box = dict(matrix=None, t=None, v=None)
@@ -477,18 +486,19 @@ class Hooks:
         np = self.engine.np
         anchor = np.asarray(ctx['anchor'])
         offset = float(ctx['offset'])
-        physical = sol.y.T + anchor
-        empty = np.empty((0, len(anchor)))
+        count = len(self.columns)
+        physical = (sol.y.T + anchor)[:, :count]
+        empty = np.empty((0, count))
         np.savez_compressed(self.out / ('raw_%04d.npz' % self.solves), time_s=offset + sol.t, state=physical,
                             depletion_s=offset + sol.t_events[0], soma_crossing_s=offset + sol.t_events[1],
                             process_event_s=offset + sol.t_events[2],
-                            depletion_state=sol.y_events[0] + anchor if len(sol.y_events[0]) else empty,
-                            process_event_state=sol.y_events[2] + anchor if len(sol.y_events[2]) else empty)
+                            depletion_state=(sol.y_events[0] + anchor)[:, :count] if len(sol.y_events[0]) else empty,
+                            process_event_state=(sol.y_events[2] + anchor)[:, :count] if len(sol.y_events[2]) else empty)
         save(self.out / ('solver_%04d.json' % self.solves), dict(success=bool(sol.success), message=sol.message, offset_s=offset,
                                                                   nfev=int(sol.nfev), njev=int(sol.njev), nlu=int(sol.nlu)))
         if sol.success and len(sol.t) and not len(sol.t_events[0]):
             np.savez_compressed(self.out / ('final_rhs_%04d.npz' % self.solves), time_s=offset + sol.t[-1], state=physical[-1],
-                                rhs=ctx['fun'](sol.t[-1], sol.y[:, -1]))
+                                rhs=ctx['fun'](sol.t[-1], sol.y[:, -1])[:count])
 
 
 def engine_sources():

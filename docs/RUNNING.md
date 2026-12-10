@@ -36,7 +36,9 @@ States are addressed by name. The schema contains repeated biological names; `re
 
 ## Engine extension points
 
-The engine is the frozen REST-FIX-005 runtime of 0.9.0. Its host file `engine/data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py` has five explicit edits that add the keyword arguments `solver_extension`, `derivative_adjustment`, `kcnq_current_off` and `nuclear_transport_adjustment`. Without these arguments the execution path is the one of 0.9.0. The edits are listed with their hashes in `rest/host_extension.json`; the engine's own source pins (`legacy_sources.json`) and the three configuration entries that record the host file are updated as reviewed changes in `rest/engine_changes.json`.
+REST-FIX-005 supports `solver_extension`, `derivative_adjustment`, `kcnq_current_off` and `nuclear_transport_adjustment`. Version 0.11.0 adds `tdp_seeded_capture_schedule` to the host and `Engine.run_block`. It defaults to off. Use one row `[[start_s, end_s, k, active_fraction]]` per block and repeat it to keep capture active across restarts. [Example, output fields and paired regression](RELEASE_0.11.0.md).
+
+The [host record](../rest/host_extension.json) and [configuration changes](../rest/engine_changes.json) retain the earlier edits and the 0.11.0 extension. The reviewed transitions apply in order. The physical layout and tolerances are unchanged.
 
 ## Files written by a block
 

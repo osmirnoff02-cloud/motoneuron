@@ -1,3 +1,7 @@
+# 0.11.0 — 2026-12-10
+
+Added optional seeded recruitment of full-length cytoplasmic TDP-43, a separate cumulative ledger and a short paired restart check. Existing protocols leave capture off. [Usage and limits](docs/RELEASE_0.11.0.md).
+
 # 0.10.1 — 2026-12-09
 
 The engine now builds on computers whose processor or BLAS/numpy kernels differ from the reference machine; README section on the experiments. [Release notes, checks and limits](docs/RELEASE_0.10.1.md).

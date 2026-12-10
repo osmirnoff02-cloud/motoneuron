@@ -1,0 +1,144 @@
+{
+  "author": "codex",
+  "date": "2026-12-10",
+  "version": "0.11.0",
+  "base": "v0.10.1",
+  "parent": "ecc3d3e785a1970cf3cf675a2cee902d0ff74071",
+  "scope": "Optional full-length cytoplasmic TDP-43 recruitment (N10.2.2, open). Historical checkpoints, numerical reference files, solver limits and licences unchanged.",
+  "source_mapping": [
+    {
+      "source_path": "data/2026-11-03-nuclear-transport/seeded_capture_codex.py",
+      "source_sha256": "7d53483887ef11b32cabdb103168c13275f82f53b3d5d821feb528d42a449e3c",
+      "public_path": "engine/data/2026-11-03-nuclear-transport/seeded_capture.py",
+      "public_sha256": "7d53483887ef11b32cabdb103168c13275f82f53b3d5d821feb528d42a449e3c"
+    },
+    {
+      "source_path": "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron_codex.py",
+      "source_sha256": "40c80d91bb32c37eb2f9c36a43374c02bc9532a6bd04c614888be11ff714c1f7",
+      "public_path": "engine/data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py",
+      "public_sha256": "c5ab32a8c5ae0990ed2af972099f2a769b4102810499ee006e2e9e892e359bf2"
+    },
+    {
+      "source_path": "data/2026-11-03-nuclear-transport/assumptions_selective_seeded_codex.json",
+      "source_sha256": "b7779c47dbd6f22f89356678de5c983aed26133e637ec5adcb7418a62818fb14",
+      "public_path": "parameters/seeded_capture.json",
+      "public_sha256": "705652a3f995aaf51d7fca920e46e3625fd6ac8dee75d0d2ca102ca6c7b75f02"
+    }
+  ],
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "previous_sha256": "112405c39e5da86d7471377a64da72bf6510274456acacc1f34bb3ec7574a42d",
+      "sha256": "98243768555ad6ca35dee5c57fc5db722c033ecf2bbc15d44e5ba68c74293392",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    },
+    {
+      "path": "CITATION.cff",
+      "previous_sha256": "c700749da1981f2c94aa045330a8d967cb95c7daa3e6fa06ec10c8685b89791d",
+      "sha256": "f7bf48a662c095cd5af0633ee3eff860553ad5dc11a0c188b9c2febf83d07a8c",
+      "reason": "Version, date and tag links."
+    },
+    {
+      "path": "docs/ASSUMPTIONS.md",
+      "previous_sha256": "6857d98ed7568e2b2e707af395029336c7c6063eb2211737b2cf8e55b8ec3187",
+      "sha256": "446469ce54e77a27109258d7388872062570fbf310004144438e9145c609f194",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    },
+    {
+      "path": "docs/MODEL.md",
+      "previous_sha256": "e7eb40d6f64824dda5b9116ed1442002ad3b5db221ba0563515d77ca0da3412b",
+      "sha256": "9c38f8aa7e1cec393cfe900afca61738aafd1e12b58b13efaf4e5dc50e72c6b5",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    },
+    {
+      "path": "docs/RELEASE_0.11.0.md",
+      "previous_sha256": null,
+      "sha256": "bc9e468ed30bab29bf0c54e5a597a6b9932039ded396138b425b02bb70abb5c6",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    },
+    {
+      "path": "docs/RUNNING.md",
+      "previous_sha256": "951b343ba1589113463638daef8a99359c8efd7e63246dc383c1f37dc4b57011",
+      "sha256": "2efa2a6764be1de0d2bdc714c9d662067a2e640eef2a9c4cc4368705ba3db8f3",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    },
+    {
+      "path": "engine/data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py",
+      "previous_sha256": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912",
+      "sha256": "c5ab32a8c5ae0990ed2af972099f2a769b4102810499ee006e2e9e892e359bf2",
+      "reason": "Capture only, with a solver quadrature, a separate checkpoint key and physical-only observation arrays."
+    },
+    {
+      "path": "engine/data/2026-11-03-nuclear-transport/seeded_capture.py",
+      "previous_sha256": null,
+      "sha256": "7d53483887ef11b32cabdb103168c13275f82f53b3d5d821feb528d42a449e3c",
+      "reason": "Verbatim mass-action reaction and aligned schedule validation. Only the export filename changes."
+    },
+    {
+      "path": "engine/data/2026-11-29-branched-transport-v25/legacy_sources.json",
+      "previous_sha256": "c888b263ddf26d72dd34453a4c541da0beb8b545a9f279925360cb71877223cd",
+      "sha256": "51c72d4c46d83f3df55b673f3d32b89b12d330d4f617a22c4e9dbe45b3cd971b",
+      "reason": "Reviewed host fingerprint transition, with unchanged exchange selections."
+    },
+    {
+      "path": "experiments/README.md",
+      "previous_sha256": "936f9feb2dd942669fd2cb33a9906ae66cbf02a863206b9d92ec2912bcaf0635",
+      "sha256": "dd6487df33761d9442b8c6f6dbddabc2e183e34cc5ed392f84eb11912f51b6f5",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    },
+    {
+      "path": "parameters/seeded_capture.json",
+      "previous_sha256": null,
+      "sha256": "705652a3f995aaf51d7fca920e46e3625fd6ac8dee75d0d2ca102ca6c7b75f02",
+      "reason": "Scenario parameter provenance, units and missing data, separate from the historical registry."
+    },
+    {
+      "path": "provenance/README.md",
+      "previous_sha256": "22d703bb630183d9a56949175ae40085eeaf73514df7d7f656b4750b950f5484",
+      "sha256": "edfdfdfacb6cacc5c10e27074c32f08564e2bc6f3a37c5845fa9db9d3b743aaf",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    },
+    {
+      "path": "README.md",
+      "previous_sha256": "a53cb640e7906ffd719c2e79f5abd7d95bafadb6d437a7fdfa48f4ddcded30a2",
+      "sha256": "3b66ac615918ffa809d27cb97d8aca2efa74dd88a391fb0053f83959555fbbe2",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    },
+    {
+      "path": "rest/engine_changes.json",
+      "previous_sha256": "e538c97f379013b0a52012840e08b3ad02367db114fc082f4434a84529246a92",
+      "sha256": "727f60462974157985dbabeba53487668611f2b38e184be9e0a14c322295f4a4",
+      "reason": "Reviewed host fingerprint transition, with unchanged exchange selections."
+    },
+    {
+      "path": "rest/host_extension.json",
+      "previous_sha256": "68076e090c592523c04255631b95a1988c3825c0da53a6881cc8f140ac3a3298",
+      "sha256": "314663b17fe79b04e1586149def84c665f7e92b7a4ba0e808b275d8d41faaef7",
+      "reason": "Reviewed host fingerprint transition, with unchanged exchange selections."
+    },
+    {
+      "path": "rest/README.md",
+      "previous_sha256": "6d5d2caf8cb372c65d315cc9642ad860514fa9c702d4b946ae40ee32ca6453eb",
+      "sha256": "fd96465ef3ce947d7c1522a1dc042c4e26a3a61f34cb59ab6c6c646c0203c232",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    },
+    {
+      "path": "rest_model.py",
+      "previous_sha256": "53e2a0b96dd46326fa802dabb2d424eb61426bc755d6d1cf486101dd5dcb4c9b",
+      "sha256": "184871dd280b332130aff81e4ffd1dbbd34cbbaa3d9eaa5e96ba2e34084cc6e6",
+      "reason": "Expose the schedule and preserve physical array shapes in hooks and saved traces."
+    },
+    {
+      "path": "tests/check_seeded_capture.py",
+      "previous_sha256": null,
+      "sha256": "851d4561b8d35040a9979b1251a82573ded9fb91f0e278c876381e127d2b53de",
+      "reason": "One-second active and inactive branches and a restart from the active checkpoint."
+    },
+    {
+      "path": "tests/README.md",
+      "previous_sha256": "1d3c32f18f81900642ab5956ad393a3763f38391fa8936cf94c731d25ecc0897",
+      "sha256": "ccd7c6b0889191a56a9bb27a9ccf4e9e9f68b5c1ded1b6d0d8b4131c2fb9b5ab",
+      "reason": "Document the optional mechanism, controls, limits and release."
+    }
+  ]
+}

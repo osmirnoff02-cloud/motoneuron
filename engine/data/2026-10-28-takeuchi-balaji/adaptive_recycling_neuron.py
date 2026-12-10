@@ -283,10 +283,18 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
     if rppv is not None and irates is None:raise ValueError('RP production requires individual RP inventories')
     if rppv is None and rpp_supplied is not None:raise ValueError('RP schedule requires parameters')
     nct_parameters=kw.pop('nuclear_transport_parameters',None)
+    capture_input=kw.pop('tdp_seeded_capture_schedule',None)
     nct_supplied=kw.pop('nuclear_transport_schedule',None)
     nctv=nct_parameters.vector() if nct_parameters is not None else None
     if nctv is not None and ctv is None:raise ValueError('Detailed NCT requires coupled translation')
     if nctv is None and nct_supplied is not None:raise ValueError('NCT schedule requires parameters')
+    capture_total=float((checkpoint or {}).get('tdp_seeded_capture_cumulative',0.))
+    if not np.isfinite(capture_total) or capture_total<0:
+        raise ValueError('Invalid cumulative seeded capture in checkpoint')
+    capture_module=None
+    if capture_input is not None or 'tdp_seeded_capture_cumulative' in (checkpoint or {}):
+        if nctv is None:raise ValueError('Seeded capture requires detailed nuclear transport')
+        capture_module=load_module(B.parent/'2026-11-03-nuclear-transport/seeded_capture.py','_seeded_capture')
     nrt_parameters=kw.pop('rna_export_parameters',None)
     nrt_supplied=kw.pop('rna_export_schedule',None)
     nrtv=nrt_parameters.vector() if nrt_parameters is not None else None
@@ -504,6 +512,7 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
     if shared_module is not None:
         shared_controls=np.c_[sg[:,:2],np.ones((len(sg),3))] if shared_controls is None else np.asarray(shared_controls,float)
         if shared_controls.shape!=(len(sg),5) or not np.array_equal(shared_controls[:,:2],sg[:,:2]) or not np.isfinite(shared_controls).all() or np.any(shared_controls[:,2:]<0):raise ValueError('Shared redox schedule: start,end,Fe,H2O2 input,NADPH support')
+    capture_rows=capture_module.schedule(sg,capture_input) if capture_input is not None else None
     ncts=nct_module.controls(sg,nct_supplied) if nctv is not None else None
     if sg.ndim!=2 or sg.shape[1]!=34 or not len(sg) or not np.isfinite(sg).all() or np.any(sg<0) or np.any(sg[:,1]<=sg[:,0]) or np.any(sg[1:,0]!=sg[:-1,1]):
         raise ValueError('Contiguous finite 34-column schedule required')
@@ -747,6 +756,8 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
     nct_offset=len(base)
     if nctv is not None:
         # The NCT initializer owns only its appended pools; keep all RP queues.
+        if capture_module is not None and bpv[9]<=0:
+            raise ValueError('Seeded capture requires a positive host TDP concentration scale')
         nct_prefix=base[:2160] if rppv is not None else base
         nct_initial=nct_module.initialize(nct_prefix,bpv[9],nctv)
         base=np.r_[base,nct_initial[len(nct_prefix):]]
@@ -1054,7 +1065,7 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
     fast=connected_rhs_kernel(probe,checkrow,target,es[0,2:],ss[0],electrical[0,2:],ctx)
     kernel_error=float(np.max(abs(reference-fast)/(1+abs(reference))))
     if kernel_error>1e-11:raise ArithmeticError('Compiled/reference RHS mismatch: '+str(kernel_error))
-    def rhs(z,row,target,drive,srow,injection,ligand,nuccontrol,cyclecontrol,biocontrol,shcontrol,subcontrol,nrcontrol,isrcontrol,latecontrol,lrcontrol,ltcontrol):
+    def rhs(z,row,target,drive,srow,injection,ligand,nuccontrol,cyclecontrol,biocontrol,shcontrol,subcontrol,nrcontrol,isrcontrol,latecontrol,lrcontrol,ltcontrol,integrate_counter=False):
         branched_z=z
         if branched_coupling is not None:z=z[:branched_offset]
         nuccontrol=nuccontrol.copy()
@@ -1183,6 +1194,9 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
         if branched_coupling is not None:
             if derivative_adjustment is not None:derivative_adjustment(branched_z,result)
             result=branched_coupling.finish(branched_z,result)
+        if capture_module is not None:
+            capture_rate=capture_module.apply(branched_z,result,nct_offset,bpv[9],capture_k,seed_fraction)
+            if integrate_counter:return np.r_[result,capture_rate]
         return result
     ie=ion_extension(probe,fast,checkrow,es[0,2:],ss[0],electrical[0,2:],ctx,ionvec,ionbase,ioncv,pump_effective_support,g.connection_factor_um)
     ir=ion_extension.py_func(probe,reference,checkrow,es[0,2:],ss[0],electrical[0,2:],ctx,ionvec,ionbase,ioncv,pump_effective_support,g.connection_factor_um)
@@ -1210,8 +1224,12 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
     workerror=float(np.max(abs(workfast-workref)/(1+abs(workref))))
     if workerror>1e-11:raise ArithmeticError('ATPase pool compiled mismatch')
     ts=[sg[0,:1]];zs=[y[None,:]];nfev=0;events_s=[];events_p=[];release_events=[];rate_diagnostics=[]
+    capture_samples=[np.array([capture_total])] if capture_module is not None else []
+    def capture_checkpoint():
+        return {'tdp_seeded_capture_cumulative':capture_total} if capture_module is not None else {}
     armed=True if checkpoint is None else bool(checkpoint['terminal_armed'])
     for row_index,(row,srow,erow,elecrow) in enumerate(zip(sg,ss,es,electrical)):
+        capture_k,seed_fraction=capture_rows[row_index,2:] if capture_rows is not None else (0.,0.)
         endo_segment_controls=endo_controls[row_index] if endo_coupling is not None else {}
         lys_segment_controls=lys_controls[row_index] if lys_coupling is not None else {}
         redox_segment_control=shared_controls[row_index,2:] if shared_module is not None else np.ones(3)
@@ -1251,9 +1269,15 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
             # Optional coordinate translation only: the RHS/events ALWAYS see
             # the full physical state. Large history values are not erased.
             # Daily solver intervals bound accumulation/cancellation error.
-            anchor=np.where(np.abs(y)>=1e6,y,0.) if center_solver_coordinates else np.zeros_like(y)
+            # Auxiliary quadrature is integrated with the physical RHS. Checkpoints keep
+            # the legacy physical layout plus a separate resumable capture ledger.
+            solver_y=np.r_[y,capture_total] if capture_module is not None else y
+            solver_tol=atol
+            if capture_module is not None and np.ndim(atol):
+                solver_tol=np.r_[atol,atol[45]]
+            anchor=np.where(np.abs(solver_y)>=1e6,solver_y,0.) if center_solver_coordinates else np.zeros_like(solver_y)
             shifted=bool(np.any(anchor))
-            def physical(z):return z+anchor if shifted else z
+            def physical(z):return (z+anchor if shifted else z)[:len(base)]
             def depletion(t,zz):
                 z=physical(zz)
                 minimum_pool=min(np.min(z[120:123]),np.min(z[136:139]),np.min(z[199:203]),np.min(z[219:223]),z[239],z[243],z[247],z[248],z[257],z[258],np.min(z[282:285]))
@@ -1275,25 +1299,25 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
             # No physical state, solver tolerance or event is changed.
             requested=grid[(grid>cursor+1e-12)&(grid<=chunk_end)]
             eval_t=None if retain_dense_solver_output else np.unique(np.r_[0.,np.clip(requested-offset,0.,duration),duration])
-            fun=lambda t,z:rhs(physical(z),row,target,erow[2:],srow,elecrow[2:],ligand,nuccontrol,cyclecontrol,biocontrol,shcontrol,subcontrol,nrcontrol,isrcontrol,latecontrol,lrcontrol,ltcontrol)
+            fun=lambda t,z:rhs(physical(z),row,target,erow[2:],srow,elecrow[2:],ligand,nuccontrol,cyclecontrol,biocontrol,shcontrol,subcontrol,nrcontrol,isrcontrol,latecontrol,lrcontrol,ltcontrol,integrate_counter=True)
             jac_options={}
             if solver_sparse_jacobian:
                 sparse_module=load_module(Path(__file__).resolve().parent.parent/'2026-11-04-joint-baseline-calibration/sparse_solver.py','_stable_sparse_full_jacobian04')
-                jac_options['jac']=sparse_module.make_jacobian(fun,atol,rtol,sparse_stats,physical_offset=anchor if shifted else None)
+                jac_options['jac']=sparse_module.make_jacobian(fun,solver_tol,rtol,sparse_stats,physical_offset=anchor if shifted else None)
             extra_events=[];solver_shift=None;context=None
             if solver_extension is not None:
-                context=dict(fun=fun,anchor=anchor,offset=offset,duration=duration,state=y.copy(),state_columns=state_columns,schema=schema,
+                context=dict(fun=fun,anchor=anchor,offset=offset,duration=duration,state=y.copy(),solver_state=solver_y.copy(),state_columns=state_columns,schema=schema,
                     config=config,base=base,fingerprint=fingerprint,row_index=row_index,electrical_row=np.asarray(elecrow,float).copy())
                 if _solver_hook('before_solve') is not None:solver_extension.before_solve(context)
-                if _solver_hook('jacobian') is not None:jac_options['jac']=solver_extension.jacobian(fun,atol,rtol,sparse_stats,anchor)
+                if _solver_hook('jacobian') is not None:jac_options['jac']=solver_extension.jacobian(fun,solver_tol,rtol,sparse_stats,anchor)
                 if _solver_hook('first_step') is not None:
                     first=solver_extension.first_step(duration)
                     if first is not None:jac_options['first_step']=first
                 if _solver_hook('events') is not None:extra_events=list(solver_extension.events(physical))
                 if _solver_hook('shift') is not None:
-                    requested_shift=solver_extension.shift(y-anchor)
+                    requested_shift=solver_extension.shift(solver_y-anchor)
                     if requested_shift is not None:solver_shift=np.asarray(requested_shift,float)
-            solve_fun,solve_events,solve_start=fun,[depletion,spike_s,spike_p]+extra_events,y-anchor
+            solve_fun,solve_events,solve_start=fun,[depletion,spike_s,spike_p]+extra_events,solver_y-anchor
             if solver_shift is not None:
                 if retain_dense_solver_output:raise ValueError('Solver shift requires sparse output')
                 if solver_shift.shape!=solve_start.shape or not np.isfinite(solver_shift).all():raise ValueError('Invalid solver shift')
@@ -1305,7 +1329,7 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
                     return call
                 solve_events=[_shifted_event(e) for e in solve_events]
                 if 'jac' in jac_options:jac_options['jac']=lambda t,z,_j=jac_options['jac'],_s=solver_shift:_j(t,z+_s)
-            sol=solve_ivp(solve_fun,(0.,duration),solve_start,method=solver_method,rtol=rtol,atol=atol,max_step=solver_step,events=solve_events,dense_output=retain_dense_solver_output,t_eval=eval_t,**jac_options)
+            sol=solve_ivp(solve_fun,(0.,duration),solve_start,method=solver_method,rtol=rtol,atol=solver_tol,max_step=solver_step,events=solve_events,dense_output=retain_dense_solver_output,t_eval=eval_t,**jac_options)
             if solver_shift is not None:
                 sol.y+=solver_shift[:,None]
                 for _states in sol.y_events:
@@ -1324,6 +1348,12 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
                 keep=sol.t>1e-12;sample=offset+sol.t[keep];values=sol.y[:,keep].T+anchor
                 y=(sol.y_events[2][-1] if len(sol.t_events[2]) else sol.y[:,-1]).copy()+anchor
                 if not len(sample) or sample[-1]!=stop:sample=np.r_[sample,stop];values=np.vstack([values,y])
+            if capture_module is not None:
+                if not np.isfinite(values[:,-1]).all() or not np.isfinite(y[-1]) or y[-1]<0:
+                    raise ArithmeticError('Invalid integrated seeded capture')
+                capture_total=float(y[-1])
+                capture_samples.append(values[:,-1].copy())
+                values=values[:,:-1];y=y[:-1]
             ts.append(sample);zs.append(values)
             events_s.extend(offset+sol.t_events[1])
             if len(sol.t_events[2]):
@@ -1334,6 +1364,7 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
                     if cv is not None:
                         y,effective=cargo_jump(before_release,y,released,npv)
                         event.update(ACh_quantal_equivalents=effective,**release_observation(released,effective,cargo_parameters.interpretation))
+                    if capture_module is not None:capture_samples.append(np.array([capture_total]))
                     release_events.append(event);ts.append(np.array([stop]));zs.append(y[None,:])
                 armed=not armed
             if stop<=cursor:raise ArithmeticError('Hybrid event did not advance')
@@ -1342,7 +1373,7 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
                 # Copies only: an external progress/archive callback cannot
                 # mutate the solver state or reset its physical history.
                 if branched_coupling is not None:branched_coupling.require_balance(np.asarray([branched_balance_origin,y]))
-                solver_observer(dict(time_s=float(stop),state=y.tolist(),baseline_state=base.tolist(),origin_time_s=origin,fingerprint=fingerprint,terminal_armed=armed,state_schema=schema,diagnostic_interventions=diagnostic_controls,**({'endolysosome':endo_coupling.metadata} if endo_coupling is not None else {}),**({'lysosome':lys_coupling.metadata} if lys_coupling is not None else {}),**({'branched_transport':branched_coupling.metadata} if branched_coupling is not None else {})),int(nfev))
+                solver_observer(dict(**capture_checkpoint(),time_s=float(stop),state=y.tolist(),baseline_state=base.tolist(),origin_time_s=origin,fingerprint=fingerprint,terminal_armed=armed,state_schema=schema,diagnostic_interventions=diagnostic_controls,**({'endolysosome':endo_coupling.metadata} if endo_coupling is not None else {}),**({'lysosome':lys_coupling.metadata} if lys_coupling is not None else {}),**({'branched_transport':branched_coupling.metadata} if branched_coupling is not None else {})),int(nfev))
         if diagnostic_rates:
             rate_diagnostics.append(dict(time_s=float(end),side='segment_end',segment=int(row_index),
                 rate=rhs(y,row,target,erow[2:],srow,elecrow[2:],ligand,nuccontrol,cyclecontrol,biocontrol,shcontrol,subcontrol,nrcontrol,isrcontrol,latecontrol,lrcontrol,ltcontrol)))
@@ -1482,8 +1513,14 @@ def run_adaptive_recycling_neuron(segments, *, adaptive_parameters=None, recycli
     if water_module is not None:background_obs=water_module.background_observation(background_obs,config['mobile_water_volumes'])
     idx=np.clip(np.searchsorted(sg[:,0],t,side='right')-1,0,len(sg)-1)
     branched_balance_validation=branched_coupling.require_balance(np.vstack([branched_balance_origin,z])) if branched_coupling is not None else None
-    cpdict=dict(time_s=float(t[-1]),state=y.tolist(),baseline_state=base.tolist(),origin_time_s=origin,fingerprint=fingerprint,terminal_armed=armed,state_schema=schema,diagnostic_interventions=diagnostic_controls,**({'endolysosome':endo_coupling.metadata} if endo_coupling is not None else {}),**({'lysosome':lys_coupling.metadata} if lys_coupling is not None else {}),**({'branched_transport':branched_coupling.metadata} if branched_coupling is not None else {}))
-    return dict(time_s=t,state=z,columns=state_columns,
+    cpdict=dict(**capture_checkpoint(),time_s=float(t[-1]),state=y.tolist(),baseline_state=base.tolist(),origin_time_s=origin,fingerprint=fingerprint,terminal_armed=armed,state_schema=schema,diagnostic_interventions=diagnostic_controls,**({'endolysosome':endo_coupling.metadata} if endo_coupling is not None else {}),**({'lysosome':lys_coupling.metadata} if lys_coupling is not None else {}),**({'branched_transport':branched_coupling.metadata} if branched_coupling is not None else {}))
+    capture_obs={}
+    if capture_module is not None:
+        captured=np.concatenate(capture_samples)
+        capture_obs=dict(tdp_seeded_capture_cumulative=captured,
+            tdp_seeded_capture_schedule=capture_rows,
+            aggregate_primary_formation_cumulative=z[:,45]-captured)
+    return dict(**capture_obs,time_s=t,state=z,columns=state_columns,
         branched_balance_validation=branched_balance_validation,
         branched_transport_diagnostics=branched_transport_diagnostics,
         branched_transport_observation=branched_coupling.observe(z) if branched_coupling is not None else None,

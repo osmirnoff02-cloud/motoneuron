@@ -14,4 +14,6 @@
 
 Commands, costs and outputs: [rest/README.md](../rest/README.md) and [docs/RUNNING.md](../docs/RUNNING.md).
 
+[Optional seeded capture](../docs/RELEASE_0.11.0.md) is available through `Engine.run_block`. The [paired one-second check](../tests/check_seeded_capture.py) exercises this option separately. Experiments 02–04 retain their original protocols without capture.
+
 Experiment 01 (early calcium, calpain and TDP-43 response) and the reference experiments of the 0.7.0 and 0.8.0 engines are available at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0/experiments).

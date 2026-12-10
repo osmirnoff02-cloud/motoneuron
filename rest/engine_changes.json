@@ -29,6 +29,45 @@
    ],
    "old": "3fed3c6c0ff1dce485846fe858ee2abc88ff8f1f20b7cda2eef7eec61306e18c",
    "new": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912"
+  },
+  {
+   "path": [
+    "branched_transport",
+    "legacy_sources",
+    "data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py::run_adaptive_recycling_neuron"
+   ],
+   "old": "f009721a4dadaf4cba0ac083095f09f094b012cde3194e9d884c709625043ac4",
+   "new": "3a76f8c876c7ecf821b6578e690c152a3a7ec1751dcb3d00294d793f7939fab3"
+  },
+  {
+   "path": [
+    "endolysosome",
+    "host_code",
+    "2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py"
+   ],
+   "old": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912",
+   "new": "c5ab32a8c5ae0990ed2af972099f2a769b4102810499ee006e2e9e892e359bf2"
+  },
+  {
+   "path": [
+    "lysosome",
+    "sources",
+    "2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py"
+   ],
+   "old": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912",
+   "new": "c5ab32a8c5ae0990ed2af972099f2a769b4102810499ee006e2e9e892e359bf2"
   }
- ]
+ ],
+ "seeded_capture_extension": {
+  "author": "codex",
+  "date": "2026-12-10",
+  "version": "0.11.0",
+  "base_version": "0.10.1",
+  "scope": "Optional cytoplasmic seeded capture after physical RHS assembly. A separate solver quadrature preserves the checkpoint layout. Only the whole host function pin changes. All four exchange-related host selections match 0.10.1.",
+  "previous_host_sha256": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912",
+  "host_sha256": "c5ab32a8c5ae0990ed2af972099f2a769b4102810499ee006e2e9e892e359bf2",
+  "previous_ast_sha256": "f009721a4dadaf4cba0ac083095f09f094b012cde3194e9d884c709625043ac4",
+  "ast_sha256": "3a76f8c876c7ecf821b6578e690c152a3a7ec1751dcb3d00294d793f7939fab3",
+  "verification": "tests/check_seeded_capture.py and tests/check_smoke.py. See docs/RELEASE_0.11.0.md."
+ }
 }

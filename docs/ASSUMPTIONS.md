@@ -1,5 +1,7 @@
 # Assumptions, parameter evidence and missing measurements
 
+**Seeded capture (0.11.0).** The rate and active fraction are [scenario inputs](../parameters/seeded_capture.json) outside the historical registry. The soluble U share is assumed to apply to the free cytoplasmic pool. Newly recruited U joins the slow seed pool. [Equation, test and limits](RELEASE_0.11.0.md).
+
 Codex, 2026-11-13. [Home](../README.md) · [Machine-readable registry](../parameters/registry.json).
 
 The registry preserves original values, units, classifications, source-code locations and limitations for entries associated with the exported runtime. Entries can describe historical optimization bounds, scenario grids, fixed unknowns or source-specific observations. They are not all active in C08 and are not confidence intervals for human motor neurons. Current exact inputs are the candidate declaration plus the generated configuration/provenance.

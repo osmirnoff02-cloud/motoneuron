@@ -33,5 +33,17 @@
    "changed": true
   }
  },
- "note": "Only the whole-function pin changes.  The pins of the exchange-related assignments (ca_diffusion, aden_diffusion, ctx) and of connected_rhs_kernel are unchanged and still verified by the engine.  With no new keyword the host follows the release code path; numerical identity is checked by integration tests."
+ "note": "Only the whole-function pin changes.  The pins of the exchange-related assignments (ca_diffusion, aden_diffusion, ctx) and of connected_rhs_kernel are unchanged and still verified by the engine.  With no new keyword the host follows the release code path; numerical identity is checked by integration tests.",
+ "seeded_capture_extension": {
+  "author": "codex",
+  "date": "2026-12-10",
+  "version": "0.11.0",
+  "base_version": "0.10.1",
+  "scope": "Optional cytoplasmic seeded capture after physical RHS assembly. A separate solver quadrature preserves the checkpoint layout. Only the whole host function pin changes. All four exchange-related host selections match 0.10.1.",
+  "previous_host_sha256": "73f6510ea650feebbf28605233909168bbfa22b96ded995190e50e459e23c912",
+  "host_sha256": "c5ab32a8c5ae0990ed2af972099f2a769b4102810499ee006e2e9e892e359bf2",
+  "previous_ast_sha256": "f009721a4dadaf4cba0ac083095f09f094b012cde3194e9d884c709625043ac4",
+  "ast_sha256": "3a76f8c876c7ecf821b6578e690c152a3a7ec1751dcb3d00294d793f7939fab3",
+  "verification": "tests/check_seeded_capture.py and tests/check_smoke.py. See docs/RELEASE_0.11.0.md."
+ }
 }

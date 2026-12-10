@@ -1,5 +1,7 @@
 # Verification
 
+Run `python -I -B -X utf8 tests/check_seeded_capture.py --output outputs/capture` for the [paired capture and restart check](../docs/RELEASE_0.11.0.md). The standard smoke test leaves this option off.
+
 [Home](../README.md) · [Validation record](../docs/VALIDATION.md)
 
 - `python -I -B -X utf8 verify_package.py` — hashes of every file against [provenance/package_manifest.json](../provenance/package_manifest.json), Python syntax, JSON, relative documentation links and a sensitive-pattern screen. Standard library only.

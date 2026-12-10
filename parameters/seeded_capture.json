@@ -1,0 +1,45 @@
+{
+  "id": "N10.2.2",
+  "names": [
+    "k",
+    "active_fraction"
+  ],
+  "units": [
+    "(normalized intact-TDP amount * s)^-1",
+    "dimensionless"
+  ],
+  "constraints": [
+    "finite k >= 0, no proposed biological upper limit",
+    "0 <= fraction <= 1"
+  ],
+  "absence": "No capture before first enabling schedule, and no new capture if schedule omitted on restart.",
+  "test_values": {
+    "k": [
+      2e-05
+    ],
+    "active_fraction": [
+      0,
+      1
+    ]
+  },
+  "source": "https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/RELEASE_0.11.0.md",
+  "material": "Slow aggregate U times active_fraction as active cytoplasmic material; recruited U enters this pool. cyt_free_U inferred from global U/(U+P).",
+  "depends": "Free cytoplasmic intact pool, soluble U/P, slow aggregate U, clearance/disassembly and nuclear import.",
+  "needed": "Single-cell pulse-chase within one MN line with absolute free U/P, seed mass/surface, recruitment and clearance, simultaneous nuclear TDP. Cell percentages from Rummens et al. are not rates.",
+  "owner": null,
+  "contact_status": "No confirmed owner of joint measurements.",
+  "version": "0.11.0",
+  "author": "codex",
+  "date": "2026-12-10",
+  "species": "No empirical species assignment",
+  "cell": "Conditional virtual motor neuron",
+  "status": "Uncalibrated mass-action hypothesis. No measured rate or active surface.",
+  "schedule": [
+    "start_s",
+    "end_s",
+    "k",
+    "active_fraction"
+  ],
+  "basis": "Initial recruitment per slow U comparable to existing slow-U clearance, scenario only. Same substrate availability and unit conversion as previous implementation.",
+  "check": "tests/check_seeded_capture.py compares matched active and inactive blocks and a restart. Test the assumed proportionality at fixed substrate while varying measured active seed mass."
+}

@@ -58,6 +58,10 @@ Public example schedules use seconds; membrane voltage uses mV and applied elect
 
 The current C08 scenario uses inherited reference-bath and temperature assumptions. The same name as a published cell line does not establish a fully matched recording protocol. In particular, nine historical spike-count targets are regression references; the Selvaraj 50-pA target is not a published experimental measurement.
 
+## Optional seeded capture (0.11.0)
+
+An active fraction of slow aggregate U recruits free cytoplasmic full-length U. Recruitment transfers existing protein, with no direct nuclear sink. [Equation, conservation and controls](RELEASE_0.11.0.md).
+
 ## Scientific limits
 
 No common healthy human steady state has been established. Some long protocols maintain ATP while retaining a potassium deficit. PMCA-associated proton equivalents were diagnosed, but explicit pH buffering/acid extrusion is incomplete in this snapshot. A finite numerical solution and small ledger residual cannot prove that this missing biological mechanism is represented. Human calibration, independent discrimination of hypotheses and prediction of interventions remain open.
