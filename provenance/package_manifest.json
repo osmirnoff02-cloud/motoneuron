@@ -45,8 +45,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 12208,
-      "sha256": "6e6f2dd807647535f6e26ed51fce3525835de13fc4636042c1ba47348d503971"
+      "bytes": 12425,
+      "sha256": "eb8f6318d17d30694649860cac0e2cce0948324fd8f261d806ff6c32324cab07"
     },
     {
       "path": "CITATION.cff",
@@ -2614,9 +2614,59 @@
       "sha256": "6212ea43a77d86dc1b4be978e1aa7428bc54a952d54fe5c6ea1159502c3ac052"
     },
     {
+      "path": "website/build_figures.py",
+      "bytes": 6293,
+      "sha256": "2780f1f484ab5db1190f82ff7bab9350036fc603c5cf51f239c422db48d73777"
+    },
+    {
+      "path": "website/public/experiment-03-stmn2.webp",
+      "bytes": 15046,
+      "sha256": "ec79b778e997b49df1837c1f77b556a8decf2a3cf1a02bf4daecde3f26caeb06"
+    },
+    {
+      "path": "website/public/figures/kcnq2-2ns.webp",
+      "bytes": 48068,
+      "sha256": "a9e0fa6036bec808f67351992dd77f1e6e9f15e3f21c3bcde98122d1ab8a0ab0"
+    },
+    {
+      "path": "website/public/figures/kcnq2-5ns.webp",
+      "bytes": 57080,
+      "sha256": "751992fdc884e16c0fe129f6fc671df43dae2f7ffca0ff6003fdb2d62abcdd97"
+    },
+    {
+      "path": "website/public/figures/oxidant-pulse-recovery.webp",
+      "bytes": 50518,
+      "sha256": "fdadad8858e6714639659d04cd7b3dcb6de87b2c088ed3ac43da07a7d6229579"
+    },
+    {
+      "path": "website/public/figures/resting-plateau.webp",
+      "bytes": 80856,
+      "sha256": "bd67c514dd254b7975667f3373deafd78b94763c11b63de66e658e6fdc022266"
+    },
+    {
+      "path": "website/public/figures/resting-release-check.webp",
+      "bytes": 42552,
+      "sha256": "73b6fd18d37c73eac8f589283c271c012b93c12d51b193740b4a6b5e82897087"
+    },
+    {
+      "path": "website/public/figures/stmn2-recovery.webp",
+      "bytes": 85582,
+      "sha256": "acfe66b88627212776a26135885472d470fdbacf6a77aa36cba1252aab7f3b47"
+    },
+    {
+      "path": "website/public/figures/tdp43-nuclear-leak.webp",
+      "bytes": 84470,
+      "sha256": "eb2123dec0fa0ff404f1c35ba05a23e899180f23d346646965c618fb129137e7"
+    },
+    {
       "path": "website/public/index.html",
-      "bytes": 8186,
-      "sha256": "633bef2c3e7c964fcab90a552e14596fe8c2995ee30e3ad5ac300d45922e94a2"
+      "bytes": 12874,
+      "sha256": "351124cf0ed77ba49d4ba4217f4441ae15527422fcfad3d9023151ecee4cdc23"
+    },
+    {
+      "path": "website/public/model-compartments.webp",
+      "bytes": 28782,
+      "sha256": "226b0aceba1ed9af9b334ebc1fbed51c7f8504330306695d6db8ef8e2e198209"
     },
     {
       "path": "website/public/motor-neuron.webp",
@@ -2629,14 +2679,19 @@
       "sha256": "c497fa891eabcc1f8448385888379dabcd04175169811a5130fb8a8ddf2f86af"
     },
     {
+      "path": "website/public/research/index.html",
+      "bytes": 17552,
+      "sha256": "1053b472d5a7b602da5ccc68faf972625834499d85941eb2e8b67b0b9be69203"
+    },
+    {
       "path": "website/public/styles.css",
-      "bytes": 5977,
-      "sha256": "c981563f10145dd60f1404c7df50aa6348d196a9c37f378fc5868c43a4b6c506"
+      "bytes": 13650,
+      "sha256": "9288ffad174646fc6e4322171a1822dee5d8e335fedf4869e0aea6b794124368"
     },
     {
       "path": "website/README.md",
-      "bytes": 1648,
-      "sha256": "bf6901f61a606662dbdc73d992b5aedca19e4415435cd936f53193ab9904cc3c"
+      "bytes": 3700,
+      "sha256": "6ec11c5663ec61c00e69ffe91882ec75dd9e4741185bc502307a1c3262dc6719"
     }
   ]
 }

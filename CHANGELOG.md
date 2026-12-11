@@ -3,6 +3,8 @@
 - Add the [Motoneuron research website](website/README.md), with an introduction to the model, experiment links, and contribution resources.
 - Website: blend the hero illustration into the page, label experiment cards with their numbers, keep the model introduction in view beside its details, make keyboard focus visible on buttons, and add link-preview metadata.
 - Deploy the website to Cloudflare Pages from GitHub Actions when its files change on `main`.
+- Add a research overview, labeled model diagram, and Experiment 03 chart to the website homepage.
+- Add a research library with archived figures, source data, experiment protocols, and selected papers and preprints.
 
 # 0.11.0 — 2026-12-10
 
