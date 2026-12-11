@@ -40,8 +40,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 11734,
-      "sha256": "98243768555ad6ca35dee5c57fc5db722c033ecf2bbc15d44e5ba68c74293392"
+      "bytes": 11890,
+      "sha256": "fcd7bd8ca244b75b2b6164bf7a8024259be206f380805273d25237d1b989cd5a"
     },
     {
       "path": "CITATION.cff",
@@ -2220,8 +2220,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15921,
-      "sha256": "3b66ac615918ffa809d27cb97d8aca2efa74dd88a391fb0053f83959555fbbe2"
+      "bytes": 16021,
+      "sha256": "a910f894b42cac1c2577846f59ed4ea569e7273bebd47cb7dea0b531afefa485"
     },
     {
       "path": "references/README.md",
@@ -2607,6 +2607,31 @@
       "path": "verify_package.py",
       "bytes": 2106,
       "sha256": "6212ea43a77d86dc1b4be978e1aa7428bc54a952d54fe5c6ea1159502c3ac052"
+    },
+    {
+      "path": "website/public/index.html",
+      "bytes": 7878,
+      "sha256": "e4a423ad5203ba209515c95e63122c7fccc5517e1c574c4bbf6dba08b73fa74e"
+    },
+    {
+      "path": "website/public/motor-neuron.webp",
+      "bytes": 144894,
+      "sha256": "b28241f749577d7bd3a650d6a71ad2f84d81bd823b6d8fa9e4425bc9942987b4"
+    },
+    {
+      "path": "website/public/neuron-icon.png",
+      "bytes": 9251,
+      "sha256": "c497fa891eabcc1f8448385888379dabcd04175169811a5130fb8a8ddf2f86af"
+    },
+    {
+      "path": "website/public/styles.css",
+      "bytes": 5354,
+      "sha256": "09e5b1949e02cb4b2547d93241c5fbcacb8c01723c23b4cc0c0c5bfc66ce89c4"
+    },
+    {
+      "path": "website/README.md",
+      "bytes": 1491,
+      "sha256": "7ecb0cc7eec00db6780a57b7446a32846c71ce39aa2c0a9b4644471b15c4e78e"
     }
   ]
 }

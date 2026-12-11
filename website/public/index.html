@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Motoneuron is a mechanistic computational model of motor-neuron function for ALS research. Explore the model, reproduce experiments, and contribute data.">
+  <meta name="theme-color" content="#18121b">
+  <meta property="og:title" content="Motoneuron | A computational model for ALS research">
+  <meta property="og:description" content="Explore a mechanistic model of motor-neuron function, its experiments, and the evidence behind them.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://motoneuron.ai/">
+  <link rel="icon" href="neuron-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Motoneuron | A computational model for ALS research</title>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="masthead">
+    <header id="top" class="site-header frame">
+      <a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span>Motoneuron</a>
+      <nav aria-label="Main navigation">
+        <a href="#model">The model</a>
+        <a href="#experiments">Experiments</a>
+        <a href="#contribute">Contribute</a>
+        <a class="github" href="https://github.com/osmirnoff02-cloud/motoneuron">GitHub</a>
+      </nav>
+    </header>
+    <main id="content" tabindex="-1">
+      <section class="hero frame" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <a class="release" href="https://github.com/osmirnoff02-cloud/motoneuron/releases/tag/v0.11.0">Release 0.11.0</a>
+          <h1 id="hero-title">Modeling the <em>motor neuron.</em></h1>
+          <p>A mechanistic Python model for ALS research that connects electrical activity, ion handling, energy supply, and RNA and protein maintenance.</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/README.md#quick-start">Run the model</a>
+            <a class="button secondary" href="#experiments">Explore experiments</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="motor-neuron.webp" width="1536" height="1024" alt="Illustration of a motor neuron with branching dendrites and a long axon." fetchpriority="high">
+          <figcaption>Conceptual illustration of a motor neuron</figcaption>
+        </figure>
+      </section>
+      <section id="model" class="section model" aria-labelledby="model-title">
+        <div class="frame split">
+          <div>
+            <h2 id="model-title">How the model works</h2>
+            <p class="lead">Change a represented mechanism and follow the effects against a matched model control.</p>
+            <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/MODEL.md">Read the model and equations</a>
+          </div>
+          <div>
+            <dl class="model-details">
+              <div><dt>Electrical activity and ions</dt><dd>A compartmental, Hodgkin–Huxley-type electrical core connects membrane currents with ion handling and transport.</dd></div>
+              <div><dt>Energy and cellular maintenance</dt><dd>The model represents selected pathways for energy and redox metabolism, mitochondrial maintenance, nuclear transport, and RNA and protein turnover.</dd></div>
+              <div><dt>Starting from a resting state</dt><dd>The 4,727-state REST-FIX-005 configuration includes checkpoints and documented resting-state experiments.</dd></div>
+              <div><dt>Optional TDP-43 seeded capture</dt><dd>Release 0.11.0 adds an off-by-default mechanism for recruitment of soluble cytoplasmic TDP-43 by an existing aggregate. <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/RELEASE_0.11.0.md">Read the release notes</a>.</dd></div>
+            </dl>
+            <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/rest/README.md">Explore the resting-state protocols</a>
+          </div>
+        </div>
+      </section>
+      <section id="experiments" class="section experiments" aria-labelledby="experiments-title">
+        <div class="frame">
+          <div class="section-heading">
+            <h2 id="experiments-title">Experiments</h2>
+            <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/README.md">View the experiment index</a>
+          </div>
+          <p class="lead">Each TDP-43 experiment pairs a perturbation with a model control and includes a protocol and reference results.</p>
+          <div class="experiment-list">
+            <article>
+              <h3>KCNQ2 and firing threshold</h3>
+              <p>Trace how reduced TDP-43 production affects KCNQ2 RNA processing and the modeled threshold for firing.</p>
+              <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-kcnq2-threshold/README.md">Read Experiment 02</a>
+            </article>
+            <article>
+              <h3>STMN2 and recovery</h3>
+              <p>Follow STMN2 RNA and protein while TDP-43 production is reduced and after it is restored.</p>
+              <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-stmn2-recovery/README.md">Read Experiment 03</a>
+            </article>
+            <article>
+              <h3>TDP-43 nuclear leak</h3>
+              <p>Examine how increased passive permeability through the nuclear pore changes TDP-43 localization and STMN2 in the model.</p>
+              <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-nuclear-leak/README.md">Read Experiment 04</a>
+            </article>
+          </div>
+          <aside class="evidence" aria-labelledby="evidence-title">
+            <h3 id="evidence-title">Evidence and limits</h3>
+            <p>Whole-model calibration against matched human motor-neuron data remains open. Numerical checks assess reproducibility under specified conditions. The simulations cannot establish what causes ALS or predict treatment efficacy.</p>
+            <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/ASSUMPTIONS.md">Read the model assumptions</a>
+          </aside>
+        </div>
+      </section>
+      <section id="contribute" class="section contribute" aria-labelledby="contribute-title">
+        <div class="frame split">
+          <h2 id="contribute-title">Contribute to the research</h2>
+          <div>
+            <p class="lead">Help constrain the model with matched human iPSC-derived motor-neuron data. Independent reproductions, equation reviews, null results, and contradictory evidence are welcome.</p>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/DATA_REQUESTS.md">View data requests</a>
+              <a class="button secondary" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/CONTRIBUTING.md">Contribution guide</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="frame">
+        <a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span>Motoneuron</a>
+        <nav aria-label="Project resources">
+          <a href="https://github.com/osmirnoff02-cloud/motoneuron">GitHub</a>
+          <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/CITATION.cff">Cite the model</a>
+          <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/LICENSE.txt">Research license</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
