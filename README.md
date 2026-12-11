@@ -140,6 +140,7 @@ When citing Motoneuron, identify the version and, where relevant, the commit and
 | [tools/nct_analyzers](tools/nct_analyzers) | Readers for nuclear-transport analyses (no model import) |
 | [parameters](parameters) | Parameter inventories, ranges, and scenario settings |
 | [docs](docs) | Model documentation, assumptions, running guide and validation |
+| [website](website/README.md) | Research website source and Cloudflare Pages deployment settings |
 | [provenance](provenance) | Package manifest, source records and license history |
 | [CHANGELOG.md](CHANGELOG.md) | Release history |
 
