@@ -2615,8 +2615,8 @@
     },
     {
       "path": "website/public/index.html",
-      "bytes": 8188,
-      "sha256": "f58933c3859a53b4bf9566c6815fe807605fb2b90b03ed62e04232d9a6d897c2"
+      "bytes": 8186,
+      "sha256": "633bef2c3e7c964fcab90a552e14596fe8c2995ee30e3ad5ac300d45922e94a2"
     },
     {
       "path": "website/public/motor-neuron.webp",
