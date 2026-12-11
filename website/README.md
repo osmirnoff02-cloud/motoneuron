@@ -12,19 +12,11 @@ python3.12 -I -B -X utf8 -m http.server 8000 --bind 127.0.0.1 --directory websit
 
 ## Cloudflare Pages
 
-In the Cloudflare account that manages `motoneuron.ai`, create a Pages project by importing `osmirnoff02-cloud/motoneuron` from GitHub. Give the Cloudflare GitHub app access to this repository.
+The [Deploy website to Cloudflare Pages](../.github/workflows/deploy-website.yml) GitHub Actions workflow verifies the package and uploads `website/public` to the existing `motoneuron` project using Wrangler. It runs when a push to `main` changes the public website files or the workflow. To redeploy manually, open the workflow in GitHub Actions and select **Run workflow** from `main`.
 
-| Setting | Value |
-| --- | --- |
-| Production branch | `main` |
-| Framework preset | None |
-| Root directory | Repository root |
-| Build command | Leave blank |
-| Build output directory | `website/public` |
+The repository needs two GitHub Actions secrets. Set `CLOUDFLARE_ACCOUNT_ID` to the account that owns the Pages project. Set `CLOUDFLARE_API_TOKEN` to a token with **Account → Cloudflare Pages → Edit** scoped to that account. The Pages project's production branch is `main`.
 
-After the production deployment is available at its `pages.dev` URL, add `motoneuron.ai` in the Pages project's **Custom domains** tab. Verify that the domain is active and loads over HTTPS.
-
-[Git integration](https://developers.cloudflare.com/pages/get-started/git-integration/) · [Custom domains](https://developers.cloudflare.com/pages/configuration/custom-domains/)
+[Live website](https://motoneuron.pages.dev/) · [Cloudflare Pages CI setup](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/) · [Custom domains](https://developers.cloudflare.com/pages/configuration/custom-domains/)
 
 ## Illustration
 

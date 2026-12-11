@@ -24,6 +24,11 @@
       "sha256": "0a868cf671332cf06475bef8c7b649b0c2c0017789097a334166607d3641ffb7"
     },
     {
+      "path": ".github/workflows/deploy-website.yml",
+      "bytes": 1121,
+      "sha256": "653f5a96e841d6e5e908de2687c32941f82038943dd7e233d405356f691afb1b"
+    },
+    {
       "path": ".github/workflows/verify.yml",
       "bytes": 1306,
       "sha256": "a9ebe33aec05fa60dcb2e4513a51daa559c3a048cad02af9cdc78937705a4a8f"
@@ -40,8 +45,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 12114,
-      "sha256": "e6049e7ed5b08bc640a49c225e0106f531b2beba76e04b7fec353cac74edd2a1"
+      "bytes": 12208,
+      "sha256": "6e6f2dd807647535f6e26ed51fce3525835de13fc4636042c1ba47348d503971"
     },
     {
       "path": "CITATION.cff",
@@ -2610,8 +2615,8 @@
     },
     {
       "path": "website/public/index.html",
-      "bytes": 8186,
-      "sha256": "633bef2c3e7c964fcab90a552e14596fe8c2995ee30e3ad5ac300d45922e94a2"
+      "bytes": 8188,
+      "sha256": "f58933c3859a53b4bf9566c6815fe807605fb2b90b03ed62e04232d9a6d897c2"
     },
     {
       "path": "website/public/motor-neuron.webp",
@@ -2630,8 +2635,8 @@
     },
     {
       "path": "website/README.md",
-      "bytes": 1491,
-      "sha256": "7ecb0cc7eec00db6780a57b7446a32846c71ce39aa2c0a9b4644471b15c4e78e"
+      "bytes": 1648,
+      "sha256": "bf6901f61a606662dbdc73d992b5aedca19e4415435cd936f53193ab9904cc3c"
     }
   ]
 }
