@@ -22,6 +22,7 @@
     <header id="top" class="site-header frame">
       <a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span>Motoneuron</a>
       <nav aria-label="Main navigation">
+        <a href="research/">Research</a>
         <a href="#model">The model</a>
         <a href="#experiments">Experiments</a>
         <a href="#contribute">Contribute</a>
@@ -36,7 +37,7 @@
           <p>A mechanistic Python model for ALS research that connects electrical activity, ion handling, energy supply, and RNA and protein maintenance.</p>
           <div class="actions">
             <a class="button primary" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/README.md#quick-start">Run the model</a>
-            <a class="button secondary" href="#experiments">Explore experiments</a>
+            <a class="button secondary" href="research/">Explore the research</a>
           </div>
         </div>
         <figure class="hero-figure">
@@ -44,22 +45,61 @@
           <figcaption>Conceptual illustration of a motor neuron</figcaption>
         </figure>
       </section>
+      <section id="research" class="section research" aria-labelledby="research-title">
+        <div class="frame">
+          <div class="split">
+            <h2 id="research-title">What changes when a motor neuron is disrupted?</h2>
+            <div class="research-copy">
+              <p class="lead">Motoneuron explores how a change in one cellular process can affect the rest of a motor neuron. In ALS research, that means asking questions such as how reduced TDP-43 production might alter RNA processing and electrical activity within the model.</p>
+              <p>We start two simulations from the same model state, change a defined process in one, and follow both over time. Comparing the changed branch with its matched control lets us trace which effects follow and test whether restoring a function brings the modeled readouts back toward control.</p>
+              <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/README.md#research-workflow">Read the research workflow</a>
+            </div>
+          </div>
+          <nav class="research-paths" aria-label="Explore the research library">
+            <a href="research/#simulations">
+              <strong>Simulation figures</strong>
+              <span>KCNQ2, STMN2, and TDP-43 nuclear leak</span>
+            </a>
+            <a href="research/#resting-state">
+              <strong>Resting state &amp; recovery</strong>
+              <span>Plateau checks and oxidant pulse response</span>
+            </a>
+            <a href="research/#papers">
+              <strong>Papers &amp; preprints</strong>
+              <span>Experimental studies and recent publications</span>
+            </a>
+          </nav>
+        </div>
+      </section>
       <section id="model" class="section model" aria-labelledby="model-title">
-        <div class="frame split">
-          <div>
-            <h2 id="model-title">How the model works</h2>
-            <p class="lead">Change a represented mechanism and follow the effects against a matched model control.</p>
-            <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/MODEL.md">Read the model and equations</a>
+        <div class="frame">
+          <div class="split">
+            <div>
+              <h2 id="model-title">How the model works</h2>
+              <p class="lead">Change a represented mechanism and follow the effects against a matched model control.</p>
+              <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/MODEL.md">Read the model and equations</a>
+            </div>
+            <div>
+              <dl class="model-details">
+                <div><dt>Electrical activity and ions</dt><dd>A compartmental, Hodgkin–Huxley-type electrical core connects membrane currents with ion handling and transport.</dd></div>
+                <div><dt>Energy and cellular maintenance</dt><dd>The model represents selected pathways for energy and redox metabolism, mitochondrial maintenance, nuclear transport, and RNA and protein turnover.</dd></div>
+                <div><dt>Starting from a resting state</dt><dd>The 4,727-state REST-FIX-005 configuration includes checkpoints and documented resting-state experiments.</dd></div>
+                <div><dt>Optional TDP-43 seeded capture</dt><dd>Release 0.11.0 adds an off-by-default mechanism for recruitment of soluble cytoplasmic TDP-43 by an existing aggregate. <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/RELEASE_0.11.0.md">Read the release notes</a>.</dd></div>
+              </dl>
+              <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/rest/README.md">Explore the resting-state protocols</a>
+            </div>
           </div>
-          <div>
-            <dl class="model-details">
-              <div><dt>Electrical activity and ions</dt><dd>A compartmental, Hodgkin–Huxley-type electrical core connects membrane currents with ion handling and transport.</dd></div>
-              <div><dt>Energy and cellular maintenance</dt><dd>The model represents selected pathways for energy and redox metabolism, mitochondrial maintenance, nuclear transport, and RNA and protein turnover.</dd></div>
-              <div><dt>Starting from a resting state</dt><dd>The 4,727-state REST-FIX-005 configuration includes checkpoints and documented resting-state experiments.</dd></div>
-              <div><dt>Optional TDP-43 seeded capture</dt><dd>Release 0.11.0 adds an off-by-default mechanism for recruitment of soluble cytoplasmic TDP-43 by an existing aggregate. <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/RELEASE_0.11.0.md">Read the release notes</a>.</dd></div>
-            </dl>
-            <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/rest/README.md">Explore the resting-state protocols</a>
-          </div>
+          <figure class="model-map">
+            <img src="model-compartments.webp" width="1600" height="620" alt="Schematic of a branching cell body with a labeled nucleus, a long axon, and branching terminals." loading="lazy" decoding="async">
+            <figcaption>
+              <dl class="compartment-key">
+                <div><dt>Cell body and nucleus</dt><dd>Membrane voltage, ion handling, energy use, RNA processing, and nuclear transport.</dd></div>
+                <div><dt>Neuronal process (axon)</dt><dd>Electrical coupling to the cell body and transport of selected molecular pools.</dd></div>
+                <div><dt>Terminal</dt><dd>Selected energy and vesicle pools involved in terminal activity and recycling.</dd></div>
+              </dl>
+              <p>Schematic of the modeled compartments. Anatomy is simplified and dimensions are illustrative.</p>
+            </figcaption>
+          </figure>
         </div>
       </section>
       <section id="experiments" class="section experiments" aria-labelledby="experiments-title">
@@ -69,24 +109,40 @@
             <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/README.md">View the experiment index</a>
           </div>
           <p class="lead">Each TDP-43 experiment pairs a perturbation with a model control and includes a protocol and reference results.</p>
+          <article class="featured" aria-labelledby="featured-title">
+            <div class="featured-copy">
+              <p class="label">Experiment 03</p>
+              <h3 id="featured-title">How does STMN2 respond when TDP&#8209;43 production returns?</h3>
+              <p>The simulation halved TDP-43 production. In one branch it stayed reduced, and in the other it returned to its original level after seven simulated days.</p>
+              <p>STMN2 mRNA settled near <strong>93% of control</strong> during sustained reduction. After production was restored, the reported readouts returned toward control over one to two simulated weeks.</p>
+              <p class="chart-limit">This is a simulation with one parameter set. Calibration against matched human motor-neuron data remains open.</p>
+              <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-stmn2-recovery/README.md">Read the protocol and full results</a>
+            </div>
+            <figure class="experiment-chart">
+              <h4>STMN2 mRNA relative to matched control</h4>
+              <ul class="chart-key" aria-label="Chart legend">
+                <li class="key-control">Matched control</li>
+                <li class="key-reduced">Sustained reduction</li>
+                <li class="key-restored">Production restored</li>
+              </ul>
+              <img src="experiment-03-stmn2.webp" width="1040" height="650" alt="Line chart. STMN2 mRNA falls to about 93% of matched control under sustained reduction in TDP-43 production. When production returns on day 7, the line rises toward 100% of control." loading="lazy" decoding="async">
+              <figcaption>The two reduction branches share the first seven days. The chart plots the 50% reduction and restoration scenarios from the published hourly simulation data. <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-stmn2-recovery/results/courses.csv">Source data (CSV)</a> · <a href="research/#stmn2">Full figure</a></figcaption>
+            </figure>
+          </article>
           <div class="experiment-list">
             <article>
               <p class="label">Experiment 02</p>
               <h3>KCNQ2 and firing threshold</h3>
               <p>Trace how reduced TDP-43 production affects KCNQ2 RNA processing and the modeled threshold for firing.</p>
               <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-kcnq2-threshold/README.md">Read Experiment 02</a>
-            </article>
-            <article>
-              <p class="label">Experiment 03</p>
-              <h3>STMN2 and recovery</h3>
-              <p>Follow STMN2 RNA and protein while TDP-43 production is reduced and after it is restored.</p>
-              <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-stmn2-recovery/README.md">Read Experiment 03</a>
+              <a class="experiment-figures-link" href="research/#kcnq2">See the Kv7 figures</a>
             </article>
             <article>
               <p class="label">Experiment 04</p>
               <h3>TDP-43 nuclear leak</h3>
               <p>Examine how increased passive permeability through the nuclear pore changes TDP-43 localization and STMN2 in the model.</p>
               <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-nuclear-leak/README.md">Read Experiment 04</a>
+              <a class="experiment-figures-link" href="research/#nuclear-leak">See the nuclear leak figure</a>
             </article>
           </div>
           <aside class="evidence" aria-labelledby="evidence-title">

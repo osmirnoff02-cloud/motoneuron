@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse Motoneuron simulation figures, source data, and papers on TDP-43, STMN2, and KCNQ2 in ALS research.">
+  <meta name="theme-color" content="#18121b">
+  <meta property="og:title" content="Research | Motoneuron">
+  <meta property="og:description" content="Simulation figures, reproducible protocols, and selected papers on motor-neuron biology.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://motoneuron.ai/research/">
+  <link rel="canonical" href="https://motoneuron.ai/research/">
+  <link rel="icon" href="../neuron-icon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+  <title>Research | Motoneuron</title>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header id="top" class="site-header frame">
+    <a class="wordmark" href="../"><span class="mark" aria-hidden="true"></span>Motoneuron</a>
+    <nav aria-label="Main navigation">
+      <a href="./" aria-current="page">Research</a>
+      <a href="../#model">The model</a>
+      <a href="../#experiments">Experiments</a>
+      <a href="../#contribute">Contribute</a>
+      <a class="github" href="https://github.com/osmirnoff02-cloud/motoneuron">GitHub</a>
+    </nav>
+  </header>
+  <main id="content" class="research-library" tabindex="-1">
+    <section class="library-hero" aria-labelledby="library-title">
+      <div class="frame library-intro">
+        <div>
+          <p class="library-label">Motoneuron research</p>
+          <h1 id="library-title">Figures &amp; papers</h1>
+          <p class="lead">Explore what happens in the simulations when TDP-43 production or localization changes, and read the experimental studies behind those questions.</p>
+        </div>
+        <div class="library-release">
+          <a class="release" href="https://github.com/osmirnoff02-cloud/motoneuron/releases/tag/v0.11.0">Release 0.11.0</a>
+          <p>The release adds optional TDP-43 seeded capture. The archived experiments predate that addition and use their original protocols.</p>
+          <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/RELEASE_0.11.0.md">Release notes and numerical checks</a>
+        </div>
+      </div>
+    </section>
+    <div class="library-nav">
+      <nav class="frame" aria-label="On this page">
+        <a href="#simulations">TDP-43 experiments</a>
+        <a href="#resting-state">Resting state</a>
+        <a href="#papers">Papers</a>
+      </nav>
+    </div>
+
+    <section id="simulations" class="section library-section" aria-labelledby="simulations-title">
+      <div class="frame">
+        <div class="section-heading">
+          <h2 id="simulations-title">TDP-43 experiments</h2>
+          <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/README.md">Experiment index</a>
+        </div>
+        <p class="lead">Each perturbation is compared with a matched simulation control. The scenarios use assumed parameter values, and calibration against human motor neurons remains open.</p>
+
+        <article class="library-feature" id="stmn2">
+          <div>
+            <p class="library-label">Experiment 03 · RNA and protein</p>
+            <h3>STMN2 after TDP&#8209;43 production returns</h3>
+            <p>With sustained 50% reduction in production, STMN2 mRNA settled near 93% of control. When production returned after seven simulated days, STMN2 readouts moved back toward control.</p>
+            <p class="library-limit">The recovery timing follows from assumed model lifetimes. The project lacked a measured loss time course in human motor neurons.</p>
+            <ul class="library-links">
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-stmn2-recovery/README.md">Protocol and results</a></li>
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-stmn2-recovery/results/courses.csv">Hourly data (CSV)</a></li>
+              <li><a href="#papers-stmn2">STMN2 papers</a></li>
+            </ul>
+          </div>
+          <figure class="library-figure">
+            <img src="../figures/stmn2-recovery.webp" width="1650" height="1110" alt="Four panels compare control, two reductions in TDP-43 production, and restoration across nuclear TDP-43, STMN2 mRNA, cell-body STMN2 protein, and axonal STMN2." loading="lazy" decoding="async">
+            <figcaption>
+              <span>The four simulated branches. The dashed axon curves use a separate delivery calculation with a 24-hour path.</span>
+              <a href="../figures/stmn2-recovery.webp">Full-size STMN2 figure</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <div class="library-grid">
+          <article class="library-card" id="kcnq2">
+            <p class="library-label">Experiment 02 · Excitability</p>
+            <h3>KCNQ2 and firing threshold</h3>
+            <p>Halving TDP-43 production lowered the modeled firing threshold by about 1% at 2 nS and 2% at 5 nS. Both are Kv7 conductance scenarios, and the magnitude depends on assumed channel gating.</p>
+            <figure class="library-figure">
+              <img src="../figures/kcnq2-2ns.webp" width="1300" height="910" alt="Simulation courses for the control and reduced-production branches in the 2-nS Kv7 scenario." loading="lazy" decoding="async">
+              <figcaption><span>Control and reduced production at 2 nS.</span><a href="../figures/kcnq2-2ns.webp">Full-size 2 nS figure</a></figcaption>
+            </figure>
+            <details>
+              <summary>Show the 5 nS comparison</summary>
+              <figure class="library-figure">
+                <img src="../figures/kcnq2-5ns.webp" width="1300" height="910" alt="Simulation courses for the control and reduced-production branches in the 5-nS Kv7 scenario." loading="lazy" decoding="async">
+                <figcaption><span>Control and reduced production at 5 nS.</span><a href="../figures/kcnq2-5ns.webp">Full-size 5 nS figure</a></figcaption>
+              </figure>
+            </details>
+            <ul class="library-links">
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-kcnq2-threshold/README.md">Protocol and results</a></li>
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-kcnq2-threshold/results/tables.md">Result tables</a></li>
+              <li><a href="#papers-kcnq2">KCNQ2 papers</a></li>
+            </ul>
+          </article>
+
+          <article class="library-card" id="nuclear-leak">
+            <p class="library-label">Experiment 04 · Nuclear transport</p>
+            <h3>TDP-43 nuclear leak</h3>
+            <p>At tenfold passive permeability, nuclear TDP-43 fell rapidly and then partly recovered. Cytoplasmic TDP-43 finished at 2.14 times control. The extent of recovery depends on the assumed autoregulatory feedback.</p>
+            <figure class="library-figure">
+              <img src="../figures/tdp43-nuclear-leak.webp" width="2025" height="1110" alt="Simulated time courses compare control, threefold and tenfold passive permeability, and halved production across TDP-43 and downstream readouts." loading="lazy" decoding="async">
+              <figcaption><span>The threefold and tenfold permeability scenarios compared with control and reduced production.</span><a href="../figures/tdp43-nuclear-leak.webp">Full-size nuclear leak figure</a></figcaption>
+            </figure>
+            <ul class="library-links">
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-nuclear-leak/README.md">Protocol and results</a></li>
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/tdp43-nuclear-leak/results/courses.csv">Hourly data (CSV)</a></li>
+              <li><a href="#papers-transport">Nuclear transport papers</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resting-state" class="section library-section library-rest" aria-labelledby="resting-title">
+      <div class="frame">
+        <div class="section-heading">
+          <h2 id="resting-title">Resting state &amp; recovery</h2>
+          <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/results/rest-plateau/README.md">Resting-state report</a>
+        </div>
+        <p class="lead">The reported plateau and recovery apply to the REST-FIX-005 configuration under specified numerical criteria and perturbations.</p>
+        <div class="library-grid">
+          <article class="library-card">
+            <h3>Resting plateau</h3>
+            <p>At model hour 1520, three daily windows and the combined 72-hour window passed the specified resting-state criteria.</p>
+            <figure class="library-figure">
+              <img src="../figures/resting-plateau.webp" width="1550" height="1395" alt="Resting-state plot showing counts of states outside the numerical criteria, mitochondrial capacity by compartment, and glucose trends during preparation." loading="lazy" decoding="async">
+              <figcaption><span>Late preparation and the trends that governed the final plateau check.</span><a href="../figures/resting-plateau.webp">Full-size plateau figure</a></figcaption>
+            </figure>
+            <details>
+              <summary>Show the fresh 72-hour replay</summary>
+              <figure class="library-figure">
+                <img src="../figures/resting-release-check.webp" width="1500" height="1350" alt="Mitochondrial capacity and intracellular and extracellular glucose across the soma, neuronal process and terminal during the 72-hour replay." loading="lazy" decoding="async">
+                <figcaption><span>Readouts from model hours 1448–1520.</span><a href="../figures/resting-release-check.webp">Full-size replay figure</a></figcaption>
+              </figure>
+            </details>
+            <ul class="library-links">
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/rest/README.md">Replay protocol</a></li>
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/rest/fresh_rest_readouts.csv">Replay data (CSV)</a></li>
+            </ul>
+          </article>
+          <article class="library-card">
+            <h3>Recovery after an oxidant pulse</h3>
+            <p>After a one-hour ±5% change in the model’s oxidant-input multiplier, the saved assessments confirmed recovery criteria for both branches by day 26.</p>
+            <figure class="library-figure">
+              <img src="../figures/oxidant-pulse-recovery.webp" width="1705" height="744" alt="Saved recovery assessments show the remaining difference in mitochondrial capacity declining after both signs of the oxidant pulse." loading="lazy" decoding="async">
+              <figcaption><span>Lines connect saved assessments at 3, 7, 14, 21 and 28 days. Day 26 was checked separately.</span><a href="../figures/oxidant-pulse-recovery.webp">Full-size pulse recovery figure</a></figcaption>
+            </figure>
+            <ul class="library-links">
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/results/rest-plateau/README.md#does-the-plateau-recover-after-a-disturbance">Recovery protocol and criteria</a></li>
+              <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/results/rest-plateau/recovery.csv">Recovery data (CSV)</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="papers" class="section library-section library-papers" aria-labelledby="papers-title">
+      <div class="frame">
+        <div class="section-heading">
+          <h2 id="papers-title">Papers &amp; preprints</h2>
+          <a class="text-link" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/references/README.md">Model source index</a>
+        </div>
+        <p class="lead">Selected experimental studies behind the project’s questions, with newer work that gives context for interpreting the simulations.</p>
+        <div class="paper-group" id="papers-stmn2">
+          <h3>STMN2 &amp; axonal function</h3>
+          <ul class="paper-list">
+            <li>
+              <p class="paper-meta">Matson et al. · bioRxiv · 2026 preprint</p>
+              <a href="https://doi.org/10.64898/2026.11.07.764673">Stathmin-2 regulates microtubule dynamics and axonal resilience in human motor neurons</a>
+              <p>Examined the effects of STMN2 depletion on microtubule dynamics and distal axonal function in human motor-neuron cultures.</p>
+            </li>
+            <li>
+              <p class="paper-meta">Chan et al. · Communications Biology · 2026</p>
+              <a href="https://doi.org/10.1038/s42003-026-10832-6">Human iPSC-derived motor neurons with TDP-43 nuclear loss present early ALS pathological phenotypes</a>
+              <p>The study found STMN2 and KCNQ2 mis-splicing in human iPSC-derived motor neurons carrying a TDP-43 nuclear localization mutation.</p>
+            </li>
+            <li>
+              <p class="paper-meta">Ellis et al. · Brain · 2026</p>
+              <a href="https://doi.org/10.1093/brain/awag222">STMN2 protein depletion via translation deficits and stress granules in amyotrophic lateral sclerosis</a>
+              <p>Reported effects of cellular stress on STMN2 protein, including mechanisms independent of TDP-43-dependent splicing.</p>
+            </li>
+            <li>
+              <p class="paper-meta">Baughn et al. · Science · 2023</p>
+              <a href="https://doi.org/10.1126/science.abq5622">Mechanism of STMN2 cryptic splice-polyadenylation and its correction for TDP-43 proteinopathies</a>
+              <p>Characterized TDP-43-dependent processing of STMN2 RNA and tested splice correction in experimental systems.</p>
+            </li>
+            <li>
+              <p class="paper-meta">Brown et al. · Nature · 2022</p>
+              <a href="https://doi.org/10.1038/s41586-022-04436-3">TDP-43 loss and ALS-risk SNPs drive mis-splicing and depletion of UNC13A</a>
+              <p>Includes neuronal splicing data used in the project’s earlier comparison of STMN2 responses to TDP-43 depletion.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="paper-group" id="papers-kcnq2">
+          <h3>KCNQ2 &amp; excitability</h3>
+          <ul class="paper-list">
+            <li>
+              <p class="paper-meta">Guo et al. · Science Translational Medicine · 2026</p>
+              <a href="https://doi.org/10.1126/scitranslmed.aeb8517">Cryptic splicing in synaptic and membrane excitability genes links TDP-43 loss to neuronal dysfunction</a>
+              <p>The journal version of the preprint cited in Experiment 02. It examines splicing changes in several neuronal genes, including KCNQ2.</p>
+            </li>
+            <li>
+              <p class="paper-meta">Joseph et al. · Nature Neuroscience · 2025</p>
+              <a href="https://doi.org/10.1038/s41593-025-02096-w">TDP-43-dependent mis-splicing of KCNQ2 triggers intrinsic neuronal hyperexcitability in ALS/FTD</a>
+              <p>Linked KCNQ2 exon 5 skipping to excitability changes in human iPSC-derived neurons.</p>
+            </li>
+            <li>
+              <p class="paper-meta">Sharples et al. · The Journal of Physiology · 2023</p>
+              <a href="https://doi.org/10.1113/JP285348">M-type potassium currents differentially affect activation of motoneuron subtypes and tune recruitment gain</a>
+              <p>Measured currents in mouse lumbar motor neurons, providing context for the Kv7 scenarios in Experiment 02.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="paper-group" id="papers-transport">
+          <h3>TDP-43 nuclear transport</h3>
+          <ul class="paper-list">
+            <li>
+              <p class="paper-meta">Duan et al. · Cell Reports · 2022</p>
+              <a href="https://doi.org/10.1016/j.celrep.2022.111106">Nuclear RNA binding regulates TDP-43 nuclear localization and passive nuclear export</a>
+              <p>Found that nuclear RNA binding limited passive TDP-43 export in experimental cell systems.</p>
+            </li>
+            <li>
+              <p class="paper-meta">Pinarbasi et al. · Scientific Reports · 2018</p>
+              <a href="https://doi.org/10.1038/s41598-018-25008-4">Active nuclear import and passive nuclear export are the primary determinants of TDP-43 localization</a>
+              <p>Used size-dependent transport assays to investigate passive export and active import.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="frame">
+      <a class="wordmark" href="../"><span class="mark" aria-hidden="true"></span>Motoneuron</a>
+      <nav aria-label="Project resources">
+        <a href="#top">Back to top</a>
+        <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/CITATION.cff">Cite the model</a>
+        <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/LICENSE.txt">Research license</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
