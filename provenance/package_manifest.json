@@ -40,8 +40,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 11890,
-      "sha256": "fcd7bd8ca244b75b2b6164bf7a8024259be206f380805273d25237d1b989cd5a"
+      "bytes": 12114,
+      "sha256": "e6049e7ed5b08bc640a49c225e0106f531b2beba76e04b7fec353cac74edd2a1"
     },
     {
       "path": "CITATION.cff",
@@ -2610,8 +2610,8 @@
     },
     {
       "path": "website/public/index.html",
-      "bytes": 7878,
-      "sha256": "e4a423ad5203ba209515c95e63122c7fccc5517e1c574c4bbf6dba08b73fa74e"
+      "bytes": 8186,
+      "sha256": "633bef2c3e7c964fcab90a552e14596fe8c2995ee30e3ad5ac300d45922e94a2"
     },
     {
       "path": "website/public/motor-neuron.webp",
@@ -2625,8 +2625,8 @@
     },
     {
       "path": "website/public/styles.css",
-      "bytes": 5354,
-      "sha256": "09e5b1949e02cb4b2547d93241c5fbcacb8c01723c23b4cc0c0c5bfc66ce89c4"
+      "bytes": 5977,
+      "sha256": "c981563f10145dd60f1404c7df50aa6348d196a9c37f378fc5868c43a4b6c506"
     },
     {
       "path": "website/README.md",
