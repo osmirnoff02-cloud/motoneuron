@@ -1,6 +1,7 @@
 # Unreleased
 
 - Add the [Motoneuron research website](website/README.md), with an introduction to the model, experiment links, and contribution resources.
+- Website: blend the hero illustration into the page, label experiment cards with their numbers, keep the model introduction in view beside its details, make keyboard focus visible on buttons, and add link-preview metadata.
 
 # 0.11.0 — 2026-12-10
 
