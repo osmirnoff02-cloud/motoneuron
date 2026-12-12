@@ -18,17 +18,29 @@ The repository needs two GitHub Actions secrets. Set `CLOUDFLARE_ACCOUNT_ID` to 
 
 [Live website](https://motoneuron.pages.dev/) · [Cloudflare Pages CI setup](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/) · [Custom domains](https://developers.cloudflare.com/pages/configuration/custom-domains/)
 
-## Homepage figures
+## Homepage
 
-The hero is a conceptual illustration generated with OpenAI ImageGen and encoded as WebP. The favicon is a crop of the same image.
+The homepage opens with the release hero. Below it, a research synopsis of Experiments 02–04 is laid out as a short article: synopsis, introduction, model, methods, results, discussion and limits, measurements needed, data and reproduction, and references. Every number in it is taken from the experiment READMEs and result tables of the v0.11.0 tag; when an experiment record changes, update the article with it.
 
-The compartment diagram follows the [model description](../docs/MODEL.md#compartments-and-coupling). The Experiment 03 chart uses the `stmn2_mrna` values from the published [hourly courses](../experiments/tdp43-stmn2-recovery/results/courses.csv). Its time axis starts when production is halved at hour 24 of the protocol. It plots the sustained reduction branch and the restoration branch from hour 192 onward, when their shared history ends.
+The hero is a conceptual illustration generated with OpenAI ImageGen and encoded as WebP. The favicon is a crop of the same image, and the image is also the link-preview picture.
+
+The compartment diagram follows the [model description](../docs/MODEL.md#compartments-and-coupling). The Experiment 03 chart uses the `stmn2_mrna` values from the published [hourly courses](../experiments/tdp43-stmn2-recovery/results/courses.csv). Its time axis starts when production is halved at hour 24 of the protocol. It plots the sustained reduction branch and the restoration branch from hour 192 onward, when their shared history ends. The homepage shows it only when the interactive Figure 3 cannot load.
 
 To render both figures into a new directory, use Python 3.12 with the [pinned dependencies](../requirements-lock.txt) from the repository root.
 
 ```sh
 python3.12 -I -B -X utf8 website/build_figures.py --output outputs/homepage-figures
 ```
+
+### Interactive hourly courses
+
+Figure 3 of the homepage is drawn in the browser by [explorer.js](public/explorer.js) from [data/tdp43-courses.json](public/data/tdp43-courses.json). That file is extracted from the published hourly courses of [Experiment 04](../experiments/tdp43-nuclear-leak/results/courses.csv) (production ×0.5 and ×0.25, leak ×3 and ×10) and [Experiment 03](../experiments/tdp43-stmn2-recovery/results/courses.csv) (restored production). It keeps every hour for the first two days of a change and around the return at 192 h, and every third hour otherwise, rounded to six decimals. Values are the branch divided by its matched control, except the share of KCNQ2 RNA without exon 5. To rebuild it with the standard library alone:
+
+```sh
+python3.12 -I -B -X utf8 website/build_data.py --output outputs/homepage-data
+```
+
+Copy the resulting `tdp43-courses.json` to `website/public/data/` and update its manifest entry.
 
 ## Research library
 
