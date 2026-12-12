@@ -2675,8 +2675,8 @@
     },
     {
       "path": "website/public/index.html",
-      "bytes": 44046,
-      "sha256": "140dedaeeee690db15b5162bda193414ccc22249cecb48bca93701b52ec0fd97"
+      "bytes": 44054,
+      "sha256": "946983ccf8ca1f6616b7538a7b103deb3bfd4360f86f036a5aed9e646c675455"
     },
     {
       "path": "website/public/model-compartments.webp",
@@ -2695,8 +2695,8 @@
     },
     {
       "path": "website/public/research/index.html",
-      "bytes": 17552,
-      "sha256": "1053b472d5a7b602da5ccc68faf972625834499d85941eb2e8b67b0b9be69203"
+      "bytes": 17556,
+      "sha256": "c8e7b244ff429404562d6978e931e04fad0d77ff53f8ca4819e7aa79612a6f06"
     },
     {
       "path": "website/public/styles.css",
