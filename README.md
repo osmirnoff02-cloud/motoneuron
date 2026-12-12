@@ -1,5 +1,7 @@
 # Motoneuron
 
+[Project website](https://motoneuron.ai/)
+
 **Investigating motor-neuron dysfunction and testing possible mechanisms of correction.**
 
 Motoneuron is a mechanistic computational model in Python developed in the context of amyotrophic lateral sclerosis (ALS) research. It connects electrical activity with ion handling, energy supply, and selected processes of RNA and protein maintenance.
