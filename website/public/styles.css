@@ -65,6 +65,14 @@ h1 em { color: var(--warm); font-weight: inherit; }
 .hero-figure figcaption { margin-top: -.25rem; text-align: right; color: #c9b9c9; font-size: .8125rem; }
 .footer .frame { min-height: 5rem; padding-block: .9rem; }
 
+.watch { display: inline-block; margin-top: 1.25rem; color: var(--warm); font-size: .95rem; }
+.watch span { margin-right: .4rem; font-size: .8em; }
+.overview { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: clamp(2rem, 5vw, 4rem); border-top: 1px solid #ffffff2a; color: var(--paper); }
+.overview h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); }
+.overview p { margin-block: 1rem; color: #e5d7df; max-width: 42ch; }
+.overview a { color: var(--warm); font-size: .9rem; }
+.overview video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+
 /* The article */
 .paper { background: var(--paper); }
 .article-head { padding-block: clamp(2.5rem, 5vw, 4rem) clamp(1.5rem, 3vw, 2.2rem); border-bottom: 1px solid var(--line); background: var(--sunk); }
@@ -249,7 +257,7 @@ h1 em { color: var(--warm); font-weight: inherit; }
   .article > :not(.toc), .article > .wide { grid-column: 1; }
 }
 @media (max-width: 52rem) {
-  .hero, .library-intro, .library-feature { grid-template-columns: minmax(0, 1fr); }
+  .hero, .overview, .library-intro, .library-feature { grid-template-columns: minmax(0, 1fr); }
   .hero-text { max-width: 39rem; }
   .hero-figure img { aspect-ratio: 1.6; }
 }

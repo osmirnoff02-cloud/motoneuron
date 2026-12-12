@@ -2624,6 +2624,11 @@
       "sha256": "2780f1f484ab5db1190f82ff7bab9350036fc603c5cf51f239c422db48d73777"
     },
     {
+      "path": "website/public/_headers",
+      "bytes": 46,
+      "sha256": "021551ca03b378e0250f46323c704bac269a125c7ef6134aa19865f690020dc8"
+    },
+    {
       "path": "website/public/data/tdp43-courses.json",
       "bytes": 107550,
       "sha256": "9b98ab1b1be01820c709de5402b85eb04bd46cd40cd170ab25e8455dcb87f2fa"
@@ -2675,8 +2680,8 @@
     },
     {
       "path": "website/public/index.html",
-      "bytes": 50662,
-      "sha256": "05c9ee472c4274c89586bb4224e0afc520bcf0f4c06d32e2ba777d389740ec06"
+      "bytes": 51449,
+      "sha256": "40020139dfd589925c9f28ca06f039f16c732a269ca5dc64ea5ca48d43aff970"
     },
     {
       "path": "website/public/model-compartments.webp",
@@ -2701,12 +2706,27 @@
     {
       "path": "website/public/research/index.html",
       "bytes": 18639,
-      "sha256": "fddb721a5267ec1d9152c0ecdceb47df9f767cb0c5612e69c9660999f3ebf267"
+      "sha256": "18d9750ff433322b5cc329b8bccc3a612e3c67b1eb7db8f6fc10ab3a0b4c6ad7"
     },
     {
       "path": "website/public/styles.css",
-      "bytes": 18875,
-      "sha256": "f4857556de602549312b335d220a7d309053b2d9246a9934af55ae42d30f897c"
+      "bytes": 19545,
+      "sha256": "468ba48072cc59f62848cda9ddb79db5840e6f11384c8410932b6aa4dbcc2162"
+    },
+    {
+      "path": "website/public/video/intro.jpg",
+      "bytes": 66203,
+      "sha256": "e13cc47e92338a5bf00a594f08176b22bd2ee8373ead02bbc93553f16d21fc80"
+    },
+    {
+      "path": "website/public/video/motoneuron.mp4",
+      "bytes": 3753659,
+      "sha256": "83b60ec2cc08716e957f5615022ddb0c797511bbe6f62b870408ccf9b37c6394"
+    },
+    {
+      "path": "website/public/video/ru-0b98f1c93117c33e.mp4",
+      "bytes": 4226211,
+      "sha256": "1a6886eb082f698541acc2ce5ff23e259582cf4a816e19db7cc7cb9da19217d4"
     },
     {
       "path": "website/README.md",
