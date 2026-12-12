@@ -20,6 +20,8 @@ The repository needs two GitHub Actions secrets. Set `CLOUDFLARE_ACCOUNT_ID` to 
 
 ## Homepage
 
+Both pages load `styles.css` and the homepage loads `explorer.js` with a version query such as `?v=4`. Raise the number on both pages whenever either file changes, so browsers do not combine a new page with a cached stylesheet.
+
 The homepage opens with the release hero. Below it, a research synopsis of Experiments 02–04 is laid out as a short article: synopsis, introduction, model, methods, results, discussion and limits, measurements needed, data and reproduction, and references. Every number in it is taken from the experiment READMEs and result tables of the v0.11.0 tag; when an experiment record changes, update the article with it.
 
 The hero is a conceptual illustration generated with OpenAI ImageGen and encoded as WebP. It also serves as the link-preview picture. The [Axon mark](public/motoneuron-mark.svg) appears beside the wordmark and in the browser tab, with a matching [64 px PNG fallback](public/neuron-icon.png).

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Motoneuron is a mechanistic computational model of motor-neuron function for ALS research. A research synopsis of how reduced TDP-43 production and a nuclear-pore leak propagate to STMN2, KCNQ2 and the firing threshold in the model.">
+  <meta name="description" content="Motoneuron is a mechanistic computational model of motor-neuron function for ALS research. A research synopsis of how reduced TDP-43 production and a nuclear-pore leak propagate to STMN2, KCNQ2 and the firing threshold in the model, and what this means for therapeutic research.">
   <meta name="theme-color" content="#18121b">
   <meta property="og:title" content="Motoneuron | A computational model for ALS research">
   <meta property="og:description" content="How far does a TDP-43 disturbance travel in a coupled motor-neuron model? Synopsis, methods, results and limits, with hourly data and reproduction commands.">
@@ -16,7 +16,7 @@
   <link rel="canonical" href="https://motoneuron.ai/">
   <link rel="icon" href="neuron-icon.png?v=2" type="image/png" sizes="64x64">
   <link rel="icon" href="motoneuron-mark.svg" type="image/svg+xml" sizes="any">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script src="explorer.js?v=2" defer></script>
   <title>Motoneuron | A computational model for ALS research</title>
 </head>
@@ -29,6 +29,7 @@
         <a href="research/">Research</a>
         <a href="#model">The model</a>
         <a href="#experiments">Experiments</a>
+        <a href="#therapeutics">Therapeutics</a>
         <a href="#contribute">Contribute</a>
         <a class="github" href="https://github.com/osmirnoff02-cloud/motoneuron" target="_blank" rel="noopener">GitHub</a>
       </nav>
@@ -79,8 +80,9 @@
               <li class="sub"><a href="#reversal">4.4 Restored production</a></li>
               <li class="sub"><a href="#courses">4.5 Hourly courses</a></li>
               <li><a href="#discussion">5. Discussion and limits</a></li>
-              <li><a href="#contribute">6. Measurements needed</a></li>
-              <li><a href="#reproduce">7. Data and reproduction</a></li>
+              <li><a href="#therapeutics">6. Therapeutic research</a></li>
+              <li><a href="#contribute">7. Measurements needed</a></li>
+              <li><a href="#reproduce">8. Data and reproduction</a></li>
               <li><a href="#references">References</a></li>
             </ol>
           </nav>
@@ -97,6 +99,7 @@
                 <li>The KCNQ2 route moves the threshold by 1–2%, an upper bound within the model.</li>
                 <li>A pore leak moves TDP-43 to the cytoplasm instead of emptying the nucleus.</li>
                 <li>Each result ships with hourly data, the driver and a reproduction check.</li>
+                <li>Section 6 maps the results to therapeutic questions and states what the model can and cannot do for a drug-discovery programme.</li>
               </ul>
             </div>
           </section>
@@ -325,8 +328,52 @@
             </div>
           </section>
 
+          <section id="therapeutics" aria-labelledby="therapeutics-title">
+            <h2 id="therapeutics-title"><span class="num">6</span>Relevance for therapeutic research</h2>
+            <div class="prose">
+              <p>Motoneuron does not predict efficacy, dose or safety. What it offers a drug-discovery programme is a way to state a mechanism-of-action hypothesis quantitatively, follow it against a matched control across electrical, ionic, energetic and molecular readouts at once, and find out which unmeasured quantity decides the answer before laboratory time is committed. The results above already bear on four questions that therapeutic programmes in TDP-43 proteinopathy face.</p>
+            </div>
+            <div class="table-wrap fig">
+              <table class="data text">
+                <caption><b>Table 6. Therapeutic questions and what the model currently says.</b> Model statements are scenario results for one parameter set, not predictions for patients.</caption>
+                <thead><tr><th scope="col">Question</th><th scope="col">In the model</th><th scope="col">What would decide it</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">When should a restoration be measured?</th><td>After TDP-43 production was restored, nuclear TDP-43 and STMN2 mRNA recovered within days, but the axon readout and regrowth index had recovered only 86% and 76% after a week (4.4). A single early time point would misjudge the slower readouts.</td><td>Day-by-day STMN2 RNA and protein, cell body and axon, after TDP-43 loss and its reversal in human motor neurons</td></tr>
+                  <tr><th scope="row">Restore TDP-43, or correct one target?</th><td>STMN2 follows nuclear TDP-43 alone, however it is lost (4.3). Correcting a single target while TDP-43 stays low, as splice-correcting antisense oligonucleotides have done in experimental systems<sup><a href="#ref-1">1</a>,<a href="#ref-3">3</a></sup>, has not been computed; it would need its own protocol and matched control.</td><td>Splicing and protein readouts of STMN2 and KCNQ2 after target-specific correction, with TDP-43 still reduced</td></tr>
+                  <tr><th scope="row">Does Kv7 carry an excitability effect?</th><td>With the release gate, the KCNQ2 route lowers the threshold by 1–2%; with a gate fitted to mouse motor neurons, by almost nothing (4.2). The answer hinges on gating, not on mis-splicing.</td><td>Kv7 gating, current density and blocker effects in human motor neurons</td></tr>
+                  <tr><th scope="row">Is nuclear import a lever?</th><td>A passive leak alone is largely buffered: nuclear TDP-43 recovers to −8% while cytoplasmic TDP-43 doubles and aggregates grow (4.3). Damage to import and to the Ran gradient is not represented in these runs.</td><td>Passive export rate and autoregulation strength in human motor neurons; an import-damage scenario</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="scope-grid">
+              <div>
+                <h3>What the model can do</h3>
+                <ul>
+                  <li>Run a defined disturbance and a proposed correction from the same resting state, each against a matched control.</li>
+                  <li>Separate loss of function, loss of production and increased removal of a represented protein.</li>
+                  <li>Judge recovery across several readouts and time scales, not one endpoint.</li>
+                  <li>Show which assumption sets the size or timing of an effect, and therefore which measurement matters most.</li>
+                  <li>Reproduce every published run within a recorded tolerance.</li>
+                </ul>
+              </div>
+              <div>
+                <h3>What it cannot do yet</h3>
+                <ul>
+                  <li>Predict clinical efficacy, dose or safety, or establish what causes ALS.</li>
+                  <li>Simulate a compound directly. An effect must first be translated into a defined change of a represented mechanism, supported by concentration–effect data.</li>
+                  <li>Represent proteins or pathways that are not in the model.</li>
+                  <li>Select compounds automatically. Linking interventions to experimental compound data is planned, not part of this release.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="prose">
+              <h3>Working with the project</h3>
+              <p>Noncommercial research use is free under the <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/LICENSE.txt" target="_blank" rel="noopener">research license</a>. Commercial use requires a separate written agreement; the <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/COMMERCIAL_LICENSE.md" target="_blank" rel="noopener">commercial licensing page</a> describes what to include in an enquiry. Matched data from human iPSC-derived motor neurons, including target perturbations and their reversal, are the fastest way to turn a scenario into a constrained answer (section 7).</p>
+            </div>
+          </section>
+
           <section id="contribute" aria-labelledby="contribute-title">
-            <h2 id="contribute-title"><span class="num">6</span>Measurements that would change these results</h2>
+            <h2 id="contribute-title"><span class="num">7</span>Measurements that would change these results</h2>
             <div class="prose">
               <p>Each of the following would replace an assumption that currently sets the size or timing of a result above. Negative results and contradictory data are as useful as confirmations. A link to an existing data set is enough to start.</p>
             </div>
@@ -344,7 +391,7 @@
           </section>
 
           <section id="reproduce" aria-labelledby="reproduce-title">
-            <h2 id="reproduce-title"><span class="num">7</span>Data availability and reproduction</h2>
+            <h2 id="reproduce-title"><span class="num">8</span>Data availability and reproduction</h2>
             <div class="prose">
               <p>The model, start states, experiment drivers, compact references, hourly courses and figures are in the repository at tag <a href="https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.11.0" target="_blank" rel="noopener">v0.11.0</a>. Every file is listed with its size and SHA-256 in the package manifest. Runs are single-threaded with pinned Python 3.12 dependencies.</p>
               <p>A new run is compared with the reference by <code>abs(new − ref) / (1 + abs(ref)) ≤ 3 × 10<sup>−5</sup></code>. Partial fresh runs of Experiments 02–04 with the released drivers were identical bit for bit to the reference runs on the reference machine; across platforms the tolerance applies. The one-hour check below takes about 5 minutes and the short Experiment 03 check about 10 minutes on one core.</p>
