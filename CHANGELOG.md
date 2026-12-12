@@ -6,6 +6,7 @@
 - Add a research overview, labeled model diagram, and Experiment 03 chart to the website homepage.
 - Add a research library with archived figures, source data, experiment protocols, and selected papers and preprints.
 - Website: below the unchanged hero, present Experiments 02–04 as a research synopsis with numbered sections, tables of the published results, an interactive chart of the hourly courses, the measurements that would change the results, reproduction commands and references.
+- Website: add the Axon mark to the wordmark and browser tab.
 
 # 0.11.0 — 2026-12-10
 

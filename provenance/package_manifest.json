@@ -45,8 +45,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 12700,
-      "sha256": "dc0701bdfe526b9fb91cc2e2e06caedf3724d753cdc1d6eb0fedabd6b34a2ec2"
+      "bytes": 12762,
+      "sha256": "80aaf52ccd973efa739396de29c07ce9cc83a695a8a763ab7b79ddfeba392f28"
     },
     {
       "path": "CITATION.cff",
@@ -2675,13 +2675,18 @@
     },
     {
       "path": "website/public/index.html",
-      "bytes": 44054,
-      "sha256": "946983ccf8ca1f6616b7538a7b103deb3bfd4360f86f036a5aed9e646c675455"
+      "bytes": 44210,
+      "sha256": "0b2e4ab04352cb92e1e0350e43be5bf1e44fe4b2206399bbc8a9ceceeb42a234"
     },
     {
       "path": "website/public/model-compartments.webp",
       "bytes": 28782,
       "sha256": "226b0aceba1ed9af9b334ebc1fbed51c7f8504330306695d6db8ef8e2e198209"
+    },
+    {
+      "path": "website/public/motoneuron-mark.svg",
+      "bytes": 371,
+      "sha256": "03bd53ad840a0d36b90e813beb8fcd757674b1d21aff31e9b53ddadca7caa078"
     },
     {
       "path": "website/public/motor-neuron.webp",
@@ -2690,23 +2695,23 @@
     },
     {
       "path": "website/public/neuron-icon.png",
-      "bytes": 9251,
-      "sha256": "c497fa891eabcc1f8448385888379dabcd04175169811a5130fb8a8ddf2f86af"
+      "bytes": 1401,
+      "sha256": "4ded4dfb481cd7a8e4c1203ebaea906fccc4f98430657ad89254b148b6398316"
     },
     {
       "path": "website/public/research/index.html",
-      "bytes": 17556,
-      "sha256": "c8e7b244ff429404562d6978e931e04fad0d77ff53f8ca4819e7aa79612a6f06"
+      "bytes": 17721,
+      "sha256": "6af3e66507648c74aafcf3a6edd4cab3c51ddfb4ae2106aeca29f6bd1c0e9083"
     },
     {
       "path": "website/public/styles.css",
-      "bytes": 18366,
-      "sha256": "1c93260de715cb44fcad6b93286b808a7f32661a0fcbfda7a6a84008b5cb2e76"
+      "bytes": 18246,
+      "sha256": "deaeca1e94ce0c7cbe61b7ef7acac5044125a73e97f4c1b5ce910d1eb1c2a114"
     },
     {
       "path": "website/README.md",
-      "bytes": 5168,
-      "sha256": "a07cc444a5461ba5c61eac5cadfa9a276865bbee1f3e0e1c857bf4d664a69c0c"
+      "bytes": 5281,
+      "sha256": "3817931fbd7628e2cdcad649b2c3d73c85731566b1755c4717ad047d5281843a"
     }
   ]
 }

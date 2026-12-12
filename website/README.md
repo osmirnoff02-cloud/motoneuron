@@ -22,7 +22,7 @@ The repository needs two GitHub Actions secrets. Set `CLOUDFLARE_ACCOUNT_ID` to 
 
 The homepage opens with the release hero. Below it, a research synopsis of Experiments 02–04 is laid out as a short article: synopsis, introduction, model, methods, results, discussion and limits, measurements needed, data and reproduction, and references. Every number in it is taken from the experiment READMEs and result tables of the v0.11.0 tag; when an experiment record changes, update the article with it.
 
-The hero is a conceptual illustration generated with OpenAI ImageGen and encoded as WebP. The favicon is a crop of the same image, and the image is also the link-preview picture.
+The hero is a conceptual illustration generated with OpenAI ImageGen and encoded as WebP. It also serves as the link-preview picture. The [Axon mark](public/motoneuron-mark.svg) appears beside the wordmark and in the browser tab, with a matching [64 px PNG fallback](public/neuron-icon.png).
 
 The compartment diagram follows the [model description](../docs/MODEL.md#compartments-and-coupling). The Experiment 03 chart uses the `stmn2_mrna` values from the published [hourly courses](../experiments/tdp43-stmn2-recovery/results/courses.csv). Its time axis starts when production is halved at hour 24 of the protocol. It plots the sustained reduction branch and the restoration branch from hour 192 onward, when their shared history ends. The homepage shows it only when the interactive Figure 3 cannot load.
 
