@@ -45,8 +45,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 12425,
-      "sha256": "eb8f6318d17d30694649860cac0e2cce0948324fd8f261d806ff6c32324cab07"
+      "bytes": 12700,
+      "sha256": "dc0701bdfe526b9fb91cc2e2e06caedf3724d753cdc1d6eb0fedabd6b34a2ec2"
     },
     {
       "path": "CITATION.cff",
@@ -2614,14 +2614,29 @@
       "sha256": "6212ea43a77d86dc1b4be978e1aa7428bc54a952d54fe5c6ea1159502c3ac052"
     },
     {
+      "path": "website/build_data.py",
+      "bytes": 3309,
+      "sha256": "752fed3f20e563c81913f91fa0a069db84fd7552c149278f658998ae82e2f568"
+    },
+    {
       "path": "website/build_figures.py",
       "bytes": 6293,
       "sha256": "2780f1f484ab5db1190f82ff7bab9350036fc603c5cf51f239c422db48d73777"
     },
     {
+      "path": "website/public/data/tdp43-courses.json",
+      "bytes": 107550,
+      "sha256": "9b98ab1b1be01820c709de5402b85eb04bd46cd40cd170ab25e8455dcb87f2fa"
+    },
+    {
       "path": "website/public/experiment-03-stmn2.webp",
       "bytes": 15046,
       "sha256": "ec79b778e997b49df1837c1f77b556a8decf2a3cf1a02bf4daecde3f26caeb06"
+    },
+    {
+      "path": "website/public/explorer.js",
+      "bytes": 10501,
+      "sha256": "3e5bf1972a029436bde7d88979456e7ec6c6e64814eebc21cecc64ab268249ef"
     },
     {
       "path": "website/public/figures/kcnq2-2ns.webp",
@@ -2660,8 +2675,8 @@
     },
     {
       "path": "website/public/index.html",
-      "bytes": 12874,
-      "sha256": "351124cf0ed77ba49d4ba4217f4441ae15527422fcfad3d9023151ecee4cdc23"
+      "bytes": 44046,
+      "sha256": "140dedaeeee690db15b5162bda193414ccc22249cecb48bca93701b52ec0fd97"
     },
     {
       "path": "website/public/model-compartments.webp",
@@ -2685,13 +2700,13 @@
     },
     {
       "path": "website/public/styles.css",
-      "bytes": 13650,
-      "sha256": "9288ffad174646fc6e4322171a1822dee5d8e335fedf4869e0aea6b794124368"
+      "bytes": 18366,
+      "sha256": "1c93260de715cb44fcad6b93286b808a7f32661a0fcbfda7a6a84008b5cb2e76"
     },
     {
       "path": "website/README.md",
-      "bytes": 3700,
-      "sha256": "6ec11c5663ec61c00e69ffe91882ec75dd9e4741185bc502307a1c3262dc6719"
+      "bytes": 5168,
+      "sha256": "a07cc444a5461ba5c61eac5cadfa9a276865bbee1f3e0e1c857bf4d664a69c0c"
     }
   ]
 }
