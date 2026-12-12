@@ -169,6 +169,15 @@ h1 em { color: var(--warm); font-weight: inherit; }
 .readout strong { color: var(--ink); }
 .readout ul { display: flex; flex-wrap: wrap; gap: .15rem 1.1rem; margin-top: .15rem; padding: 0; list-style: none; }
 
+/* Therapeutic research */
+.scope-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 44rem; margin-top: 1.8rem; font-family: var(--sans); }
+.scope-grid > div { padding: 1rem 1.1rem; border-top: 3px solid var(--return); background: #fff; }
+.scope-grid > div + div { border-top-color: var(--leak10); }
+.article .scope-grid h3 { margin: 0 0 .5rem; font: 650 1rem/1.3 var(--sans); }
+.scope-grid ul { padding-left: 1.1rem; font-size: .92rem; line-height: 1.5; }
+.scope-grid li + li { margin-top: .4rem; }
+@media (max-width: 42rem) { .scope-grid { grid-template-columns: minmax(0, 1fr); } }
+
 /* Methods and reproduction */
 .terminal { margin-top: 1.2rem; overflow: hidden; border-radius: .3rem; background: var(--night); color: #efe5ea; }
 .terminal p { margin: 0; padding: .6rem 1rem; border-bottom: 1px solid #ffffff1f; color: #c9b9c9; font: .82rem/1.4 var(--sans); }
