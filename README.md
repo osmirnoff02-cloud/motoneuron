@@ -8,6 +8,8 @@ Motoneuron is a mechanistic computational model in Python developed in the conte
 
 Our goal is to investigate how a defined molecular disturbance—such as reduced protein function, altered RNA processing, or limited resource supply—can disrupt cellular function, and which interventions could restore function or compensate for the disturbance. A further goal is to connect these model-based interventions to experimental compound databases and prioritize molecules for laboratory testing.
 
+[**What we want to test**](docs/RESEARCH_QUESTIONS.md) · Can correcting RNA splicing restore firing and repeated neurotransmitter release? Can a brief calcium load disrupt nuclear transport for a day?
+
 **Status:** research prototype. Release **0.11.0** contains one engine, the REST-FIX-005 resting configuration, with an explicit experiment interface (`rest_model.py`) and runner (`run_rest.py`). It includes [optional seeded capture of cytoplasmic TDP-43](docs/RELEASE_0.11.0.md), disabled by default, and Experiments 02–04 on the role of TDP-43, which start from a resting state supplied in the package. The earlier 0.8.0 engine, its experiments and the records of stages 0.3–0.8 are no longer included; they remain available at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0). Whole-model calibration against matched human motor-neuron data remains open. Automated compound selection is a planned capability, not a feature of this release.
 
 [Model and equations](docs/MODEL.md) · [Run the model](docs/RUNNING.md) · [Experiments](experiments/README.md) · [Release notes](docs/RELEASE_0.11.0.md) · [Experimental data requests](DATA_REQUESTS.md)
