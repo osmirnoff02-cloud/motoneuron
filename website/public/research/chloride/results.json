@@ -1,0 +1,214 @@
+{
+  "title": "Chloride in motor neurons",
+  "scope": "Selected computational outputs. Exploratory research models without calibration to human motor neurons. Dates use Moscow time.",
+  "url": "https://motoneuron.ai/research/chloride/",
+  "s4b": {
+    "date": "2026-11-30",
+    "protocols": {
+      "gaba": "20 Hz, 10 s",
+      "gly": "50 Hz, 10 s",
+      "depol": "+100 pA, 60 s"
+    },
+    "readout": "Shift in GABA reversal from rest for all three stimuli. First half-recovery crossing at 0.5 s sampling. >120 means no crossing during 120 s of follow-up.",
+    "reference_settings": [
+      {
+        "tonic_GABA_nS": 0.0,
+        "KCC2_capacity_mM_per_s": 0.04363149296031951,
+        "resting_E_GABA_mV": -67.41971102382446,
+        "resting_E_Cl_mV": -75.0,
+        "resting_voltage_mV": -70.0,
+        "gaba": {
+          "shift_at_end_mV": 0.2548738091589797,
+          "half_recovery_s": 53.0,
+          "shift_after_120s_mV": 0.0544386499121714
+        },
+        "gly": {
+          "shift_at_end_mV": 0.13998949121040027,
+          "half_recovery_s": 53.5,
+          "shift_after_120s_mV": 0.030037963778354992
+        },
+        "depol": {
+          "shift_at_end_mV": 8.564844101524244,
+          "half_recovery_s": ">120",
+          "shift_after_120s_mV": 6.684685631505317
+        }
+      },
+      {
+        "tonic_GABA_nS": 0.25,
+        "KCC2_capacity_mM_per_s": 0.06113921161203882,
+        "resting_E_GABA_mV": -67.41971102382446,
+        "resting_E_Cl_mV": -74.99999999999999,
+        "resting_voltage_mV": -70.0,
+        "gaba": {
+          "shift_at_end_mV": 0.2521683253137468,
+          "half_recovery_s": 39.5,
+          "shift_after_120s_mV": 0.03280422934781768
+        },
+        "gly": {
+          "shift_at_end_mV": 0.13625765087923014,
+          "half_recovery_s": 40.0,
+          "shift_after_120s_mV": 0.017865269167941733
+        },
+        "depol": {
+          "shift_at_end_mV": 10.965828809850038,
+          "half_recovery_s": ">120",
+          "shift_after_120s_mV": 7.068574310930174
+        }
+      },
+      {
+        "tonic_GABA_nS": 1.0,
+        "KCC2_capacity_mM_per_s": 0.11366236756719678,
+        "resting_E_GABA_mV": -67.41971102382446,
+        "resting_E_Cl_mV": -75.0,
+        "resting_voltage_mV": -70.0,
+        "gaba": {
+          "shift_at_end_mV": 0.24478497135666544,
+          "half_recovery_s": 23.0,
+          "shift_after_120s_mV": 0.008737973980871061
+        },
+        "gly": {
+          "shift_at_end_mV": 0.12692575655637484,
+          "half_recovery_s": 23.5,
+          "shift_after_120s_mV": 0.004603240783524143
+        },
+        "depol": {
+          "shift_at_end_mV": 14.809966921540607,
+          "half_recovery_s": 93.0,
+          "shift_after_120s_mV": 6.7818493424274
+        }
+      },
+      {
+        "tonic_GABA_nS": 4.0,
+        "KCC2_capacity_mM_per_s": 0.3237549913878286,
+        "resting_E_GABA_mV": -67.41971102382449,
+        "resting_E_Cl_mV": -75.00000000000003,
+        "resting_voltage_mV": -70.00000000000001,
+        "gaba": {
+          "shift_at_end_mV": 0.22228927476602678,
+          "half_recovery_s": 10.0,
+          "shift_after_120s_mV": 0.00023639180180623498
+        },
+        "gly": {
+          "shift_at_end_mV": 0.10442770088867803,
+          "half_recovery_s": 10.5,
+          "shift_after_120s_mV": 0.00011468047499363365
+        },
+        "depol": {
+          "shift_at_end_mV": 17.943581273271867,
+          "half_recovery_s": 37.0,
+          "shift_after_120s_mV": 6.047737521558467
+        }
+      }
+    ]
+  },
+  "s4a": {
+    "date": "2026-11-30",
+    "comparison": "Wild-type embryonic mouse spinal motor neurons, Figure 2C, peak and 240 s washout, within two standard errors for both.",
+    "source": "https://doi.org/10.7554/eLife.51402",
+    "grid": [
+      {
+        "application_s": 30,
+        "screened_settings_tested": 270,
+        "compatible_settings": 20,
+        "compatible_KCC2_capacities_mM_per_s": [
+          0.15,
+          0.2,
+          0.3,
+          0.5,
+          1
+        ]
+      },
+      {
+        "application_s": 40,
+        "screened_settings_tested": 300,
+        "compatible_settings": 18,
+        "compatible_KCC2_capacities_mM_per_s": [
+          0.1,
+          0.15,
+          0.2,
+          0.3,
+          0.5,
+          1
+        ]
+      }
+    ]
+  },
+  "s13": {
+    "date": "2026-12-11",
+    "sensitivity_check": "2026-12-12",
+    "comparison": "Rat hypoglossal motor neurons, constant leak and KCC2 capacity. Four alternative interpretations of the five-minute recovery.",
+    "source": "https://doi.org/10.1074/jbc.M109439200",
+    "model_fits": [
+      {
+        "method": "rest",
+        "capacity_mM_per_s": 0.6626225423228521
+      },
+      {
+        "method": "holding voltage and reported concentration change",
+        "capacity_mM_per_s": 0.0741147161965172,
+        "ratio_rest_to_recovery": 8.940498949842704
+      },
+      {
+        "method": "holding voltage with paper conversion",
+        "capacity_mM_per_s": 0.07933601429238164,
+        "ratio_rest_to_recovery": 8.352102739631595
+      },
+      {
+        "method": "figure starting point and reported concentration change",
+        "capacity_mM_per_s": 0.14248102162774257,
+        "ratio_rest_to_recovery": 4.6506021275877245
+      },
+      {
+        "method": "figure means at both times",
+        "capacity_mM_per_s": 0.19553602872421502,
+        "ratio_rest_to_recovery": 3.3887491049407483
+      }
+    ]
+  },
+  "kcc2": {
+    "date": "2026-12-12",
+    "comparison": "Fixed-state transport equation check. Positive flux is outward. Values rounded to three decimals.",
+    "source": "https://doi.org/10.1126/scitranslmed.adx3674",
+    "external_K_mM": [
+      2.5,
+      10
+    ],
+    "KCC2_flux_full_uM_per_s": [
+      33.891,
+      -29.26
+    ],
+    "KCC2_flux_half_uM_per_s": [
+      16.946,
+      -14.63
+    ],
+    "KCC2_flux_blocked_uM_per_s": [
+      0,
+      0
+    ]
+  },
+  "mn01_rest": {
+    "date": "2026-12-20",
+    "build": "MN01.1 S2 Q5 FIX9L, run 16",
+    "scope": "Numerical rest checks only. Incomplete recovery series. The two controls that reached day 28 exceeded the fixed charge tolerance.",
+    "settings": [
+      {
+        "setting": "A",
+        "rest_hours_passed": 72,
+        "resting_voltage_mV": -70.0,
+        "initial_E_Cl_mV": -70.0,
+        "soma_KCC2_out_uM_per_s": 45.77719406284956,
+        "soma_NKCC1_in_uM_cycles_per_s": 22.888597031424784,
+        "soma_passive_chloride_in_uM_per_s": 0.0
+      },
+      {
+        "setting": "B",
+        "rest_hours_passed": 72,
+        "resting_voltage_mV": -70.0,
+        "initial_E_Cl_mV": -81.0,
+        "soma_KCC2_out_uM_per_s": 64.52840394821631,
+        "soma_NKCC1_in_uM_cycles_per_s": 0.0,
+        "soma_passive_chloride_in_uM_per_s": 64.52840394821631
+      }
+    ]
+  }
+}

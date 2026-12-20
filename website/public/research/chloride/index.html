@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Five computational studies of chloride transport, GABA reversal, KCC2 and recovery in motor neuron models. Includes numerical summaries and experimental comparisons.">
+  <meta name="theme-color" content="#18121b">
+  <meta property="og:title" content="Chloride in motor neurons | Motoneuron">
+  <meta property="og:description" content="Why the same resting chloride gradient can give different recovery times. Five computational studies with data and limitations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://motoneuron.ai/research/chloride/">
+  <link rel="canonical" href="https://motoneuron.ai/research/chloride/">
+  <link rel="icon" href="../../neuron-icon.png?v=2" type="image/png" sizes="64x64">
+  <link rel="icon" href="../../motoneuron-mark.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="../../styles.css?v=5">
+  <link rel="stylesheet" href="chloride.css">
+  <title>Chloride in motor neurons | Motoneuron</title>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header id="top" class="site-header frame">
+    <a class="wordmark" href="../../"><img class="mark" src="../../motoneuron-mark.svg" alt="" width="32" height="32">Motoneuron</a>
+    <nav aria-label="Main navigation">
+      <a href="../">Research</a>
+      <a href="../../#model">The model</a>
+      <a href="../../#experiments">Experiments</a>
+      <a href="../../#therapeutics">Therapeutics</a>
+      <a href="../../#contribute">Contribute</a>
+      <a class="github" href="https://github.com/osmirnoff02-cloud/motoneuron" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+  <main id="content" class="research-library" tabindex="-1">
+    <section class="library-hero cl-intro" aria-labelledby="title">
+      <div class="frame library-intro">
+        <div>
+          <p class="library-label">Working studies · 20 December 2026</p>
+          <h1 id="title">Chloride in motor neurons</h1>
+          <p class="lead">Four simulations started with the same chloride gradient. After an identical GABA stimulus, half-recovery of the GABA reversal potential took 10 to 53 seconds. What can a resting measurement tell us?</p>
+        </div>
+        <nav class="cl-index" aria-label="Chloride studies">
+          <a href="#s4b"><span>S4b</span>Recovery after stimulation</a>
+          <a href="#s4a"><span>S4a</span>Chloride loading and pipette exchange</a>
+          <a href="#s13"><span>S13</span>Rest versus recovery in rat data</a>
+          <a href="#kcc2"><span>KCC2</span>Reversing transport with potassium</a>
+          <a href="#mn01-rest"><span>MN01.1</span>Two resting chloride gradients</a>
+        </nav>
+      </div>
+    </section>
+    <div class="library-nav">
+      <nav class="frame" aria-label="Study resources">
+        <a href="results.json" download>Download selected results (JSON)</a>
+        <a href="#scope">Scope and sources</a>
+        <a href="../">Research library</a>
+      </nav>
+    </div>
+
+    <section class="study" id="s4b" aria-labelledby="recovery-title">
+      <div class="frame">
+        <div>
+          <p class="library-label"><a href="#s4b">S4b</a> · 30 November 2026 · Simulation</p>
+          <h2 id="recovery-title"><a href="#s4b">Same starting point, different recovery times</a></h2>
+          <p>We gave four versions of a single model cell the same train of GABA pulses. We varied the tonic GABA conductance and adjusted the capacity of KCC2, a transporter that moves potassium and chloride together, to balance the resting chloride load in each version.</p>
+          <p>All four started at <strong>−70 mV</strong> with a chloride equilibrium potential (E<sub>Cl</sub>) of <strong>−75 mV</strong>. The GABA<sub>A</sub> current also carries bicarbonate. Its reversal potential (E<sub>GABA</sub>) was <strong>−67.42 mV</strong>, on the other side of rest.</p>
+          <p>The GABA train shifted E<sub>GABA</sub> by just 0.22–0.25 mV. The time for that shift to halve varied more than fivefold. Because two parameters changed together, this comparison cannot isolate the effect of KCC2.</p>
+          <p class="library-limit"><strong>A useful test</strong> would pair measurements of resting voltage and reversal potential with a recovery trace in the same identified motor neuron, with bath composition and temperature.</p>
+        </div>
+        <figure class="result" aria-labelledby="recovery-plot">
+          <h3 id="recovery-plot">Time for the shift in E<sub>GABA</sub> to halve</h3>
+          <div class="stimuli" role="group" aria-label="Select the simulated stimulus" hidden>
+            <button type="button" aria-pressed="true" data-arm="0">GABA</button>
+            <button type="button" aria-pressed="false" data-arm="1">Glycine</button>
+            <button type="button" aria-pressed="false" data-arm="2">Current step</button>
+          </div>
+          <div aria-live="polite" aria-atomic="true">
+            <p id="protocol">GABA at 20 Hz for 10 s. Rows show tonic GABA conductance.</p>
+            <div class="bars">
+              <div class="bar-row"><span>0 nS</span><div class="track"><i style="width:44.167%"></i></div><b>53 s</b></div>
+              <div class="bar-row"><span>0.25 nS</span><div class="track"><i style="width:32.917%"></i></div><b>39.5 s</b></div>
+              <div class="bar-row"><span>1 nS</span><div class="track"><i style="width:19.167%"></i></div><b>23 s</b></div>
+              <div class="bar-row"><span>4 nS</span><div class="track"><i style="width:8.333%"></i></div><b>10 s</b></div>
+            </div>
+          </div>
+          <figcaption>Each track spans 120 seconds after stimulation. A striped bar means less than half of the shift had resolved by the end of observation.</figcaption>
+          <details>
+            <summary>All three stimuli and model settings</summary>
+            <table id="times" aria-label="Time to half recovery in seconds by tonic conductance and KCC2 capacity">
+              <thead><tr><th scope="col">Tonic<br>nS</th><th scope="col">KCC2<br>mM/s</th><th scope="col">GABA<br>s</th><th scope="col">Glycine<br>s</th><th scope="col">Step<br>s</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">0</th><td>0.044</td><td>53</td><td>53.5</td><td>&gt;120</td></tr>
+                <tr><th scope="row">0.25</th><td>0.061</td><td>39.5</td><td>40</td><td>&gt;120</td></tr>
+                <tr><th scope="row">1</th><td>0.114</td><td>23</td><td>23.5</td><td>93</td></tr>
+                <tr><th scope="row">4</th><td>0.324</td><td>10</td><td>10.5</td><td>37</td></tr>
+              </tbody>
+            </table>
+            <p>GABA at 20 Hz or glycine at 50 Hz for 10 s, or +100 pA for 60 s. We sampled every 0.5 s and recorded the first time the absolute change in E<sub>GABA</sub> fell to half its end-of-stimulus value. Even after glycine, the readout is E<sub>GABA</sub>.</p>
+            <p>Four reference settings with full KCC2 capacity, no NKCC1 influx, 130 mM external chloride and a bicarbonate-to-chloride permeability ratio of 0.18 for GABA<sub>A</sub>. Capacities are model parameters. A half-recovery time describes this response and does not measure a transporter rate directly.</p>
+          </details>
+        </figure>
+      </div>
+    </section>
+
+    <section class="study library-rest" id="s4a" aria-labelledby="load-title">
+      <div class="frame">
+        <div>
+          <p class="library-label"><a href="#s4a">S4a</a> · 30 November 2026 · Protocol comparison</p>
+          <h2 id="load-title"><a href="#s4a">Which part of recovery reflects KCC2?</a></h2>
+          <p>In embryonic mouse spinal motor neurons, <a href="https://elifesciences.org/articles/51402/figures#fig2">Branchereau et al. (2019), Fig. 2C</a> loaded cells with chloride during an isoguvacine application. In whole-cell recordings, ions can also exchange with the recording pipette.</p>
+          <p>We simulated one compartment at 30 °C. We screened pipette exchange and conductances against the KCC2-blocked condition, then varied KCC2 capacity. The paper mentions 30 s in the results and 40 s in the methods. <strong>Both durations could fit the wild-type endpoints.</strong></p>
+          <p class="library-limit">Exact voltage ramp times and the holding voltage during washout would make it easier to separate pipette exchange from transport.</p>
+        </div>
+        <div class="result">
+          <h3>Fits to the wild-type data</h3>
+          <table aria-label="Simulated settings consistent with wild-type peak and washout">
+            <thead><tr><th scope="col">Application</th><th scope="col">Settings tested after screening</th><th scope="col">Matched both values</th></tr></thead>
+            <tbody><tr><th scope="row">30 s</th><td>270</td><td>20</td></tr>
+              <tr><th scope="row">40 s</th><td>300</td><td>18</td></tr></tbody>
+          </table>
+          <p>Published E<sub>GABA</sub> was −46.5 ± 0.7 mV at peak and −54.8 ± 1.0 mV after four minutes of washout (mean ± SEM). A simulated setting had to fall within two SEM of both means.</p>
+          <p>The counts describe a grid of assumptions. They give no probability for either duration. The compatible KCC2 capacity settings spanned 0.1 to 1 mM/s for this model compartment.</p>
+          <details><summary>Protocol and limitations</summary>
+            <p>We used a holding voltage of −20 mV during loading, 21 mM chloride in the pipette and 139 mM in the bath. During washout we tested −20 and −70 mV. With KCC2 blocked, both endpoints had to be within 2 mV of the points read from the figure.</p>
+            <p>Cell geometry was simplified. The simulation omitted the voltage ramps and used an effective conductance during drug application. This comparison uses wild-type E17.5 mouse data.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="study" id="s13" aria-labelledby="fit-title">
+      <div class="frame">
+        <div>
+          <p class="library-label"><a href="#s13">S13</a> · 11–12 December 2026 · Model fit</p>
+          <h2 id="fit-title"><a href="#s13">Can one KCC2 setting explain rest and recovery?</a></h2>
+          <p>We compared a simple model with constant chloride leak and transport capacity against the rat hypoglossal motor neuron data of <a href="https://doi.org/10.1074/jbc.M109439200">Ueno et al. (2002), Fig. 4</a>. These neurons came from the brainstem of 16–18-day-old rats.</p>
+          <p>Fitting the resting reversal required <strong>3.4 to 8.9 times</strong> the capacity inferred from recovery, depending on how we reconstructed the starting point and converted voltage to concentration. The simple model could not account for both observations with one setting.</p>
+          <p class="library-limit">The immediate post-load reversal for the full group would reduce this uncertainty. The discrepancy alone cannot establish a change in KCC2 activity in the cells.</p>
+        </div>
+        <div class="result">
+          <h3>Estimated KCC2 capacity in the model</h3>
+          <table aria-label="KCC2 capacity estimated from rest or from alternative recovery calculations">
+            <thead><tr><th scope="col">Basis for the fit</th><th scope="col">Capacity<br>mM/s</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Resting reversal of −81.4 mV</th><td>0.663</td></tr>
+              <tr><th scope="row">Recovery from assumed −50 mV</th><td>0.074</td></tr>
+              <tr><th scope="row">Recovery from points read in Fig. 4B</th><td>0.196</td></tr>
+            </tbody>
+          </table>
+          <p>The initial calculation on 11 December assumed the holding voltage as the starting reversal and used the reported 6.36 mM drop over five minutes (seven cells).</p>
+          <p>On 12 December we checked the sensitivity to that assumption. We could distinguish three points per column in Fig. 4B, with means near −56 and −71 mV. These visible points may not represent the full group.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="study library-rest" id="kcc2" aria-labelledby="direction-title">
+      <div class="frame">
+        <div>
+          <p class="library-label"><a href="#kcc2">KCC2</a> · 12 December 2026 · Equation check</p>
+          <h2 id="direction-title"><a href="#kcc2">When does chloride transport reverse?</a></h2>
+          <p>We checked the direction of the KCC2 flux at two extracellular potassium concentrations used in a <a href="https://doi.org/10.1126/scitranslmed.adx3674">mouse motor cortex assay by Khademullah et al. (2026)</a>. With the other concentrations held fixed, the model switched from chloride export to uptake.</p>
+          <p>Halving transport capacity halved the flux. Setting capacity to zero stopped it. Restoring capacity at the original concentrations restored the original flux.</p>
+          <p class="library-limit">This checks the equation at fixed states. Testing the time course requires recordings during the potassium step and washout, plus calibration of the optical signal.</p>
+        </div>
+        <div class="result">
+          <h3>Model chloride flux through KCC2</h3>
+          <table aria-label="Signed chloride flux in micromolar per second, positive outward">
+            <thead><tr><th scope="col">External K⁺</th><th scope="col">Full<br>µM/s</th><th scope="col">Half<br>µM/s</th><th scope="col">Blocked<br>µM/s</th></tr></thead>
+            <tbody><tr><th scope="row">2.5 mM</th><td>+33.891</td><td>+16.946</td><td>0</td></tr>
+              <tr><th scope="row">10 mM</th><td>−29.260</td><td>−14.630</td><td>0</td></tr></tbody>
+          </table>
+          <p>Positive values indicate export. Test assumptions were 140 mM intracellular potassium, 5 mM intracellular chloride, 130 mM extracellular chloride and full capacity of 100 µM/s.</p>
+          <p>The optical assay in the paper used mouse cortical slices. These calculated fluxes are outputs of an isolated transport equation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="study" id="mn01-rest" aria-labelledby="rest-title">
+      <div class="frame">
+        <div>
+          <p class="library-label"><a href="#mn01-rest">MN01.1</a> · 20 December 2026 · Resting-state check</p>
+          <h2 id="rest-title"><a href="#mn01-rest">Two gradients passed the same test at rest</a></h2>
+          <p>We started two model configurations at the same membrane voltage. In one, outward KCC2 transport balanced chloride entry through NKCC1. In the other, it balanced passive chloride entry with NKCC1 set to zero.</p>
+          <p><strong>Both passed 72 simulated hours of numerical checks at rest</strong>, including each of three consecutive 24-hour windows. That leaves the biological choice between the two configurations open.</p>
+          <p class="library-limit">A useful comparison would pair resting voltage and intracellular chloride in individual control spinal motor neurons. Interpreting inhibitory reversal potentials also requires the recording solutions and bicarbonate conditions.</p>
+        </div>
+        <div class="result">
+          <h3>Starting conditions and outcome</h3>
+          <table aria-label="Two model settings tested over 72 simulated hours">
+            <thead><tr><th scope="col">Quantity</th><th scope="col">Setting A</th><th scope="col">Setting B</th></tr></thead>
+            <tbody><tr><th scope="row">Membrane voltage</th><td>−70 mV</td><td>−70 mV</td></tr>
+              <tr><th scope="row">E<sub>Cl</sub></th><td>−70 mV</td><td>−81 mV</td></tr>
+              <tr><th scope="row">E<sub>Cl</sub> minus voltage</th><td>0 mV</td><td>−11 mV</td></tr>
+              <tr><th scope="row">72-hour rest check</th><td>Passed</td><td>Passed</td></tr></tbody>
+          </table>
+          <p>Both assumed 130 mM extracellular chloride and 2 nS Kv7 conductance. These values belong to a separate model from the single-compartment study above.</p>
+          <p>MN01.1 S2 Q5, build FIX9L, run 16. Subsequent long-term recovery testing was incomplete. The two control trajectories that reached 28 days exceeded the fixed charge tolerance. The result here applies only to the resting interval.</p>
+        </div>
+      </div>
+    </section>
+    <section id="scope" class="notes" aria-labelledby="scope-title">
+      <div class="frame">
+        <h2 id="scope-title">Scope and sources</h2>
+        <p>These are exploratory calculations from the Motoneuron project. They use several research models and have no calibration against human spinal motor neurons. Dates refer to the calculations and checks, in Moscow time.</p>
+        <p>The <a href="results.json" download>numerical summary (JSON)</a> contains selected outputs and the settings used in these comparisons. It includes the four S4b reference cases, the wild-type S4a comparison, and the sensitivity analysis for S13. A complete rerun would require the original research code and inputs.</p>
+        <p>The <a href="../../#threshold">Kv7 firing threshold study</a> is a separate experiment in the <a href="https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.11.0/experiments">0.11.0 release</a>. The chloride studies on this page are outside that release.</p>
+      </div>
+    </section>
+    <script src="recovery.js" defer></script>
+  </main>
+
+  <footer class="footer">
+    <div class="frame">
+      <a class="wordmark" href="../../"><img class="mark" src="../../motoneuron-mark.svg" alt="" width="32" height="32">Motoneuron</a>
+      <nav aria-label="Project resources">
+        <a href="#top">Back to top</a>
+        <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/CITATION.cff" target="_blank" rel="noopener">Cite the model</a>
+        <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/LICENSE.txt" target="_blank" rel="noopener">Research license</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
