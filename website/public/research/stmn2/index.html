@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="STMN2 recovery in a motor neuron simulation. Explore the effects of TARDBP input and axonal delivery, and compare the results with human cell data.">
+  <meta name="theme-color" content="#18121b">
+  <meta property="og:title" content="STMN2 delivery and recovery | Motoneuron">
+  <meta property="og:description" content="STMN2 recovery in a motor neuron simulation. Explore the effects of TARDBP input and axonal delivery, and compare the results with human cell data.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://motoneuron.ai/research/stmn2/">
+  <link rel="canonical" href="https://motoneuron.ai/research/stmn2/">
+  <link rel="icon" href="../../neuron-icon.png?v=2" type="image/png" sizes="64x64">
+  <link rel="icon" href="../../motoneuron-mark.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="../../styles.css?v=5">
+  <link rel="stylesheet" href="study.css">
+  <title>STMN2 delivery and recovery | Motoneuron</title>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header id="top" class="site-header frame">
+    <a class="wordmark" href="../../"><img class="mark" src="../../motoneuron-mark.svg" alt="" width="32" height="32">Motoneuron</a>
+    <nav aria-label="Main navigation">
+      <a href="../">Research</a>
+      <a href="../../#model">The model</a>
+      <a href="../../#experiments">Experiments</a>
+      <a href="../../#therapeutics">Therapeutics</a>
+      <a href="../../#contribute">Contribute</a>
+      <a class="github" href="https://github.com/osmirnoff02-cloud/motoneuron" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+  <main id="content" class="st" tabindex="-1">
+    <div class="st-lead">
+      <div class="frame st-leadgrid">
+        <div>
+          <p class="tag">Preliminary study &nbsp; / &nbsp; MN01.1 · 04</p>
+          <h1>Where does <em>STMN2</em> recovery begin?</h1>
+          <p class="dek">STMN2 mRNA returned to its control level. With delivery still impaired, the axonal signal reached only a third of control. How much can a cell-wide measurement tell us?</p>
+          <a class="action" href="#delivery">Explore the recovery paths ↓</a>
+        </div>
+        <div class="st-readout">
+          <p class="tag">Day 28 &nbsp; / &nbsp; Production restored alone</p>
+          <div><b>100.0<small>%</small></b>STMN2 mRNA</div>
+          <div><b>33.3<small>%</small></b>Axonal STMN2 proxy</div>
+          <p>Simulated values relative to a concurrent control, 14 days after the switch. Rounded to one decimal place.</p>
+        </div>
+      </div>
+    </div>
+    <nav class="jump frame" aria-label="Study sections"><a href="#time-course">Time course</a><a href="#delivery">Delivery</a><a href="#recovery">Recovery</a><a href="#markers">Markers</a><a href="#questions">Open questions</a><a href="#data">Data and code ↗</a></nav>
+    <div class="frame">
+      <aside class="note"><strong>Scope · 22 December 2026</strong> This preliminary simulation uses MN01.1 S2 Q5. It has no human calibration, cell death endpoint or drug model. It cannot predict the effect of QRL-201. The public REST-FIX-005 model and its numbered experiments are unchanged.</aside>
+      <section id="time-course">
+        <p class="tag">01 &nbsp; / &nbsp; Comparison with QurAlis · 4D</p>
+        <h2>The model retains much more RNA</h2>
+        <div class="pair">
+          <div>
+            <p>On day 14 the model retained <strong>82.94%</strong> of control STMN2 mRNA. The full-length RNA signal in <a href="https://www.quralis.com/wp-content/uploads/2023/10/QurAlis-STMN2-Poster-MNDS-2021.pdf" target="_blank" rel="noopener">Gray et al., Fig. 1A</a> was about <strong>17%</strong> of the plotted reference. On day 7 the experimental RNA signal was already low while protein remained near 82%. The model missed that separation.</p>
+            <p>We reduced TARDBP precursor input to 25%. The human iPSC-derived motor neurons received a 200 nM TDP-43 knockdown ASO. These perturbations and their denominators differ. We have no dose conversion.</p>
+            <p>In the simulation, feedback preserved much of the TDP-43 pool. The model’s nuclear signal remained at 64.46%. The whole-cell stain cannot tell us how much functional nuclear TDP-43 remained in culture.</p>
+          </div>
+          <figure class="plot" data-view="time" aria-label="Percent of each series’ own reference. The dots are readings from the poster. No experimental replicates or uncertainty estimates were inferred.">
+    <div class="chooser" role="group" aria-label="Choose a readout" hidden><button type="button" data-field="STMN2_mRNA" aria-pressed="true">RNA</button><button type="button" data-field="STMN2_body_proxy" aria-pressed="false">Protein</button><button type="button" data-field="intact_TDP_U_plus_P" aria-pressed="false">TDP-43</button></div>
+    <div class="graphic"><p class="fine"><a href="#data">View the figures and tables on GitHub</a></p></div>
+    <figcaption>Percent of each series’ own reference. The dots are readings from the poster. No experimental replicates or uncertainty estimates were inferred.</figcaption>
+    <details hidden><summary>View plotted values</summary><div class="scroller" tabindex="0"></div></details>
+  </figure>
+        </div>
+        <details class="extra"><summary>How the two steps in the model shape this result</summary>
+          <p>On day 14 a feedback multiplier of 2.575 almost offsets the input reduction. Multiplying 0.25 by 2.575 predicts about 0.644 of control synthesis capacity, close to the saved value. At a nuclear TDP-43 ratio of 0.6446 the processing equation then predicts a productive STMN2 fraction of 0.8294 relative to control.</p>
+          <p>The comparison leaves three explanations open. The perturbations may differ in strength, feedback may be too strong, or STMN2 processing may be too insensitive to nuclear TDP-43. <a href="https://github.com/osmirnoff02-cloud/motoneuron/tree/main/experiments/stmn2-delivery#equations" target="_blank" rel="noopener">Inspect the equations</a>.</p>
+        </details>
+      </section>
+      <section id="delivery">
+        <p class="tag">02 &nbsp; / &nbsp; Combined disruption · 4V</p>
+        <h2>What if only one input returns?</h2>
+        <div class="pair">
+          <div>
+            <p>For 14 days we set the TARDBP precursor input to 25% and the STMN2 delivery parameter to 50%. At day 14 all four paths shared the same state. We then restored either input, both or neither.</p>
+            <table><caption>Day 28 · percent of control</caption><thead><tr><th>Restored</th><th>mRNA</th><th>Axon</th><th>Support</th></tr></thead>
+              <tbody><tr><th>Both</th><td>100.00</td><td>99.97</td><td>99.99</td></tr>
+              <tr><th>Delivery</th><td>82.93</td><td>82.89</td><td>92.93</td></tr>
+              <tr><th>Production</th><td>100.00</td><td>33.33</td><td>15.51</td></tr>
+              <tr><th>Neither</th><td>82.93</td><td>27.62</td><td>7.93</td></tr></tbody></table>
+            <p class="fine">Production refers to TARDBP precursor input throughout. Support is an internal index. It does not measure axons that regrew.</p>
+          </div>
+          <figure class="plot" data-view="paths" aria-label="Daily values relative to the untreated model at the same age. Some curves overlap. The first point is the shared state at the switch.">
+    <div class="chooser" role="group" aria-label="Choose a readout" hidden><button type="button" data-field="STMN2_axon_proxy" aria-pressed="true">Axon</button><button type="button" data-field="STMN2_mRNA" aria-pressed="false">RNA</button><button type="button" data-field="STMN2_body_proxy" aria-pressed="false">Cell body</button><button type="button" data-field="regrowth_support_index" aria-pressed="false">Support</button></div>
+    <div class="graphic"><p class="fine"><a href="#data">View the figures and tables on GitHub</a></p></div>
+    <figcaption>Daily values relative to the untreated model at the same age. Some curves overlap. The first point is the shared state at the switch.</figcaption>
+    <details hidden><summary>View plotted values</summary><div class="scroller" tabindex="0"></div></details>
+  </figure>
+        </div>
+      </section>
+      <section id="recovery">
+        <p class="tag">03 &nbsp; / &nbsp; Timing · 4Zh</p>
+        <h2>RNA crossed 90% first</h2>
+        <p class="intro">After both inputs returned, we recorded the first time each measure reached 90% of control and stayed there through day 28.</p>
+        <ol class="times">
+          <li>STMN2 mRNA<b>32 h 45 min</b></li><li>Cell body proxy<b>39 h 45 min</b></li>
+          <li>Axonal proxy<b>44 h 50 min</b></li><li>Regrowth estimate<b>72 h</b></li>
+        </ol>
+        <p class="fine">Molecules were sampled every five minutes. The regrowth estimate used daily 24-hour windows and the lowest result across three assumed response curves. The last time has only daily resolution. Neither single restoration sustained this regrowth criterion.</p>
+        <div class="pair sub">
+          <div>
+            <p class="tag">Delivery alone · 4G</p>
+            <h3>How much recovery followed a complete interruption?</h3>
+            <p>Here production stayed intact. After 14 days with zero delivery, the support index reached just 56.17% of control one day after delivery resumed. By day 42 both support and axonal STMN2 rounded to 100% across all five levels.</p>
+            <p>The model cannot tell us when a neuron would die or lose its capacity to recover. Eight of 30 two-day assay windows exceeded the interpolation range, including the final 25% window. We left them unscored.</p>
+          </div>
+          <figure class="plot" data-view="isolated" aria-label="The legend gives target residual axonal STMN2 during the initial deficit. Delivery returned on day 14. Daily samples can miss faster changes.">
+    <div class="chooser" role="group" aria-label="Choose a readout" hidden><button type="button" data-field="regrowth_support_index" aria-pressed="true">Support</button><button type="button" data-field="STMN2_axon_proxy" aria-pressed="false">Axon</button></div>
+    <div class="graphic"><p class="fine"><a href="#data">View the figures and tables on GitHub</a></p></div>
+    <figcaption>The legend gives target residual axonal STMN2 during the initial deficit. Delivery returned on day 14. Daily samples can miss faster changes.</figcaption>
+    <details hidden><summary>View plotted values</summary><div class="scroller" tabindex="0"></div></details>
+  </figure>
+        </div>
+      </section>
+      <section id="markers">
+        <p class="tag">04 &nbsp; / &nbsp; Interpreting regrowth · 4A, 4B, 4E, 4Z</p>
+        <h2>Which measurement can distinguish the paths?</h2>
+        <div class="cols">
+          <div><h3>Reference measurements</h3><p>In <a href="https://doi.org/10.1073/pnas.2502294122" target="_blank" rel="noopener">Beccari et al., Fig. 7</a>, 64.95% of wild-type and 24.41% of knockout axons in the human data resumed growth. These measurements set the ends of our interpolation. They cannot independently validate it.</p>
+          <p>At 94% residual axonal STMN2, all nine combinations of curve shapes met our 90% criterion for three outcomes at both distances. Adding a fourth, a structural contact estimate, reduced that to 7/9 at 250 µm and 5/9 at 500 µm. Only control passed all four for every shape.</p></div>
+          <div><h3>A separate injury comparison</h3><p>In the chip experiment in <a href="https://www.quralis.com/wp-content/uploads/2023/10/QurAlis-STMN2-Poster-MNDS-2021.pdf" target="_blank" rel="noopener">Gray et al., Fig. 2D</a>, full-length RNA after TDP-43 knockdown was around 40% of control. The simulated production arm retained 82.94%. Total stained length on the chip combines effects we score separately as regrowing fraction and mean positive length.</p>
+          <p>Across nine day-14 scenarios, RNA ranked the estimated regrowth poorly (Spearman ρ = −0.32). The axonal proxy ranked it perfectly by construction. This small comparison cannot establish a biomarker. Several RNA differences were at numerical precision.</p></div>
+        </div>
+      </section>
+      <section id="questions">
+        <p class="tag">05 &nbsp; / &nbsp; Questions for experimental comparison</p>
+        <h2>What would help resolve the gap?</h2>
+        <ol class="asks">
+          <li>How did nuclear TDP-43 compare with the whole-cell signal on days 7, 14 and 21, and what served as the reference at each time?</li>
+          <li>Were full-length and cryptic STMN2 RNA measured in the same cultures as nuclear TDP-43? How should we compare their normalizations?</li>
+          <li>Did soma and distal axon STMN2 recover together, or did the two compartments follow different time courses?</li>
+        </ol>
+      </section>
+      <section id="data">
+        <p class="tag">06 &nbsp; / &nbsp; Reproducibility</p>
+        <h2>Inspect the study</h2>
+        <div class="cols">
+          <div><p>360 verified blocks cover 8,784 model hours summed across branches. All began from a shared 12-hour resting state. The series began before the separate recovery check had finished and remains preliminary.</p>
+          <p>The public code reproduces the analyses from saved summaries. A new simulation would also require the original research build and checkpoint.</p>
+          <a class="action" href="https://github.com/osmirnoff02-cloud/motoneuron/tree/main/experiments/stmn2-delivery">Read the study on GitHub ↗</a></div>
+          <ul class="sources">
+            <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/experiments/stmn2-delivery/report/daily.csv" target="_blank" rel="noopener">Daily measurements · CSV</a> &nbsp; / &nbsp; <a href="study.json">Chart data · JSON</a></li>
+            <li><a href="https://doi.org/10.5281/zenodo.15346391" target="_blank" rel="noopener">Beccari et al. · source data, Fig. 7</a></li>
+            <li><a href="https://www.quralis.com/wp-content/uploads/2023/10/QurAlis-STMN2-Poster-MNDS-2021.pdf" target="_blank" rel="noopener">Gray et al. · MNDS 2021 poster, Figs. 1 and 2</a></li>
+            <li><a href="https://www.quralis.com/wp-content/uploads/2023/10/ADPD2022-TDP43-Loss-on-STMN2-Expression-et-al.pdf#page=7" target="_blank" rel="noopener">Gray et al. · AD/PD 2022, slide 7</a></li>
+            <li><a href="https://www.quralis.com/wp-content/uploads/2023/10/ADPD2022-Biomarkers-TDP43-Pathology.pdf#page=5" target="_blank" rel="noopener">Hinckley · AD/PD 2022, slides 5 and 8</a></li>
+          </ul>
+        </div>
+        <p class="fine">The poster and the later slide share a time course. We counted it once. This is an independent analysis of public figures. No endorsement by the cited groups is implied.</p>
+      </section>
+    </div>
+    <script src="study.js" defer></script>
+  </main>
+
+  <footer class="footer">
+    <div class="frame">
+      <a class="wordmark" href="../../"><img class="mark" src="../../motoneuron-mark.svg" alt="" width="32" height="32">Motoneuron</a>
+      <nav aria-label="Project resources">
+        <a href="#top">Back to top</a>
+        <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/CITATION.cff" target="_blank" rel="noopener">Cite the model</a>
+        <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/LICENSE.txt" target="_blank" rel="noopener">Research license</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

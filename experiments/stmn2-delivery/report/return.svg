@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 376" role="img">
+<title>Axonal STMN2 proxy · % of control after the day 14 switch</title>
+<rect width="100%" height="100%" fill="#fcf8f4"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#271c28">
+<text x="25" y="33" font-size="21" font-weight="bold">Axonal STMN2 proxy · % of control after the day 14 switch</text>
+<path d="M68 296.0h664" stroke="#d4cdc5"/>
+<text x="56" y="301.0" text-anchor="end">0%</text>
+<path d="M68 243.0h664" stroke="#d4cdc5"/>
+<text x="56" y="248.0" text-anchor="end">25%</text>
+<path d="M68 190.0h664" stroke="#d4cdc5"/>
+<text x="56" y="195.0" text-anchor="end">50%</text>
+<path d="M68 137.0h664" stroke="#d4cdc5"/>
+<text x="56" y="142.0" text-anchor="end">75%</text>
+<path d="M68 84.0h664" stroke="#d4cdc5"/>
+<text x="56" y="89.0" text-anchor="end">100%</text>
+<text x="68.00" y="319" text-anchor="middle">14</text>
+<text x="162.86" y="319" text-anchor="middle">16</text>
+<text x="257.71" y="319" text-anchor="middle">18</text>
+<text x="352.57" y="319" text-anchor="middle">20</text>
+<text x="447.43" y="319" text-anchor="middle">22</text>
+<text x="542.29" y="319" text-anchor="middle">24</text>
+<text x="637.14" y="319" text-anchor="middle">26</text>
+<text x="732.00" y="319" text-anchor="middle">28</text>
+<text x="400" y="354" text-anchor="middle">Day from start of perturbation</text>
+<polyline points="68.00,237.42 115.43,121.68 162.86,102.44 210.29,90.34 257.71,86.41 305.14,85.03 352.57,84.53 400.00,84.32 447.43,84.22 494.86,84.17 542.29,84.13 589.71,84.11 637.14,84.08 684.57,84.07 732.00,84.05" fill="none" stroke="#126857" stroke-width="3" stroke-dasharray="none"/>
+<text x="68" y="60" fill="#126857">Both</text>
+<polyline points="68.00,237.42 115.43,120.24 162.86,120.25 210.29,120.25 257.71,120.26 305.14,120.26 352.57,120.27 400.00,120.27 447.43,120.27 494.86,120.27 542.29,120.28 589.71,120.28 637.14,120.28 684.57,120.28 732.00,120.28" fill="none" stroke="#2b4aa0" stroke-width="3" stroke-dasharray="9 3"/>
+<text x="223" y="60" fill="#2b4aa0">Delivery only</text>
+<polyline points="68.00,237.42 115.43,238.01 162.86,231.89 210.29,227.58 257.71,226.18 305.14,225.69 352.57,225.51 400.00,225.44 447.43,225.40 494.86,225.39 542.29,225.37 589.71,225.36 637.14,225.36 684.57,225.35 732.00,225.35" fill="none" stroke="#a3215b" stroke-width="3" stroke-dasharray="4 3"/>
+<text x="378" y="60" fill="#a3215b">Production only</text>
+<polyline points="68.00,237.42 115.43,237.43 162.86,237.43 210.29,237.43 257.71,237.43 305.14,237.43 352.57,237.43 400.00,237.43 447.43,237.44 494.86,237.44 542.29,237.44 589.71,237.44 637.14,237.44 684.57,237.44 732.00,237.44" fill="none" stroke="#5b5056" stroke-width="3" stroke-dasharray="2 5"/>
+<text x="533" y="60" fill="#5b5056">Neither</text>
+</g></svg>

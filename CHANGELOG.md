@@ -1,5 +1,7 @@
 # Unreleased
 
+- Publish the preliminary [STMN2 delivery study](experiments/stmn2-delivery/README.md) with analysis code, compact inputs, figures and a web explorer. Model files and release experiments are unchanged.
+
 - Add the [Motoneuron research website](website/README.md), with an introduction to the model, experiment links, and contribution resources.
 - Website: blend the hero illustration into the page, label experiment cards with their numbers, keep the model introduction in view beside its details, make keyboard focus visible on buttons, and add link-preview metadata.
 - Deploy the website to Cloudflare Pages from GitHub Actions when its files change on `main`.

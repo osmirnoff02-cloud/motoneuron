@@ -45,8 +45,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 13057,
-      "sha256": "780fe76af4242a7411dc7cc416bdd8619fbd3491f7af5232b50b18f37d3340f0"
+      "bytes": 13260,
+      "sha256": "e5c5624c03770e3551cc814d68a1bdf42d717eefd5ed5c40b8f8d3abbe8ebc07"
     },
     {
       "path": "CITATION.cff",
@@ -1750,8 +1750,68 @@
     },
     {
       "path": "experiments/README.md",
-      "bytes": 2227,
-      "sha256": "dd6487df33761d9442b8c6f6dbddabc2e183e34cc5ed392f84eb11912f51b6f5"
+      "bytes": 2499,
+      "sha256": "219173cab7785cde049c5341dc755c2ccdf4e0e3dfd04adf24503eebc9803ffe"
+    },
+    {
+      "path": "experiments/stmn2-delivery/data/blocks.csv",
+      "bytes": 36992,
+      "sha256": "b53ee52b3b4bc0e56b71818a0acc5e445fb9ba0a4ef9b8836ff463541c5a8e73"
+    },
+    {
+      "path": "experiments/stmn2-delivery/data/inputs.json",
+      "bytes": 158574,
+      "sha256": "66016c57c40585bfb5ad291c32fab79c736e6c300306846619d04b45d0830a3d"
+    },
+    {
+      "path": "experiments/stmn2-delivery/data/protocol.json",
+      "bytes": 1821,
+      "sha256": "2f88338f8daca6cf4ae6fe1f5bb73162bc26c73809834fc940c23d292b01b139"
+    },
+    {
+      "path": "experiments/stmn2-delivery/data/reference.json",
+      "bytes": 3500,
+      "sha256": "dc675f02f02f47b6683312f8b53ab684fc3f194bf5f76e6cdacba3f84d12e087"
+    },
+    {
+      "path": "experiments/stmn2-delivery/extract.py",
+      "bytes": 8275,
+      "sha256": "c35ff3b0f9f4aeb712565ae9cbdf7e9be9c01f88320673f08a5d8c596ead6837"
+    },
+    {
+      "path": "experiments/stmn2-delivery/METHODS.md",
+      "bytes": 7395,
+      "sha256": "7acb9fd3057949648af7a033fda0683853268f607b741e54e14790c8426fe5cf"
+    },
+    {
+      "path": "experiments/stmn2-delivery/README.md",
+      "bytes": 10030,
+      "sha256": "07b78602a44a3a7c7a064b672e3a11525e4e40b7aa15a105f8d94e916d2dc6da"
+    },
+    {
+      "path": "experiments/stmn2-delivery/report/daily.csv",
+      "bytes": 96118,
+      "sha256": "48d5d64f374cf97cd7af3aa2d1d8c6747b0724addb12389bce8e24acbc833b69"
+    },
+    {
+      "path": "experiments/stmn2-delivery/report/results.json",
+      "bytes": 109046,
+      "sha256": "749f13698c2f7f56eeab51b13ffc3a410d3f27edf33345888508ae3f5cd24a31"
+    },
+    {
+      "path": "experiments/stmn2-delivery/report/return.svg",
+      "bytes": 2794,
+      "sha256": "0995b870c80572d24d950746a838248cc3671a964e68db562b1252cab977f4f0"
+    },
+    {
+      "path": "experiments/stmn2-delivery/report/rna.svg",
+      "bytes": 2373,
+      "sha256": "04448e313c2cb9395fd929f0f5c13361886d2c05e794b36677d9fb991dae15df"
+    },
+    {
+      "path": "experiments/stmn2-delivery/reproduce.py",
+      "bytes": 12643,
+      "sha256": "ff1524d05de7d536a34687351a4516a26eeb8c3df2752e2eba461db0ec4a6653"
     },
     {
       "path": "experiments/tdp43-kcnq2-threshold/analyze.py",
@@ -2230,8 +2290,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16267,
-      "sha256": "b0f5d059392207e22e05c76b4d48384415e88bfdf2d53c83b41d9d18590ad10b"
+      "bytes": 16506,
+      "sha256": "68fd808747dec3194b9bd8793707f69a1d3c170d13a8d3a95a4b76d262b1311e"
     },
     {
       "path": "references/README.md",
@@ -2730,8 +2790,28 @@
     },
     {
       "path": "website/public/research/index.html",
-      "bytes": 19680,
-      "sha256": "e1de43c0e9b49a5cba0375e99ef9fa48491ae2cee8e15631c1eeb73c39045fe6"
+      "bytes": 19814,
+      "sha256": "0e44fc3c960476caab1294ef31431ec1be0198befee54b8f19dd3640843b0159"
+    },
+    {
+      "path": "website/public/research/stmn2/index.html",
+      "bytes": 15674,
+      "sha256": "0371bc1664fb3f596d809f1793870dea33774934fbeebc4a2b13f135ea761907"
+    },
+    {
+      "path": "website/public/research/stmn2/study.css",
+      "bytes": 5400,
+      "sha256": "afec0d9a0e79bb3287a84bf1cfd654845b233813bfcd2b2ff9f97eef6ea77b16"
+    },
+    {
+      "path": "website/public/research/stmn2/study.js",
+      "bytes": 5220,
+      "sha256": "501f254ae39a6de34ff90986fda1bbbc9821e1fa2b718f036ab6d1abbc7fd579"
+    },
+    {
+      "path": "website/public/research/stmn2/study.json",
+      "bytes": 21868,
+      "sha256": "7896abb61833e0e4acc2b08150b16a0c9054d0102631b73d58d96872624fb6c3"
     },
     {
       "path": "website/public/styles.css",

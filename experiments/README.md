@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Running guide](../docs/RUNNING.md)
 
+**Separate MN01.1 study** · [STMN2 delivery and recovery](stmn2-delivery/README.md) · [Interactive figures](https://motoneuron.ai/research/stmn2/). The preliminary analysis uses saved summaries from a separate research build. The table below covers the release engine.
+
 | Experiment | Entry point | Start state | Reference check |
 | --- | --- | --- | --- |
 | Resting state: 72 h rest window | `run_rest.py rest` | `rest/checkpoint_1448h.json` | final state against `rest/checkpoint_1520h.json`; rest criteria (`verdict.json`) |

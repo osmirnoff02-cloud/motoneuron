@@ -1,0 +1,84 @@
+{
+  "model": "MN01.1 S2 Q5",
+  "source_build": "a58aa26fc5c3928ed6b726980c9d739b260236f5c40f8809f73359c3c504d97c",
+  "solver_build": "a69db38bad97f45d86a39672e65ca935214605bee411940a11e928085e35f511",
+  "seal": "f26372d4ecf1c7b36be23d70ea3b58126772e6c6bd2855b487c0cf7ba81115a2",
+  "preliminary": true,
+  "admitted": false,
+  "time_s": 43200,
+  "threshold": 0.9,
+  "formation": {
+    "control": [
+      1.0,
+      1.0
+    ],
+    "production": [
+      0.25,
+      1.0
+    ],
+    "transport": [
+      1.0,
+      0.5
+    ],
+    "both": [
+      0.25,
+      0.5
+    ]
+  },
+  "restoration": {
+    "neither": [
+      0.25,
+      0.5
+    ],
+    "production": [
+      1.0,
+      0.5
+    ],
+    "transport": [
+      0.25,
+      1.0
+    ],
+    "both": [
+      1.0,
+      1.0
+    ]
+  },
+  "switch_day": 14,
+  "sample_s": 300,
+  "delivery": {
+    "0.94": 0.952993939196691,
+    "0.85": 0.8840158047111687,
+    "0.5": 0.6255241247970867,
+    "0.25": 0.43279001695765473,
+    "0.0": 0.0
+  },
+  "nuclear_reference": 0.9232512740106348,
+  "autoregulation": {
+    "enabled": true,
+    "minimum_capacity": 0.1,
+    "maximum_capacity": 4.0,
+    "hill": 4.0,
+    "response_tau_s": 21600.0
+  },
+  "rna_feedback": {
+    "decay_fraction": 1.0
+  },
+  "nucleus": {
+    "basal_STMN2_productive_fraction": 0.99,
+    "STMN2_bound_slots": 0.1,
+    "STMN2_baseline_protein_uM": 0.1,
+    "STMN2_length_aa": 179.0,
+    "STMN2_protein_half_life_s": 7200.0
+  },
+  "stmn2_parameters": {
+    "tdp_half_relative": 26.77335687841716,
+    "tdp_hill": 0.5,
+    "mrna_tau_s": 79341.9489183482,
+    "somatodendritic_protein_half_life_s": 2158725.150813959,
+    "axonal_availability_tau_s": 218954.46450770405,
+    "regrowth_response_tau_s": 92947.71958100927,
+    "axonal_gain": 1.0,
+    "regrowth_half_relative": 0.5197160300934441,
+    "regrowth_hill": 4.0
+  }
+}
