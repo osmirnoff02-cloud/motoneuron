@@ -1,5 +1,7 @@
 # Experiments
 
+[MN01.3](../docs/RELEASE_0.12.0.md) has a separate [short simulation and recovery report](../docs/RUNNING.md#mn013). Its ongoing research series is excluded from the completed experiments below.
+
 [Home](../README.md) · [Running guide](../docs/RUNNING.md)
 
 **Separate MN01.1 study** · [STMN2 delivery and recovery](stmn2-delivery/README.md) · [Interactive figures](https://motoneuron.ai/research/stmn2/). The preliminary analysis uses saved summaries from a separate research build. The table below covers the release engine.

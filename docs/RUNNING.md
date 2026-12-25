@@ -1,5 +1,36 @@
 # Running and interpreting experiments
 
+## MN01.3
+
+Run one command per process from the repository root with Python 3.12. The report needs only Python. For integration install `requirements-lock.txt` first. Use a fresh directory for each output.
+
+```sh
+python -I -B -X utf8 run_mn013.py report
+python -I -B -X utf8 run_mn013.py run --output outputs/native
+python -I -B -X utf8 run_mn013.py run --background native --current-pa 20 --output outputs/native20
+python -I -B -X utf8 run_mn013.py run --background ecl81 --current-pa 20 --output outputs/ecl81-20
+```
+
+The default run checks a fresh 10 ms start against the source vector. Other combinations are exploratory starts and run the native audit without that comparison. Choose `--milliseconds` from 10, 20, 100 or 500. The current is constant throughout the interval and takes either 0 or 20 pA. To isolate the effect of the chloride setting, keep duration and current identical. These brief starts do not represent prepared resting neurons. Do not transfer checkpoints between runners.
+
+`summary.json` contains settings, state and link column names, checks and the optional comparison. In `trace.npz`, rows of `state` and `links` follow `time_s`. Use positional indices for duplicated names. Inspect the four modeled STMN2 transit pools after the default run with the following Python snippet.
+
+```python
+import json
+from pathlib import Path
+import numpy as np
+
+folder = Path("outputs/native")
+info = json.loads((folder / "summary.json").read_bytes())
+indices = [info["link_columns"].index(f"STMN2_transit_{i}") for i in range(1, 5)]
+with np.load(folder / "trace.npz", allow_pickle=False) as trace:
+    print(trace["time_s"], trace["links"][:, indices])
+```
+
+See the [release record](RELEASE_0.12.0.md) for the scope of the ten-profile study. The commands below describe the older interface.
+
+## REST-FIX-005 and Experiments 02–04
+
 [Home](../README.md) · [Resting-state commands](../rest/README.md) · [Experiment index](../experiments/README.md) · [Validation](VALIDATION.md)
 
 Use Python 3.12 and `requirements-lock.txt`. Installation uses the package index; the simulation itself needs no network. Run every command from the repository root. `-I` keeps workstation `PYTHONPATH` entries out of the run. Every output directory must be new, below `outputs/` or outside the repository; no output is replaced or cleaned up automatically.

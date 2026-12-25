@@ -6,7 +6,7 @@
   <meta name="description" content="Motoneuron is a mechanistic computational model of motor-neuron function for ALS research. A research synopsis of how reduced TDP-43 production and a nuclear-pore leak propagate to STMN2, KCNQ2 and the firing threshold in the model, and what this means for therapeutic research.">
   <meta name="theme-color" content="#18121b">
   <meta property="og:title" content="Motoneuron | A computational model for ALS research">
-  <meta property="og:description" content="How far does a TDP-43 disturbance travel in a coupled motor-neuron model? Synopsis, methods, results and limits, with hourly data and reproduction commands.">
+  <meta property="og:description" content="Motoneuron 0.12.0 adds MN01.3. Explore how the model handles chloride, protein transport and stress, and see the 28-day recovery checks.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://motoneuron.ai/">
   <meta property="og:site_name" content="Motoneuron">
@@ -16,7 +16,7 @@
   <link rel="canonical" href="https://motoneuron.ai/">
   <link rel="icon" href="neuron-icon.png?v=2" type="image/png" sizes="64x64">
   <link rel="icon" href="motoneuron-mark.svg" type="image/svg+xml" sizes="any">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
   <script src="explorer.js?v=2" defer></script>
   <title>Motoneuron | A computational model for ALS research</title>
 </head>
@@ -37,12 +37,12 @@
     <main id="content" tabindex="-1">
       <section class="hero frame" aria-labelledby="hero-title">
         <div class="hero-text">
-          <a class="release" href="https://github.com/osmirnoff02-cloud/motoneuron/releases/tag/v0.11.0" target="_blank" rel="noopener">Release 0.11.0</a>
+          <a class="release" href="https://github.com/osmirnoff02-cloud/motoneuron/releases/tag/v0.12.0" target="_blank" rel="noopener">Release 0.12.0</a>
           <h1 id="hero-title">Modeling the <em>motor neuron.</em></h1>
           <p>A mechanistic Python model for ALS research that connects electrical activity, ion handling, energy supply, and RNA and protein maintenance.</p>
           <div class="actions">
-            <a class="button primary" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/README.md#quick-start" target="_blank" rel="noopener">Run the model</a>
-            <a class="button secondary" href="#synopsis">Read the synopsis</a>
+            <a class="button primary" href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/README.md#quick-start" target="_blank" rel="noopener">Run the model</a>
+            <a class="button secondary" href="#release">What’s new in 0.12.0</a>
           </div>
           <a class="watch" href="#video"><span aria-hidden="true">&#9654;</span> Watch the introduction (2:03)</a>
         </div>
@@ -50,6 +50,31 @@
           <img src="motor-neuron.webp" width="1536" height="1024" alt="Illustration of a motor neuron with branching dendrites and a long axon." fetchpriority="high">
           <figcaption>Conceptual illustration of a motor neuron</figcaption>
         </figure>
+      </section>
+
+      <section class="overview update frame" id="release" aria-labelledby="update-title">
+        <div>
+          <p class="stamp">Release 0.12.0 · 25 December 2026</p>
+          <h2 id="update-title">What happens after a brief change in oxidant input?</h2>
+          <p>MN01.3 follows the response for four weeks of model time. Each of ten model profiles has its own resting state and an untreated control.</p>
+          <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/docs/RELEASE_0.12.0.md">Read the release notes</a> · <a href="https://github.com/osmirnoff02-cloud/motoneuron/releases/download/v0.12.0/motoneuron-0.12.0.zip">Download the model (ZIP)</a>
+        </div>
+        <div>
+          <h3>New in the model</h3>
+          <p>Compare two starting chloride conditions, follow STMN2 protein on its way to the axon and track how a stress sensor responds to uncharged transfer RNA and stalled ribosomes.</p>
+          <h3>When did the direct indicators return?</h3>
+          <p>After 72 hours at rest, the model received one hour of changed oxidant input. The table counts profiles that met the return criterion against their own control after the pulse ended.</p>
+          <table>
+            <caption>Profiles meeting the direct return criterion</caption>
+            <thead><tr><th scope="col">Input</th><th scope="col">Day 3</th><th scope="col">Day 7</th><th scope="col">Day 28</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">−5%</th><td>10/10</td><td>0/10</td><td>10/10</td></tr>
+              <tr><th scope="row">+5%</th><td>0/10</td><td>10/10</td><td>10/10</td></tr>
+            </tbody>
+          </table>
+          <p>Both changes passed the full recovery checks by day 28. The earlier readings show why a single check can be misleading. These are simulations. Human motor-neuron calibration remains open.</p>
+          <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/results/mn013/checks.json">Inspect all 30 branches (JSON)</a>
+        </div>
       </section>
 
       <section id="video" class="overview frame" aria-labelledby="video-title">
@@ -65,7 +90,7 @@
       <div class="paper">
         <header class="article-head">
           <div class="frame">
-            <p class="kind">Research synopsis of Experiments 02–04</p>
+            <p class="kind">Archived research synopsis of Experiments 02–04</p>
             <h2>How far does a TDP-43 disturbance travel in a coupled model of the motor neuron?</h2>
             <p class="byline">
               <span>Motoneuron project</span>
@@ -380,7 +405,7 @@
             </div>
             <div class="prose">
               <h3>Working with the project</h3>
-              <p>Noncommercial research use is free under the <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/LICENSE.txt" target="_blank" rel="noopener">research license</a>. Commercial use requires a separate written agreement; the <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/COMMERCIAL_LICENSE.md" target="_blank" rel="noopener">commercial licensing page</a> describes what to include in an enquiry. Matched data from human iPSC-derived motor neurons, including target perturbations and their reversal, are the fastest way to turn a scenario into a constrained answer (section 7).</p>
+              <p>Noncommercial research use is free under the <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/LICENSE.txt" target="_blank" rel="noopener">research license</a>. Commercial use requires a separate written agreement; the <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/COMMERCIAL_LICENSE.md" target="_blank" rel="noopener">commercial licensing page</a> describes what to include in an enquiry. Matched data from human iPSC-derived motor neurons, including target perturbations and their reversal, are the fastest way to turn a scenario into a constrained answer (section 7).</p>
             </div>
           </section>
 
@@ -422,13 +447,13 @@ python -I -B -X utf8 experiments/tdp43-stmn2-recovery/run_experiment.py . \
   WORK g2_release 2 -27.3966 11.7788 1 rule:0 rule:0.75 control:24 loss:24:48:0.75</pre>
             </div>
             <div class="prose">
-              <p><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/RUNNING.md" target="_blank" rel="noopener">Running guide</a> · <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/experiments/README.md" target="_blank" rel="noopener">Experiment index</a> · <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/VALIDATION.md" target="_blank" rel="noopener">Validation record</a> · <a href="research/">Archived figures and papers</a></p>
+              <p><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/RUNNING.md" target="_blank" rel="noopener">Running guide</a> · <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/experiments/README.md" target="_blank" rel="noopener">Experiment index</a> · <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/docs/VALIDATION.md" target="_blank" rel="noopener">Validation record</a> · <a href="research/">Archived figures and papers</a></p>
               <h3 id="cite">How to cite</h3>
               <p>Identify the version and, where relevant, the commit and configuration.</p>
             </div>
             <p class="cite">Motoneuron project. <em>Motoneuron</em>, version 0.11.0 [software]. Released 10 December 2026. <a href="https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.11.0" target="_blank" rel="noopener">github.com/osmirnoff02-cloud/motoneuron/tree/v0.11.0</a>. Metadata: <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/CITATION.cff" target="_blank" rel="noopener">CITATION.cff</a>.</p>
             <div class="prose">
-              <p>The software is available under the <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/LICENSE.txt" target="_blank" rel="noopener">Motoneuron Noncommercial Research License 1.0</a>.</p>
+              <p>The software is available under the <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/LICENSE.txt" target="_blank" rel="noopener">Motoneuron Noncommercial Research License 1.0</a>.</p>
             </div>
           </section>
 
@@ -454,8 +479,8 @@ python -I -B -X utf8 experiments/tdp43-stmn2-recovery/run_experiment.py . \
         <a class="wordmark" href="#top"><img class="mark" src="motoneuron-mark.svg" alt="" width="32" height="32">Motoneuron</a>
         <nav aria-label="Project resources">
           <a href="https://github.com/osmirnoff02-cloud/motoneuron" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/CITATION.cff" target="_blank" rel="noopener">Cite the model</a>
-          <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.11.0/LICENSE.txt" target="_blank" rel="noopener">Research license</a>
+          <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/CITATION.cff" target="_blank" rel="noopener">Cite the model</a>
+          <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/LICENSE.txt" target="_blank" rel="noopener">Research license</a>
         </nav>
       </div>
     </footer>

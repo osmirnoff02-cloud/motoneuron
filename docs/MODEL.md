@@ -2,6 +2,8 @@ Codex, 2026-11-30. [0.8.0 six-topic implementation, evidence and limits](https:/
 
 # Scientific and computational model
 
+[MN01.3 in 0.12.0](RELEASE_0.12.0.md) adds explicit chloride handling, protein transit and a revised translation stress response. The description below covers the earlier REST-FIX-005 configuration.
+
 Codex, 2026-11-13. [Home](../README.md).
 
 The model couples a soma, a process and selected terminal pools, with molecular and nuclear subsystems. A common state vector, original reference baseline and checkpoint carry the physical history. It is a compartmental conditional model, not an anatomical reconstruction of a patient's neuron.

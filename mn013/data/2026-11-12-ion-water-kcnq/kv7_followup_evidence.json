@@ -1,0 +1,46 @@
+{
+  "id": "kv7_followup_20261210_v1",
+  "author": "codex",
+  "date": "2026-12-10",
+  "plan": "N04.2.2",
+  "registry": "U14",
+  "status": "Optional sensitivity scenario. No human spinal motor-neuron calibration or run.",
+  "activation": {
+    "vhalf_mV": -17,
+    "slope_mV": 12.7,
+    "pmax": 0.36,
+    "source": "Selyanko et al. 2001, Fig. 5B, doi:10.1111/j.1469-7793.2001.00015.x, CHO human Kv7.2 + rat Kv7.3, n=7. Normalized gate. Use Pmax once."
+  },
+  "kinetics": {
+    "low_mV": -60,
+    "fast_s": 0.045,
+    "slow_s": 0.265,
+    "high_mV": -20,
+    "common_high_s": 0.04,
+    "slow_fraction": null,
+    "source": "Passmore et al. 2003, Fig. 1D, doi:10.1523/JNEUROSCI.23-18-07227.2003, rat DRG. Approximate graph readings at -60 mV. Table 1 at -50 mV is not used. Both components converge to the prior 40 ms at -20 mV using the previous cubic interpolation. Extrapolation outside anchors is constant.",
+    "weight": "Supply the slow amplitude fraction explicitly. The value 0.38 in Pan et al. 2001 Table 2 (CHO, B+C with Q3, -50 mV, PMC2278468) can only be an independent sensitivity assumption."
+  },
+  "reference": {
+    "effective_g_nS": 11.1,
+    "vhalf_mV": -27.3966,
+    "slope_mV": 11.7788,
+    "low_s": 0.15,
+    "source": "Rounded arithmetic match with the old normalized gate and ideal complete Kv7 block. Not a recommendation, a new fit, or the value for the new gate."
+  },
+  "conductance": {
+    "gamma_pS": 9.2,
+    "source": "Telezhkin et al. 2012, doi:10.1085/jgp.201210796, CHO. Experiment 02 nominal comparator settings 2 and 5 nS. No change to release capacitance, transport or channel localization."
+  },
+  "readout": {
+    "hold_mV": -20,
+    "step_mV": -60,
+    "duration_s": 4,
+    "early_s": null,
+    "late_s": null,
+    "sensory_abs_change_pA_per_pF": 2.9,
+    "sem_pA_per_pF": 0.8,
+    "source": "Chuinsiri et al. 2024, Fig. 4e, doi:10.1111/bph.16349. hiPSC nociceptive-like cells. Paired relaxation. Exact published windows unconfirmed."
+  },
+  "needed": "Paired human spinal MN traces before/after XE991, Cm, temperature, G-V, subunits, Pmax, fast/slow amplitudes and tau(V). Check K/charge balance, rest, Rin, rheobase and firing adaptation."
+}

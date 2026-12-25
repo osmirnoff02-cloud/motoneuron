@@ -1,5 +1,12 @@
 # Unreleased
 
+# 0.12.0 — 2026-12-25
+
+- Add the [MN01.3 model and short run](docs/RELEASE_0.12.0.md). Compare native and −81 mV chloride settings, examine STMN2 transit and UNC13A priming, and track GCN2 sensing of accessible tRNA and stalled ribosomes.
+- Record 72-hour rest in ten profiles, 40 stimulus checks and 28-day recovery in 30 branches. Expose the archived decisions with `run_mn013.py report`.
+- Keep the REST-FIX-005 experiment interface, checkpoints and references unchanged. The new runner uses a separate source tree.
+- Add the release summary and return table to the website. Include the [chloride studies](https://motoneuron.ai/research/chloride/).
+
 - Publish the preliminary [STMN2 delivery study](experiments/stmn2-delivery/README.md) with analysis code, compact inputs, figures and a web explorer. Model files and release experiments are unchanged.
 
 - Add the [Motoneuron research website](website/README.md), with an introduction to the model, experiment links, and contribution resources.

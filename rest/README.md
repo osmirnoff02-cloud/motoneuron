@@ -1,5 +1,7 @@
 # Run the resting-state experiment — REST-FIX-005
 
+For the separate MN01.3 research build see the [ten-profile results and criteria](../docs/RELEASE_0.12.0.md). This page describes the earlier executable protocol.
+
 This is the executable resting-state configuration of **Motoneuron**, first distributed with 0.9.0. It has 4,727 states, Yellen energy settings, Fornasiero turnover, and the N1A0G0 resource configuration. Use `run_rest.py` for these experiments; it runs on the experiment interface `rest_model.py` and the engine in `engine/` ([running guide](../docs/RUNNING.md)).
 
 **Effective somatic amino-acid exchange time: 600 s. Amino-acid recovery yield: 0.900.** Since 0.10.0 the exchange time is a build setting (`rest_model.BuildSettings.aa_exchange_s`) that enters the configuration before construction and applies to native somatic import and export; other exchange pathways retain their own settings. The supplied checkpoints were recorded with the nominal 3600 s configuration; `rest_model.port_checkpoint` moves them to the 600 s build, where exactly one configuration entry (`translation_substrates.AA_exchange_s`) differs and the baseline state is identical. In 0.9.0 the runner instead overwrote the value after construction; both ways give identical results bit for bit (see [validation](../docs/VALIDATION.md)).

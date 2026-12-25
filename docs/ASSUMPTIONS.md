@@ -1,5 +1,7 @@
 # Assumptions, parameter evidence and missing measurements
 
+For MN01.3 use the [sensor and energy assumptions](../parameters/mn013.json) and [release notes](RELEASE_0.12.0.md). The 2 nS Kv7 setting, 20 pA current and −81 mV chloride background are scenario inputs. The older registry is preserved separately.
+
 **Seeded capture (0.11.0).** The rate and active fraction are [scenario inputs](../parameters/seeded_capture.json) outside the historical registry. The soluble U share is assumed to apply to the free cytoplasmic pool. Newly recruited U joins the slow seed pool. [Equation, test and limits](RELEASE_0.11.0.md).
 
 Codex, 2026-11-13. [Home](../README.md) · [Machine-readable registry](../parameters/registry.json).

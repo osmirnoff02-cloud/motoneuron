@@ -10,11 +10,33 @@ Our goal is to investigate how a defined molecular disturbance—such as reduced
 
 [**What we want to test**](docs/RESEARCH_QUESTIONS.md) · Can correcting RNA splicing restore firing and repeated neurotransmitter release? Can a brief calcium load disrupt nuclear transport for a day?
 
-**Status:** research prototype. Release **0.11.0** contains one engine, the REST-FIX-005 resting configuration, with an explicit experiment interface (`rest_model.py`) and runner (`run_rest.py`). It includes [optional seeded capture of cytoplasmic TDP-43](docs/RELEASE_0.11.0.md), disabled by default, and Experiments 02–04 on the role of TDP-43, which start from a resting state supplied in the package. The earlier 0.8.0 engine, its experiments and the records of stages 0.3–0.8 are no longer included; they remain available at the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0). Whole-model calibration against matched human motor-neuron data remains open. Automated compound selection is a planned capability, not a feature of this release.
+**Motoneuron 0.12.0 · Research prototype** · [Download ZIP](https://github.com/osmirnoff02-cloud/motoneuron/releases/download/v0.12.0/motoneuron-0.12.0.zip) · [Quick start](#quick-start) · [Release notes](docs/RELEASE_0.12.0.md)
 
-[Model and equations](docs/MODEL.md) · [Run the model](docs/RUNNING.md) · [Experiments](experiments/README.md) · [Release notes](docs/RELEASE_0.11.0.md) · [Experimental data requests](DATA_REQUESTS.md)
+## What’s new in 0.12.0
 
-## Resting state
+The new **MN01.3** model connects electrical activity, molecular transport and the stress response. You can run a short simulation locally or inspect the results of four weeks of simulated recovery without rerunning the study.
+
+- **Compare electrical conditions.** Start with the model’s native chloride setting or a chloride reversal potential of −81 mV. Compare the response to the same 20 pA current and inspect voltage and ion concentrations together.
+- **Follow proteins between compartments.** Track STMN2 in four stages of transit toward the axon. Additional outputs cover calpain-sensitive nuclear pore proteins and UNC13A-dependent vesicle priming.
+- **Examine translation stress.** The GCN2 sensor now distinguishes the fraction of uncharged tRNA it can access from the total pool. Stalled ribosomes and energy availability also enter the response. The accessible fraction of 4% is a scenario assumption.
+- **Check recovery against a concurrent control.** Each of ten profiles passed 72 model hours of rest. All 40 stimulus checks passed. For each profile, the model then followed an untreated control and two one-hour changes in oxidant input for 28 days after withdrawal.
+
+| Profiles meeting the direct return criterion | Day 3 | Day 7 | Day 28 |
+| --- | ---: | ---: | ---: |
+| Oxidant input −5% | 10/10 | 0/10 | 10/10 |
+| Oxidant input +5% | 0/10 | 10/10 | 10/10 |
+
+**Both directions passed the full numerical checks at day 28.** The earlier results varied by day. These observations do not identify the first sustained return. [Criteria and interpretation](docs/RELEASE_0.12.0.md) · [Results for all 30 branches](results/mn013/checks.json)
+
+Whole-model human calibration remains open. These simulations cannot predict treatment response. The broader research series is still running. The public MN01.3 example starts from fresh inputs. The long checks above are archived results from the research build.
+
+## Reproducing earlier work
+
+The REST-FIX-005 engine, [optional seeded TDP-43 capture](docs/RELEASE_0.11.0.md) and Experiments 02–04 keep their original commands and reference files. For records from stages 0.3–0.8 see the [v0.9.0 tag](https://github.com/osmirnoff02-cloud/motoneuron/tree/v0.9.0).
+
+[Model and equations](docs/MODEL.md) · [Run the model](docs/RUNNING.md) · [Experiments](experiments/README.md) · [Experimental data requests](DATA_REQUESTS.md)
+
+### Earlier resting state in REST-FIX-005
 
 **Resting-state criteria have passed in the REST-FIX-005 configuration.** The original 867 physical-state checks passed at model hour 1352; the last two glucose pools passed by hour **1520**, including three consecutive daily windows and the combined 72-hour window. Mitochondrial capacity ended near **98.4%** of its model reference in all three compartments.
 
@@ -85,7 +107,7 @@ Correction is evaluated against a matched model control through several outcomes
 Use Python **3.12** and the pinned dependencies. Simulations run locally.
 
 ```bash
-git clone https://github.com/osmirnoff02-cloud/motoneuron.git
+git clone --branch v0.12.0 --depth 1 https://github.com/osmirnoff02-cloud/motoneuron.git
 cd motoneuron
 ```
 
@@ -103,11 +125,20 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-From the repository root, install the dependencies, verify the package and run the one-hour pulse check:
+From the repository root, inspect the MN01.3 results with Python alone, then install the pinned dependencies to run the model.
 
 ```bash
-python -m pip install -r requirements-lock.txt
 python -I -B -X utf8 verify_package.py
+python -I -B -X utf8 run_mn013.py report
+python -m pip install -r requirements-lock.txt
+python -I -B -X utf8 run_mn013.py run --output outputs/mn013
+```
+
+The 10 ms example checks the final 4,727 core values against a saved research run. Compilation can take several minutes. Open `summary.json` for the checks and column names. The time series are in `trace.npz`. [Compare backgrounds or apply current](docs/RUNNING.md#mn013).
+
+To reproduce the older **REST-FIX-005** pulse check, use a separate process.
+
+```bash
 python -I -B -X utf8 run_rest.py smoke --smoke-seconds 3600 --output outputs/pulse-smoke
 python -I -B -X utf8 tests/check_smoke.py outputs/pulse-smoke
 ```
@@ -136,6 +167,7 @@ When citing Motoneuron, identify the version and, where relevant, the commit and
 
 | Path | Contents |
 | --- | --- |
+| [run_mn013.py](run_mn013.py) · [mn013](mn013) | Extended MN01.3 simulation and [long-run decisions](results/mn013/checks.json) |
 | [run_rest.py](run_rest.py) | Resting-state experiments: inspect, smoke, rest, recovery, prepare |
 | [rest_model.py](rest_model.py) | Experiment interface: build settings, solver hooks, checkpoint transfer, named states |
 | [engine](engine) | The REST-FIX-005 engine: dated model components and inputs (the `rest_runtime` of 0.9.0 with explicit extension points) |

@@ -4,7 +4,7 @@ These rules apply to every coding agent working in this repository, including Cl
 
 Motoneuron is a published research model of a motor neuron in the context of ALS. Its value depends on three things staying true: results are reproducible byte for byte, historical records are never silently altered, and no text claims more than the evidence supports. Most pitfalls below are ways of breaking one of those.
 
-Since 0.10.0 the repository contains one engine, REST-FIX-005, in `engine/`, driven through `rest_model.py` and `run_rest.py`. The earlier 0.8.0 six-topic engine, the legacy `run_demo.py` configurations and the records of stages 0.3–0.8 are at the v0.9.0 tag; do not restore them into this tree.
+Release 0.12.0 adds an isolated MN01.3 example in `mn013/` with `run_mn013.py`. See [the release record](docs/RELEASE_0.12.0.md). The repository retains REST-FIX-005 in `engine/`, driven through `rest_model.py` and `run_rest.py`. The earlier 0.8.0 six-topic engine, the legacy `run_demo.py` configurations and the records of stages 0.3–0.8 are at the v0.9.0 tag; do not restore them into this tree.
 
 ## Before you start
 
@@ -27,7 +27,7 @@ If a guide, the implementation, and a reference result disagree, identify the di
 ## Running the model
 
 - Use Python 3.12 and `requirements-lock.txt` only. Do not upgrade, add, or unpin dependencies; numerical references depend on the exact versions.
-- Supported entry points: `run_rest.py` and the experiment drivers under `experiments/`. Invoke them as `python -I -B -X utf8 ...` from the repository root.
+- Supported entry points: `run_mn013.py`, `run_rest.py` and the experiment drivers under `experiments/`. Invoke them as `python -I -B -X utf8 ...` from the repository root.
 - Write experiments against `rest_model.py` (build settings, hooks, `derivative_adjustment`, `kcnq_current_off`, `nuclear_transport_adjustment`, `Engine.port`). Do not replace engine functions at run time, intercept the solver, or read caller frames.
 - Do not run scripts inside `engine/data/` directly. Many are historical: they expect files that are not in the package, and some write result files next to themselves.
 - `--output` must be a directory that does not exist yet, below `outputs/` or outside the repository. Reusing a name fails. Never delete an earlier output to free the name; pick a new one.

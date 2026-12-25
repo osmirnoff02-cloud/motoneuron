@@ -1,0 +1,248 @@
+{
+  "a5_myelin_grid": {
+    "mrg_table": {
+      "fiber_d_um": [
+        5.7,
+        7.3,
+        8.7,
+        10.0,
+        11.5,
+        12.8,
+        14.0,
+        15.0,
+        16.0
+      ],
+      "g": [
+        0.605,
+        0.63,
+        0.661,
+        0.69,
+        0.7,
+        0.719,
+        0.739,
+        0.767,
+        0.791
+      ],
+      "axon_d_um": [
+        3.4,
+        4.6,
+        5.8,
+        6.9,
+        8.1,
+        9.2,
+        10.4,
+        11.5,
+        12.7
+      ],
+      "node_d_um": [
+        1.9,
+        2.4,
+        2.8,
+        3.3,
+        3.7,
+        4.2,
+        4.7,
+        5.0,
+        5.5
+      ],
+      "para_d1_um": [
+        1.9,
+        2.4,
+        2.8,
+        3.3,
+        3.7,
+        4.2,
+        4.7,
+        5.0,
+        5.5
+      ],
+      "para_d2_um": [
+        3.4,
+        4.6,
+        5.8,
+        6.9,
+        8.1,
+        9.2,
+        10.4,
+        11.5,
+        12.7
+      ],
+      "deltax_um": [
+        500,
+        750,
+        1000,
+        1150,
+        1250,
+        1350,
+        1400,
+        1450,
+        1500
+      ],
+      "paralength2_um": [
+        35,
+        38,
+        40,
+        46,
+        50,
+        54,
+        56,
+        58,
+        60
+      ],
+      "lamellae": [
+        80,
+        100,
+        110,
+        120,
+        130,
+        135,
+        140,
+        145,
+        150
+      ]
+    },
+    "mrg_globals": {
+      "node_length_um": 1.0,
+      "paralength1_um": 3.0,
+      "space_p1_um": 0.002,
+      "space_p2_um": 0.004,
+      "space_i_um": 0.004,
+      "rhoa_ohm_um": 700000.0,
+      "mycm_uF_cm2_per_lamella": 0.1,
+      "mygm_S_cm2_per_lamella": 0.001,
+      "axon_nodes": 21,
+      "v_init_mV": -80.0,
+      "celsius_C": 37.0,
+      "dt_ms": 0.005,
+      "pas_e_mV": -80.0,
+      "node_cm_uF_cm2": 2.0
+    },
+    "node_channels": {
+      "gnabar_S_cm2": 3.0,
+      "gnapbar_S_cm2": 0.01,
+      "gkbar_S_cm2": 0.08,
+      "gl_S_cm2": 0.007,
+      "ena_mV": 50.0,
+      "ek_mV": -90.0,
+      "el_mV": -90.0,
+      "q10": {
+        "mp_m": "2.2^((T-20)/10)",
+        "h": "2.9^((T-20)/10)",
+        "s": "3.0^((T-36)/10)"
+      }
+    },
+    "howells_scenarios": {
+      "source": "Howells 2018 DOI 10.1113/JP276624 (цели и множители -- data/2026-11-04-human-pet-axon/Howells2018_targets.json)",
+      "normal": {
+        "na": 1.0,
+        "ks": 1.0,
+        "leak": 1.0,
+        "bb": 1.0
+      },
+      "moderate": {
+        "na": 0.76,
+        "ks": 0.83,
+        "leak": 0.65,
+        "bb": 1.0
+      },
+      "severe": {
+        "na": 0.78,
+        "ks": 0.65,
+        "leak": 0.57,
+        "bb": 1.16
+      },
+      "equal_moderate": {
+        "all_node_channels": 0.711
+      },
+      "equal_severe": {
+        "all_node_channels": 0.557
+      },
+      "mapping": "na -> быстрый и постоянный Na узла; ks -> медленный K узла; leak -> gl узла и g_pas аксолеммы MYSA/FLUT/STIN; bb -> xraxial MYSA и FLUT делится на k; Kf, HCN, насос и сдвиг покоя не переносятся",
+      "howells_normal_targets": {
+        "RRP_ms": 3.34,
+        "superexcitability_pct": -22.0,
+        "subexcitability_pct": 11.4,
+        "temperature_C": 34.2
+      }
+    },
+    "protocol": {
+      "stim_node": 1,
+      "stim_ms": 0.1,
+      "stim_factor": 2.0,
+      "threshold_rel_tol": 0.001,
+      "pre_ms": 20.0,
+      "na_window_ms": 10.0,
+      "velocity_nodes": [
+        5,
+        15
+      ],
+      "na_nodes": [
+        5,
+        14
+      ],
+      "r2_test_ms": 1.0,
+      "r2_rel_tol": 0.002,
+      "r2_intervals_ms": [
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5,
+        4,
+        5,
+        6,
+        7,
+        10,
+        15,
+        20,
+        30,
+        50,
+        100
+      ],
+      "r1_tol_ms": 0.01
+    },
+    "unmyelinated_G6": {
+      "diameter_um": 0.31,
+      "length_um": 3000.0,
+      "Ra_ohm_cm": 100.0,
+      "profiles": [
+        "Burley",
+        "Selvaraj-Con1",
+        "Selvaraj-Con2"
+      ],
+      "stim_ms": 1.0,
+      "stim_factor": 2.0,
+      "segment_um": [
+        1000.0,
+        2000.0
+      ],
+      "window_ms": 30.0
+    },
+    "na_per_atp": 3
+  },
+  "a5_u_fix": {
+    "window_ms": 150.0,
+    "tail_ms": 10.0,
+    "tail_fraction_max": 0.005,
+    "diagnostic_windows_ms": [
+      30.0,
+      50.0,
+      75.0,
+      100.0,
+      125.0,
+      150.0
+    ]
+  },
+  "a2_numeric_guards": {
+    "myelin": {
+      "scenario_multiplier_bounds": [
+        0.001,
+        1000.0
+      ],
+      "py_rates_voltage_range_mV": [
+        -200.0,
+        200.0
+      ]
+    }
+  }
+}

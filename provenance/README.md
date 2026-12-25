@@ -4,6 +4,8 @@
 
 ## Current package
 
+- [Release 0.12.0](release_0.12.0_changes.json) records the source build, path mapping, export adaptations and hashes for MN01.3.
+
 - [release_0.11.0_changes.json](release_0.11.0_changes.json) — source mapping, reviewed host changes and file hashes for seeded capture.
 
 - [package_manifest.json](package_manifest.json) — every file of the repository except itself, with byte size and SHA-256; `verify_package.py` fails on any mismatch.

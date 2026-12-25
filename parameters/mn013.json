@@ -1,0 +1,105 @@
+{
+  "scope": "MN01.3 BR17 selective stress response, unchanged R2a sensor. Scenario inputs only.",
+  "records": [
+    {
+      "parameter": "GCN2",
+      "EC50_tRNA_uM": 0.5,
+      "EC50_ribosome_uM": 0.025,
+      "fold_tRNA": 8,
+      "fold_ribosome": 20,
+      "hill": 1,
+      "accessible_fraction_scenario": 0.04,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6421407/",
+      "location": "Results, Fig 1C, authors' report of S1B/C",
+      "system": "purified human GCN2 from Sf9, deacylated liver tRNA and ribosomes",
+      "unknown": "Fraction accessible to GCN2, sign, kinetics, tRNA species, transfer from assay to human motor neurons and joint action with 80S.",
+      "depends_on": [
+        "total_tRNA_uM=50",
+        "charged_reference_uM=25",
+        "b0_uM=0.1",
+        "ATP",
+        "stall_support"
+      ],
+      "check": "Compare active with fixed at each f, including basal equality, d, d/d0, kinase, phosphorylation, stalls, energy, charging and downstream recovery. No selection by residuals.",
+      "needed": "absolute free versus bulk uncharged tRNA, charged species, stalled ribosomes, kinase activity in matched cells",
+      "accessible_fraction_unit": "1",
+      "accessible_fraction_grid": [
+        0.02,
+        0.04,
+        0.4,
+        1.0
+      ],
+      "nominal_bulk_uncharged_uM": 25,
+      "nominal_available_uM": [
+        0.5,
+        1.0,
+        10.0,
+        25.0
+      ],
+      "implementation": "U=T-Q. u=f*U for the sensor only. d=(1+7*u/(0.5+u))/20. f constant for each build. With clamp_direct use rest_g(sub) in place of d, keeping S, E and g0 intact.",
+      "rationale": "At nominal U0, test the assay EC50, explicit 1 uM dose, high 10 uM dose and the R2 whole-pool assumption. The mapping is hypothetical. 0.04 is a test case only.",
+      "alternatives": [
+        {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC41298/",
+          "scope": "permeabilized CHO, abstract, tRNA channeling"
+        },
+        {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10899773/",
+          "scope": "Fig. 3, MEF and HEK293T, tRNA species selectivity"
+        },
+        {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13622680/",
+          "scope": "preprint, Fig. 2 and 3. No direct activation under those conditions. Fixed d0 is a matched null control, not a model of inhibition."
+        }
+      ]
+    },
+    {
+      "parameter": "p-eIF2alpha",
+      "fraction_baseline": 0.01,
+      "GCN2_share_of_rest_scenario": 1,
+      "tau_ph_s": 300,
+      "tau_deph_s": 900,
+      "GADD34_gain": 12,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/9397028/",
+      "location": "abstract, control",
+      "system": "rat brain postmitochondrial supernatant",
+      "unknown": "transfer of 1% and GCN2 share, inherited times and feedback hypothetical",
+      "depends_on": [
+        "GCN2",
+        "PERK",
+        "GADD34",
+        "ATP",
+        "eIF2B rescue translation only"
+      ],
+      "check": "stationary rates and basal loading, perturbations and removal",
+      "needed": "same cells before and during graded depletion, p/total, kinase contributions, protein synthesis, held-out recovery"
+    },
+    {
+      "parameter": "mitochondrial_feedback",
+      "mode": [
+        "coupled",
+        "no_A",
+        "off"
+      ],
+      "dimensionless_gain": [
+        1,
+        1,
+        0
+      ],
+      "loss_unit": "s^-1",
+      "source": "MN01.2 / R1 / R2 comparison, mechanism assumption",
+      "system": "model only",
+      "unknown": "sign and dependence on A",
+      "depends_on": [
+        "proteolysis",
+        "engulfment",
+        "lysosomal delivery",
+        "sequestered mass",
+        "functional mass",
+        "ATP"
+      ],
+      "check": "matched lysosome support and simultaneous controls",
+      "needed": "engulfment, A, delivery, biogenesis and function with turnover in same cells"
+    }
+  ]
+}

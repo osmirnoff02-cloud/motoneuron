@@ -20,6 +20,8 @@ The repository needs two GitHub Actions secrets. Set `CLOUDFLARE_ACCOUNT_ID` to 
 
 ## Homepage
 
+The release section links to 0.12.0 and summarizes [MN01.3](../docs/RELEASE_0.12.0.md). The table is derived from the [per-profile decisions](../results/mn013/checks.json). The archived article and its citations stay with 0.11.0.
+
 Both pages load `styles.css` and the homepage loads `explorer.js` with a version query such as `?v=4`. Raise the number on both pages whenever either file changes, so browsers do not combine a new page with a cached stylesheet.
 
 The homepage opens with the release hero. Below it, a research synopsis of Experiments 02–04 is laid out as a short article: synopsis, introduction, model, methods, results, discussion and limits, measurements needed, data and reproduction, and references. Every number in it is taken from the experiment READMEs and result tables of the v0.11.0 tag; when an experiment record changes, update the article with it.

@@ -1,0 +1,468 @@
+{
+  "model": "MN01.3-R2a-HO-B2-Ca143-BR17-PH2-S4a2",
+  "source_build": "ea53ba1298ac6a4504dc46ca788176cecf85919a6b5e3fbd5a41b617a91380bb",
+  "rest_blocks": 630,
+  "stimulus_checks_passed": 40,
+  "rest_window_hours": [
+    24,
+    24,
+    24
+  ],
+  "pooled_window_hours": 72,
+  "pulse_seconds": 3600,
+  "post_pulse_factor": 1.0,
+  "recovery_days": 28,
+  "decision_utc": "2026-12-25T01:15:28+00:00",
+  "profiles": {
+    "ecl81": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "5b9596202b40aaf7e6aa61fb9d2588876bbf1767e2387b850e1458f9f3ff70bf",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "51375065adc2746fd1bee3dde11656cae69ca1254ea61738589449bc40833bc1",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.12992735807153083,
+          "maximum_charge_to_limit": 0.059551406772232585
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "9e33a8f59d43b7baaaa498e4425e63b660071894e94d9c3c96ffdda1fa61bacc",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07163605626201253,
+          "maximum_charge_to_limit": 0.007884025377394112
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "40a49e0e89b52403c8b9fe8c143119c39c3c92cad0cc8eac4f07b902fd53321b",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.11595949213947482,
+          "maximum_charge_to_limit": 0.006946858571597551
+        }
+      }
+    },
+    "exposure_ecl81": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "675625ab956ab0958f0ffbe99ae15f2b68145ba35cf4837993a4783b5bc5bc48",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "744378c67653f3ac3d822c168b3da08ca4d84dde4bfee9860c9b0dd63b196663",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.1299274655365677,
+          "maximum_charge_to_limit": 0.05445974621071005
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "3f853e5ea45e647a8b0c4a4f007b55016f7d8b5b240af4557ebc2ed3be23e4fa",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.0778623820440367,
+          "maximum_charge_to_limit": 0.0056165557788165794
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "af6ecd01cee299c7e698402839eb4ae7902e3de9d9462282d0f1444acd83d19f",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.14635719575759015,
+          "maximum_charge_to_limit": 0.008812933549857573
+        }
+      }
+    },
+    "exposure_native": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "5242d39ec6afc62f90676d154c1f614da7047d94755d2e74bbb6e58895bf95ff",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "08c81443dce7e5f5428973442a03f2247b9a9eebe317ab5e2ece65f63002dd43",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.12992711153806955,
+          "maximum_charge_to_limit": 0.00019475176505091092
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "92f802bc378d72afa96513d6289b28881fad79852554cacec322c66ed5506cb5",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07501067655368006,
+          "maximum_charge_to_limit": 0.008261827210524162
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "fe062a6050e073928f7d2954d0c57fb9c29232eddc4c7f42bc3e0c5bf1d5451b",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07165943518554832,
+          "maximum_charge_to_limit": 0.005235878485507108
+        }
+      }
+    },
+    "hill_ecl81": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "675625ab956ab0958f0ffbe99ae15f2b68145ba35cf4837993a4783b5bc5bc48",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "99bd84bc7b0cbab10c1ac0775722260741fb34143e58b05d72d16ac557bd0655",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.1299274655365677,
+          "maximum_charge_to_limit": 0.05445974621071005
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "cb59e298cce931ba14103ae1968fae24d97292718ade41ee5916f8e7362f06da",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07300779724578393,
+          "maximum_charge_to_limit": 0.011040946159960794
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "d895d50db71b9ef12f94173dff88366f3e385247038141176dc394a5b6f26af3",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.09633261063459497,
+          "maximum_charge_to_limit": 0.01131379584511846
+        }
+      }
+    },
+    "hill_native": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "5242d39ec6afc62f90676d154c1f614da7047d94755d2e74bbb6e58895bf95ff",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "73049f11c05b1694668664e5d434f685f51c003238dd28527c217f61339fc900",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.12992711153806955,
+          "maximum_charge_to_limit": 0.00019475176505091092
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "a07e80696ee2a61c99eb8c543895332112b9da13166651562ee4edf53e9c0120",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07809185975505714,
+          "maximum_charge_to_limit": 0.008307102384740056
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "29c61cfae329ff4ab6c3ee5fe7c584c13e223f55ae2e3e2f476a7389743e33d5",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.08143556395062762,
+          "maximum_charge_to_limit": 0.005378781658226782
+        }
+      }
+    },
+    "jones_ecl81": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "bb4c76141f21ee724f34aa7d9cc6da685803ccb6269f9d585959058de2099cc6",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "4c27b65f18e94706d6fe9a9f6e6218bec761fc3bd46e8ada6e1b1254b3ee2c06",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.12992784752413736,
+          "maximum_charge_to_limit": 0.07412412551881915
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "f74407668b71151299cc4a3b56827e577dbb9f6e53e7b71290d8f305e53bfe2c",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07443363043218888,
+          "maximum_charge_to_limit": 0.002832549223833319
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "2c899cada2a0a9833b774e3c245888950a7c39caa8a5d79e273f60585641e25e",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.13838096549175724,
+          "maximum_charge_to_limit": 0.007913663576825887
+        }
+      }
+    },
+    "jones_native": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "b720a9a0d3da9afb0aac6c785ba50da6fdddcdd9c4dc306cc4ddaee23c66314e",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "97988437c3d6a71d394390f97358cc8267590dd236374b823f190f1ebd90eeff",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.12992716836286605,
+          "maximum_charge_to_limit": 0.0006020972417861081
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "70ecf32c9f7596dd7c07076a32ad72566c2e5d4b722341bb2a72d6ceec52a9cb",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07529623829026573,
+          "maximum_charge_to_limit": 0.0066597524742267435
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "9bb1ca4fa69a5a507bbe8ddcb8dc7045f2285ecb0dc2d1e6eb0c991fa158f318",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.09682576461144624,
+          "maximum_charge_to_limit": 0.004781547032456914
+        }
+      }
+    },
+    "native": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "c930dbc2826da32d11a0a2f95e2e8a121e6b7b36a234537ce39cd01d5040629d",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "4e772703a066b6a8f4bb8e9ae33223786cfb6d8ab51358be37bedab3f084bf94",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.12992744502216375,
+          "maximum_charge_to_limit": 0.0002453454830129544
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "dab7a3814ec6259fdc2af38aa9324d7a54a69830dbe2b1058ce1dc5c3b89c887",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.0787238697987563,
+          "maximum_charge_to_limit": 0.006514117466457261
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "bd449802d15a5683ec867061fedc481b42e872b1bdcffe6f6b0fb71f93a44302",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07812158061637446,
+          "maximum_charge_to_limit": 0.006555036898355467
+        }
+      }
+    },
+    "slow_ecl81": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "e7b09c1958fe7d5e1dd36bd16b317f736f223d0f3b04ba601645b4916e1f5331",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "da9a920049ee5df372eaff9aa5c7c4a2b8aff143fc7d8bd6a822aefa625497dc",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.12992741742387456,
+          "maximum_charge_to_limit": 0.08251048713930313
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "f17eb05dbf3c0b5a610077875d48bc53619f09c25549fab70e6341d829484c54",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07084315547346591,
+          "maximum_charge_to_limit": 0.004979344762986685
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "a51de5833c00e62ce7d0a87b71d4948803d7383e8d0f90afc53751e3a12bef6f",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.0891453319936909,
+          "maximum_charge_to_limit": 0.013052474552738507
+        }
+      }
+    },
+    "slow_native": {
+      "rest_hours": 72,
+      "rest_blocks": 63,
+      "rest_windows_sha256": "7059c96646459f63feae8f1ec2eacfce8c0ee2d40762768af263bf75c8e1d741",
+      "branches": {
+        "control": {
+          "oxidant_factor": 1.0,
+          "days_after_pulse": 28,
+          "history_sha256": "95ebc513b76402b11950d8f488440426e84674633d65e2cb1c968770655a9373",
+          "direct_return_by_day": {},
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.1299271654500542,
+          "maximum_charge_to_limit": 0.0004407622361459641
+        },
+        "minus": {
+          "oxidant_factor": 0.95,
+          "days_after_pulse": 28,
+          "history_sha256": "4827a82593095d9d173c0c40ffdbf7ab22ee0ca3945744a8968d1b049b867ddd",
+          "direct_return_by_day": {
+            "28": true,
+            "3": true,
+            "7": false
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07287186566033832,
+          "maximum_charge_to_limit": 0.005766557761039778
+        },
+        "plus": {
+          "oxidant_factor": 1.05,
+          "days_after_pulse": 28,
+          "history_sha256": "752b626690be6f515f67ef14feae737856a13355db3cf67490c1f3484611f7db",
+          "direct_return_by_day": {
+            "28": true,
+            "3": false,
+            "7": true
+          },
+          "passed": true,
+          "calcium_windows": 4,
+          "maximum_balance_to_limit": 0.07614790317103354,
+          "maximum_charge_to_limit": 0.005195361753715794
+        }
+      }
+    }
+  }
+}
