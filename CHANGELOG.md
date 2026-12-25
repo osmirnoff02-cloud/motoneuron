@@ -1,5 +1,8 @@
 # Unreleased
 
+- Run the 10 ms MN01.3 check in the GitHub workflow on Linux, Windows and macOS.
+- Update the [validation record](docs/VALIDATION.md), [scope](docs/SCOPE.md) and [model description](docs/MODEL.md) for MN01.3. Model code, parameters and references are unchanged.
+
 # 0.12.0 — 2026-12-25
 
 - Add the [MN01.3 model and short run](docs/RELEASE_0.12.0.md). Compare native and −81 mV chloride settings, examine STMN2 transit and UNC13A priming, and track GCN2 sensing of accessible tRNA and stalled ribosomes.

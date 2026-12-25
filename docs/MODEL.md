@@ -2,7 +2,7 @@ Codex, 2026-11-30. [0.8.0 six-topic implementation, evidence and limits](https:/
 
 # Scientific and computational model
 
-[MN01.3 in 0.12.0](RELEASE_0.12.0.md) adds explicit chloride handling, protein transit and a revised translation stress response. The description below covers the earlier REST-FIX-005 configuration.
+The package contains two models. [MN01.3](#mn013) is described at the end of this page. The sections before it cover the earlier REST-FIX-005 configuration.
 
 Codex, 2026-11-13. [Home](../README.md).
 
@@ -33,12 +33,12 @@ The Na/K pump transports 3 Na outward and 2 K inward per ATP. The integrated hos
 
 | Component | Primary source entry |
 |---|---|
-| Public facade | `data/neuron-model/model_api.py` |
-| Composition and state ownership | `data/neuron-model/integrated_neuron.py` |
-| State/checkpoint contract | `data/neuron-model/model_contracts.py` and `state_layout_v1.json` |
-| Full integration and coupled right-hand side | `data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py` |
-| Current candidate construction | `data/2026-11-13-joint-kcnq-pump-v2/options.py` |
-| Candidate grid | `data/2026-11-13-joint-kcnq-pump-v2/declared_candidates.json` |
+| Public facade | `engine/data/neuron-model/model_api.py` |
+| Composition and state ownership | `engine/data/neuron-model/integrated_neuron.py` |
+| State/checkpoint contract | `engine/data/neuron-model/model_contracts.py` and `state_layout_v1.json` |
+| Full integration and coupled right-hand side | `engine/data/2026-10-28-takeuchi-balaji/adaptive_recycling_neuron.py` |
+| Current candidate construction | `engine/data/2026-11-13-joint-kcnq-pump-v2/options.py` |
+| Candidate grid | `engine/data/2026-11-13-joint-kcnq-pump-v2/declared_candidates.json` |
 
 The implementation is the exact equation-level reference; this document summarizes its structure, not every thousands-state equation. State labels are returned in `columns.json` by the example. Analysis labels disambiguate RNA and protein; backend ordering and checkpoint schema are preserved.
 
@@ -67,3 +67,18 @@ An active fraction of slow aggregate U recruits free cytoplasmic full-length U. 
 ## Scientific limits
 
 No common healthy human steady state has been established. Some long protocols maintain ATP while retaining a potassium deficit. PMCA-associated proton equivalents were diagnosed, but explicit pH buffering/acid extrusion is incomplete in this snapshot. A finite numerical solution and small ledger residual cannot prove that this missing biological mechanism is represented. Human calibration, independent discrimination of hypotheses and prediction of interventions remain open.
+
+## MN01.3
+
+MN01.3 has its own source tree in [mn013](../mn013) and is run with [run_mn013.py](../run_mn013.py). It keeps the 4,727 core states and carries additional states beside them. The default short run has 20 additional columns. Relative pools have a reference of 1 and are not concentrations.
+
+| Mechanism | Representation | Source |
+| --- | --- | --- |
+| Chloride | KCC2 and NKCC1 move chloride with the other ions. The KCC2 capacity of 100 µM/s is a scenario value. At the start NKCC1 balances KCC2, or both capacities are derived from a chosen chloride reversal potential such as −81 mV | [research_model.py](../mn013/data/neuron-model/research_model.py) |
+| Kv7 | Optional KCNQ2 splicing sources and gate settings, including a slow component | [kcnq2_kv7.py](../mn013/data/neuron-model/kcnq2_kv7.py) |
+| STMN2 delivery | The cell body pool feeds four transit stages in series, with loss, before the axonal pool. Delivery can be reduced separately from production | [research_links.py](../mn013/data/neuron-model/research_links.py) |
+| Nuclear pore proteins | Calpain activity above its reference speeds the loss of NUP153, NUP62 and NUP88. Their mean changes pore support | [research_links.py](../mn013/data/neuron-model/research_links.py) |
+| UNC13A | Nuclear TDP-43 sets the productive share of RNA. Lower terminal protein makes part of the primed vesicle pool unavailable. No vesicles are created | [unc13a.py](../mn013/data/neuron-model/unc13a.py) |
+| GCN2 | Responds to the accessible fraction of uncharged tRNA, stalled ribosomes and energy. The accessible fraction of 4% is assumed | [mn013_response.py](../mn013/data/neuron-model/mn013_response.py) |
+
+Several of these are active together in the extended profile, so a difference from REST-FIX-005 cannot be assigned to one of them. Rates and fractions are scenario inputs or values transferred from other systems. [Sensor assumptions](../parameters/mn013.json) · [Release record](RELEASE_0.12.0.md) · [Checks](VALIDATION.md)

@@ -1,10 +1,27 @@
-# Validation of release 0.10.0
+# Validation
 
-[Home](../README.md) · [Release notes](RELEASE_0.10.0.md) · [Running guide](RUNNING.md)
+[Home](../README.md) · [Running guide](RUNNING.md) · [Release 0.12.0](RELEASE_0.12.0.md) · [Release 0.10.0](RELEASE_0.10.0.md)
+
+These records concern **numerical reproducibility**. Neither model is calibrated to human motor neurons.
+
+## MN01.3 in release 0.12.0
+
+| Check | How | Result |
+| --- | --- | --- |
+| Short run from fresh inputs | `run_mn013.py run`, 10 ms, native chloride, no current. macOS arm64, Python 3.12, `requirements-lock.txt`, 25 December 2026 | 4,727 core states. Maximum scaled difference from `results/mn013/start.json` 6.2 × 10⁻¹¹, limit 3 × 10⁻⁵. Native audit passed. Not bitwise identical |
+| 72 h rest, ten profiles | Archived decisions of the research build | Passed. [Record](../results/mn013/checks.json) |
+| 40 stimulus checks | Archived decisions of the research build | Passed |
+| 28-day recovery, 30 branches | Archived decisions of the research build | Full criteria passed at day 28. Direct return failed at day 7 for −5% and at day 3 for +5% in all ten profiles |
+
+The last three rows were not rerun from this package. It omits the prepared checkpoints and long trajectories they need. The short run does not test them, the −81 mV chloride background or the 20 pA current against a reference. The 20 additional molecular columns are reported without a reference comparison.
+
+The [GitHub workflow](../.github/workflows/verify.yml) repeats the short run on Linux, Windows and macOS. For 0.12.0 as released it covered only the package check and the REST-FIX-005 one-hour pulse.
+
+## REST-FIX-005 in release 0.10.0
 
 Checks of the 0.10.1 fix are listed in [RELEASE_0.10.1.md](RELEASE_0.10.1.md#checks).
 
-This record lists what was actually run for 0.10.0. It concerns **numerical reproducibility** of the REST-FIX-005 engine under the new interface, not biological validation or human calibration.
+This section and those below list what was actually run for 0.10.0. It concerns **numerical reproducibility** of the REST-FIX-005 engine under the new interface, not biological validation or human calibration.
 
 ## Environment
 

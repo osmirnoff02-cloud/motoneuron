@@ -43,3 +43,27 @@ jobs:
         run: python -I -B -X utf8 run_rest.py smoke --smoke-seconds 3600 --output outputs/pulse-smoke
       - name: Compare with the release reference
         run: python -I -B -X utf8 tests/check_smoke.py outputs/pulse-smoke
+
+  mn013:
+    name: MN01.3 short run (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-lock.txt
+      - name: Read the archived decisions
+        run: python -I -B -X utf8 run_mn013.py report
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements-lock.txt
+      - name: Fresh 10 ms start against the saved reference
+        run: python -I -B -X utf8 run_mn013.py run --output outputs/mn013

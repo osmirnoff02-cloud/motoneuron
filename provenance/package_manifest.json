@@ -30,8 +30,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 1306,
-      "sha256": "a9ebe33aec05fa60dcb2e4513a51daa559c3a048cad02af9cdc78937705a4a8f"
+      "bytes": 2114,
+      "sha256": "a625b5ff929fbb05acb5fbacb4dae643527fb83bb6399a149a0256937cb9a630"
     },
     {
       "path": ".gitignore",
@@ -45,8 +45,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 13924,
-      "sha256": "177dc728f7f3b864ab2be6418ab9d6012915f65fdb78a132231886fa287056c5"
+      "bytes": 14187,
+      "sha256": "3de7ff933fc8207069091398e9e8cbb5738ba3388a424d9960318441e693d8bb"
     },
     {
       "path": "CITATION.cff",
@@ -95,13 +95,13 @@
     },
     {
       "path": "docs/MODEL.md",
-      "bytes": 8210,
-      "sha256": "99a83610087f25b75dfcdc0375188650804c7d49128a9297cd351254113d0d3f"
+      "bytes": 10226,
+      "sha256": "fb1a12a22e52ed0e978111e68dd7732515c04bc879a1e8df34ec51d2919f9f0b"
     },
     {
       "path": "docs/README.md",
-      "bytes": 1029,
-      "sha256": "0c64e0e5364a9dbd2ea66322e8990cb612e64554c60f01c4dbea685680eaed3c"
+      "bytes": 1204,
+      "sha256": "3d2ecd73a7ad47c2ac12e5c6c23f759e6f3275a493a0342056c3beb6838009d2"
     },
     {
       "path": "docs/RELEASE_0.10.0.md",
@@ -140,13 +140,13 @@
     },
     {
       "path": "docs/SCOPE.md",
-      "bytes": 2409,
-      "sha256": "0db3eaecde0544105d4a9f753a531fa25c56bfde44fb848d53fae7cc061d6daa"
+      "bytes": 2595,
+      "sha256": "ce4a4d538cf7f3963af60e6342d8377ad64a5edbbd96ac11557a96c555edcb2c"
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 5294,
-      "sha256": "2464876d0e219e25152139f1deb995a7e6296e8ee4919f62dc5d699e3f4d1cd8"
+      "bytes": 6766,
+      "sha256": "5e9c3b8ee2edde763e4f808217c973fd83ace0e4bc8ec15fbf0499d699afa534"
     },
     {
       "path": "engine/data/2026-10-14-healthy-ipsc-electrical/targets-frozen.json",
@@ -4210,8 +4210,8 @@
     },
     {
       "path": "tests/README.md",
-      "bytes": 1925,
-      "sha256": "ccd7c6b0889191a56a9bb27a9ccf4e9e9f68b5c1ded1b6d0d8b4131c2fb9b5ab"
+      "bytes": 2074,
+      "sha256": "5d90ff247ce3a57697133271dc5dc51949f925fc829944299e22833c8de9567b"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
