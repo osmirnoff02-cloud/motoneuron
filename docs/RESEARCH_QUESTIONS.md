@@ -34,6 +34,8 @@ We will compare three conditions — normal TDP-43, reduced TDP-43, and reduced 
 
 We will compare immediate correction of UNC13A splicing with correction after 72 hours, alongside an untreated deficit and an unaffected control. We will track UNC13A protein in the cell body and axon terminal, then compare release on the first pulse with total release over five identical pulses delivered directly to the terminal. A separate test will start the impulse in the cell body.
 
+**First simulation.** [UNC13A splice correction after a deficit](../experiments/unc13a-splice-correction/README.md) ran this comparison in MN01.3. Release returned above 90% of control between two and three days after correction. In this model release follows terminal protein by construction, so the result does not yet answer the question for human neurons.
+
 **Where could recovery stall?** If protein returns to the cell body alone, we would check delivery to the terminal. If the first response recovers while total release stays low, we would examine vesicle recycling and energy supply. If direct stimulation works but stimulation from the cell body fails, we would check whether the impulse reaches the terminal. Muscle force requires a separate measurement.
 
 ### 3. Can a brief calcium load leave a lasting nuclear transport defect?

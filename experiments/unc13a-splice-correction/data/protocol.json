@@ -1,0 +1,62 @@
+{
+  "study": "UNC13A splice correction after a documented deficit",
+  "status": "single computational series; no human calibration",
+  "model": "MN01.3",
+  "model_build": "ea53ba1298ac6a4504dc46ca788176cecf85919a6b5e3fbd5a41b617a91380bb",
+  "model_release": "0.12.0",
+  "model_profile": "extended",
+  "protocol_revision": "2026-12-12.1",
+  "completed": "2026-12-26",
+  "source_report": {
+    "sha256": "bcd8bc844f74ed30cc88c0df51e5ffdd4c2c8c868aa41330f519e36264d23e3f",
+    "bytes": 1250923,
+    "distributed": false
+  },
+  "start": "one shared resting state per delivery time; every arm of a series starts from it",
+  "kv7_g_nS": 2,
+  "arms": {
+    "control": {"TARDBP_transcription": 1.0, "UNC13A_correction": 0.0},
+    "KD": {"TARDBP_transcription": 0.1, "UNC13A_correction": 0.0},
+    "corrected": {"TARDBP_transcription": 0.1, "UNC13A_correction": 1.0, "correction_from_h": 0},
+    "delayed": {"TARDBP_transcription": 0.1, "UNC13A_correction": 1.0, "correction_from_h": 72}
+  },
+  "visits_h": [0, 6, 12, 24, 48, 72, 78, 84, 96, 120, 144, 168, 240],
+  "delivery_tau_h": [2, 4, 8],
+  "primary_delivery_tau_h": 4,
+  "terminal_train": {
+    "pulse_times_s": [0.1, 0.2, 0.3, 0.4, 0.5],
+    "block_s": 0.6,
+    "origin": "action potentials imposed at the terminal",
+    "output_step_s": 0.0005,
+    "max_step_s": 0.0025
+  },
+  "somatic_test": {
+    "current_pA": 101.977,
+    "block_s": 0.5,
+    "origin": "current injected at the cell body; release follows propagated spikes",
+    "output_step_s": 0.0005,
+    "max_step_s": 0.0025
+  },
+  "follow_blocks": {"output_step_s": 300.0, "max_step_s": 300.0},
+  "solver": {"method": "BDF", "rtol": 1e-08, "atol": 1e-10, "refined_rtol": 1e-09, "refined_atol": 1e-11},
+  "unc13a_branch": {
+    "scheme": "UNC13A_relative_v1",
+    "code": "mn013/data/neuron-model/unc13a.py",
+    "productive_rna_half_life_h": 6.0,
+    "cryptic_rna_half_life_h": 1.0,
+    "body_protein_half_life_h": 24.0,
+    "terminal_delivery_tau_h": "2, 4 or 8",
+    "pool_rule": "unavailable share of the primed pool = 1 - terminal protein, bounded to [0, 1]",
+    "parameter_status": "scenario inputs; not fitted to any measurement",
+    "human_calibrated": false
+  },
+  "recovery_rule": {
+    "deficit_at_intervention": "value at 72 h at or below 0.9 of control",
+    "band": "above 0.9 and at most 1.1 of control",
+    "confirmation": "two successive visits inside the band; the first is reported",
+    "resolution": "limited by the visit schedule"
+  },
+  "fit": "fixed scenario inputs; no tuning to outcomes",
+  "saved_blocks": {"resting_starts": 3, "long_intervals": 129, "stimulus_blocks": 291, "refined_repeats": 3, "total": 426},
+  "model_hours": 2664
+}

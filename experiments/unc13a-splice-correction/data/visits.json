@@ -1,0 +1,5273 @@
+{
+ "source": {
+  "report_sha256": "bcd8bc844f74ed30cc88c0df51e5ffdd4c2c8c868aa41330f519e36264d23e3f",
+  "report_bytes": 1250923,
+  "release_unit": "expected vesicles, ACh quantal equivalents",
+  "state_nodes": 132
+ },
+ "arms": [
+  "control",
+  "KD",
+  "corrected",
+  "delayed"
+ ],
+ "visits_h": [
+  0,
+  6,
+  12,
+  24,
+  48,
+  72,
+  78,
+  84,
+  96,
+  120,
+  144,
+  168,
+  240
+ ],
+ "pulse_times_s": [
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5
+ ],
+ "series": [
+  {
+   "delivery_tau_h": 2,
+   "rows": [
+    {
+     "hours": 0,
+     "arm": "control",
+     "node": "f022b3e27c49c9353ad76179f0608e3dabe31e90cfaec30b4abcb846fa96b2f4",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008471317448,
+      15.96861413798677,
+      11.162050940884628,
+      7.775520955800001
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656292656545,
+       14.985529175080517,
+       10.804891502680805
+      ],
+      "baseline_mV": -69.99978736653392
+     }
+    },
+    {
+     "hours": 0,
+     "arm": "KD",
+     "node": "f022b3e27c49c9353ad76179f0608e3dabe31e90cfaec30b4abcb846fa96b2f4",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472610066,
+      15.96861413810948,
+      11.162050926699873,
+      7.775520966201564
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629264896,
+       14.985529175046706,
+       10.804891502691374
+      ],
+      "baseline_mV": -69.99978736821811
+     }
+    },
+    {
+     "hours": 0,
+     "arm": "corrected",
+     "node": "f022b3e27c49c9353ad76179f0608e3dabe31e90cfaec30b4abcb846fa96b2f4",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472610066,
+      15.96861413810948,
+      11.162050926699873,
+      7.775520966201564
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629264896,
+       14.985529175046706,
+       10.804891502691374
+      ],
+      "baseline_mV": -69.99978736821811
+     }
+    },
+    {
+     "hours": 0,
+     "arm": "delayed",
+     "node": "f022b3e27c49c9353ad76179f0608e3dabe31e90cfaec30b4abcb846fa96b2f4",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472610066,
+      15.96861413810948,
+      11.162050926699873,
+      7.775520966201564
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629264896,
+       14.985529175046706,
+       10.804891502691374
+      ],
+      "baseline_mV": -69.99978736821811
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "control",
+     "node": "b66ba330241fb7ca6e8e83db7acb053a9ce54767c3a338731b3bc94850ef7f33",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472236826,
+      15.968614122163682,
+      11.162050943072131,
+      7.77552095712373
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629266844,
+       14.985529175087107,
+       10.804891502678494
+      ],
+      "baseline_mV": -69.99978736652615
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "KD",
+     "node": "2a5f4408acb461ad5eac9ac2dd0f4193621da66fa9041e95ee19fa10a4dde65e",
+     "productive_RNA": 0.995445777149527,
+     "cryptic_RNA": 0.0024812498353872048,
+     "body_protein": 0.9998103996589373,
+     "terminal_protein": 0.999926412257361,
+     "competent_quanta": 99.99265731237047,
+     "blocked_quanta": 0.00734268762953416,
+     "pulses": [
+      24.9981642878757,
+      22.278454101163113,
+      15.967455805598936,
+      11.161255137092828,
+      7.77498280320593
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.998164321275095,
+       20.712123182998724,
+       14.984433009547832,
+       10.80412205139562
+      ],
+      "baseline_mV": -70.000054981901
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "corrected",
+     "node": "f6a2076ef6fa0017095e2dfc5e3cd9d754df0885c1b381371380a59c300f54cc",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084704348646,
+      15.968614112328027,
+      11.162050936003538,
+      7.775520951804153
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713637562169644,
+       14.985516296358993,
+       10.804886689982506
+      ],
+      "baseline_mV": -70.00005498190099
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "delayed",
+     "node": "2a5f4408acb461ad5eac9ac2dd0f4193621da66fa9041e95ee19fa10a4dde65e",
+     "productive_RNA": 0.995445777149527,
+     "cryptic_RNA": 0.0024812498353872048,
+     "body_protein": 0.9998103996589373,
+     "terminal_protein": 0.999926412257361,
+     "competent_quanta": 99.99265731237047,
+     "blocked_quanta": 0.00734268762953416,
+     "pulses": [
+      24.9981642878757,
+      22.278454101163113,
+      15.967455805598936,
+      11.161255137092828,
+      7.77498280320593
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.998164321275095,
+       20.712123182998724,
+       14.984433009547832,
+       10.80412205139562
+      ],
+      "baseline_mV": -70.000054981901
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "control",
+     "node": "8076167e2c7a0738877f0b15264b83ba8739cd50526e043f429104b0770dd84e",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084696497514,
+      15.968614142839014,
+      11.162050951077138,
+      7.775520965130239
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656292683584,
+       14.985529175075222,
+       10.804891502674709
+      ],
+      "baseline_mV": -69.9997873693559
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "KD",
+     "node": "617bb80a68825cb57b0a56a0de7a074117df1c0565e1a7661c717a2412c9c73b",
+     "productive_RNA": 0.9720359781925952,
+     "cryptic_RNA": 0.01037858695334377,
+     "body_protein": 0.9974660281458072,
+     "terminal_protein": 0.9984784629601245,
+     "competent_quanta": 99.84798682393169,
+     "blocked_quanta": 0.15201317606830747,
+     "pulses": [
+      24.961996354662013,
+      22.24632757575205,
+      15.944634570967798,
+      11.145575917105052,
+      7.764379595883055
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.961996646427604,
+       20.682358416384478,
+       14.963139310611405,
+       10.789075379203657
+      ],
+      "baseline_mV": -69.99979934186852
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "corrected",
+     "node": "bfc4b21c5fe75d0599ccc3d26302dcb29f5989b3e43ba1587107432da3907516",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084707687802,
+      15.968614113886552,
+      11.162050936639465,
+      7.775520951330826
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71370981447814,
+       14.985566016382695,
+       10.8049054708733
+      ],
+      "baseline_mV": -69.99980121926151
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "delayed",
+     "node": "617bb80a68825cb57b0a56a0de7a074117df1c0565e1a7661c717a2412c9c73b",
+     "productive_RNA": 0.9720359781925952,
+     "cryptic_RNA": 0.01037858695334377,
+     "body_protein": 0.9974660281458072,
+     "terminal_protein": 0.9984784629601245,
+     "competent_quanta": 99.84798682393169,
+     "blocked_quanta": 0.15201317606830747,
+     "pulses": [
+      24.961996354662013,
+      22.24632757575205,
+      15.944634570967798,
+      11.145575917105052,
+      7.764379595883055
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.961996646427604,
+       20.682358416384478,
+       14.963139310611405,
+       10.789075379203657
+      ],
+      "baseline_mV": -69.99979934186852
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "control",
+     "node": "1335689cb94bb77606b8bd9986669ebec760e332a4f94e40891859213052bdaf",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084730438254,
+      15.968614134986513,
+      11.16205093707601,
+      7.775520960038082
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656296772957,
+       14.985528944006044,
+       10.804891458809365
+      ],
+      "baseline_mV": -69.99979052451978
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "KD",
+     "node": "3da292fa9fc57347c9ebd01c8df5c467da6e3371d81fef43e49e30179ca13f53",
+     "productive_RNA": 0.8835675239271092,
+     "cryptic_RNA": 0.029378841971265574,
+     "body_protein": 0.9771544588006695,
+     "terminal_protein": 0.9818854486293936,
+     "competent_quanta": 98.18920181468648,
+     "blocked_quanta": 1.8107981853135273,
+     "pulses": [
+      24.54729881129061,
+      21.877948402127547,
+      15.682913573501528,
+      10.965705759970946,
+      7.642674031345864
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.547300175322036,
+       20.342648665404525,
+       14.72000785560125,
+       10.616837353917779
+      ],
+      "baseline_mV": -69.99260516501654
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "corrected",
+     "node": "352a91582fa96348dfbed42bffa275d221ee5d21f1633d953fea9e9dec56d360",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084865954436,
+      15.968614202982112,
+      11.162050962335028,
+      7.77552094208437
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71617931824518,
+       14.987255086088277,
+       10.805534214597694
+      ],
+      "baseline_mV": -69.99260516500378
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "delayed",
+     "node": "3da292fa9fc57347c9ebd01c8df5c467da6e3371d81fef43e49e30179ca13f53",
+     "productive_RNA": 0.8835675239271092,
+     "cryptic_RNA": 0.029378841971265574,
+     "body_protein": 0.9771544588006695,
+     "terminal_protein": 0.9818854486293936,
+     "competent_quanta": 98.18920181468648,
+     "blocked_quanta": 1.8107981853135273,
+     "pulses": [
+      24.54729881129061,
+      21.877948402127547,
+      15.682913573501528,
+      10.965705759970946,
+      7.642674031345864
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.547300175322036,
+       20.342648665404525,
+       14.72000785560125,
+       10.616837353917779
+      ],
+      "baseline_mV": -69.99260516501654
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "control",
+     "node": "733f0f6038fecea010453fee8d5fbeaac9894e838f3a0aad7d2680c2e8369263",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084725038858,
+      15.968614137891485,
+      11.162050938069433,
+      7.775520952779051
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656296830482,
+       14.9855289439609,
+       10.804891458727765
+      ],
+      "baseline_mV": -69.99979051018917
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "KD",
+     "node": "95ae268adf6e98ba322171f0b6c90870bd1b46b6a350a2660e5346275856fb95",
+     "productive_RNA": 0.6921617940588003,
+     "cryptic_RNA": 0.059724527555406984,
+     "body_protein": 0.8751923677063849,
+     "terminal_protein": 0.8855464243376074,
+     "competent_quanta": 88.55608045507937,
+     "blocked_quanta": 11.443919544920638,
+     "pulses": [
+      22.13901651871601,
+      19.737852916805927,
+      14.160906534520796,
+      9.917622073231186,
+      6.931054097782932
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       22.139019505400633,
+       18.368761593014153,
+       13.305429316309047,
+       9.612226151123982
+      ],
+      "baseline_mV": -69.92967360356997
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "corrected",
+     "node": "2d3fb117f714b5a7db21adff5785867ff37af018292adec1e73a257541d1ca8a",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280085924035355,
+      15.968614802341442,
+      11.162051136452298,
+      7.775520883212154
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.732253642399233,
+       14.998258050590826,
+       10.809630132045015
+      ],
+      "baseline_mV": -69.92967400454728
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "delayed",
+     "node": "95ae268adf6e98ba322171f0b6c90870bd1b46b6a350a2660e5346275856fb95",
+     "productive_RNA": 0.6921617940588003,
+     "cryptic_RNA": 0.059724527555406984,
+     "body_protein": 0.8751923677063849,
+     "terminal_protein": 0.8855464243376074,
+     "competent_quanta": 88.55608045507937,
+     "blocked_quanta": 11.443919544920638,
+     "pulses": [
+      22.13901651871601,
+      19.737852916805927,
+      14.160906534520796,
+      9.917622073231186,
+      6.931054097782932
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       22.139019505400633,
+       18.368761593014153,
+       13.305429316309047,
+       9.612226151123982
+      ],
+      "baseline_mV": -69.92967360356997
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "control",
+     "node": "16969fca6beeb4b939ad4b45f6c3b2346521a66f4a5750b6eaaa776a1fb38d7d",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472176041,
+      15.968614138606238,
+      11.162050919879682,
+      7.77552095812722
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629726272,
+       14.985528944038098,
+       10.80489145842459
+      ],
+      "baseline_mV": -69.99979052769176
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "KD",
+     "node": "c82943a150570ba37f69b6fc0d5638692ad0ab36f264f3058edb02f488beed5d",
+     "productive_RNA": 0.5609473600577357,
+     "cryptic_RNA": 0.07840708652844613,
+     "body_protein": 0.7445087135623796,
+     "terminal_protein": 0.7552214035711576,
+     "competent_quanta": 75.52362825189873,
+     "blocked_quanta": 24.47637174810128,
+     "pulses": [
+      18.880903343237993,
+      16.840383093491432,
+      12.096071852597433,
+      8.490111360340915,
+      5.955153114300477
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.880906434761915,
+       15.690370177036165,
+       11.38112708931717,
+       8.240048460285044
+      ],
+      "baseline_mV": -69.86072393126541
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "corrected",
+     "node": "0dd31f099582183aec0eaa0ef9ef1760fa7619b4a7e371f51ba08de8948cb641",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008736165175,
+      15.968615617304337,
+      11.162051377166355,
+      7.775520808673477
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.753556481291362,
+       15.012895667843164,
+       10.815103248856948
+      ],
+      "baseline_mV": -69.86072338276757
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "delayed",
+     "node": "c82943a150570ba37f69b6fc0d5638692ad0ab36f264f3058edb02f488beed5d",
+     "productive_RNA": 0.5609473600577357,
+     "cryptic_RNA": 0.07840708652844613,
+     "body_protein": 0.7445087135623796,
+     "terminal_protein": 0.7552214035711576,
+     "competent_quanta": 75.52362825189873,
+     "blocked_quanta": 24.47637174810128,
+     "pulses": [
+      18.880903343237993,
+      16.840383093491436,
+      12.096071852597433,
+      8.490111360340915,
+      5.9551531143004794
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.880906434761915,
+       15.690370177036172,
+       11.381127089317005,
+       8.240048460285035
+      ],
+      "baseline_mV": -69.86072393126486
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "control",
+     "node": "bcdb7e89b26009a2de09fd32890fa7728f249b346b98b420f6134b842ebe76ea",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008470873838,
+      15.968614112911313,
+      11.162050947330911,
+      7.775520963213605
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.7136562974024,
+       14.985528943921588,
+       10.804891458767466
+      ],
+      "baseline_mV": -69.99979053340795
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "KD",
+     "node": "e873ea73c88f5a8e8b3b32cc22dacd56a9675edc2c5b05b337b614b29def9001",
+     "productive_RNA": 0.5372647212419963,
+     "cryptic_RNA": 0.08170535549775867,
+     "body_protein": 0.7133232764850561,
+     "terminal_protein": 0.7236428473521646,
+     "competent_quanta": 72.36571803788596,
+     "blocked_quanta": 27.634281962114038,
+     "pulses": [
+      18.091425926215184,
+      16.1379159136467,
+      11.594744386575908,
+      8.142549585742504,
+      5.716399037004286
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.091428904597155,
+       15.040017021343017,
+       10.913044927753779,
+       7.905311778477143
+      ],
+      "baseline_mV": -69.79924454867587
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "corrected",
+     "node": "6b129b0df4f80589a350d6457c680c291c1cd2cfa4d8aca9fdd5b8ba7eaedd0f",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008771151586,
+      15.968615815589205,
+      11.162051436370396,
+      7.775520790856534
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.758650429898537,
+       15.016406336843648,
+       10.81642039195264
+      ],
+      "baseline_mV": -69.79924503741904
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "delayed",
+     "node": "9d3ef5b2eeb935c9f7bb08a1cbd4993d4ac2134a75cb14583da77873413a8cc5",
+     "productive_RNA": 0.7804736819803525,
+     "cryptic_RNA": 0.0012251096607441493,
+     "body_protein": 0.7352678021497454,
+     "terminal_protein": 0.7361106640343635,
+     "competent_quanta": 73.61118413405946,
+     "blocked_quanta": 26.38881586594054,
+     "pulses": [
+      18.40279573919672,
+      16.41498984361308,
+      11.792519266262781,
+      8.279710938162316,
+      5.810675777610736
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.402795983831073,
+       15.298051462250326,
+       11.098748352104433,
+       8.037798808848024
+      ],
+      "baseline_mV": -69.79924463877624
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "control",
+     "node": "4ae414c580b05c7bb7ba9753b91095fe3ee6bae8a36fb2aa450d71f42bf996ec",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008471551258,
+      15.968614141152482,
+      11.162050929597617,
+      7.775520957291592
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656297570278,
+       14.985528944005132,
+       10.804891458745438
+      ],
+      "baseline_mV": -69.9997905314314
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "KD",
+     "node": "307b425523c01e6e43524407266017c9afb715544d5aa8f3ac2ee50088e214f2",
+     "productive_RNA": 0.5165641828213756,
+     "cryptic_RNA": 0.08457566555269251,
+     "body_protein": 0.6835801788877699,
+     "terminal_protein": 0.6934051879806812,
+     "competent_quanta": 69.34188341695766,
+     "blocked_quanta": 30.658116583042343,
+     "pulses": [
+      17.33546744269263,
+      15.465135370920633,
+      11.114338010334649,
+      7.809137035316323,
+      5.486946193378154
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       17.33547027861266,
+       14.416793950923063,
+       10.464184745855823,
+       7.583971988896315
+      ],
+      "baseline_mV": -69.79020952281951
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "corrected",
+     "node": "0fdf8a5b33ebe30f1fd8661f011b72a749fced495e3b3c03578cb70fc7da676b",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280088047411333,
+      15.968616006037847,
+      11.162051493374696,
+      7.775520773957652
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.763511215392448,
+       15.019758816457562,
+       10.817679533637389
+      ],
+      "baseline_mV": -69.7902100188007
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "delayed",
+     "node": "e2303f2e5e56d9bd17f6335d3a51e375371c480e5c63032be384fe1c745463da",
+     "productive_RNA": 0.8902368449296486,
+     "cryptic_RNA": 1.9142214345766783e-05,
+     "body_protein": 0.7524423977193355,
+     "terminal_protein": 0.7459955961893234,
+     "competent_quanta": 74.5986645217335,
+     "blocked_quanta": 25.4013354782665,
+     "pulses": [
+      18.649668368180073,
+      16.634654509863356,
+      11.949284102758758,
+      8.388388875917766,
+      5.8853252427696505
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.649666508005513,
+       15.506230557010468,
+       11.248401723284324,
+       8.143636072262185
+      ],
+      "baseline_mV": -69.7902087381408
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "control",
+     "node": "ad72502740225ad607d79c53586e483dd4a983860a339bca4022b8e31490e379",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472340565,
+      15.968614119422364,
+      11.16205094404233,
+      7.775520970348719
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629784763,
+       14.985528944088442,
+       10.80489145428204
+      ],
+      "baseline_mV": -69.99979061137866
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "KD",
+     "node": "5a058c66b4dbb4d4e7a9d7bb87309cb4e93c0b354704f77f2f0f47256f9d9d5b",
+     "productive_RNA": 0.4827957213729126,
+     "cryptic_RNA": 0.08923721970647894,
+     "body_protein": 0.6292046337615703,
+     "terminal_protein": 0.6378661170893567,
+     "competent_quanta": 63.78781473219304,
+     "blocked_quanta": 36.212185267806966,
+     "pulses": [
+      15.946950675490609,
+      14.229044768269935,
+      10.231017811712324,
+      7.195188897773456,
+      5.063365632035196
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       15.946953176008256,
+       13.270862125189344,
+       9.63808463452183,
+       6.991677582633078
+      ],
+      "baseline_mV": -69.76046860123658
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "corrected",
+     "node": "46774e3f1a7cb2934173ee0e33c73321016c587fe18f53acf7c3c1ba407475c8",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008866694609,
+      15.96861635762343,
+      11.16205159906046,
+      7.775520743348035
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.772402076496864,
+       15.025900162432603,
+       10.819990590756055
+      ],
+      "baseline_mV": -69.76046896298286
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "delayed",
+     "node": "e8d1843c59a7772f0d470edca13f9032cdb74379a166f8be50141512bb4bf04e",
+     "productive_RNA": 0.9725592121075904,
+     "cryptic_RNA": 4.673342091723546e-09,
+     "body_protein": 0.8082258463408927,
+     "terminal_protein": 0.79865707768987,
+     "competent_quanta": 79.86437875861215,
+     "blocked_quanta": 20.13562124138786,
+     "pulses": [
+      19.966098012178783,
+      17.805743562802952,
+      12.784560882701268,
+      8.966815161560879,
+      6.281895755834648
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       19.96609524979305,
+       16.6040989877589,
+       12.037514061859286,
+       8.703840313100502
+      ],
+      "baseline_mV": -69.76046840832659
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "control",
+     "node": "2639df9137314aa9714aba7557ce28040f6c6f1abbde998676ca9a0c322ea50b",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.2800847251235,
+      15.968614137597976,
+      11.162050926624534,
+      7.775520967623322
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365631518735,
+       14.985528944448852,
+       10.80489144935846
+      ],
+      "baseline_mV": -69.999790453124
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "KD",
+     "node": "be7f823cfab1589a3c22c7af327f6e2d2e48c12256410e0dde1ef9749215380e",
+     "productive_RNA": 0.43799439718529926,
+     "cryptic_RNA": 0.09539632765142217,
+     "body_protein": 0.5424838694813385,
+     "terminal_protein": 0.548710690836159,
+     "competent_quanta": 54.871933956812754,
+     "blocked_quanta": 45.128066043187246,
+     "pulses": [
+      13.717981327020661,
+      12.243810060713137,
+      8.810522400263585,
+      6.205430269770798,
+      4.377621674886422
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       13.717983125167727,
+       11.428049615681788,
+       8.307517512635366,
+       6.035294464395936
+      ],
+      "baseline_mV": -69.69637161958886
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "corrected",
+     "node": "ca249152d2e02429f6c310720f22050282016b9c4193a55738a58e7ec073af4d",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.2800896705535,
+      15.96861692787703,
+      11.162051771553797,
+      7.775520695192695
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.786602188992457,
+       15.035732580946712,
+       10.823702171411158
+      ],
+      "baseline_mV": -69.69637154374355
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "delayed",
+     "node": "30fdc6a9763bcf64538083226294f7fd543da590d4c8d7b282cbc6e0d5bf3d86",
+     "productive_RNA": 0.9982849507499572,
+     "cryptic_RNA": 2.785502094143137e-16,
+     "body_protein": 0.9001111416057749,
+     "terminal_protein": 0.894124356136926,
+     "competent_quanta": 89.41160405474253,
+     "blocked_quanta": 10.588395945257478,
+     "pulses": [
+      22.352903092582245,
+      19.92798505150006,
+      14.296235949927725,
+      10.010957708697827,
+      6.994597356484467
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       22.352901363698717,
+       18.59406413516784,
+       13.465522761200653,
+       9.714354484665103
+      ],
+      "baseline_mV": -69.6963715476252
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "control",
+     "node": "126d4a446ec1e3e5f66db5899ebafcabbb150aefabf87425b175d2fe17e9a431",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472803465,
+      15.968614115740378,
+      11.162050942758567,
+      7.775520957937378
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315174706,
+       14.98552894447528,
+       10.804891455041624
+      ],
+      "baseline_mV": -69.99979039238829
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "KD",
+     "node": "e6f725db0efa4f0b4250bdaeb2773292bf6e868a1892fba8d1ba7288dce1944c",
+     "productive_RNA": 0.4125095588063889,
+     "cryptic_RNA": 0.0988998821221469,
+     "body_protein": 0.482552068561405,
+     "terminal_protein": 0.4867441034853152,
+     "competent_quanta": 48.67499260381155,
+     "blocked_quanta": 51.32500739618845,
+     "pulses": [
+      12.168746695315042,
+      10.863290078805557,
+      7.821389818774716,
+      5.514455956537566,
+      3.896801936519473
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       12.16874790610014,
+       10.144871727539943,
+       7.379514029972421,
+       5.366534385975835
+      ],
+      "baseline_mV": -69.62287578628626
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "corrected",
+     "node": "e4d33de9c153c1a47029517b48e74ea3e7c6a3a2475ab9db2d00d2e917fab24b",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28009037967784,
+      15.968617322413834,
+      11.162051895940094,
+      7.7755206624410285
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.796446334790637,
+       15.042565420167074,
+       10.826288990473568
+      ],
+      "baseline_mV": -69.62287587388231
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "delayed",
+     "node": "f4b7982e084f6cb2399971a8f7870d21e2bd6883ff48353f53b5ab9b004f2a55",
+     "productive_RNA": 0.9998928094217685,
+     "cryptic_RNA": 1.6602734646061072e-23,
+     "body_protein": 0.9498054594572587,
+     "terminal_protein": 0.9467369149948899,
+     "competent_quanta": 94.6732652789234,
+     "blocked_quanta": 5.326734721076602,
+     "pulses": [
+      23.66831738528184,
+      21.097017442908008,
+      15.127832970466928,
+      10.583876455664953,
+      7.38390726011721
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       23.668316498967133,
+       19.693158463597282,
+       14.252899294293481,
+       10.269119717932895
+      ],
+      "baseline_mV": -69.62287567828513
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "control",
+     "node": "5c57d71c7ddedd6b7b4808ae0020e002a00010834e11456c5155f0d7d0af7a37",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472887776,
+      15.968614131000898,
+      11.162050918016222,
+      7.775520958797364
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315136507,
+       14.985528944444766,
+       10.80489144996832
+      ],
+      "baseline_mV": -69.99979049973614
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "KD",
+     "node": "566d54b4936b86482d90dabc72ae381b82c7db8e83580254f818f1e2bb11ff61",
+     "productive_RNA": 0.3979236495771447,
+     "cryptic_RNA": 0.10091274689107861,
+     "body_protein": 0.4431373691690577,
+     "terminal_protein": 0.4458505574762236,
+     "competent_quanta": 44.58543259892005,
+     "blocked_quanta": 55.41456740107995,
+     "pulses": [
+      11.146357207602009,
+      9.951929953699908,
+      7.167810171244711,
+      5.057090597420498,
+      3.577606592107136
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       11.146357991350914,
+       9.297022729408678,
+       6.76566784897039,
+       4.9233961363716086
+      ],
+      "baseline_mV": -69.62229936645868
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "corrected",
+     "node": "04f16e3d7267331225554d3524844d3d6dd8d94c06e961da76f4718b019ba0ac",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.2800908486999,
+      15.96861758912744,
+      11.16205197693817,
+      7.775520640360498
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.802949856603867,
+       15.047086927225346,
+       10.82800426586043
+      ],
+      "baseline_mV": -69.62229937064559
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "delayed",
+     "node": "60677a528549e928fb5a9199792cc39b1dd7ae66ff2aa0a2b62037dbd0597b87",
+     "productive_RNA": 0.9999933005888985,
+     "cryptic_RNA": 9.895911752227488e-31,
+     "body_protein": 0.9748870977739604,
+     "terminal_protein": 0.9733481285600339,
+     "competent_quanta": 97.33459909315248,
+     "blocked_quanta": 2.665400906847528,
+     "pulses": [
+      24.33365030769503,
+      21.688155133681814,
+      15.548042381256058,
+      10.872973462959367,
+      7.579880132160038
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.333649863126066,
+       20.25077220170797,
+       14.651988992185714,
+       10.549424043423334
+      ],
+      "baseline_mV": -69.62229937062432
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "control",
+     "node": "4ad218ca2196ad0c95540b00269274343155dc865e471840eef6ec4410db9c90",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008471773569,
+      15.968614134179768,
+      11.16205094161652,
+      7.775520955451567
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365631491746,
+       14.985528944721837,
+       10.804891425473425
+      ],
+      "baseline_mV": -69.9997908693912
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "KD",
+     "node": "318e8cecf76fd19f936fc4a4f2027d2391d8bc67cb968da99771108b9a7bda75",
+     "productive_RNA": 0.3815349357503655,
+     "cryptic_RNA": 0.1031952105131957,
+     "body_protein": 0.3924818707577954,
+     "terminal_protein": 0.3931408042096711,
+     "competent_quanta": 39.314171944636215,
+     "blocked_quanta": 60.685828055363785,
+     "pulses": [
+      9.82854275734994,
+      8.776862803503148,
+      6.324413771074573,
+      4.465960114564855,
+      3.1639627298538167
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       9.828542947724877,
+       8.202996722717819,
+       5.972797064939881,
+       4.350109456910633
+      ],
+      "baseline_mV": -69.54588216743042
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "corrected",
+     "node": "714ad5e3fd2a7f4a616cca9a6683a7550f6f61e03cc4de175339fcd151c1ea04",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280091451899263,
+      15.968617930136622,
+      11.162052077438174,
+      7.77552060788359
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.811422338183206,
+       15.052985981775626,
+       10.830246259755253
+      ],
+      "baseline_mV": -69.54588209642203
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "delayed",
+     "node": "d6ccb7bea0d6b1d09b3028cc9769130bdd6415130cddec6042cf7ff41c659e4f",
+     "productive_RNA": 0.9999999983644013,
+     "cryptic_RNA": 2.095698985599028e-52,
+     "body_protein": 0.996860608627557,
+     "terminal_protein": 0.9966681537651056,
+     "competent_quanta": 99.66678864452399,
+     "blocked_quanta": 0.33321135547601016,
+     "pulses": [
+      24.916697227960938,
+      22.206097178812147,
+      15.9160554222969,
+      11.1259385182782,
+      7.751097459926552
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.91669717235674,
+       20.74237092197593,
+       15.003590568146084,
+       10.795440626351843
+      ],
+      "baseline_mV": -69.54588209648715
+     }
+    }
+   ],
+   "archived": {
+    "recovery": {
+     "body_protein": {
+      "status": "recovered",
+      "first_observed_h": 120,
+      "confirmed_h": 144,
+      "since_intervention_h": 48
+     },
+     "terminal_protein": {
+      "status": "recovered",
+      "first_observed_h": 144,
+      "confirmed_h": 168,
+      "since_intervention_h": 72
+     },
+     "first_quanta": {
+      "status": "recovered",
+      "first_observed_h": 144,
+      "confirmed_h": 168,
+      "since_intervention_h": 72
+     },
+     "train_quanta": {
+      "status": "recovered",
+      "first_observed_h": 144,
+      "confirmed_h": 168,
+      "since_intervention_h": 72
+     }
+    },
+    "lag_from_body_h": {
+     "body_protein": 0,
+     "terminal_protein": 24,
+     "first_quanta": 24,
+     "train_quanta": 24
+    },
+    "relative_to_control": {
+     "KD": {
+      "body_protein": [
+       1.0,
+       0.9998103996589373,
+       0.9974660281458072,
+       0.9771544588006695,
+       0.8751923677063849,
+       0.7445087135623796,
+       0.7133232764850561,
+       0.6835801788877699,
+       0.6292046337615703,
+       0.5424838694813385,
+       0.482552068561405,
+       0.4431373691690577,
+       0.3924818707577954
+      ],
+      "terminal_protein": [
+       1.0,
+       0.999926412257361,
+       0.9984784629601245,
+       0.9818854486293936,
+       0.8855464243376074,
+       0.7552214035711576,
+       0.7236428473521646,
+       0.6934051879806812,
+       0.6378661170893567,
+       0.548710690836159,
+       0.4867441034853152,
+       0.4458505574762236,
+       0.3931408042096711
+      ],
+      "first_quanta": [
+       1.0,
+       0.999926571515028,
+       0.9984798541864806,
+       0.9818919524516244,
+       0.8855606607486404,
+       0.7552361337295197,
+       0.7236570370486074,
+       0.6934186977077051,
+       0.6378780270196244,
+       0.5487192530808265,
+       0.48674986781260166,
+       0.44585428830408036,
+       0.3931417102939976
+      ],
+      "train_quanta": [
+       1.00000000011274,
+       0.9999274987204396,
+       0.9984990590272571,
+       0.9821170839038449,
+       0.8868446210367273,
+       0.7575793645896289,
+       0.7261922741775579,
+       0.6961141263016773,
+       0.6408073672165675,
+       0.5518606126657536,
+       0.48991983845016024,
+       0.44898976667644097,
+       0.396170088746228
+      ]
+     },
+     "corrected": {
+      "body_protein": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "terminal_protein": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "first_quanta": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "train_quanta": [
+       1.00000000011274,
+       0.9999999995103386,
+       0.9999999994403048,
+       1.0000000025651132,
+       1.000000024240818,
+       1.0000000538584162,
+       1.0000000611067732,
+       1.0000000678608143,
+       1.0000000804241256,
+       1.0000001010899704,
+       1.0000001157857843,
+       1.0000001255493607,
+       1.0000001377161174
+      ]
+     },
+     "delayed": {
+      "body_protein": [
+       1.0,
+       0.9998103996589373,
+       0.9974660281458072,
+       0.9771544588006695,
+       0.8751923677063849,
+       0.7445087135623796,
+       0.7352678021497454,
+       0.7524423977193355,
+       0.8082258463408927,
+       0.9001111416057749,
+       0.9498054594572587,
+       0.9748870977739604,
+       0.996860608627557
+      ],
+      "terminal_protein": [
+       1.0,
+       0.999926412257361,
+       0.9984784629601245,
+       0.9818854486293936,
+       0.8855464243376074,
+       0.7552214035711576,
+       0.7361106640343635,
+       0.7459955961893234,
+       0.79865707768987,
+       0.894124356136926,
+       0.9467369149948899,
+       0.9733481285600339,
+       0.9966681537651056
+      ],
+      "first_quanta": [
+       1.0,
+       0.999926571515028,
+       0.9984798541864806,
+       0.9818919524516244,
+       0.8855606607486404,
+       0.7552361337295197,
+       0.7361118295678688,
+       0.7459867347272029,
+       0.7986439204871513,
+       0.8941161237032899,
+       0.9467326954112736,
+       0.9733460123078013,
+       0.9966678891184375
+      ],
+      "train_quanta": [
+       1.00000000011274,
+       0.9999274987204396,
+       0.9984990590272571,
+       0.9821170839038449,
+       0.8868446210367273,
+       0.7575793645896289,
+       0.738574594321723,
+       0.7483892448583149,
+       0.8006825564511741,
+       0.8953159509668173,
+       0.9473717545418251,
+       0.9736748084619683,
+       0.9967100959899418
+      ]
+     }
+    }
+   },
+   "restart": {
+    "comparison": "passed",
+    "refined_minus_default_each_quanta": [
+     -3.552713678800501e-15,
+     1.7910704031010027e-08,
+     8.889589508953577e-09,
+     -1.4131773085068744e-08,
+     -3.133907622299148e-08
+    ]
+   }
+  },
+  {
+   "delivery_tau_h": 4,
+   "rows": [
+    {
+     "hours": 0,
+     "arm": "control",
+     "node": "393a51e3ffa2842a7c8c37fce6b29fc0ab42a355eec6aa4f2106374f120901a6",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": null,
+     "blocked_quanta": null,
+     "pulses": [
+      25.0,
+      22.28008472268388,
+      15.96861412496515,
+      11.162050941496886,
+      7.775520955892116
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629271152,
+       14.985529175088313,
+       10.804891502669335
+      ],
+      "baseline_mV": -69.9997873665048
+     }
+    },
+    {
+     "hours": 0,
+     "arm": "KD",
+     "node": "393a51e3ffa2842a7c8c37fce6b29fc0ab42a355eec6aa4f2106374f120901a6",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": null,
+     "blocked_quanta": null,
+     "pulses": [
+      25.0,
+      22.280084727279117,
+      15.968614134833398,
+      11.162050931425792,
+      7.7755209637159
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656292710844,
+       14.98552917508085,
+       10.804891502668342
+      ],
+      "baseline_mV": -69.99978736654523
+     }
+    },
+    {
+     "hours": 0,
+     "arm": "corrected",
+     "node": "393a51e3ffa2842a7c8c37fce6b29fc0ab42a355eec6aa4f2106374f120901a6",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": null,
+     "blocked_quanta": null,
+     "pulses": [
+      25.0,
+      22.280084727279117,
+      15.968614134833398,
+      11.162050931425792,
+      7.7755209637159
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656292710844,
+       14.98552917508085,
+       10.804891502668342
+      ],
+      "baseline_mV": -69.99978736654523
+     }
+    },
+    {
+     "hours": 0,
+     "arm": "delayed",
+     "node": "393a51e3ffa2842a7c8c37fce6b29fc0ab42a355eec6aa4f2106374f120901a6",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": null,
+     "blocked_quanta": null,
+     "pulses": [
+      25.0,
+      22.280084727279117,
+      15.968614134833398,
+      11.162050931425792,
+      7.7755209637159
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656292710844,
+       14.98552917508085,
+       10.804891502668342
+      ],
+      "baseline_mV": -69.99978736654523
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "control",
+     "node": "ae91a09a2b0fff2da78e94e9de966fa1a2e60e405a5fe5785915b81b2a036a96",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008471477024,
+      15.968614131238917,
+      11.16205094221693,
+      7.77552094685897
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656292784954,
+       14.985529175062826,
+       10.804891502657563
+      ],
+      "baseline_mV": -69.99978736650458
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "KD",
+     "node": "a873c109afaa5ffdf75614e363c5d1f2661f6eb793c33d9d7aff63e4788b45fa",
+     "productive_RNA": 0.9954457771157212,
+     "cryptic_RNA": 0.00248124985301702,
+     "body_protein": 0.9998103996568992,
+     "terminal_protein": 0.999955521926271,
+     "competent_quanta": 99.99556225326451,
+     "blocked_quanta": 0.004437746735499931,
+     "pulses": [
+      24.99889053816431,
+      22.279099204940636,
+      15.967914057776552,
+      11.16156997289037,
+      7.775195706807972
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.998890559052423,
+       20.712722306294726,
+       14.984861582301527,
+       10.80442455874475
+      ],
+      "baseline_mV": -70.00005498190217
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "corrected",
+     "node": "673d32d9379c422e6c7551a07e7e3bbc344c4418181a289a324ed32bd6f1ee52",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084704348653,
+      15.96861411232803,
+      11.162050936003538,
+      7.775520951804153
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713637562169286,
+       14.98551629635853,
+       10.804886689994909
+      ],
+      "baseline_mV": -70.00005498190217
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "delayed",
+     "node": "a873c109afaa5ffdf75614e363c5d1f2661f6eb793c33d9d7aff63e4788b45fa",
+     "productive_RNA": 0.9954457771157212,
+     "cryptic_RNA": 0.00248124985301702,
+     "body_protein": 0.9998103996568992,
+     "terminal_protein": 0.999955521926271,
+     "competent_quanta": 99.99556225326451,
+     "blocked_quanta": 0.004437746735499931,
+     "pulses": [
+      24.99889053816431,
+      22.279099204940636,
+      15.967914057776552,
+      11.16156997289037,
+      7.775195706807972
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.998890559052423,
+       20.712722306294726,
+       14.984861582301527,
+       10.80442455874475
+      ],
+      "baseline_mV": -70.00005498190217
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "control",
+     "node": "6d944ae96a017aa46e3033da4d714b81a8aacc6de90d0eb0784d44f5fe36fdc6",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008469529947,
+      15.96861414248227,
+      11.16205095110296,
+      7.775520957243261
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629288204,
+       14.985529175100341,
+       10.80489150263543
+      ],
+      "baseline_mV": -69.99978736587074
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "KD",
+     "node": "3c7a760c61c70ef6815e5d8d86e0b9b2a084005d456de42ee7f6374dba5c45f6",
+     "productive_RNA": 0.9720359780343877,
+     "cryptic_RNA": 0.010378586983327318,
+     "body_protein": 0.9974660282055691,
+     "terminal_protein": 0.9989462960697417,
+     "competent_quanta": 99.89473233308878,
+     "blocked_quanta": 0.10526766691121543,
+     "pulses": [
+      24.973682826456017,
+      22.256708229805124,
+      15.952008580331253,
+      11.150642279317893,
+      7.767805868036906
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.973683039737168,
+       20.691999299602458,
+       14.97003582977315,
+       10.793943449024377
+      ],
+      "baseline_mV": -69.99980212946367
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "corrected",
+     "node": "1f20ceaf8cb06fa310bdcec9b813b5823aa7194132d10349ac3df073e294fef5",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084707687806,
+      15.968614113886552,
+      11.162050936639464,
+      7.775520951330821
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713709814458568,
+       14.985566016417941,
+       10.80490547086887
+      ],
+      "baseline_mV": -69.99980121952696
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "delayed",
+     "node": "3c7a760c61c70ef6815e5d8d86e0b9b2a084005d456de42ee7f6374dba5c45f6",
+     "productive_RNA": 0.9720359780343877,
+     "cryptic_RNA": 0.010378586983327318,
+     "body_protein": 0.9974660282055691,
+     "terminal_protein": 0.9989462960697417,
+     "competent_quanta": 99.89473233308878,
+     "blocked_quanta": 0.10526766691121543,
+     "pulses": [
+      24.973682826456017,
+      22.256708229805124,
+      15.952008580331253,
+      11.150642279317893,
+      7.767805868036906
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.973683039737168,
+       20.691999299602458,
+       14.97003582977315,
+       10.793943449024377
+      ],
+      "baseline_mV": -69.99980212946367
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "control",
+     "node": "34f37a361db054a474a0cc726716451b652caa80b01113f65020d7b7dd641526",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472910566,
+      15.968614124717039,
+      11.162050927919156,
+      7.775520966746904
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629712581,
+       14.985528943957334,
+       10.804891458850776
+      ],
+      "baseline_mV": -69.99979051871117
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "KD",
+     "node": "aad40965299967ae23335db4368702a452fb88733d30749482756dfd62fd9405",
+     "productive_RNA": 0.8835675239018208,
+     "cryptic_RNA": 0.029378841961314472,
+     "body_protein": 0.977154458839637,
+     "terminal_protein": 0.9853358176455841,
+     "competent_quanta": 98.53414978763269,
+     "blocked_quanta": 1.4658502123673132,
+     "pulses": [
+      24.633536026848876,
+      21.95455695811726,
+      15.737347773918513,
+      11.003124770356674,
+      7.66800306968646
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.633537206237545,
+       20.413808820327574,
+       14.770928734293317,
+       10.65280277177461
+      ],
+      "baseline_mV": -69.99260516503645
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "corrected",
+     "node": "68229fc7e2c847056c0323178fdfb861d9a0becb23a54efbefb35cb3f6769eff",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008486595442,
+      15.968614202982117,
+      11.162050962335028,
+      7.775520942084369
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71617931823361,
+       14.987255086079765,
+       10.80553421457241
+      ],
+      "baseline_mV": -69.99260516503632
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "delayed",
+     "node": "aad40965299967ae23335db4368702a452fb88733d30749482756dfd62fd9405",
+     "productive_RNA": 0.8835675239018208,
+     "cryptic_RNA": 0.029378841961314472,
+     "body_protein": 0.977154458839637,
+     "terminal_protein": 0.9853358176455841,
+     "competent_quanta": 98.53414978763269,
+     "blocked_quanta": 1.4658502123673132,
+     "pulses": [
+      24.633536026848876,
+      21.95455695811726,
+      15.737347773918513,
+      11.003124770356674,
+      7.66800306968646
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.633537206237545,
+       20.413808820327574,
+       14.770928734293317,
+       10.65280277177461
+      ],
+      "baseline_mV": -69.99260516503645
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "control",
+     "node": "2855b6b69d69d12fc9bd4c5067d040e21c80f16d600c7c3db1959ef6199174de",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084701739966,
+      15.968614142780183,
+      11.162050946639567,
+      7.775520965662558
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656297572385,
+       14.985528943997194,
+       10.804891455798012
+      ],
+      "baseline_mV": -69.99979057692622
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "KD",
+     "node": "e77fc9093205b83ec0194fa08ccf8eeacbab43dd796cefe784cdfaf4308dd548",
+     "productive_RNA": 0.6921617942035325,
+     "cryptic_RNA": 0.0597245275274246,
+     "body_protein": 0.8751923677612632,
+     "terminal_protein": 0.8952973308481224,
+     "competent_quanta": 89.5311292126605,
+     "blocked_quanta": 10.468870787339503,
+     "pulses": [
+      22.382778812844865,
+      19.95453219709437,
+      14.315125709596055,
+      10.02398104821658,
+      7.003459025475444
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       22.382781712519368,
+       18.570228019219527,
+       13.44989899807164,
+       9.714645469179333
+      ],
+      "baseline_mV": -69.92967420004325
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "corrected",
+     "node": "0669ab83ca3403053fc9d956e8d9e7d1be059e17c6658f50f4cf9c8305923ee7",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280085924035355,
+      15.968614802341445,
+      11.162051136452302,
+      7.775520883212161
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.7322536423855,
+       14.998258050582164,
+       10.809630132040681
+      ],
+      "baseline_mV": -69.92967400461453
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "delayed",
+     "node": "e77fc9093205b83ec0194fa08ccf8eeacbab43dd796cefe784cdfaf4308dd548",
+     "productive_RNA": 0.6921617942035325,
+     "cryptic_RNA": 0.0597245275274246,
+     "body_protein": 0.8751923677612632,
+     "terminal_protein": 0.8952973308481224,
+     "competent_quanta": 89.5311292126605,
+     "blocked_quanta": 10.468870787339503,
+     "pulses": [
+      22.382778812844865,
+      19.95453219709437,
+      14.315125709596055,
+      10.02398104821658,
+      7.003459025475444
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       22.382781712519368,
+       18.570228019219527,
+       13.44989899807164,
+       9.714645469179333
+      ],
+      "baseline_mV": -69.92967420004325
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "control",
+     "node": "16e402a59962efe91889d806017f137bc6c9b330a84a75364b40d27b09838fb8",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084688663433,
+      15.968614146683136,
+      11.162050930975493,
+      7.775520875245309
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315184824,
+       14.98552894445539,
+       10.804891455118083
+      ],
+      "baseline_mV": -69.999790348957
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "KD",
+     "node": "59874f33398de735534ebb81c0cb0f8a1e18461fff3af059a6841a7b7ff26d84",
+     "productive_RNA": 0.5609473601780918,
+     "cryptic_RNA": 0.07840708651052841,
+     "body_protein": 0.7445087137186408,
+     "terminal_protein": 0.7660761398954795,
+     "competent_quanta": 76.60911174490984,
+     "blocked_quanta": 23.39088825509016,
+     "pulses": [
+      19.15227419183928,
+      17.081811573664844,
+      12.268305968488395,
+      8.609430869012833,
+      6.037015455332258
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       19.152277303851417,
+       15.915140368861044,
+       11.54277716284593,
+       8.355234720962821
+      ],
+      "baseline_mV": -69.86072392875231
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "corrected",
+     "node": "777ccea4f35166e1f427bb80329beb1a728736ab76baf902cf0c2c9f7fbcfd5d",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280087361651745,
+      15.968615617304337,
+      11.162051377166355,
+      7.775520808673477
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.75355648127013,
+       15.012895667862947,
+       10.815103248843396
+      ],
+      "baseline_mV": -69.8607233824126
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "delayed",
+     "node": "59874f33398de735534ebb81c0cb0f8a1e18461fff3af059a6841a7b7ff26d84",
+     "productive_RNA": 0.5609473601780918,
+     "cryptic_RNA": 0.07840708651052841,
+     "body_protein": 0.7445087137186408,
+     "terminal_protein": 0.7660761398954795,
+     "competent_quanta": 76.60911174490984,
+     "blocked_quanta": 23.39088825509016,
+     "pulses": [
+      19.15227419183928,
+      17.081811573664837,
+      12.268305968488397,
+      8.609430869012833,
+      6.037015455332255
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       19.152277303851417,
+       15.915140368861017,
+       11.542777162845153,
+       8.35523472096301
+      ],
+      "baseline_mV": -69.86072392875212
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "control",
+     "node": "c68ec6ca9ab33168fb234540eb5f173b035bb30cb8ffd64c4a75e6624811f1fb",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084729518567,
+      15.968614135799063,
+      11.162050941800745,
+      7.775520964697396
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315187414,
+       14.985528944458517,
+       10.804891454865212
+      ],
+      "baseline_mV": -69.99979034641807
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "KD",
+     "node": "876df71fe70247426dd1a4d8b0f0eb805e141cd9b4b2c5f7984825488c407642",
+     "productive_RNA": 0.5372647213714368,
+     "cryptic_RNA": 0.0817053554784203,
+     "body_protein": 0.7133232766213127,
+     "terminal_protein": 0.7342051851723735,
+     "competent_quanta": 73.42196867595018,
+     "blocked_quanta": 26.578031324049817,
+     "pulses": [
+      18.355488543591093,
+      16.372892039051784,
+      11.762470522307645,
+      8.258873399320612,
+      5.7963561491268525
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.35549155699972,
+       15.258848054204126,
+       11.070534833172617,
+       8.017672399029484
+      ],
+      "baseline_mV": -69.79924455827395
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "corrected",
+     "node": "80636f4177c44e526957db0353b5ba55a494c671ded325d3339042a06e37ddd3",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280087711515858,
+      15.968615815589201,
+      11.162051436370394,
+      7.775520790856531
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.75865042987131,
+       15.016406336825755,
+       10.816420391946004
+      ],
+      "baseline_mV": -69.79924503754468
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "delayed",
+     "node": "a93601e26bdb6c475cef637e5525bc0a0cd17956c0269d06f020dfd545d158ee",
+     "productive_RNA": 0.7804736798985454,
+     "cryptic_RNA": 0.0012251198477161239,
+     "body_protein": 0.7352678029886128,
+     "terminal_protein": 0.742465880048084,
+     "competent_quanta": 74.24708847029518,
+     "blocked_quanta": 25.752911529704818,
+     "pulses": [
+      18.561770866417675,
+      16.55644322664553,
+      11.893469372989847,
+      8.349697665572922,
+      5.858752350770238
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.56177190637037,
+       15.429783332670219,
+       11.193531166076024,
+       8.105391001250538
+      ],
+      "baseline_mV": -69.79924465957902
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "control",
+     "node": "2ba7406e52d351f37c4188709f1519851fcd6e39e13ead85dfec4ec43bea3eed",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084710004445,
+      15.968614142191704,
+      11.162050939911762,
+      7.77552096308199
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315186643,
+       14.985528944434625,
+       10.804891454919858
+      ],
+      "baseline_mV": -69.99979034695343
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "KD",
+     "node": "83662920a01992cede62631be42e828ef0cc5322e7affe0ec74baf044df9eeda",
+     "productive_RNA": 0.516564182958446,
+     "cryptic_RNA": 0.08457566553235246,
+     "body_protein": 0.6835801790134617,
+     "terminal_protein": 0.7035456456237889,
+     "competent_quanta": 70.3559510854736,
+     "blocked_quanta": 29.644048914526383,
+     "pulses": [
+      17.58898430506108,
+      15.690772967419353,
+      11.27548594202875,
+      7.921015907517339,
+      5.563986093008031
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       17.58898718650198,
+       14.626990370835756,
+       10.61556268823568,
+       7.69209966594986
+      ],
+      "baseline_mV": -69.79020960644169
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "corrected",
+     "node": "c7ebd854d6a6523d46e3494e55682be78f1bf9882ba2f381f66c0be873c2bedd",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280088047411333,
+      15.968616006037848,
+      11.162051493374705,
+      7.775520773957652
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.76351121536608,
+       15.019758816418655,
+       10.81767953363127
+      ],
+      "baseline_mV": -69.79021001897678
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "delayed",
+     "node": "a080cb568e212405cd50066db9475f31c09a6aca6e5e88d2a2c1caab3b2e4062",
+     "productive_RNA": 0.8902368567542341,
+     "cryptic_RNA": 1.9142180890538097e-05,
+     "body_protein": 0.7524423944674632,
+     "terminal_protein": 0.7441881049107292,
+     "competent_quanta": 74.4182376462581,
+     "blocked_quanta": 25.581762353741894,
+     "pulses": [
+      18.604560843681256,
+      16.59451910004772,
+      11.920643050002774,
+      8.368535871638421,
+      5.871691535326469
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.604559653203413,
+       15.468845543364452,
+       11.22150530646616,
+       8.124461176688367
+      ],
+      "baseline_mV": -69.79020873862858
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "control",
+     "node": "eee6b10be6a95110f9c52abbd99c4351f6d29cdceb75f66fac2d18b10fd3d8fa",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084726074744,
+      15.968614108754888,
+      11.162050930402424,
+      7.77552097134112
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315181662,
+       14.98552894444262,
+       10.80489145396115
+      ],
+      "baseline_mV": -69.99979037737492
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "KD",
+     "node": "06adf55c8e73f9b8335f553bde642ba4de440dadb396afae548bd5dc0539e9bd",
+     "productive_RNA": 0.48279572150858213,
+     "cryptic_RNA": 0.08923721968684152,
+     "body_protein": 0.629204633906277,
+     "terminal_protein": 0.6469222456074966,
+     "competent_quanta": 64.69345498921345,
+     "blocked_quanta": 35.30654501078655,
+     "pulses": [
+      16.173360671232683,
+      14.430631498422192,
+      10.375133015038752,
+      7.295435448083208,
+      5.132622505997621
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       16.173363228712798,
+       13.458755193112207,
+       9.773568176814479,
+       7.088661405248723
+      ],
+      "baseline_mV": -69.76046860771109
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "corrected",
+     "node": "d2917d78f7a65b616ab5c01a18db39cc659cd93f3cde5c35239054310aacc1c1",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280088666946092,
+      15.968616357623432,
+      11.162051599060469,
+      7.775520743348038
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.7724020764558,
+       15.025900162406703,
+       10.819990590742233
+      ],
+      "baseline_mV": -69.76046896316123
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "delayed",
+     "node": "0cfbba97efab2129c40854e4268a78f948b6145964839fe74d9cdfe6943cbf1a",
+     "productive_RNA": 0.9725592149583662,
+     "cryptic_RNA": 4.673346778498799e-09,
+     "body_protein": 0.8082258457583099,
+     "terminal_protein": 0.7897126331312505,
+     "competent_quanta": 78.96997769612915,
+     "blocked_quanta": 21.030022303870858,
+     "pulses": [
+      19.74249763807506,
+      17.60685886186311,
+      12.642762329401714,
+      8.868694455528674,
+      6.214711521431395
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       19.74249496588323,
+       16.418779667838642,
+       11.904338726151446,
+       8.609113772747861
+      ],
+      "baseline_mV": -69.76046840893441
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "control",
+     "node": "0c78e866b0c3730c2aca0edc8eaa1a31f9a5a878dc4b13748bdf52fb151ed6d9",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084730100015,
+      15.96861411439424,
+      11.162050939828186,
+      7.7755209651480905
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315143055,
+       14.98552894449868,
+       10.804891455265453
+      ],
+      "baseline_mV": -69.99979033648223
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "KD",
+     "node": "f9ca93df2ca9741abe3811e1b5a6982686c532fb4e31cce71ffe3bce59ee6627",
+     "productive_RNA": 0.4379943972870644,
+     "cryptic_RNA": 0.09539632763698408,
+     "body_protein": 0.5424838696475812,
+     "terminal_protein": 0.5553304445185056,
+     "competent_quanta": 55.53393661250389,
+     "blocked_quanta": 44.46606338749611,
+     "pulses": [
+      13.883481922724808,
+      12.391253815994654,
+      8.916100381597966,
+      6.279097434743609,
+      4.428782830031109
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       13.883483777604877,
+       11.565596067050949,
+       8.40689490016066,
+       6.106677852680556
+      ],
+      "baseline_mV": -69.69637160232067
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "corrected",
+     "node": "2a1d71999e7ad5fa09e14170c801fb4a5ef8fa2632ea4ef2f49df3ddd9866108",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280089670553505,
+      15.968616927877038,
+      11.162051771553799,
+      7.775520695192698
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.78660218894548,
+       15.035732580935981,
+       10.823702171398699
+      ],
+      "baseline_mV": -69.69637154393283
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "delayed",
+     "node": "ffff9ffe2efad10f5fc0bd00bb9d5808af32825ce8e0cba3d8f770c1ebbf8482",
+     "productive_RNA": 0.9982849509331635,
+     "cryptic_RNA": 2.7855094694672667e-16,
+     "body_protein": 0.9001111415112583,
+     "terminal_protein": 0.8874804291455335,
+     "competent_quanta": 88.74716571957434,
+     "blocked_quanta": 11.252834280425661,
+     "pulses": [
+      22.186793622880256,
+      19.7803315501945,
+      14.191145971954613,
+      9.938482272374117,
+      6.945260177875163
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       22.18679179911544,
+       18.45641238917362,
+       13.366817451411633,
+       9.644452240871477
+      ],
+      "baseline_mV": -69.69637154904855
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "control",
+     "node": "daeb25b00833ad77ed1d70b464a7605e6942828e93c1704a27df726bba536188",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472933667,
+      15.968614107455307,
+      11.16205094932291,
+      7.775520958629043
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315050397,
+       14.985528944530351,
+       10.804891454814987
+      ],
+      "baseline_mV": -69.99979038966279
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "KD",
+     "node": "dfc2114292c7280aaddd40eeb758edd7975a976e200ce8e82e3ee7f4ba84419f",
+     "productive_RNA": 0.4125095589550718,
+     "cryptic_RNA": 0.09889988210143766,
+     "body_protein": 0.4825520688597021,
+     "terminal_protein": 0.4912444242817285,
+     "competent_quanta": 49.12504609293736,
+     "blocked_quanta": 50.87495390706264,
+     "pulses": [
+      12.281260014072789,
+      10.963569637461685,
+      7.8932760611840616,
+      5.564722189184849,
+      3.9318375026412986
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       12.281261269378296,
+       10.238475587796275,
+       7.447235962571132,
+       5.415295169595727
+      ],
+      "baseline_mV": -69.62287578747498
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "corrected",
+     "node": "a94913e613d9c4ee3e39f46734b821b0b80ce6f23f8bb132c6488952cbbdfd8f",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280090379677844,
+      15.96861732241384,
+      11.162051895940092,
+      7.7755206624410285
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.796446334658484,
+       15.042565420079491,
+       10.826288990439911
+      ],
+      "baseline_mV": -69.62287587455843
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "delayed",
+     "node": "102f9b63673020b8fd9b5a005414800d6d60c99b3f72b3e33bf7f3f45314cc9e",
+     "productive_RNA": 0.9998928094238031,
+     "cryptic_RNA": 1.6602821357444036e-23,
+     "body_protein": 0.9498054590302691,
+     "terminal_protein": 0.9432753963409755,
+     "competent_quanta": 94.32708612165185,
+     "blocked_quanta": 5.672913878348151,
+     "pulses": [
+      23.58177266419363,
+      21.020116205138965,
+      15.073153040510405,
+      10.546237747264913,
+      7.358369279408785
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       23.581771721126167,
+       19.621439434219322,
+       14.201534534079949,
+       10.23283410870064
+      ],
+      "baseline_mV": -69.62287567877787
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "control",
+     "node": "be39bc896f11b38134088e3c18ddf3d695848e46857dda1fa8cd0ca2603c44e6",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084730670893,
+      15.968614114575173,
+      11.162050933150645,
+      7.775520959689775
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656314901506,
+       14.985528944501251,
+       10.80489145527266
+      ],
+      "baseline_mV": -69.99979039383797
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "KD",
+     "node": "6e7a5c1440a597656d3e2626177ea94532eb199d060c18aaf52e7f4336e6bf91",
+     "productive_RNA": 0.39792364994407686,
+     "cryptic_RNA": 0.10091274684047344,
+     "body_protein": 0.44313737003935255,
+     "terminal_protein": 0.4487807921410026,
+     "competent_quanta": 44.878471138674605,
+     "blocked_quanta": 55.121528861325395,
+     "pulses": [
+      11.219616804857466,
+      10.01724194872942,
+      7.21466426864438,
+      5.089899458437243,
+      3.600528559043943
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       11.219617619954786,
+       9.358010753551817,
+       6.809832355850849,
+       4.9552448471526205
+      ],
+      "baseline_mV": -69.62229936717779
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "corrected",
+     "node": "5ebd65fb1df3916c07d83d3b1b9672f6ff8361d3640ac6ad19c5be32f4f16dd0",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280090848699896,
+      15.968617589127435,
+      11.162051976938164,
+      7.775520640360499
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.802949856427563,
+       15.047086927050856,
+       10.828004265808968
+      ],
+      "baseline_mV": -69.62229937147967
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "delayed",
+     "node": "c8cd25d0391d9a07a6721d034210aaebcf10d82792d4f1647f2f6497f99a934e",
+     "productive_RNA": 0.9999933005868843,
+     "cryptic_RNA": 9.896052789334787e-31,
+     "body_protein": 0.9748870969900006,
+     "terminal_protein": 0.971608636936422,
+     "competent_quanta": 97.16063600457078,
+     "blocked_quanta": 2.8393639954292227,
+     "pulses": [
+      24.290159570365145,
+      21.649517533859548,
+      15.520583035350997,
+      10.85409012573338,
+      7.567089255706218
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.290159096833406,
+       20.214728760591495,
+       14.626190737535671,
+       10.53122288493057
+      ],
+      "baseline_mV": -69.62229937141906
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "control",
+     "node": "6936abf2bdbc973e3ee622ba1ef7bfb9153dcca24726711b82af20f02d1f1d97",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084735818633,
+      15.968614130278247,
+      11.162050937105887,
+      7.775520952739468
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365628645079,
+       14.985528943983404,
+       10.80489143097887
+      ],
+      "baseline_mV": -69.99979115060023
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "KD",
+     "node": "9dcce779e9494a1d706566a859f83ec140c55a217dd9a437937d88ae18bab129",
+     "productive_RNA": 0.38153493692086843,
+     "cryptic_RNA": 0.10319521034990886,
+     "body_protein": 0.3924818745092146,
+     "terminal_protein": 0.3938575425404076,
+     "competent_quanta": 39.38584979189761,
+     "blocked_quanta": 60.61415020810239,
+     "pulses": [
+      9.846462209129827,
+      8.792843955762185,
+      6.335889417857744,
+      4.474010362147966,
+      3.1696041330501004
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       9.84646240785461,
+       8.21792742765306,
+       5.983621738836915,
+       4.357931139617283
+      ],
+      "baseline_mV": -69.5458821946084
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "corrected",
+     "node": "b99a2746e17ccde509699691900fa3a01561f490bbe1d3850e5164ba5fda466b",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28009145189924,
+      15.968617930136613,
+      11.162052077438164,
+      7.775520607883591
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.811422337614307,
+       15.05298598204698,
+       10.830246261133192
+      ],
+      "baseline_mV": -69.54588212383584
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "delayed",
+     "node": "535d669611b567019b76936eca6562fd20eff84384c08799742a3f9cd3088869",
+     "productive_RNA": 0.9999999983644007,
+     "cryptic_RNA": 2.0957569785292263e-52,
+     "body_protein": 0.9968606085293562,
+     "terminal_protein": 0.996450561687483,
+     "competent_quanta": 99.64502769098853,
+     "blocked_quanta": 0.35497230901146687,
+     "pulses": [
+      24.911256993941507,
+      22.201264795611433,
+      15.91262258506862,
+      11.123579808444486,
+      7.749502119664277
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.911256934705992,
+       20.737861329257353,
+       15.000364536627632,
+       10.793167286188558
+      ],
+      "baseline_mV": -69.5458820966954
+     }
+    }
+   ],
+   "archived": {
+    "recovery": {
+     "body_protein": {
+      "status": "recovered",
+      "first_observed_h": 120,
+      "confirmed_h": 144,
+      "since_intervention_h": 48
+     },
+     "terminal_protein": {
+      "status": "recovered",
+      "first_observed_h": 144,
+      "confirmed_h": 168,
+      "since_intervention_h": 72
+     },
+     "first_quanta": {
+      "status": "recovered",
+      "first_observed_h": 144,
+      "confirmed_h": 168,
+      "since_intervention_h": 72
+     },
+     "train_quanta": {
+      "status": "recovered",
+      "first_observed_h": 144,
+      "confirmed_h": 168,
+      "since_intervention_h": 72
+     }
+    },
+    "lag_from_body_h": {
+     "body_protein": 0,
+     "terminal_protein": 24,
+     "first_quanta": 24,
+     "train_quanta": 24
+    },
+    "relative_to_control": {
+     "KD": {
+      "body_protein": [
+       1.0,
+       0.9998103996568992,
+       0.9974660282055691,
+       0.977154458839637,
+       0.8751923677612632,
+       0.7445087137186408,
+       0.7133232766213127,
+       0.6835801790134617,
+       0.629204633906277,
+       0.5424838696475812,
+       0.4825520688597021,
+       0.44313737003935255,
+       0.3924818745092146
+      ],
+      "terminal_protein": [
+       1.0,
+       0.999955521926271,
+       0.9989462960697417,
+       0.9853358176455841,
+       0.8952973308481224,
+       0.7660761398954795,
+       0.7342051851723735,
+       0.7035456456237889,
+       0.6469222456074966,
+       0.5553304445185056,
+       0.4912444242817285,
+       0.4487807921410026,
+       0.3938575425404076
+      ],
+      "first_quanta": [
+       1.0,
+       0.9999556215265725,
+       0.9989473130582407,
+       0.985341441073955,
+       0.8953111525137946,
+       0.7660909676735712,
+       0.7342195417436437,
+       0.7035593722024431,
+       0.6469344268493074,
+       0.5553392769089923,
+       0.4912504005629115,
+       0.44878467219429863,
+       0.3938584883651931
+      ],
+      "train_quanta": [
+       1.0000000001486402,
+       0.9999561817993078,
+       0.998960617614046,
+       0.9855243200752865,
+       0.8964986014663666,
+       0.7683623744620771,
+       0.7366933684276756,
+       0.7062036600726215,
+       0.6498309591142949,
+       0.558471822197722,
+       0.4944215747511989,
+       0.4519240343448295,
+       0.39688879636370916
+      ]
+     },
+     "corrected": {
+      "body_protein": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "terminal_protein": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "first_quanta": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "train_quanta": [
+       1.0000000001486402,
+       0.9999999996276666,
+       0.9999999995548732,
+       1.0000000027360674,
+       1.0000000242037872,
+       1.0000000550363035,
+       1.0000000606246782,
+       1.000000067719238,
+       1.0000000806753342,
+       1.0000001011812123,
+       1.0000001157824632,
+       1.0000001255323963,
+       1.0000001376314471
+      ]
+     },
+     "delayed": {
+      "body_protein": [
+       1.0,
+       0.9998103996568992,
+       0.9974660282055691,
+       0.977154458839637,
+       0.8751923677612632,
+       0.7445087137186408,
+       0.7352678029886128,
+       0.7524423944674632,
+       0.8082258457583099,
+       0.9001111415112583,
+       0.9498054590302691,
+       0.9748870969900006,
+       0.9968606085293562
+      ],
+      "terminal_protein": [
+       1.0,
+       0.999955521926271,
+       0.9989462960697417,
+       0.9853358176455841,
+       0.8952973308481224,
+       0.7660761398954795,
+       0.742465880048084,
+       0.7441881049107292,
+       0.7897126331312505,
+       0.8874804291455335,
+       0.9432753963409755,
+       0.971608636936422,
+       0.996450561687483
+      ],
+      "first_quanta": [
+       1.0,
+       0.9999556215265725,
+       0.9989473130582407,
+       0.985341441073955,
+       0.8953111525137946,
+       0.7660909676735712,
+       0.7424708346567069,
+       0.7441824337472502,
+       0.7896999055230025,
+       0.8874717449152102,
+       0.9432709065677451,
+       0.9716063828146058,
+       0.9964502797576603
+      ],
+      "train_quanta": [
+       1.0000000001486402,
+       0.9999561817993078,
+       0.998960617614046,
+       0.9855243200752865,
+       0.8964986014663666,
+       0.7683623744620771,
+       0.7448948943354479,
+       0.7465961143737853,
+       0.7918053006065052,
+       0.8887374123341544,
+       0.9439490103823471,
+       0.9719560068078,
+       0.9964952241954464
+      ]
+     }
+    }
+   },
+   "restart": {
+    "comparison": "passed",
+    "refined_minus_default_each_quanta": [
+     -3.552713678800501e-15,
+     1.32689450538237e-08,
+     1.0426026264553911e-08,
+     -1.3662070585951369e-08,
+     -3.151367078402245e-08
+    ]
+   }
+  },
+  {
+   "delivery_tau_h": 8,
+   "rows": [
+    {
+     "hours": 0,
+     "arm": "control",
+     "node": "8e9d7dab6240cc0b32d8f9ca53f9dce3aba88cd755cdfab55f7ae8a36ecac2b8",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008471317448,
+      15.96861413798677,
+      11.162050940884628,
+      7.775520955800001
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656292656545,
+       14.985529175080517,
+       10.804891502680805
+      ],
+      "baseline_mV": -69.99978736653392
+     }
+    },
+    {
+     "hours": 0,
+     "arm": "KD",
+     "node": "8e9d7dab6240cc0b32d8f9ca53f9dce3aba88cd755cdfab55f7ae8a36ecac2b8",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472610066,
+      15.96861413810948,
+      11.162050926699873,
+      7.775520966201564
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629264896,
+       14.985529175046706,
+       10.804891502691374
+      ],
+      "baseline_mV": -69.99978736821811
+     }
+    },
+    {
+     "hours": 0,
+     "arm": "corrected",
+     "node": "8e9d7dab6240cc0b32d8f9ca53f9dce3aba88cd755cdfab55f7ae8a36ecac2b8",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472610066,
+      15.96861413810948,
+      11.162050926699873,
+      7.775520966201564
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629264896,
+       14.985529175046706,
+       10.804891502691374
+      ],
+      "baseline_mV": -69.99978736821811
+     }
+    },
+    {
+     "hours": 0,
+     "arm": "delayed",
+     "node": "8e9d7dab6240cc0b32d8f9ca53f9dce3aba88cd755cdfab55f7ae8a36ecac2b8",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472610066,
+      15.96861413810948,
+      11.162050926699873,
+      7.775520966201564
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629264896,
+       14.985529175046706,
+       10.804891502691374
+      ],
+      "baseline_mV": -69.99978736821811
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "control",
+     "node": "a45f743b10f4c9a00182434190e041956c7348e683e4adf3963a783e9e5fba2a",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472236826,
+      15.968614122163682,
+      11.162050943072131,
+      7.77552095712373
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629266844,
+       14.985529175087107,
+       10.804891502678494
+      ],
+      "baseline_mV": -69.99978736652615
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "KD",
+     "node": "2f1bab5c703734ff9b3a28b607ba967a0a6ab19e14044b8ec1f0cd0ea3f0b5ca",
+     "productive_RNA": 0.9954457771495266,
+     "cryptic_RNA": 0.0024812498353863678,
+     "body_protein": 0.9998103996589374,
+     "terminal_protein": 0.9999752631470665,
+     "competent_quanta": 99.99753202897517,
+     "blocked_quanta": 0.0024679710248349754,
+     "pulses": [
+      24.99938299295799,
+      22.279536636528857,
+      15.968224789423308,
+      11.161783456867926,
+      7.77534007255966
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.999383004822082,
+       20.713128559168318,
+       14.985152188816775,
+       10.804629683559721
+      ],
+      "baseline_mV": -70.00005498190099
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "corrected",
+     "node": "28b1db7e0a737e9b63519954aac8b41ecd6ba162330fd2cd1805bd07b82c9b74",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084704348646,
+      15.968614112328027,
+      11.162050936003538,
+      7.775520951804153
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713637562169644,
+       14.985516296358993,
+       10.804886689982506
+      ],
+      "baseline_mV": -70.00005498190099
+     }
+    },
+    {
+     "hours": 6,
+     "arm": "delayed",
+     "node": "2f1bab5c703734ff9b3a28b607ba967a0a6ab19e14044b8ec1f0cd0ea3f0b5ca",
+     "productive_RNA": 0.9954457771495266,
+     "cryptic_RNA": 0.0024812498353863678,
+     "body_protein": 0.9998103996589374,
+     "terminal_protein": 0.9999752631470665,
+     "competent_quanta": 99.99753202897517,
+     "blocked_quanta": 0.0024679710248349754,
+     "pulses": [
+      24.99938299295799,
+      22.279536636528857,
+      15.968224789423308,
+      11.161783456867926,
+      7.77534007255966
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.999383004822082,
+       20.713128559168318,
+       14.985152188816775,
+       10.804629683559721
+      ],
+      "baseline_mV": -70.00005498190099
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "control",
+     "node": "9184f43134f1bf06993e1827d634d0ed3645339a5e64799a106cad5b38247231",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084696497514,
+      15.968614142839014,
+      11.162050951077138,
+      7.775520965130239
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656292683584,
+       14.985529175075222,
+       10.804891502674709
+      ],
+      "baseline_mV": -69.9997873693559
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "KD",
+     "node": "dd7fd42d053de14de9f008c1a32154e5e6aecfe107dce94d9de73252356e8726",
+     "productive_RNA": 0.9720359781926566,
+     "cryptic_RNA": 0.010378586953338978,
+     "body_protein": 0.9974660281458361,
+     "terminal_protein": 0.999354758720764,
+     "competent_quanta": 99.9355414049524,
+     "blocked_quanta": 0.06445859504760046,
+     "pulses": [
+      24.9838851874053,
+      22.26577058684245,
+      15.958446079167215,
+      11.155065142402027,
+      7.7707968782489845
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.983885323465458,
+       20.70041582135095,
+       14.976056461795226,
+       10.79819317664592
+      ],
+      "baseline_mV": -69.99980210796575
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "corrected",
+     "node": "ad7abf10777a8ea750610c70fcc29265a86672a83120635666a0016817fced09",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084707687802,
+      15.968614113886552,
+      11.162050936639465,
+      7.775520951330826
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71370981447814,
+       14.985566016382695,
+       10.8049054708733
+      ],
+      "baseline_mV": -69.99980121926151
+     }
+    },
+    {
+     "hours": 12,
+     "arm": "delayed",
+     "node": "dd7fd42d053de14de9f008c1a32154e5e6aecfe107dce94d9de73252356e8726",
+     "productive_RNA": 0.9720359781926566,
+     "cryptic_RNA": 0.010378586953338978,
+     "body_protein": 0.9974660281458361,
+     "terminal_protein": 0.999354758720764,
+     "competent_quanta": 99.9355414049524,
+     "blocked_quanta": 0.06445859504760046,
+     "pulses": [
+      24.9838851874053,
+      22.26577058684245,
+      15.958446079167215,
+      11.155065142402027,
+      7.7707968782489845
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.983885323465458,
+       20.70041582135095,
+       14.976056461795226,
+       10.79819317664592
+      ],
+      "baseline_mV": -69.99980210796575
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "control",
+     "node": "dd65cfc1793d12cb3debeb2eccd93a7766738c1e3f5e6d4719a84f498d409a2a",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084730438254,
+      15.968614134986513,
+      11.16205093707601,
+      7.775520960038082
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656296772957,
+       14.985528944006044,
+       10.804891458809365
+      ],
+      "baseline_mV": -69.99979052451978
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "KD",
+     "node": "dcd50280e654ac2b605b7dcde73b99f41c9b92641a6f7b4929b7ef4442daa5e7",
+     "productive_RNA": 0.8835675239252982,
+     "cryptic_RNA": 0.029378841971769466,
+     "body_protein": 0.9771544588008074,
+     "terminal_protein": 0.9895979201360543,
+     "competent_quanta": 98.9602239675675,
+     "blocked_quanta": 1.0397760324324903,
+     "pulses": [
+      24.740054912005576,
+      22.04918030105375,
+      15.80457775629227,
+      11.049333594686857,
+      7.699274568219881
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.74005580887355,
+       20.501701821952253,
+       14.833817841421874,
+       10.697213906018987
+      ],
+      "baseline_mV": -69.99260516500078
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "corrected",
+     "node": "11fe0182f5891095d9fb9b342f3d3242d7d8be4b3c165e24ce77307c124d3ee0",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084865954436,
+      15.968614202982112,
+      11.162050962335028,
+      7.77552094208437
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71617931824518,
+       14.987255086088277,
+       10.805534214597694
+      ],
+      "baseline_mV": -69.99260516500378
+     }
+    },
+    {
+     "hours": 24,
+     "arm": "delayed",
+     "node": "dcd50280e654ac2b605b7dcde73b99f41c9b92641a6f7b4929b7ef4442daa5e7",
+     "productive_RNA": 0.8835675239252982,
+     "cryptic_RNA": 0.029378841971769466,
+     "body_protein": 0.9771544588008074,
+     "terminal_protein": 0.9895979201360543,
+     "competent_quanta": 98.9602239675675,
+     "blocked_quanta": 1.0397760324324903,
+     "pulses": [
+      24.740054912005576,
+      22.04918030105375,
+      15.80457775629227,
+      11.049333594686857,
+      7.699274568219881
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.74005580887355,
+       20.501701821952253,
+       14.833817841421874,
+       10.697213906018987
+      ],
+      "baseline_mV": -69.99260516500078
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "control",
+     "node": "ae870121fb9246dc1d593822647aced2bd3f74a0564600e65aca1e86b1908958",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280084725038858,
+      15.968614137891485,
+      11.162050938069433,
+      7.775520952779051
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656296830482,
+       14.9855289439609,
+       10.804891458727765
+      ],
+      "baseline_mV": -69.99979051018917
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "KD",
+     "node": "c7ce193a6e8b9dfeb24186378012daaeba0d10fd67b9c894f3bf3406d608e450",
+     "productive_RNA": 0.6921617940543459,
+     "cryptic_RNA": 0.05972452754687719,
+     "body_protein": 0.875192367574141,
+     "terminal_protein": 0.912179682557095,
+     "competent_quanta": 91.21925247355016,
+     "blocked_quanta": 8.780747526449844,
+     "pulses": [
+      22.804809907842127,
+      20.32964073403438,
+      14.582041464685604,
+      10.20797700499467,
+      7.1286150934510575
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       22.804812575086412,
+       18.918991026059757,
+       13.699918323263285,
+       9.89179110619502
+      ],
+      "baseline_mV": -69.92967394835696
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "corrected",
+     "node": "41bf91a82ae5f91404a608df71348b4ddd6188f177b37cdd7a07e6a76140ff25",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280085924035355,
+      15.968614802341442,
+      11.162051136452298,
+      7.775520883212154
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.732253642399233,
+       14.998258050590826,
+       10.809630132045015
+      ],
+      "baseline_mV": -69.92967400454728
+     }
+    },
+    {
+     "hours": 48,
+     "arm": "delayed",
+     "node": "c7ce193a6e8b9dfeb24186378012daaeba0d10fd67b9c894f3bf3406d608e450",
+     "productive_RNA": 0.6921617940543459,
+     "cryptic_RNA": 0.05972452754687719,
+     "body_protein": 0.875192367574141,
+     "terminal_protein": 0.912179682557095,
+     "competent_quanta": 91.21925247355016,
+     "blocked_quanta": 8.780747526449844,
+     "pulses": [
+      22.804809907842127,
+      20.32964073403438,
+      14.582041464685604,
+      10.20797700499467,
+      7.1286150934510575
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       22.804812575086412,
+       18.918991026059757,
+       13.699918323263285,
+       9.89179110619502
+      ],
+      "baseline_mV": -69.92967394835696
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "control",
+     "node": "bb219b2f322acfcb5205d19516d9b33f7b9c2a554844c4a87baf87c985850a76",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472176041,
+      15.968614138606238,
+      11.162050919879682,
+      7.77552095812722
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629726272,
+       14.985528944038098,
+       10.80489145842459
+      ],
+      "baseline_mV": -69.99979052769176
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "KD",
+     "node": "7e711d56984a4a13cc35ec20479443eb027e9c1f4a0264ab2a01c4a03d0ae5d2",
+     "productive_RNA": 0.5609473601126269,
+     "cryptic_RNA": 0.07840708651891526,
+     "body_protein": 0.7445087135085031,
+     "terminal_protein": 0.7875806161478528,
+     "competent_quanta": 78.75955717491449,
+     "blocked_quanta": 21.240442825085506,
+     "pulses": [
+      19.6898855548284,
+      17.56005289925979,
+      12.609382711898592,
+      8.845588218788158,
+      6.1988818347908134
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       19.68988866227943,
+       16.360369192416524,
+       11.862860218038653,
+       8.583158859319113
+      ],
+      "baseline_mV": -69.86072392354023
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "corrected",
+     "node": "41a8f131a738ed085e25829383887bb6c4f6f31eb7ea56c9bc2b1886da1a9788",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008736165175,
+      15.968615617304337,
+      11.162051377166355,
+      7.775520808673477
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.753556481291362,
+       15.012895667843164,
+       10.815103248856948
+      ],
+      "baseline_mV": -69.86072338276757
+     }
+    },
+    {
+     "hours": 72,
+     "arm": "delayed",
+     "node": "7e711d56984a4a13cc35ec20479443eb027e9c1f4a0264ab2a01c4a03d0ae5d2",
+     "productive_RNA": 0.5609473601126269,
+     "cryptic_RNA": 0.07840708651891526,
+     "body_protein": 0.7445087135085031,
+     "terminal_protein": 0.7875806161478528,
+     "competent_quanta": 78.75955717491449,
+     "blocked_quanta": 21.240442825085506,
+     "pulses": [
+      19.6898855548284,
+      17.560052899259784,
+      12.609382711898588,
+      8.845588218788157,
+      6.1988818347908055
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       19.68988866227943,
+       16.360369192416506,
+       11.862860218037863,
+       8.583158859319399
+      ],
+      "baseline_mV": -69.86072392353955
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "control",
+     "node": "adbde2aee809b8a0643b37809e35f5923935930e78031f6ac3f49b6e39287ad8",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008470873838,
+      15.968614112911313,
+      11.162050947330911,
+      7.775520963213605
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.7136562974024,
+       14.985528943921588,
+       10.804891458767466
+      ],
+      "baseline_mV": -69.99979053340795
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "KD",
+     "node": "3d2988279592ea839bae6b16ef7229cbb38280373b666b01bc6377a5ee8c3eca",
+     "productive_RNA": 0.5372647212964479,
+     "cryptic_RNA": 0.0817053554888606,
+     "body_protein": 0.7133232764486092,
+     "terminal_protein": 0.755551413620107,
+     "competent_quanta": 75.55660763545627,
+     "blocked_quanta": 24.443392364543723,
+     "pulses": [
+      18.889148243180692,
+      16.84771884593817,
+      12.101305646564281,
+      8.493737838720692,
+      5.957641920268361
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.889151290075564,
+       15.701035717652854,
+       11.388657812031152,
+       8.244483739103341
+      ],
+      "baseline_mV": -69.79924481619078
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "corrected",
+     "node": "fab5f6a061e26e981e56b0352b3fee9c6a773fb213eeba2ff7df9a711d4659d3",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008771151586,
+      15.968615815589205,
+      11.162051436370396,
+      7.775520790856534
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.758650429898537,
+       15.016406336843648,
+       10.81642039195264
+      ],
+      "baseline_mV": -69.79924503741904
+     }
+    },
+    {
+     "hours": 78,
+     "arm": "delayed",
+     "node": "ac329ca4316cbc389f8185c8b8f89a233a62cb1ab5d94ac78077d0da288c8a73",
+     "productive_RNA": 0.7804736820079979,
+     "cryptic_RNA": 0.001225109660401549,
+     "body_protein": 0.7352678021106169,
+     "terminal_protein": 0.760422682039661,
+     "competent_quanta": 76.0431420664609,
+     "blocked_quanta": 23.9568579335391,
+     "pulses": [
+      19.0107833319644,
+      16.955936383646875,
+      12.178512446072906,
+      8.54723066155677,
+      5.994348709726562
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       19.0107851478328,
+       15.801811234098201,
+       11.46113886547458,
+       8.296132996569035
+      ],
+      "baseline_mV": -69.79924469911936
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "control",
+     "node": "0318237589af298548b912cd4219dfbe3f1e1604d36fd4df7830efb4506ae372",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008471551258,
+      15.968614141152482,
+      11.162050929597617,
+      7.775520957291592
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656297570278,
+       14.985528944005132,
+       10.804891458745438
+      ],
+      "baseline_mV": -69.9997905314314
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "KD",
+     "node": "6fddfe0f1a3424bdf11679c9edfdf2e06087b5052c7d4205cc8c955b32076827",
+     "productive_RNA": 0.5165641828736818,
+     "cryptic_RNA": 0.08457566554446828,
+     "body_protein": 0.6835801788656274,
+     "terminal_protein": 0.7243834961056516,
+     "competent_quanta": 72.43976641910851,
+     "blocked_quanta": 27.56023358089149,
+     "pulses": [
+      18.109938062756108,
+      16.154389762658326,
+      11.60650446540361,
+      8.150706959038347,
+      5.722007755090568
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.10994100713564,
+       15.058866975502157,
+       10.926481112736068,
+       7.914041101425109
+      ],
+      "baseline_mV": -69.79020909494619
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "corrected",
+     "node": "2646840393f57bee24afe49f15e5111e4be36463d7366db9b9ef8a6ee48b46a8",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280088047411333,
+      15.968616006037847,
+      11.162051493374696,
+      7.775520773957652
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.763511215392448,
+       15.019758816457562,
+       10.817679533637389
+      ],
+      "baseline_mV": -69.7902100188007
+     }
+    },
+    {
+     "hours": 84,
+     "arm": "delayed",
+     "node": "6386c0f2a04da0833e385d50d7fb849519c4a0a800545b7a35889820e21e5449",
+     "productive_RNA": 0.8902368449433866,
+     "cryptic_RNA": 1.9142214345405263e-05,
+     "body_protein": 0.7524423976895995,
+     "terminal_protein": 0.7515603246142017,
+     "competent_quanta": 75.15600220715115,
+     "blocked_quanta": 24.843997792848842,
+     "pulses": [
+      18.789000627428194,
+      16.75862091362801,
+      12.037738347202687,
+      8.449691547785449,
+      5.927412039411873
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       18.789000564549855,
+       15.621702908073816,
+       11.331466191151133,
+       8.202841054500905
+      ],
+      "baseline_mV": -69.7902087516726
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "control",
+     "node": "78a2737585e4ba7042b503a5ab11efbf9fe68b37f0699b72ec22907c4fb35c14",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472340565,
+      15.968614119422364,
+      11.16205094404233,
+      7.775520970348719
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365629784763,
+       14.985528944088442,
+       10.80489145428204
+      ],
+      "baseline_mV": -69.99979061137866
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "KD",
+     "node": "e6e6bd4240c423cfc6814065dd2cf0b5e7be0841dcba60b6e34f528d9064cec5",
+     "productive_RNA": 0.48279572141793675,
+     "cryptic_RNA": 0.08923721969972039,
+     "body_protein": 0.6292046337611822,
+     "terminal_protein": 0.6660227225388677,
+     "competent_quanta": 66.6035506957996,
+     "blocked_quanta": 33.3964493042004,
+     "pulses": [
+      16.65088447784557,
+      14.855760561353486,
+      10.678983302307135,
+      7.506691761232691,
+      5.278452441933439
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       16.65088713512307,
+       13.854994562698774,
+       10.05919376591627,
+       7.293002138329473
+      ],
+      "baseline_mV": -69.76046862090212
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "corrected",
+     "node": "9b56fa84299c29e38c6f2fd20c98e9e9b651502081c75c62add5e8d70a0406d1",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008866694609,
+      15.96861635762343,
+      11.16205159906046,
+      7.775520743348035
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.772402076496864,
+       15.025900162432603,
+       10.819990590756055
+      ],
+      "baseline_mV": -69.76046896298286
+     }
+    },
+    {
+     "hours": 96,
+     "arm": "delayed",
+     "node": "3d729750cdb05aecbd3dcec846adf4a928ae536b31d91cd6aca628ba2e957229",
+     "productive_RNA": 0.9725592121100094,
+     "cryptic_RNA": 4.673349193455021e-09,
+     "body_protein": 0.808225846322733,
+     "terminal_protein": 0.7786940515016021,
+     "competent_quanta": 77.86837984238787,
+     "blocked_quanta": 22.13162015761213,
+     "pulses": [
+      19.467097523867672,
+      17.361883356747544,
+      12.468070877094645,
+      8.747770659123635,
+      6.131864229339881
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       19.46709539273502,
+       16.19050902204419,
+       11.740260262206053,
+       8.49235648979335
+      ],
+      "baseline_mV": -69.76046840942449
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "control",
+     "node": "2db12f3a3ad3984d47182cec486cb9000a713f04cf6b5a36808511ecee891a9f",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.2800847251235,
+      15.968614137597976,
+      11.162050926624534,
+      7.775520967623322
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365631518735,
+       14.985528944448852,
+       10.80489144935846
+      ],
+      "baseline_mV": -69.999790453124
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "KD",
+     "node": "f3351a41d6bd58b2ce2e6896e01876fd3d09c27c42853bc868c2cb357197c2cd",
+     "productive_RNA": 0.4379943972163369,
+     "cryptic_RNA": 0.09539632764692993,
+     "body_protein": 0.5424838694993757,
+     "terminal_protein": 0.5697696647399173,
+     "competent_quanta": 56.97791393533842,
+     "blocked_quanta": 43.022086064661586,
+     "pulses": [
+      14.244476115181717,
+      12.712839503222547,
+      9.146330604948728,
+      6.439683245837296,
+      4.540240599186704
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       14.24447808503682,
+       11.865588892969448,
+       8.623589314332994,
+       6.262263188867161
+      ],
+      "baseline_mV": -69.6963716195002
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "corrected",
+     "node": "cc8a222e417db01f123caa32ec6d68d7ce4376c728dd5f61f9673b04933e8f1c",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.2800896705535,
+      15.96861692787703,
+      11.162051771553797,
+      7.775520695192695
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.786602188992457,
+       15.035732580946712,
+       10.823702171411158
+      ],
+      "baseline_mV": -69.69637154374355
+     }
+    },
+    {
+     "hours": 120,
+     "arm": "delayed",
+     "node": "a4aed534b96bbcd1b903bb351a0dbeaa5e5424e19d7b8e49ee3927be937636cc",
+     "productive_RNA": 0.9982849507576165,
+     "cryptic_RNA": 2.785491095898877e-16,
+     "body_protein": 0.9001111415967373,
+     "terminal_protein": 0.8728785984291841,
+     "competent_quanta": 87.28691421365305,
+     "blocked_quanta": 12.71308578634695,
+     "pulses": [
+      21.82173091748574,
+      19.4558069754659,
+      13.960126772978407,
+      9.779100515264886,
+      6.8366922613526135
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       21.8217289514399,
+       18.15386424605889,
+       13.149818908314229,
+       9.490706358567015
+      ],
+      "baseline_mV": -69.6963715506474
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "control",
+     "node": "3ac0f0c7109b1f5ca15a4260a26a18342a947d9d20299aca8425ed32f51abd9f",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472803465,
+      15.968614115740378,
+      11.162050942758567,
+      7.775520957937378
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315174706,
+       14.98552894447528,
+       10.804891455041624
+      ],
+      "baseline_mV": -69.99979039238829
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "KD",
+     "node": "167c7daeaf3a1e1f9138bf60ad862d46e5ff6fc6a3ece3457746ea8de098c90c",
+     "productive_RNA": 0.4125095588261954,
+     "cryptic_RNA": 0.09889988211931665,
+     "body_protein": 0.48255206858263666,
+     "terminal_protein": 0.5012572821138482,
+     "competent_quanta": 50.12637772837234,
+     "blocked_quanta": 49.87362227162765,
+     "pulses": [
+      12.531592808301001,
+      11.186672537056676,
+      8.053188691132398,
+      5.676513081574961,
+      4.009723557445672
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       12.531594158955139,
+       10.44672349230954,
+       7.597878170889179,
+       5.523727557785202
+      ],
+      "baseline_mV": -69.6228757878848
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "corrected",
+     "node": "e378be7912b6384484600271169d938fa149eeafa0e16505bbaa091a2c1a91d0",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28009037967784,
+      15.968617322413834,
+      11.162051895940094,
+      7.7755206624410285
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.796446334790637,
+       15.042565420167074,
+       10.826288990473568
+      ],
+      "baseline_mV": -69.62287587388231
+     }
+    },
+    {
+     "hours": 144,
+     "arm": "delayed",
+     "node": "465a0c83a4f4ea3fdad570825d73a0615a9e81587692f3ac0c3904eff700cc29",
+     "productive_RNA": 0.9998928094226959,
+     "cryptic_RNA": 1.6602569425091614e-23,
+     "body_protein": 0.9498054594544976,
+     "terminal_protein": 0.934948251883551,
+     "competent_quanta": 93.4943092734897,
+     "blocked_quanta": 6.505690726510297,
+     "pulses": [
+      23.373578608159097,
+      20.83511348195541,
+      14.9415945957079,
+      10.455661319524967,
+      7.296890768340458
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       23.37357753532739,
+       19.44890168874323,
+       14.077947653778264,
+       10.145506693789816
+      ],
+      "baseline_mV": -69.62287567832708
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "control",
+     "node": "c2a0b6efd2219dfb131de50ad8a424025cc326c1a07fc61cdf8e3e4224229453",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008472887776,
+      15.968614131000898,
+      11.162050918016222,
+      7.775520958797364
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.713656315136507,
+       14.985528944444766,
+       10.80489144996832
+      ],
+      "baseline_mV": -69.99979049973614
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "KD",
+     "node": "ee916a72056f9e520b9be0b7cb54fca37675630a0082d8fb551333b7369ab1ee",
+     "productive_RNA": 0.3979236495895302,
+     "cryptic_RNA": 0.10091274688931294,
+     "body_protein": 0.44313736918735086,
+     "terminal_protein": 0.45538077728639176,
+     "competent_quanta": 45.53850286863995,
+     "blocked_quanta": 54.46149713136005,
+     "pulses": [
+      11.384624654310258,
+      10.164344197355904,
+      7.320184895820324,
+      5.163776713743045,
+      3.6521291122787822
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       11.384625538486642,
+       9.495372873832563,
+       6.9092927722420425,
+       5.026955613620858
+      ],
+      "baseline_mV": -69.62229936644964
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "corrected",
+     "node": "7f1f88b65074f46a987581244bc11a032d015e9dbc77f4987cde8a57171d61d1",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.2800908486999,
+      15.96861758912744,
+      11.16205197693817,
+      7.775520640360498
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.802949856603867,
+       15.047086927225346,
+       10.82800426586043
+      ],
+      "baseline_mV": -69.62229937064559
+     }
+    },
+    {
+     "hours": 168,
+     "arm": "delayed",
+     "node": "0061e6aef2e3afd155f172ea3b4f17b2cebf18778d485273e28f3958b9b84aa4",
+     "productive_RNA": 0.9999933005889832,
+     "cryptic_RNA": 9.895756299225095e-31,
+     "body_protein": 0.9748870977730911,
+     "terminal_protein": 0.9673579452841793,
+     "competent_quanta": 96.73553307867242,
+     "blocked_quanta": 3.2644669213275836,
+     "pulses": [
+      24.183883923292207,
+      21.5550993190081,
+      15.453477362468295,
+      10.807937822560076,
+      7.535821639296966
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.183883379547392,
+       20.12664935361328,
+       14.563143276382133,
+       10.486736019879276
+      ],
+      "baseline_mV": -69.62229937066226
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "control",
+     "node": "09f893033e2ee195e1eb257e08873f6dad5538e08909bc06e4233e04153a01a3",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.28008471773569,
+      15.968614134179768,
+      11.16205094161652,
+      7.775520955451567
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.71365631491746,
+       14.985528944721837,
+       10.804891425473425
+      ],
+      "baseline_mV": -69.9997908693912
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "KD",
+     "node": "a48b3b9e1691739042b743a888a931e2956dd992d91e8eea19c0f2479475f4d8",
+     "productive_RNA": 0.38153493575387937,
+     "cryptic_RNA": 0.10319521051268427,
+     "body_protein": 0.3924818707653257,
+     "terminal_protein": 0.3954964986943027,
+     "competent_quanta": 39.54975454986298,
+     "blocked_quanta": 60.45024545013702,
+     "pulses": [
+      9.887438375764729,
+      8.82938755410575,
+      6.362129870953545,
+      4.492417495667332,
+      3.1825025835266265
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       9.887438593506603,
+       8.252068925973855,
+       6.0083734845252765,
+       4.375815379574451
+      ],
+      "baseline_mV": -69.54588216742333
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "corrected",
+     "node": "8913d7b43780d12d90dc1ed6d8ce8a0f41c257f4fa08e9713a2700a16bf3e307",
+     "productive_RNA": 1.0,
+     "cryptic_RNA": 0.0,
+     "body_protein": 1.0,
+     "terminal_protein": 1.0,
+     "competent_quanta": 100.0,
+     "blocked_quanta": 0.0,
+     "pulses": [
+      25.0,
+      22.280091451899263,
+      15.968617930136622,
+      11.162052077438174,
+      7.77552060788359
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       25.0,
+       20.811422338183206,
+       15.052985981775626,
+       10.830246259755253
+      ],
+      "baseline_mV": -69.54588209642203
+     }
+    },
+    {
+     "hours": 240,
+     "arm": "delayed",
+     "node": "93b1647b863abcb1b538d703cfcc42ac216d8cb84252241970047a6ed1f7aeef",
+     "productive_RNA": 0.9999999983644013,
+     "cryptic_RNA": 2.0956600232369247e-52,
+     "body_protein": 0.9968606086274667,
+     "terminal_protein": 0.9959173112749512,
+     "competent_quanta": 99.591698371487,
+     "blocked_quanta": 0.4083016285129938,
+     "pulses": [
+      24.89792467476174,
+      22.189422099877333,
+      15.904209692331715,
+      11.117799215503487,
+      7.7455922594098565
+     ],
+     "somatic": {
+      "soma_spikes": 4,
+      "process_spikes": 4,
+      "quanta": [
+       24.897924606627203,
+       20.726809686720962,
+       14.992458447080557,
+       10.78759588509919
+      ],
+      "baseline_mV": -69.54588212094991
+     }
+    }
+   ],
+   "archived": {
+    "recovery": {
+     "body_protein": {
+      "status": "recovered",
+      "first_observed_h": 120,
+      "confirmed_h": 144,
+      "since_intervention_h": 48
+     },
+     "terminal_protein": {
+      "status": "recovered",
+      "first_observed_h": 144,
+      "confirmed_h": 168,
+      "since_intervention_h": 72
+     },
+     "first_quanta": {
+      "status": "recovered",
+      "first_observed_h": 144,
+      "confirmed_h": 168,
+      "since_intervention_h": 72
+     },
+     "train_quanta": {
+      "status": "recovered",
+      "first_observed_h": 144,
+      "confirmed_h": 168,
+      "since_intervention_h": 72
+     }
+    },
+    "lag_from_body_h": {
+     "body_protein": 0,
+     "terminal_protein": 24,
+     "first_quanta": 24,
+     "train_quanta": 24
+    },
+    "relative_to_control": {
+     "KD": {
+      "body_protein": [
+       1.0,
+       0.9998103996589374,
+       0.9974660281458361,
+       0.9771544588008074,
+       0.875192367574141,
+       0.7445087135085031,
+       0.7133232764486092,
+       0.6835801788656274,
+       0.6292046337611822,
+       0.5424838694993757,
+       0.48255206858263666,
+       0.44313736918735086,
+       0.3924818707653257
+      ],
+      "terminal_protein": [
+       1.0,
+       0.9999752631470665,
+       0.999354758720764,
+       0.9895979201360543,
+       0.912179682557095,
+       0.7875806161478528,
+       0.755551413620107,
+       0.7243834961056516,
+       0.6660227225388677,
+       0.5697696647399173,
+       0.5012572821138482,
+       0.45538077728639176,
+       0.3954964986943027
+      ],
+      "first_quanta": [
+       1.0,
+       0.9999753197183197,
+       0.999355407496212,
+       0.9896021964802231,
+       0.9121923963136851,
+       0.787595422193136,
+       0.7555659297272277,
+       0.7243975225102443,
+       0.6660353791138227,
+       0.5697790446072687,
+       0.50126371233204,
+       0.4553849861724103,
+       0.39549753503058915
+      ],
+      "train_quanta": [
+       1.00000000011274,
+       0.9999756310102416,
+       0.9993635569420893,
+       0.9897324745063728,
+       0.9132070784651947,
+       0.789715735200789,
+       0.7579070316700961,
+       0.7269285546653489,
+       0.6688559054718249,
+       0.5728885084420787,
+       0.5044357202239858,
+       0.4585322978608364,
+       0.39853220716214427
+      ]
+     },
+     "corrected": {
+      "body_protein": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "terminal_protein": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "first_quanta": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "train_quanta": [
+       1.00000000011274,
+       0.9999999995103386,
+       0.9999999994403048,
+       1.0000000025651132,
+       1.000000024240818,
+       1.0000000538584162,
+       1.0000000611067732,
+       1.0000000678608143,
+       1.0000000804241256,
+       1.0000001010899704,
+       1.0000001157857843,
+       1.0000001255493607,
+       1.0000001377161174
+      ]
+     },
+     "delayed": {
+      "body_protein": [
+       1.0,
+       0.9998103996589374,
+       0.9974660281458361,
+       0.9771544588008074,
+       0.875192367574141,
+       0.7445087135085031,
+       0.7352678021106169,
+       0.7524423976895995,
+       0.808225846322733,
+       0.9001111415967373,
+       0.9498054594544976,
+       0.9748870977730911,
+       0.9968606086274667
+      ],
+      "terminal_protein": [
+       1.0,
+       0.9999752631470665,
+       0.999354758720764,
+       0.9895979201360543,
+       0.912179682557095,
+       0.7875806161478528,
+       0.760422682039661,
+       0.7515603246142017,
+       0.7786940515016021,
+       0.8728785984291841,
+       0.934948251883551,
+       0.9673579452841793,
+       0.9959173112749512
+      ],
+      "first_quanta": [
+       1.0,
+       0.9999753197183197,
+       0.999355407496212,
+       0.9896021964802231,
+       0.9121923963136851,
+       0.787595422193136,
+       0.760431333278576,
+       0.7515600250971278,
+       0.7786839009547069,
+       0.8728692366994296,
+       0.9349431443263638,
+       0.9673553569316883,
+       0.9959169869904696
+      ],
+      "train_quanta": [
+       1.00000000011274,
+       0.9999756310102416,
+       0.9993635569420893,
+       0.9897324745063728,
+       0.9132070784651947,
+       0.7897157352007886,
+       0.762740674013959,
+       0.7539271816919109,
+       0.780868702946182,
+       0.8742756762260615,
+       0.9357139346642203,
+       0.9677555552002497,
+       0.9959686355874285
+      ]
+     }
+    }
+   },
+   "restart": {
+    "comparison": "passed",
+    "refined_minus_default_each_quanta": [
+     0.0,
+     6.629601756458214e-09,
+     1.1825207479887467e-08,
+     -1.4576448492675809e-08,
+     -3.160128247969851e-08
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "note": "External values for comparison. Different cells, perturbations and units. None was used to set a model parameter.",
+  "keuss_2026": {
+    "citation": "Keuss et al., Nature (2026)",
+    "doi": "10.1038/s41586-026-11256-2",
+    "read": "full text, Methods, Source Data and Supplementary Table 3",
+    "halo_tdp43_time_course": {
+      "figure": "Fig. 1f, Source Data sheet 1f",
+      "cells": "human iPSC-derived cortical-like neurons with HaloTag-TDP-43, 30 nM HaloPROTAC-E",
+      "replicates": 2,
+      "unit": "percent of day 0, mean of two replicates",
+      "days": [0, 1, 2, 4, 7, 10],
+      "UNC13A_protein_pct": [100.0, 60.08, 36.095, 16.445, 3.935, 1.905],
+      "UNC13A_replicates_pct": [[100.0, 100.0], [61.7, 58.46], [29.0, 43.19], [13.82, 19.07], [3.93, 3.94], [2.46, 1.35]]
+    },
+    "motor_neuron_batches": {
+      "figures": "Fig. 4d (evoked EPSC amplitude) and Extended Data Fig. 10k (UNC13A protein), Source Data",
+      "cells": "human iPSC-derived spinal motor neurons in autaptic micro-island cultures",
+      "treatment": "TDP-43 gapmer and UNC13A splice-correcting ASO M21-6, both from day 45 after plating, weekly for three weeks; recordings one week after the last application",
+      "pairing": "rows of the Extended Data Fig. 10k sheet matched to batches 1-3 of the Fig. 4d sheet in listed order; protein and currents come from the same differentiation batch, not the same cells",
+      "unit": "UNC13A protein as percent of the batch control; mean evoked EPSC amplitude in nA and as percent of the batch control mean",
+      "rows": [
+        {"batch": 1, "condition": "control", "cells": 10, "UNC13A_pct": 100.0, "eEPSC_mean_nA": 9.2907, "eEPSC_pct": 100.0},
+        {"batch": 1, "condition": "TDP-43 knockdown", "cells": 10, "UNC13A_pct": 4.49, "eEPSC_mean_nA": 1.4163, "eEPSC_pct": 15.24},
+        {"batch": 1, "condition": "knockdown + M21-6", "cells": 11, "UNC13A_pct": 94.22, "eEPSC_mean_nA": 4.1127, "eEPSC_pct": 44.27},
+        {"batch": 2, "condition": "control", "cells": 13, "UNC13A_pct": 100.0, "eEPSC_mean_nA": 2.4018, "eEPSC_pct": 100.0},
+        {"batch": 2, "condition": "TDP-43 knockdown", "cells": 8, "UNC13A_pct": 8.42, "eEPSC_mean_nA": 1.7183, "eEPSC_pct": 71.54},
+        {"batch": 2, "condition": "knockdown + M21-6", "cells": 7, "UNC13A_pct": 252.34, "eEPSC_mean_nA": 2.4346, "eEPSC_pct": 101.37},
+        {"batch": 3, "condition": "control", "cells": 11, "UNC13A_pct": 100.0, "eEPSC_mean_nA": 4.1582, "eEPSC_pct": 100.0},
+        {"batch": 3, "condition": "TDP-43 knockdown", "cells": 12, "UNC13A_pct": 36.33, "eEPSC_mean_nA": 1.3354, "eEPSC_pct": 32.11},
+        {"batch": 3, "condition": "knockdown + M21-6", "cells": 7, "UNC13A_pct": 166.73, "eEPSC_mean_nA": 4.5891, "eEPSC_pct": 110.36}
+      ]
+    }
+  },
+  "zarebidaki_2020": {
+    "citation": "Zarebidaki et al., Journal of Neuroscience (2020)",
+    "doi": "10.1523/JNEUROSCI.1922-20.2020",
+    "read": "full text, Results and Fig. 5F-H",
+    "cells": "mouse hippocampal autaptic neurons, graded Munc13-1 knockdown",
+    "relation": "Y = M / (1 + (K / X)^n), X is presynaptic Munc13-1 relative to VGLUT1, normalized to control",
+    "fits": {
+      "readily_releasable_pool": {"K": 0.25, "n": 1.9},
+      "evoked_EPSC": {"K": 0.19, "n": 2.6},
+      "mEPSC_frequency": {"K": 0.2, "n": 1.6}
+    },
+    "use": "static illustration of a saturating alternative to the linear pool rule; not part of the simulated model"
+  }
+}

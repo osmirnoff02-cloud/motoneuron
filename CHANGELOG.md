@@ -1,5 +1,6 @@
 # Unreleased
 
+- Publish the [UNC13A splice-correction study](experiments/unc13a-splice-correction/README.md) for MN01.3 with compact observations, analysis code, figures and a web page. Model files, release results and tags are unchanged.
 - Run the 10 ms MN01.3 check in the GitHub workflow on Linux, Windows and macOS.
 - Update the [validation record](docs/VALIDATION.md), [scope](docs/SCOPE.md) and [model description](docs/MODEL.md) for MN01.3. Model code, parameters and references are unchanged.
 

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="UNC13A splice correction in a motor neuron simulation. Follow RNA, protein and release after correction is imposed three days into a deficit, and compare with human neuron data.">
+  <meta name="theme-color" content="#18121b">
+  <meta property="og:title" content="UNC13A splice correction after a deficit | Motoneuron">
+  <meta property="og:description" content="UNC13A splice correction in a motor neuron simulation. Follow RNA, protein and release after correction is imposed three days into a deficit, and compare with human neuron data.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://motoneuron.ai/research/unc13a/">
+  <link rel="canonical" href="https://motoneuron.ai/research/unc13a/">
+  <link rel="icon" href="../../neuron-icon.png?v=2" type="image/png" sizes="64x64">
+  <link rel="icon" href="../../motoneuron-mark.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="../../styles.css?v=6">
+  <link rel="stylesheet" href="study.css">
+  <title>UNC13A splice correction after a deficit | Motoneuron</title>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header id="top" class="site-header frame">
+    <a class="wordmark" href="../../"><img class="mark" src="../../motoneuron-mark.svg" alt="" width="32" height="32">Motoneuron</a>
+    <nav aria-label="Main navigation">
+      <a href="../">Research</a>
+      <a href="../../#model">The model</a>
+      <a href="../../#experiments">Experiments</a>
+      <a href="../../#therapeutics">Therapeutics</a>
+      <a href="../../#contribute">Contribute</a>
+      <a class="github" href="https://github.com/osmirnoff02-cloud/motoneuron" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+  <main id="content" class="st" tabindex="-1">
+    <div class="st-lead">
+      <div class="frame st-leadgrid">
+        <div>
+          <p class="tag">Computational study &nbsp; / &nbsp; MN01.3</p>
+          <h1>Can a late <em>UNC13A</em> correction restore release?</h1>
+          <p class="dek">In the simulation, correcting UNC13A splicing three days into a deficit brought release back within a week while TDP-43 production stayed low. The result rests on one untested assumption.</p>
+          <a class="action" href="#time-course">Follow the time course ↓</a>
+        </div>
+        <div class="st-readout">
+          <p class="tag">Day 10 &nbsp; / &nbsp; Release over five pulses</p>
+          <div><b>39.7<small>%</small></b>No correction</div>
+          <div><b>99.6<small>%</small></b>Correction from 72 h</div>
+          <p>Simulated values relative to a concurrent control. TARDBP transcription was held at 10% in both arms.</p>
+        </div>
+      </div>
+    </div>
+    <nav class="jump frame" aria-label="Study sections"><a href="#time-course">Time course</a><a href="#recovery">Recovery</a><a href="#human">Human neuron data</a><a href="#rule">The linear rule</a><a href="#questions">Open questions</a><a href="#data">Data and code ↗</a></nav>
+    <div class="frame">
+      <aside class="note"><strong>Scope · 26 December 2026</strong> This simulation uses MN01.3, the model of release 0.12.0. It has no human calibration, no drug model and no muscle fiber. “Correction” sets the productive share of UNC13A RNA to 1. It cannot predict the effect of an antisense oligonucleotide in people.</aside>
+      <section id="time-course">
+        <p class="tag">01 &nbsp; / &nbsp; Four arms from one resting state</p>
+        <h2>Release falls with the protein and returns with it</h2>
+        <div class="pair">
+          <div>
+            <p>We held TARDBP transcription at <strong>10%</strong> of baseline. Without correction, UNC13A at the axon terminal fell to 76.6% of control after 72 hours and to 39.4% after 10 days. Release over five pulses at the terminal fell to <strong>39.7%</strong>.</p>
+            <p>Correction imposed at 72 hours brought release to <strong>88.9%</strong> two days later, 94.4% after three days and 99.6% by day 10. Correction from the start prevented the deficit.</p>
+            <p>The neuron kept firing normally. A current at the cell body produced four spikes in every arm at every visit. Only the amount released per spike changed.</p>
+          </div>
+          <figure class="plot" data-view="course" aria-label="Percent of the concurrent control at 13 visits over 240 hours for three treated arms.">
+            <div class="choosers">
+              <div class="chooser" role="group" aria-label="Choose a readout" hidden><button type="button" data-field="train_quanta" aria-pressed="true">Release</button><button type="button" data-field="terminal_protein" aria-pressed="false">Terminal protein</button><button type="button" data-field="body_protein" aria-pressed="false">Cell-body protein</button><button type="button" data-field="productive_RNA" aria-pressed="false">RNA</button></div>
+              <div class="chooser" role="group" aria-label="Choose a delivery time" hidden><span>Delivery</span><button type="button" data-tau="2" aria-pressed="false">2 h</button><button type="button" data-tau="4" aria-pressed="true">4 h</button><button type="button" data-tau="8" aria-pressed="false">8 h</button></div>
+            </div>
+            <div class="graphic"><p class="fine"><a href="#data">View the figures and tables on GitHub</a></p></div>
+            <figcaption>Percent of the concurrent control. Dots mark the 13 visits. Release is the sum over five action potentials imposed at the terminal, 100 ms apart.</figcaption>
+            <details hidden><summary>View plotted values</summary><div class="scroller" tabindex="0"></div></details>
+          </figure>
+        </div>
+        <details class="extra"><summary>Why release follows protein so closely</summary>
+          <p>The model assumes that the unavailable share of primed vesicles equals the missing share of terminal UNC13A. Release therefore tracks terminal protein almost exactly. The ratio of the second to the first pulse stayed between 0.891 and 0.893 in every arm, because the model changes the size of the releasable pool and leaves the calcium trigger unchanged.</p>
+          <p>The time course of the protein comes from three assumed time constants: RNA with a half-life of 6 hours, cell-body protein with a half-life of 24 hours and delivery to the terminal in 2 to 8 hours. <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/experiments/unc13a-splice-correction/METHODS.md#equations" target="_blank" rel="noopener">Inspect the equations</a>.</p>
+        </details>
+      </section>
+      <section id="recovery">
+        <p class="tag">02 &nbsp; / &nbsp; After correction at 72 hours</p>
+        <h2>RNA returns in a day, release in two to three</h2>
+        <p class="intro">We counted a readout as recovered at the first of two successive visits between 90% and 110% of control. The rule was set before the run.</p>
+        <ul class="times">
+          <li>Productive RNA<b>24 h</b>97.3% at the 96-hour visit</li>
+          <li>Cell-body protein<b>48 h</b>90.0% at the 120-hour visit</li>
+          <li>Terminal protein<b>72 h</b>94.3% at the 144-hour visit</li>
+          <li>Release<b>72 h</b>94.4% at the 144-hour visit</li>
+        </ul>
+        <div class="cols">
+          <div><h3>Release first fell further</h3>
+          <p>For 6 to 12 hours after correction, release kept falling. Protein made before the correction was still being lost faster than new protein arrived. The lowest value was 74.5% of control, six hours after correction.</p></div>
+          <div><h3>Delivery time mattered little</h3>
+          <p>With delivery to the terminal in 2, 4 or 8 hours, release two days after correction was 89.5%, 88.9% or 87.4%. The first visit inside the band was the same. Visits were 24 hours apart at this stage, so the crossing is known only to that resolution.</p></div>
+        </div>
+      </section>
+      <section id="human">
+        <p class="tag">03 &nbsp; / &nbsp; Comparison with Keuss et al.</p>
+        <h2>The experiments went deeper and did not test a late start</h2>
+        <div class="pair">
+          <div>
+            <p><a href="https://doi.org/10.1038/s41586-026-11256-2" target="_blank" rel="noopener">Keuss et al.</a> compared the same three conditions in human iPSC-derived neurons. In both the experiments and the simulation, correcting UNC13A splicing increased synaptic output while TDP-43 stayed low.</p>
+            <p>The deficits differ in depth. After TDP-43 degradation, UNC13A protein fell to <strong>1.9%</strong> of the start by day 10. In our scenario, 39.4% remained. The perturbations differ, so the two curves are not expected to match.</p>
+            <p>In the motor neuron cultures, the corrective oligonucleotide was started together with the knockdown. Correction after a deficit has formed has no counterpart in that study. Our delayed arm is a prediction awaiting a matching measurement.</p>
+          </div>
+          <figure class="plot" data-view="halo" aria-label="UNC13A protein over ten days in the simulation and in the published degradation experiment.">
+            <div class="graphic"><p class="fine"><a href="#data">View the figures and tables on GitHub</a></p></div>
+            <figcaption>Percent of the starting level. Simulation: terminal UNC13A with TARDBP transcription at 10%, delivery 4 h. Experiment: cortical-like neurons after TDP-43 degradation, two replicates. Different cells and perturbations.</figcaption>
+            <details hidden><summary>View plotted values</summary><div class="scroller" tabindex="0"></div></details>
+          </figure>
+        </div>
+        <div class="sub cols">
+          <div><h3>Protein and current by batch</h3>
+          <p>Each motor neuron batch provides UNC13A protein and evoked currents. They come from the same differentiation batch but from different cells. We matched the rows of the two source data sheets in listed order.</p>
+          <p>In batch 1, the corrected cultures had 94% of control protein and 44% of the control current. In batches 2 and 3, protein exceeded control and the currents were at control level. Three batches cannot define the relation.</p></div>
+          <div>
+            <table><caption>Motor neurons · percent of the batch control</caption><thead><tr><th>Batch and condition</th><th>UNC13A protein</th><th>Mean evoked current</th></tr></thead>
+              <tbody><tr><th>1 · Knockdown</th><td>4.5</td><td>15.2</td></tr>
+              <tr><th>1 · Knockdown + correction</th><td>94.2</td><td>44.3</td></tr>
+              <tr><th>2 · Knockdown</th><td>8.4</td><td>71.5</td></tr>
+              <tr><th>2 · Knockdown + correction</th><td>252.3</td><td>101.4</td></tr>
+              <tr><th>3 · Knockdown</th><td>36.3</td><td>32.1</td></tr>
+              <tr><th>3 · Knockdown + correction</th><td>166.7</td><td>110.4</td></tr></tbody></table>
+            <p class="fine">Extended Data Fig. 10k and Fig. 4d, published source data. Currents are means over 7 to 12 cells per group.</p>
+          </div>
+        </div>
+      </section>
+      <section id="rule">
+        <p class="tag">04 &nbsp; / &nbsp; The main assumption</p>
+        <h2>What if terminals have a reserve?</h2>
+        <div class="cols">
+          <div><p>The model ties release linearly to terminal UNC13A. In mouse hippocampal neurons, <a href="https://doi.org/10.1523/JNEUROSCI.1922-20.2020" target="_blank" rel="noopener">Zarebidaki et al.</a> found a saturating relation. The releasable pool reached half its maximum at 25% of normal Munc13-1.</p>
+          <p>Applying their published fits to our simulated protein levels gives a much smaller deficit. At 72 hours there would be little to restore. This is arithmetic on a published curve. It involved no model run.</p>
+          <p>If human motor terminals have a similar reserve, the simulated deficit is close to an upper bound for this protein time course. The protein time course itself does not depend on the rule.</p></div>
+          <div>
+            <table><caption>Release expected at the simulated protein level · percent of control</caption><thead><tr><th>Terminal UNC13A</th><th>Linear rule</th><th>Saturating pool</th><th>Saturating current</th></tr></thead>
+              <tbody><tr><th>76.6% at 72 h</th><td>76.6</td><td>95.8</td><td>98.7</td></tr>
+              <tr><th>39.4% on day 10</th><td>39.4</td><td>75.4</td><td>88.1</td></tr></tbody></table>
+            <p class="fine">Saturating columns use the mouse fits for the readily releasable pool and the evoked current. They do not calibrate a human motor terminal.</p>
+          </div>
+        </div>
+        <details class="extra"><summary>Numerical limits</summary>
+          <p>The control and treated arms were integrated with different solver settings over the long intervals. All comparisons with control are affected. A direct check of the two settings covers one six-hour interval, where the largest scaled difference was 1.2e−6 against a limit of 1e−5. The arms with and without correction share settings at all but one visit. <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/experiments/unc13a-splice-correction/METHODS.md#numerical-checks" target="_blank" rel="noopener">Read the numerical checks</a>.</p>
+        </details>
+      </section>
+      <section id="questions">
+        <p class="tag">05 &nbsp; / &nbsp; Questions for experimental comparison</p>
+        <h2>What would test this prediction?</h2>
+        <ol class="asks">
+          <li>If a splice-correcting oligonucleotide is started after UNC13A protein has already fallen, how quickly do protein and evoked responses return?</li>
+          <li>How do terminal UNC13A, the readily releasable pool and evoked responses relate in human neurons, measured in matched cultures at the same time points?</li>
+          <li>Does the releasable pool scale linearly with synaptic UNC13A, or is there a reserve?</li>
+        </ol>
+      </section>
+      <section id="data">
+        <p class="tag">06 &nbsp; / &nbsp; Reproducibility</p>
+        <h2>Inspect the study</h2>
+        <div class="cols">
+          <div><p>426 saved blocks cover 2,664 model hours across four arms and three delivery times. Every arm of a series began from the same resting state.</p>
+          <p>The public code reproduces the analysis from saved observations. A new simulation would also require the research dispatcher and native checkpoints.</p>
+          <a class="action" href="https://github.com/osmirnoff02-cloud/motoneuron/tree/main/experiments/unc13a-splice-correction">Read the study on GitHub ↗</a></div>
+          <ul class="sources">
+            <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/experiments/unc13a-splice-correction/report/visits.csv" target="_blank" rel="noopener">All visits · CSV</a> &nbsp; / &nbsp; <a href="study.json">Chart data · JSON</a></li>
+            <li><a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/experiments/unc13a-splice-correction/METHODS.md" target="_blank" rel="noopener">Methods, equations and limits</a></li>
+            <li><a href="https://doi.org/10.1038/s41586-026-11256-2" target="_blank" rel="noopener">Keuss et al. · Nature 2026, Figs. 1f and 4d, Extended Data Fig. 10k</a></li>
+            <li><a href="https://doi.org/10.1523/JNEUROSCI.1922-20.2020" target="_blank" rel="noopener">Zarebidaki et al. · J. Neurosci. 2020, Fig. 5</a></li>
+          </ul>
+        </div>
+        <p class="fine">This is an independent analysis of published figures and source data. No endorsement by the cited groups is implied.</p>
+      </section>
+    </div>
+    <script src="study.js" defer></script>
+  </main>
+
+  <footer class="footer">
+    <div class="frame">
+      <a class="wordmark" href="../../"><img class="mark" src="../../motoneuron-mark.svg" alt="" width="32" height="32">Motoneuron</a>
+      <nav aria-label="Project resources">
+        <a href="#top">Back to top</a>
+        <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/CITATION.cff" target="_blank" rel="noopener">Cite the model</a>
+        <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/v0.12.0/LICENSE.txt" target="_blank" rel="noopener">Research license</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

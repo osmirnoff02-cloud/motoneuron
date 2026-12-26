@@ -64,6 +64,8 @@ The model supports perturbation and correction experiments for selected implemen
 
 ## Experiments
 
+[UNC13A splice correction after a deficit](experiments/unc13a-splice-correction/README.md) · [Explore the data](https://motoneuron.ai/research/unc13a/). This MN01.3 study follows RNA, protein and release when correction starts three days into a deficit. The model ties release linearly to terminal UNC13A, an assumption that is untested for human neurons.
+
 [STMN2 delivery and recovery](experiments/stmn2-delivery/README.md) · [Explore the data](https://motoneuron.ai/research/stmn2/). This preliminary MN01.1 study uses a separate research build. The experiments below use the release engine.
 
 Computational experiments on the role of TDP-43 in the model motor neuron. Each starts from the rest point of the release build (model hour 2528, supplied in the package), follows a changed branch and a matched control for up to four weeks of model time, and reports one time series for one parameter set: a scenario calculation, not a measurement or a calibration against human motor neurons. [Experiment index, entry points and checks](experiments/README.md).

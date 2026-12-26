@@ -4,6 +4,8 @@
 
 [Home](../README.md) · [Running guide](../docs/RUNNING.md)
 
+**Separate MN01.3 study** · [UNC13A splice correction after a deficit](unc13a-splice-correction/README.md) · [Interactive figures](https://motoneuron.ai/research/unc13a/). The analysis uses saved observations from the research series of the release 0.12.0 model. Rerunning the integration needs the research dispatcher, which is outside this package.
+
 **Separate MN01.1 study** · [STMN2 delivery and recovery](stmn2-delivery/README.md) · [Interactive figures](https://motoneuron.ai/research/stmn2/). The preliminary analysis uses saved summaries from a separate research build. The table below covers the release engine.
 
 | Experiment | Entry point | Start state | Reference check |
