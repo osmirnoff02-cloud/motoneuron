@@ -51,6 +51,20 @@ def recovery(times, values, intervention):
     return dict(status='right censored', last_h=times[-1])
 
 
+def spike_timing(rows, visits):
+    """Shift of the somatic spikes against the control of the same visit, in ms."""
+    at = {(v['hours'], v['arm']): v['somatic']['soma_spike_times_s'] for v in rows}
+    shift = lambda h, arm, i: round((at[h, arm][i] - at[h, 'control'][i]) * 1e3, 6)
+    spread = max(max(at[h, a][i] for a in TREATED) - min(at[h, a][i] for a in TREATED)
+                 for h in visits for i in range(4))
+    return dict(
+        spikes_per_test=4,
+        control_fourth_spike_ms=[round(at[h, 'control'][3] * 1e3, 6) for h in visits],
+        fourth_spike_shift_ms={arm: [shift(h, arm, 3) for h in visits] for arm in TREATED},
+        largest_shift_ms=max(abs(shift(h, arm, i)) for h in visits for arm in TREATED for i in range(4)),
+        largest_spread_between_treated_arms_ms=round(spread * 1e3, 6))
+
+
 def hill(share, fit):
     """Response at a protein share, relative to the response at a share of 1."""
     k, n = fit['K'], fit['n']
@@ -72,6 +86,10 @@ def verify(protocol, data):
             require(len(row['pulses']) == 5 and all(v > 0 for v in row['pulses']), 'Terminal train')
             require(row['somatic']['soma_spikes'] == row['somatic']['process_spikes'] == 4
                     and len(row['somatic']['quanta']) == 4, 'Somatic test')
+            for key in ('soma_spike_times_s', 'process_spike_times_s'):
+                times = row['somatic'][key]
+                require(len(times) == 4 and all(0. < a < b < .5 for a, b in zip(times, times[1:])),
+                        'Spike times')
             for key in ('productive_RNA', 'body_protein', 'terminal_protein'):
                 require(0. <= row[key] <= 1. + 1e-9, 'Relative pool outside range')
             nodes.add(row['node'])
@@ -114,6 +132,7 @@ def analyse():
             control=by[visits[0], 'control'],
             paired_pulse_ratio={arm: [row['pulses'][1] / row['pulses'][0]
                                       for row in series['rows'] if row['arm'] == arm] for arm in ARMS},
+            somatic_spikes=spike_timing(series['rows'], visits),
             refined_minus_default_max_quanta=max(
                 abs(v) for v in series['restart']['refined_minus_default_each_quanta']))
     main = out[protocol['primary_delivery_tau_h']]['relative_to_control']
@@ -133,7 +152,7 @@ def analyse():
         static_illustration=dict(
             note='Published mouse fits applied to the simulated protein share. Not a model run.',
             rows=illustration),
-        limits=['linear pool rule is an assumption', 'no human calibration',
+        limits=['linear target of the pool rule is an assumption', 'no human calibration',
                 'comparisons with control mix solver configurations',
                 'recovery times are limited by the visit schedule'])
     return protocol, data, reference, out, results
@@ -146,7 +165,7 @@ def table(protocol, data, out):
     names = ('productive_RNA', 'body_protein', 'terminal_protein', 'first_quanta', 'train_quanta',
              'somatic_quanta')
     writer.writerow(['delivery_tau_h', 'hours', 'arm', 'cryptic_RNA', *names, 'soma_spikes',
-                     *('rel_' + v for v in names)])
+                     'soma_fourth_spike_ms', *('rel_' + v for v in names)])
     for series in data['series']:
         tau = series['delivery_tau_h']
         for row in series['rows']:
@@ -156,6 +175,7 @@ def table(protocol, data, out):
                    [out[tau]['relative_to_control'][row['arm']][k][i] for k in names])
             writer.writerow([tau, row['hours'], row['arm'], repr(row['cryptic_RNA']),
                              *(repr(m[k]) for k in names), row['somatic']['soma_spikes'],
+                             f"{row['somatic']['soma_spike_times_s'][3] * 1e3:.6f}",
                              *(f'{v:.6f}' for v in rel)])
     return buf.getvalue().encode()
 

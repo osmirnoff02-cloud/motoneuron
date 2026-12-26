@@ -39,20 +39,26 @@
   },
   "follow_blocks": {"output_step_s": 300.0, "max_step_s": 300.0},
   "solver": {"method": "BDF", "rtol": 1e-08, "atol": 1e-10, "refined_rtol": 1e-09, "refined_atol": 1e-11},
+  "restart_check": {"block_s": 0.04, "pulse_times_s": [0.01, 0.03], "state_rtol": 1e-06, "state_atol": 1e-07,
+                    "release_rtol": 1e-06, "release_atol": 1e-07, "pulse_time_rtol": 0.0, "pulse_time_atol_s": 1e-08},
+  "long_interval_configurations": {"total": 3, "control_quiet": 36, "treated_default": 30, "treated_third": 63,
+                                   "comparisons_with_control_mixed": 108,
+                                   "paired_check": "one pair of configurations over one six-hour interval"},
   "unc13a_branch": {
     "scheme": "UNC13A_relative_v1",
     "code": "mn013/data/neuron-model/unc13a.py",
+    "units": "productive RNA, cell-body protein and terminal protein relative to rest; cryptic RNA starts at 0 on the precursor flux shared with productive RNA; unavailable subset as a fraction of nominal pool capacity",
     "productive_rna_half_life_h": 6.0,
     "cryptic_rna_half_life_h": 1.0,
     "body_protein_half_life_h": 24.0,
     "terminal_delivery_tau_h": "2, 4 or 8",
-    "pool_rule": "unavailable share of the primed pool = 1 - terminal protein, bounded to [0, 1]",
+    "pool_rule": "target, not an identity: with u = 1 - terminal protein bounded to [0, 1], primed pool P and unavailable subset B as fractions of nominal capacity, dB/dt = u * priming_flux + (u * P - B) / priming_tau; B does not jump at a release; release draws on P - B",
     "parameter_status": "scenario inputs; not fitted to any measurement",
     "human_calibrated": false
   },
   "recovery_rule": {
     "deficit_at_intervention": "value at 72 h at or below 0.9 of control",
-    "band": "above 0.9 and at most 1.1 of control",
+    "band": "(0.9, 1.1] of control: above 0.9 and at most 1.1",
     "confirmation": "two successive visits inside the band; the first is reported",
     "resolution": "limited by the visit schedule"
   },

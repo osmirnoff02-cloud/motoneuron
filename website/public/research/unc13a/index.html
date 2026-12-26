@@ -56,7 +56,7 @@
           <div>
             <p>We held TARDBP transcription at <strong>10%</strong> of baseline. Without correction, UNC13A at the axon terminal fell to 76.6% of control after 72 hours and to 39.4% after 10 days. Release over five pulses at the terminal fell to <strong>39.7%</strong>.</p>
             <p>Correction imposed at 72 hours brought release to <strong>88.9%</strong> two days later, 94.4% after three days and 99.6% by day 10. Correction from the start prevented the deficit.</p>
-            <p>The neuron kept firing normally. A current at the cell body produced four spikes in every arm at every visit. Only the amount released per spike changed.</p>
+            <p>A current at the cell body produced four spikes at the soma and four in the axon in every arm at every visit. With reduced TARDBP the spikes came up to 9.3 ms earlier, with or without UNC13A correction.</p>
           </div>
           <figure class="plot" data-view="course" aria-label="Percent of the concurrent control at 13 visits over 240 hours for three treated arms.">
             <div class="choosers">
@@ -69,17 +69,17 @@
           </figure>
         </div>
         <details class="extra"><summary>Why release follows protein so closely</summary>
-          <p>The model assumes that the unavailable share of primed vesicles equals the missing share of terminal UNC13A. Release therefore tracks terminal protein almost exactly. The ratio of the second to the first pulse stayed between 0.891 and 0.893 in every arm, because the model changes the size of the releasable pool and leaves the calcium trigger unchanged.</p>
+          <p>In the model, the share of primed vesicles that cannot be released moves toward the missing share of terminal UNC13A. This target is linear in protein. Release therefore tracks terminal protein closely. The ratio of the second to the first pulse stayed between 0.891 and 0.893 in every arm, because the model changes the size of the releasable pool and leaves the calcium trigger unchanged.</p>
           <p>The time course of the protein comes from three assumed time constants: RNA with a half-life of 6 hours, cell-body protein with a half-life of 24 hours and delivery to the terminal in 2 to 8 hours. <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/experiments/unc13a-splice-correction/METHODS.md#equations" target="_blank" rel="noopener">Inspect the equations</a>.</p>
         </details>
       </section>
       <section id="recovery">
         <p class="tag">02 &nbsp; / &nbsp; After correction at 72 hours</p>
         <h2>RNA returns in a day, release in two to three</h2>
-        <p class="intro">We counted a readout as recovered at the first of two successive visits between 90% and 110% of control. The rule was set before the run.</p>
+        <p class="intro">We counted a readout as recovered at the first of two successive visits above 90% and at most 110% of control. The rule was set before the run.</p>
         <ul class="times">
           <li>Productive RNA<b>24 h</b>97.3% at the 96-hour visit</li>
-          <li>Cell-body protein<b>48 h</b>90.0% at the 120-hour visit</li>
+          <li>Cell-body protein<b>48 h</b>90.01% at the 120-hour visit</li>
           <li>Terminal protein<b>72 h</b>94.3% at the 144-hour visit</li>
           <li>Release<b>72 h</b>94.4% at the 144-hour visit</li>
         </ul>
@@ -95,7 +95,7 @@
         <h2>The experiments went deeper and did not test a late start</h2>
         <div class="pair">
           <div>
-            <p><a href="https://doi.org/10.1038/s41586-026-11256-2" target="_blank" rel="noopener">Keuss et al.</a> compared the same three conditions in human iPSC-derived neurons. In both the experiments and the simulation, correcting UNC13A splicing increased synaptic output while TDP-43 stayed low.</p>
+            <p><a href="https://doi.org/10.1038/s41586-026-11256-2" target="_blank" rel="noopener">Keuss et al.</a> tested three of these four conditions in human iPSC-derived neurons: control, loss of TDP-43, and loss with correction from the start. In both the experiments and the simulation, correcting UNC13A splicing increased synaptic output while TDP-43 stayed low.</p>
             <p>The deficits differ in depth. After TDP-43 degradation, UNC13A protein fell to <strong>1.9%</strong> of the start by day 10. In our scenario, 39.4% remained. The perturbations differ, so the two curves are not expected to match.</p>
             <p>In the motor neuron cultures, the corrective oligonucleotide was started together with the knockdown. Correction after a deficit has formed has no counterpart in that study. Our delayed arm is a prediction awaiting a matching measurement.</p>
           </div>
@@ -126,8 +126,8 @@
         <h2>What if terminals have a reserve?</h2>
         <div class="cols">
           <div><p>The model ties release linearly to terminal UNC13A. In mouse hippocampal neurons, <a href="https://doi.org/10.1523/JNEUROSCI.1922-20.2020" target="_blank" rel="noopener">Zarebidaki et al.</a> found a saturating relation. The releasable pool reached half its maximum at 25% of normal Munc13-1.</p>
-          <p>Applying their published fits to our simulated protein levels gives a much smaller deficit. At 72 hours there would be little to restore. This is arithmetic on a published curve. It involved no model run.</p>
-          <p>If human motor terminals have a similar reserve, the simulated deficit is close to an upper bound for this protein time course. The protein time course itself does not depend on the rule.</p></div>
+          <p>Applying their published fits to our simulated protein levels gives a much smaller deficit. By these static estimates there would be little to restore at 72 hours. This is arithmetic on curves for the pool and the evoked current in mouse neurons. It involved no model run.</p>
+          <p>This supports a hypothesis: with a similar reserve in human motor terminals, the same loss of protein would cost less release than simulated here. We have not shown that the simulated deficit is an upper bound. The protein time course itself does not depend on the rule.</p></div>
           <div>
             <table><caption>Release expected at the simulated protein level · percent of control</caption><thead><tr><th>Terminal UNC13A</th><th>Linear rule</th><th>Saturating pool</th><th>Saturating current</th></tr></thead>
               <tbody><tr><th>76.6% at 72 h</th><td>76.6</td><td>95.8</td><td>98.7</td></tr>
@@ -136,7 +136,7 @@
           </div>
         </div>
         <details class="extra"><summary>Numerical limits</summary>
-          <p>The control and treated arms were integrated with different solver settings over the long intervals. All comparisons with control are affected. A direct check of the two settings covers one six-hour interval, where the largest scaled difference was 1.2e−6 against a limit of 1e−5. The arms with and without correction share settings at all but one visit. <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/experiments/unc13a-splice-correction/METHODS.md#numerical-checks" target="_blank" rel="noopener">Read the numerical checks</a>.</p>
+          <p>The long intervals were integrated with three solver configurations. All 108 comparisons of a treated arm with control after hour 0 mix configurations. A direct check covers one pair of configurations over one six-hour interval, where the largest scaled difference was 1.2e−6 against a limit of 1e−5. The deficit arm and the arm corrected from 72 h share a configuration at 20 of 21 visits after 72 h. <a href="https://github.com/osmirnoff02-cloud/motoneuron/blob/main/experiments/unc13a-splice-correction/METHODS.md#numerical-checks" target="_blank" rel="noopener">Read the numerical checks</a>.</p>
         </details>
       </section>
       <section id="questions">

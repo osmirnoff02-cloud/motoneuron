@@ -6,7 +6,7 @@
 
 With TARDBP transcription held at 10% of baseline, UNC13A protein at the axon terminal fell to 76.6% of control after 72 hours and to 39.4% after 10 days. Release over five terminal pulses fell with it, to 39.7%. Full correction of UNC13A splicing imposed at 72 hours brought release back to **88.9%** of control two days later, **94.4%** after three days and **99.6%** by day 10. TARDBP transcription stayed reduced throughout. Correction from the start prevented the deficit.
 
-**Release follows protein here by construction.** The model assumes that the unavailable share of primed vesicles equals the missing share of terminal UNC13A. Three assumed time constants set how fast protein returns. The simulation shows how these delays combine. It cannot show whether restored protein restores release in human motor neurons.
+**Release follows protein here by construction.** In the model, the share of primed vesicles that cannot be released moves toward the missing share of terminal UNC13A. This target is linear in protein and has no reserve. Three assumed time constants set how fast protein returns. The simulation shows how these delays combine. It cannot show whether restored protein restores release in human motor neurons.
 
 The model has no human calibration. "Correction" sets the productive share of UNC13A RNA to 1 from the chosen hour. No antisense oligonucleotide, dose, uptake or toxicity is modeled. Release is reported as expected vesicles. There is no muscle fiber and no loss of synapses.
 
@@ -45,11 +45,11 @@ All values are percentages of the concurrent control.
 The first four value columns describe correction from 72 h. The last two describe the deficit arm.
 
 - **Release kept falling for 6–12 hours after correction.** RNA recovered first. Protein made before the correction was still being lost faster than new protein arrived. The lowest value was 74.5% at 78 h. With 8-hour delivery it was 75.4% at 84 h.
-- **Release returned above 90% between two and three days after correction.** Cell-body protein was first inside the 90–110% band at 120 h, with 90.01%. Terminal protein and release were first inside it at 144 h. Visits were 24 hours apart at that stage, so the crossing time is known only to that resolution.
+- **Release returned above 90% between two and three days after correction.** The band runs from above 90% to 110% of control. Cell-body protein was first inside it at 120 h, with 90.01%. Terminal protein and release were first inside it at 144 h. Visits were 24 hours apart at that stage, so the crossing time is known only to that resolution.
 - **Delivery time changed little.** Across 2, 4 and 8 hours, release at 120 h was 89.5%, 88.9% and 87.4%. The first visit inside the band was the same.
 - **The deficit scaled the vesicle pool and left the pattern of release unchanged.** The ratio of the second to the first pulse stayed between 0.891 and 0.893 in every arm. The model changes the releasable pool and leaves the calcium trigger unchanged, so this follows from its structure.
-- **Firing did not change.** The somatic test produced four spikes at the cell body and four in the axon in every arm at every visit. Release during these spikes followed the same course: 39.7% of control on day 10 without correction and 99.9% with correction from 72 h.
-- **Correction from the start matched the control.** Terminal protein was identical and five-pulse release stayed within 2 parts in 10 million. In the somatic test, release was 0.27% above control on day 10. We have not analyzed this small difference. It arises outside the UNC13A branch.
+- **Spike count did not change. Spike timing did.** The somatic test produced four spikes at the cell body and four in the axon in every arm at every visit. In the three arms with reduced TARDBP the spikes came progressively earlier. On day 10 the fourth spike came 411.3 ms into the test, against 420.6 ms in the control. The shift was the same with and without UNC13A correction, to within 0.00001 ms. Release during these spikes followed the same course as in the terminal test: 39.7% of control on day 10 without correction and 99.9% with correction from 72 h.
+- **Correction from the start matched the control.** Terminal protein was identical and five-pulse release stayed within 2 parts in 10 million. In the somatic test, release was 0.27% above control on day 10, when the spikes also came earlier. We have not analyzed the cause.
 
 At 144 h the five pulses released 40.6 expected vesicles without correction, 77.6 with correction from 72 h and 82.2 in the control.
 
@@ -57,7 +57,7 @@ At 144 h the five pulses released 40.6 expected vesicles without correction, 77.
 
 ## Comparison with human neuron data
 
-[Keuss et al., Nature 2026](https://doi.org/10.1038/s41586-026-11256-2) used the same three conditions in human iPSC-derived neurons: control, loss of TDP-43, and loss of TDP-43 with an UNC13A splice-correcting oligonucleotide. In both the experiments and the simulation, correcting UNC13A splicing increased synaptic output while TDP-43 stayed low. The differences matter more than the agreement.
+Three of the four arms have a counterpart in [Keuss et al., Nature 2026](https://doi.org/10.1038/s41586-026-11256-2), who studied human iPSC-derived neurons: control, loss of TDP-43, and loss of TDP-43 with an UNC13A splice-correcting oligonucleotide given from the start. In both the experiments and the simulation, correcting UNC13A splicing increased synaptic output while TDP-43 stayed low. The differences matter more than the agreement.
 
 | | Keuss et al. | This simulation |
 | --- | --- | --- |
@@ -90,11 +90,11 @@ In mouse hippocampal neurons with graded Munc13-1 knockdown, [Zarebidaki et al.,
 | 76.6% at 72 h | 76.6% | 95.8% | 98.7% |
 | 39.4% on day 10 | 39.4% | 75.4% | 88.1% |
 
-If human motor terminals have a similar reserve, the same loss of protein would cause a much smaller loss of release. At 72 hours there would be little to restore. The simulated deficit is then close to an upper bound for this protein time course. The protein time course itself does not depend on the rule.
+The mouse curves describe the pool and the evoked current in hippocampal neurons. They do not describe release over a train at a human motor terminal. They support a hypothesis: with a similar reserve, the same loss of protein would cost less release than simulated here. By these static estimates there would be little to restore at 72 hours. We have not shown that the simulated deficit is an upper bound. The protein time course itself does not depend on the rule.
 
 Other limits:
 
-- **Comparisons with control mix solver settings.** Long control intervals were integrated with a configuration for quiet intervals. The treated arms used two other configurations. All 108 comparisons with control after hour 0 are affected. A direct check covers a single six-hour interval. [Details](METHODS.md#numerical-checks).
+- **Comparisons with control mix solver settings.** Long control intervals were integrated with a configuration for quiet intervals. The treated arms used two other configurations. All 108 comparisons with control after hour 0 are affected. A direct check covers one pair of configurations over a single six-hour interval. [Details](METHODS.md#numerical-checks).
 - **Correction is instantaneous and complete.** A real oligonucleotide acts more slowly and less completely.
 - **Time constants are scenario inputs.** RNA half-lives of 6 h and 1 h, a protein half-life of 24 h and delivery times of 2–8 h were not fitted to any measurement.
 - **One model profile and one resting state per delivery time.** We did not vary the depth of the TARDBP reduction or the hour of correction.

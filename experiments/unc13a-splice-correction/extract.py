@@ -34,6 +34,8 @@ def arm_row(hours, name, arm):
     require(sum(pulses) == arm['train_quanta'], 'Train record')
     somatic = arm['propagated']
     quanta = [v['expected_quanta'] for v in somatic['release']]
+    for times in somatic['spikes_s'].values():
+        require(all(0. < a < b < .5 for a, b in zip(times, times[1:])), 'Spike times within the test')
     return dict(
         hours=hours, arm=name, node=arm['node'],
         productive_RNA=state['productive_RNA'], cryptic_RNA=state['cryptic_RNA'],
@@ -42,6 +44,8 @@ def arm_row(hours, name, arm):
         pulses=pulses,
         somatic=dict(soma_spikes=len(somatic['spikes_s']['soma']),
                      process_spikes=len(somatic['spikes_s']['process']),
+                     soma_spike_times_s=somatic['spikes_s']['soma'],
+                     process_spike_times_s=somatic['spikes_s']['process'],
                      quanta=quanta, baseline_mV=somatic['baseline_mV']))
 
 
