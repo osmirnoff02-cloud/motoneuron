@@ -25,7 +25,7 @@ function chart(plot, spec) {
   ink.push('<text x="' + (w / 2 + 10) + '" y="' + (h - 4) + '">' + unit + "</text>");
   for (const [at, label] of marks) {
     ink.push('<path d="M' + x(at) + " 20V" + (h - 48) + '" stroke="#106755" stroke-dasharray="6 4"/>',
-             '<text x="' + (x(at) + 6) + '" y="30" text-anchor="start" fill="#106755">' + label + "</text>");
+             '<text x="' + (x(at) + 6) + '" y="' + (h - 56) + '" text-anchor="start" fill="#106755">' + label + "</text>");
   }
   lines.forEach(({label, color, dash, points, at, values}) => {
     const stroke = 'stroke="' + color + '" stroke-width="2.8" stroke-dasharray="' + dash + '" fill="none"';
